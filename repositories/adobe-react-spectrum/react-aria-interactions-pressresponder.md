@@ -1,180 +1,107 @@
 ---
-component: adobe/react-spectrum#src/PressResponder.tsx:PressResponder
 name: PressResponder
 repository: adobe/react-spectrum
-origin: installed
-owner: null
-ownerSource: null
-version: 3.25.0
-score: 71.25
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 1
-  composition: 1
-  dependencies: 1
-  documentation: 0
-  i18n: 1
-  performance: 0.8572
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 8
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - input-documentation
-  - state-coverage
-  - test-existence
-  - usage-examples
-  - usage-guidance
-similar:
-  - adobe/react-spectrum#src/useFocusable.tsx:FocusableProvider
-  - leboncoin/spark-web#packages/components/src/menu/MenuSubmenu.tsx:Menu.Submenu
-  - leboncoin/spark-web#packages/components/src/combobox/ComboboxPortal.tsx:Combobox.Portal
-  - leboncoin/spark-web#packages/components/src/dropdown/DropdownPortal.tsx:Dropdown.Portal
-  - leboncoin/spark-web#packages/components/src/popover/PopoverPortal.tsx:Popover.Portal
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 2d9ac8f71946
+source: src/PressResponder.tsx
+framework: React
+written or installed: installed
+owner: none
+score: 82.31
+findings:
+  - boolean input hygiene
+  - component description
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - null tolerance
+very similar components: none
+component version: 3.25.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # PressResponder
 
-[← all components](../../README.md) · 71.3 · react · adobe/react-spectrum
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title PressResponder
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["PressResponder"]{1.000, 1.000, 0.000, 0.000, 0.857, 1.000, 1.000, 1.000, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["PressResponder"]{1.0000, 0.8214, 0.4762, 0.8572, 1.0000, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 4 of 4 | 100% |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Accessibility, Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Resilience & Error Handling
 
-## What to do
+- **Missing optional inputs.** Add defensive access for the 5 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+#### Documentation
 
-## Could not be checked
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. _Effort: small._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### API Design
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Boolean inputs.** Replace mutually exclusive boolean inputs with a single enum: isPressed / isDisabled. _Effort: large._
 
-## What it renders
+#### Performance
 
-2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 0.4 KB of code from outside its repository, most of it from clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-```text
-PressResponderContext.Provider  text from prop
-└─ children                     text from prop  ·  slot: default
+### Impact
+
+```mermaid
+flowchart LR
+  p0["PressResponderContext.Provider"] --> c["PressResponder"]
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| PressResponderContext.Provider | `./context` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title PressResponder
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     PressResponder: [0.93, 0.50] radius: 8, color: #1a7f37
-    FocusableProvider: [0.82, 0.40]
-    Menu.Submenu: [0.40, 0.90]
-    Combobox.Portal +2 tied: [0.22, 0.54]
-    ToastProvider: [0.15, 0.79]
-    CircularMeter.Value +1 tied: [0.11, 0.51]
-    Meter.Value: [0.10, 0.65]
-    ClearPressResponder +2 tied: [0.10, 0.65]
-    InputIcon: [0.08, 0.61]
+    A: [0.14, 0.34]
+    Affix: [0.14, 0.22]
+    Ai: [0.14, 0.58]
+    AlertDescription: [0.14, 0.05]
+    AlertDialog: [0.14, 0.31]
+    AlertDialog.Body: [0.14, 0.44]
+    AlertDialogProvider: [0.14, 0.52]
+    AnimatedButtons: [0.14, 0.17]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Ai](../rhodist-pilot-spark-android/spark-ai.md) | spark | Jetpack Compose | 87.0 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDescription](../rhodist-pilot-bits-ui/docs-alertdescription.md) | docs | Svelte | 55.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialog.md) | @radix-ui/react-alert-dialog | React | 70.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog.Body](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-body.md) | @spark-ui/components | React | 78.6 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialogProvider](../rhodist-pilot-spark-web/spark-ui-components-alertdialogprovider.md) | @spark-ui/components | React | 83.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AnimatedButtons](../rhodist-pilot-spark-web/spark-animatedbuttons.md) | spark | React | 62.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.01 | 1 | [FocusableProvider](react-aria-interactions-focusableprovider.md) |
-| 0.08 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
-| 0.12 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
-| 0.13 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
-| 0.13 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
-| 0.14 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
-| 0.14 | 3 | [ClearPressResponder](react-aria-interactions-clearpressresponder.md), [FormFieldProvider](../leboncoin-spark-web/spark-ui-components-formfieldprovider.md), [RadioGroupProvider](../leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) |
-| 0.14 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
-| 0.14 | 1 | [MotionWrapper](../ant-design-ant-design/antd-motionwrapper.md) |
-| 0.14 | 2 | [DirectionProvider](../radix-ui-primitives/radix-ui-react-direction-directionprovider.md), [FocusScopeBranchProvider](../radix-ui-primitives/radix-ui-react-focus-scope-focusscopebranchprovider.md) |
-| 0.14 | 1 | [SizeContextProvider](../ant-design-ant-design/antd-sizecontextprovider.md) |
-| 0.14 | 1 | [DisabledContextProvider](../ant-design-ant-design/antd-disabledcontextprovider.md) |
-| 0.15 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
-| 0.15 | 1 | [PurePanel](../ant-design-ant-design/antd-components-popover-purepanel-purepanel.md) |
-| 0.15 | 1 | [LocaleProvider](../ant-design-ant-design/antd-localeprovider.md) |
-| 0.15 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
-| 0.16 | 2 | [Meter.Label](../leboncoin-spark-web/spark-ui-components-meter-label.md), [Progress.Label](../leboncoin-spark-web/spark-ui-components-progress-label.md) |
-| 0.16 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
-| 0.16 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
-| 0.16 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
-| 0.17 | 4 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 8. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `src/PressResponder.tsx`
-- Read on 2026-12-04
-- Fingerprint `2d9ac8f71946`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

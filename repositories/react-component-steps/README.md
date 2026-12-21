@@ -1,7 +1,7 @@
 # react-component/steps
 
-[← all repositories](../../README.md) · 1 component · average score 63.7 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 71.3
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [StepIcon](rc-component-steps-stepicon.md) | `@rc-component/steps` | 63.7 | 9 |
+| [StepIcon](rc-component-steps-stepicon.md) | `@rc-component/steps` | 71.3 | 5 |

@@ -1,201 +1,126 @@
 ---
-component: rhodist-pilot/primitives#apps/ssr-testing/app/accessible-icon/page.tsx:Page
 name: Page
 repository: rhodist-pilot/primitives
-origin: written
-owner: null
-ownerSource: null
-version: 0.0.0
+source: apps/ssr-testing/app/accessible-icon/page.tsx
+framework: React
+written or installed: written
+owner: none
 score: 55.27
-dimensions:
-  accessibility: 0.8125
-  api-design: 0.5
-  code-quality: 1
-  composition: 0.375
-  dependencies: 0.5
-  documentation: 0
-  i18n: 0
-  performance: 0.8571
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 13
-failing:
+findings:
   - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - element-access
-  - labels-from-page
-  - no-known-vulnerabilities
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - translatable-text
-  - usage-examples
-  - usage-guidance
-similar:
-  - NG-ZORRO/ng-zorro-antd#components/modal/modal-close.component.ts:NzModalClose
-  - leboncoin/spark-ios#Modules/Components/ProgressTracker/Sources/Core/View/UIKit/ProgressTrackerAccessibilityUIControl.swift:ProgressTrackerAccessibilityUIControl
-  - huntabyte/bits-ui#docs/src/lib/components/copy-code-button.svelte:CopyCodeButton
-  - rhodist-pilot/primitives#apps/ssr-testing/app/portal/conditional-portal.tsx:ConditionalPortal
-  - tailwindlabs/headlessui#playgrounds/react/components/button.tsx:Button
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: acb4c5d68003
+  - component description
+  - composed content
+  - edge case coverage
+  - element access
+  - few runtime dependencies
+  - labels from page
+  - no known vulnerabilities
+  - state coverage
+  - style overrides
+  - test existence
+  - translatable text
+  - usage examples
+  - usage guidance
+very similar components: none
+component version: 0.0.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Page
 
-[← all components](../../README.md) · 55.3 · react · rhodist-pilot/primitives
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Page
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["Page"]{0.813, 1.000, 0.500, 0.000, 0.000, 0.857, 1.000, 0.500, 0.000, 0.375, 1.000}
+  curve c["Page"]{0.8125, 1.0000, 0.5000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 0.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 5 | 81% |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 1 | 86% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
-| Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Resilience & Error Handling, Versioning & Stability.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
-| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 1 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+- **Changelog.** Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-## What it renders
+#### Internationalization
 
-3 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Translatable text.** Wrap the hardcoded string in the org's i18n function, or accept it through an input. Hardcoded strings lock the component to one language. _Effort: medium._
 
-```text
-button
-└─ AccessibleIcon.Root
-   └─ span              name "X"
+#### Testing
+
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+
+#### API Design
+
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+
+#### Dependencies
+
+- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. _Effort: medium._
+
+#### Accessibility
+
+- **Labels from the page.** Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there, or merge the element it is applied to with semantics(mergeDescendants = true); in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. _Effort: medium._
+
+#### Performance
+
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["AccessibleIcon.Root"] --> c["Page"]
 ```
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
-
-- (i) **span** — Text written directly into the component, not through translation.
-
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| AccessibleIcon.Root | `radix-ui` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Page
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Page: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzModalClose: [0.82, 0.90]
-    ProgressTrackerAccessibilityUIControl: [0.27, 0.81]
-    CopyCodeButton: [0.25, 0.61]
-    ConditionalPortal: [0.17, 0.55]
-    Button · playground-react: [0.17, 0.48]
-    AddButton: [0.14, 0.61]
-    Home · playground-react: [0.12, 0.44]
-    PickerButton: [0.08, 0.72]
+    AcmeButton: [0.29, 0.97]
+    Button: [0.29, 0.97]
+    ButtonNestedSlottable · repo/ssr-testing: [0.29, 0.48]
+    ButtonNestedSlottable · repo/ssr-testing: [0.29, 0.48]
+    CheckboxUIView: [0.29, 0.86]
+    ChipView: [0.29, 0.78]
+    ClearButton: [0.29, 0.87]
+    NzModalClose: [0.29, 0.94]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
-
-### Closest matches
-
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.15 | 1 | [NzModalClose](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) |
-| 0.23 | 1 | [ProgressTrackerAccessibilityUIControl](../leboncoin-spark-ios/spark-progresstrackeraccessibilityuicontrol.md) |
-| 0.23 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
-| 0.25 | 1 | [ConditionalPortal](repo-ssr-testing-conditionalportal.md) |
-| 0.25 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
-| 0.25 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.25 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
-| 0.26 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
-| 0.26 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.26 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.26 | 1 | [Button · playground-vue](../tailwindlabs-headlessui/playground-vue-button.md) |
-| 0.26 | 1 | [SliderHandleUIControlDeprecated](../leboncoin-spark-ios/spark-sliderhandleuicontroldeprecated.md) |
-| 0.27 | 1 | [Combobox.ClearButton](../leboncoin-spark-web/spark-ui-components-combobox-clearbutton.md) |
-| 0.27 | 1 | [App](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) |
-| 0.27 | 1 | [CollapsibleReplacementTest](../sveltejs-kit/tests-collapsiblereplacementtest.md) |
-| 0.27 | 2 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) |
-| 0.27 | 1 | [TooltipScrollContainerTest](../sveltejs-kit/tests-tooltipscrollcontainertest.md) |
-| 0.27 | 1 | [Example](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) |
-| 0.27 | 1 | [InputGroup.ClearButton](../leboncoin-spark-web/spark-ui-components-inputgroup-clearbutton.md) |
-| 0.27 | 1 | [TabSegmentUIControl](../leboncoin-spark-ios/spark-tabsegmentuicontrol.md) |
-| 0.28 | 1 | [TabItemViewDeprecated](../leboncoin-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) |
-| 0.28 | 1 | [TooltipTriggerTeardownTest](../sveltejs-kit/tests-tooltiptriggerteardowntest.md) |
-| 0.28 | 1 | [DialogShadowRootTest](../sveltejs-kit/tests-dialogshadowroottest.md) |
-| 0.29 | 1 | [ExternalOverlayTrigger](repo-storybook-externaloverlaytrigger.md) |
-| 0.29 | 1 | [TabsInDialog](../tailwindlabs-headlessui/playground-vue-tabsindialog.md) |
-| 0.29 | 1 | [ScrollAreaDemo](../huntabyte-bits-ui/docs-scrollareademo.md) |
-| 0.29 | 1 | [CustomPortalContainer](repo-ssr-testing-customportalcontainer.md) |
-| 0.29 | 1 | [DialogShadowFieldTest](../sveltejs-kit/tests-dialogshadowfieldtest.md) |
-| 0.29 | 1 | [CollapsibleTest](../sveltejs-kit/tests-collapsibletest.md) |
-| 0.29 | 1 | [CollapsibleForceMountTest](../sveltejs-kit/tests-collapsibleforcemounttest.md) |
-| 0.29 | 1 | [TooltipDemoControlledTriggerId](../huntabyte-bits-ui/docs-tooltipdemocontrolledtriggerid.md) |
-| 0.29 | 2 | [DialogClose](../radix-ui-primitives/radix-ui-react-dialog-dialogclose.md), [PopoverClose](../radix-ui-primitives/radix-ui-react-popover-popoverclose.md) |
-| 0.29 | 1 | [PropCopy](../huntabyte-bits-ui/docs-propcopy.md) |
-| 0.30 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
-| 0.30 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
-| 0.30 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
-| 0.30 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `apps/ssr-testing/app/accessible-icon/page.tsx`
-- Read on 2026-12-04
-- Fingerprint `acb4c5d68003`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [AcmeButton](../rhodist-pilot-acme-ios/acmeui-acmebutton.md) | AcmeUI | SwiftUI | 83.9 | Both are buttons. Both have text in a button and a button. | Only AcmeButton has a progress bar that can be hidden, and has a button that can describe its value in words and be disabled. |
+| [Button](../rhodist-pilot-known-components/acmebuttonuikit-button.md) | AcmeButtonUIKit | UIKit | 91.1 | Both are buttons. Both have text in a button and a button. | Only Button has a progress bar that can be hidden, has a button that can describe its value in words, and has an image that can be hidden. |
+| [ButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonnestedslottable.md) | @repo/ssr-testing | React | 54.3 | Both are buttons. Both have text in a button and a button. | Only ButtonNestedSlottable · @repo/ssr-testing has a button that can be pressed, and has text that can show content. |
+| [ButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonnestedslottable.md) | @repo/ssr-testing | React | 54.3 | Both are buttons. Both have text in a button and a button. | Only ButtonNestedSlottable · @repo/ssr-testing has a button that can be pressed, and has text that can show content. |
+| [CheckboxUIView](../rhodist-pilot-spark-ios/spark-checkboxuiview.md) | Spark | UIKit | 77.0 | Both are buttons. Both have text in a button and a button. | Only CheckboxUIView has a button that can be pressed. |
+| [ChipView](../rhodist-pilot-spark-ios/sparkcomponentchip-chipview.md) | SparkComponentChip | SwiftUI | 72.3 | Both are buttons. Both have text in a button and a button. | Only ChipView can appear elsewhere on the page and appear only sometimes, and has a button that can be pressed. |
+| [ClearButton](../rhodist-pilot-spark-ios/sparkcomponentformfield-clearbutton.md) | SparkComponentFormField | SwiftUI | 77.7 | Both are buttons. Both have text in a button and a button. | Only ClearButton has a button that can be pressed. |
+| [NzModalClose](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) | ng-zorro-antd | Angular | 81.6 | Both are buttons. Both have text in a button and a button. | Only NzModalClose has a button that can carry a label and be pressed. |

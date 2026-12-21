@@ -1,163 +1,85 @@
 ---
-component: tailwindlabs/heroicons#solid/esm/FolderOpenIcon.js:FolderOpenIcon
 name: FolderOpenIcon
 repository: tailwindlabs/heroicons
-origin: installed
-owner: null
-ownerSource: null
-version: 1.0.6
-score: 71.91
-dimensions:
-  accessibility: 1
-  api-design: 1
-  code-quality: 1
-  composition: 0.375
-  dependencies: 1
-  documentation: 0
-  i18n: null
-  performance: 1
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 9
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - usage-examples
-  - usage-guidance
-similar:
-  - tailwindlabs/heroicons#solid/esm/ArchiveIcon.js:ArchiveIcon
-  - tailwindlabs/heroicons#solid/esm/BriefcaseIcon.js:BriefcaseIcon
-  - tailwindlabs/heroicons#outline/esm/CameraIcon.js:CameraIcon
-  - tailwindlabs/heroicons#outline/esm/ChartPieIcon.js:ChartPieIcon
-  - tailwindlabs/heroicons#solid/esm/ChartPieIcon.js:ChartPieIcon
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: bb47aeb144dd
+source: solid/esm/FolderOpenIcon.js
+framework: React
+written or installed: installed
+owner: none
+score: 83.73
+findings:
+  - component description
+  - composed content
+  - style overrides
+very similar components: none
+component version: 1.0.6
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # FolderOpenIcon
 
-[← all components](../../README.md) · 71.9 · react · tailwindlabs/heroicons
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title FolderOpenIcon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
-  curve c["FolderOpenIcon"]{1.000, 1.000, 1.000, 0.000, 0.000, 1.000, 1.000, 1.000, 0.375, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
+  curve c["FolderOpenIcon"]{1.0000, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 2 of 2 | 100% |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 1 | 100% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Resilience & Error Handling, Versioning & Stability. Could not be checked: Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
 
-## Could not be checked
+#### Composition & Integration
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-
-## What it renders
-
-3 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
-
-```text
-svg      aria-hidden="true"
-├─ path
-└─ path
-```
-
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
-
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-
-## What it is built on
-
-This component renders no other component.
-
-## Measures the same as
-
-Rhodist measured this component as identical to at least 6 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [ArchiveIcon](heroicons-react-solid-esm-archiveicon-archiveicon.md) | identical |
-| [BriefcaseIcon](heroicons-react-solid-esm-briefcaseicon-briefcaseicon.md) | identical |
-| [CameraIcon](heroicons-react-outline-esm-cameraicon-cameraicon.md) | identical |
-| [ChartPieIcon](heroicons-react-outline-esm-chartpieicon-chartpieicon.md) | identical |
-| [ChartPieIcon](heroicons-react-solid-esm-chartpieicon-chartpieicon.md) | identical |
-| [ChatAlt2Icon](heroicons-react-solid-esm-chatalt2icon-chatalt2icon.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title FolderOpenIcon
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    FolderOpenIcon +40 identical: [0.93, 0.50] radius: 8, color: #1a7f37
+    y-axis Scores lower --> Scores higher
+    FolderOpenIcon: [0.93, 0.50] radius: 8, color: #1a7f37
+    CloseIcon: [0.49, 0.39]
+    AcademicCapIcon · heroicons/react: [0.42, 0.50]
+    AcademicCapIcon · heroicons/react: [0.42, 0.50]
+    AdjustmentsIcon · heroicons/react: [0.42, 0.50]
+    AdjustmentsIcon · heroicons/react: [0.42, 0.50]
+    AnnotationIcon · heroicons/react: [0.42, 0.50]
+    AnnotationIcon · heroicons/react: [0.42, 0.50]
+    ArchiveIcon: [0.42, 0.50]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [CloseIcon](../wobsoriano-svelte-sonner/svelte-sonner-closeicon.md) | svelte-sonner | Svelte | 76.9 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
+| [AcademicCapIcon · @heroicons/react](heroicons-react-outline-esm-academiccapicon-academiccapicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
+| [AcademicCapIcon · @heroicons/react](heroicons-react-solid-esm-academiccapicon-academiccapicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
+| [AdjustmentsIcon · @heroicons/react](heroicons-react-outline-esm-adjustmentsicon-adjustmentsicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
+| [AdjustmentsIcon · @heroicons/react](heroicons-react-solid-esm-adjustmentsicon-adjustmentsicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
+| [AnnotationIcon · @heroicons/react](heroicons-react-outline-esm-annotationicon-annotationicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
+| [AnnotationIcon · @heroicons/react](heroicons-react-solid-esm-annotationicon-annotationicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
+| [ArchiveIcon](heroicons-react-outline-esm-archiveicon-archiveicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden and draw a picture. | Not found in either: what it is for and what it is made of. |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 40 | [ArchiveIcon](heroicons-react-solid-esm-archiveicon-archiveicon.md), [BriefcaseIcon](heroicons-react-solid-esm-briefcaseicon-briefcaseicon.md), [CameraIcon](heroicons-react-outline-esm-cameraicon-cameraicon.md), [ChartPieIcon · @heroicons/react](heroicons-react-outline-esm-chartpieicon-chartpieicon.md), [ChartPieIcon · @heroicons/react](heroicons-react-solid-esm-chartpieicon-chartpieicon.md), [ChatAlt2Icon](heroicons-react-solid-esm-chatalt2icon-chatalt2icon.md) and 34 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 40. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `solid/esm/FolderOpenIcon.js`
-- Read on 2026-12-04
-- Fingerprint `bb47aeb144dd`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

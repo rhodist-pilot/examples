@@ -1,230 +1,441 @@
 ---
-component: sveltejs/language-tools#dist/src/index.js:Src
 name: Src
 repository: sveltejs/language-tools
-origin: installed
-owner: The Svelte Community
-ownerSource: manifest
-version: 4.7.8
-score: 56.59
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 0.7833
-  composition: 0.5
-  dependencies: 1
-  documentation: 0.125
-  i18n: null
-  performance: 0.2857
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 11
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - element-access
-  - few-runtime-dependencies
-  - few-todos
-  - small-files
-  - style-overrides
-  - test-existence
-  - tree-shakability
-  - usage-examples
-similar:
-  - angular/angular#fesm2022/testing.mjs:DirectiveTestHost
-  - huntabyte/bits-ui#docs/src/lib/components/code-renders/app-css.svelte:AppCss
-  - sveltejs/svelte#src/compiler/phases/3-transform/client/visitors/Fragment.js:Fragment
-  - sveltejs/kit#tests/src/tests/utilities/is-using-keyboard/is-using-keyboard-test.svelte:IsUsingKeyboardTest
-  - sveltejs/svelte#src/compiler/legacy.js:Legacy
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 987862bbb770
+source: dist/src/index.js
+framework: Svelte
+written or installed: installed
+author: The Svelte Community
+score: 65.39
+findings:
+  - component description
+  - element access
+  - few runtime dependencies
+  - few todos
+  - small files
+  - style overrides
+  - tree shakability
+very similar components: none
+component version: 4.7.8
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Src
 
-[← all components](../../README.md) · 56.6 · svelte · sveltejs/language-tools
+[← all components](../../README.md)
 
-**Author:** `The Svelte Community` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Src
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Src"]{1.000, 0.500, 0.125, 0.000, 0.286, 0.783, 1.000, 0.500, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Composition & Integration"], a7["Security"]
+  curve c["Src"]{1.0000, 0.5000, 0.0000, 0.2857, 0.7833, 1.0000, 0.5000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 11 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 1 of 4 | 13%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 2 | 29%, below threshold |
-| Code Quality | 0.08 | 70% | 4 of 6 | 78% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 2 · 1 could not be checked | 50% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Resilience & Error Handling, Versioning & Stability. Could not be checked: Accessibility, Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Documentation
 
-## What to do
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 141891 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Tree-shakability | Performance | 0% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Deferred work | Code Quality | 40% | The component's source records little deferred work in comments. | Resolve or file issues for the 3 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
-| Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
+#### Performance
 
-### Not counted in the score
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Runtime dependencies.** The component declares 6 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 4977059 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 627951 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 113.0 KB of code from outside its repository, most of it from chokidar, @jridgewell/trace-mapping, @jridgewell/sourcemap-codec. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+#### API Design
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 346 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Dependency weight | Performance | 47% | The component delivers 113.0 KB of code from outside its repository, most of it from chokidar, @jridgewell/trace-mapping, @jridgewell/sourcemap-codec. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
 
-## What the linter found
+#### Composition & Integration
 
-346 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/src/index.js:846` | `no-func-assign` | error | 'RAL' is a function. |
-| `dist/src/index.js:1846` | `no-unused-vars` | error | Parameter '_' is declared but never used. |
-| `dist/src/index.js:1861` | `no-unused-vars` | error | Parameter '_' is declared but never used. |
-| `dist/src/index.js:2711` | `no-async-promise-executor` | error | Promise executor functions should not be `async`. |
-| `dist/src/index.js:3095` | `no-func-assign` | error | 'RIL$1' is a function. |
-| `dist/src/index.js:3364` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:7091` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:7098` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:7105` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8167` | `no-unused-vars` | error | Catch parameter 'err' is caught but never used. |
-| `dist/src/index.js:8206` | `no-unused-vars` | error | Catch parameter 'e' is caught but never used. |
-| `dist/src/index.js:8211` | `no-unused-vars` | error | Catch parameter 'err' is caught but never used. |
-| `dist/src/index.js:8378` | `no-unused-vars` | error | Catch parameter 'ex' is caught but never used. |
-| `dist/src/index.js:8385` | `no-unused-vars` | error | Catch parameter 'e' is caught but never used. |
-| `dist/src/index.js:8411` | `no-unused-vars` | error | Catch parameter 'ex' is caught but never used. |
-| `dist/src/index.js:8592` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8593` | `no-unused-vars` | error | Parameter 'exports' is declared but never used. Unused parameters should start with a '_'. |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/src/index.js:8594` | `no-unused-expressions` | error | Expected expression to be used |
+#### Code Quality
 
-321 more, by rule: `no-useless-escape` ×127, `no-unused-expressions` ×94, `no-unused-vars` ×53, `no-cond-assign` ×14, `unicorn/no-new-array` ×14, `no-func-assign` ×3, `no-sparse-arrays` ×3, `no-constant-binary-expression` ×2, `no-control-regex` ×2, `no-self-assign` ×2, `unicorn/no-useless-fallback-in-spread` ×2, `unicorn/prefer-string-starts-ends-with` ×2, `oxc/double-comparisons` ×1, `unicorn/no-useless-length-check` ×1, `unicorn/no-useless-spread` ×1.
+- **File size.** The component is 141628 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Deferred work.** Resolve or file issues for the 3 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+- **Lint violations.** Fix these 346 errors. This does not affect the score. _Effort: medium._
 
-## Could not be checked
+  <details>
+  <summary>All 346</summary>
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+  - `index.js:846`: 'RAL' is a function.
+  - `index.js:1846`: Parameter '\_' is declared but never used.
+  - `index.js:1861`: Parameter '\_' is declared but never used.
+  - `index.js:2711`: Promise executor functions should not be `async`.
+  - `index.js:3095`: 'RIL$1' is a function.
+  - `index.js:3364`: Expected expression to be used
+  - `index.js:7091`: Expected expression to be used
+  - `index.js:7098`: Expected expression to be used
+  - `index.js:7105`: Expected expression to be used
+  - `index.js:8167`: Catch parameter 'err' is caught but never used.
+  - `index.js:8206`: Catch parameter 'e' is caught but never used.
+  - `index.js:8211`: Catch parameter 'err' is caught but never used.
+  - `index.js:8378`: Catch parameter 'ex' is caught but never used.
+  - `index.js:8385`: Catch parameter 'e' is caught but never used.
+  - `index.js:8411`: Catch parameter 'ex' is caught but never used.
+  - `index.js:8592`: Expected expression to be used
+  - `index.js:8593`: Parameter 'exports' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8594`: Expected expression to be used
+  - `index.js:8835`: Unnecessary escape character '.'
+  - `index.js:11023`: Unexpected control characters
+  - `index.js:13830`: Unnecessary escape character '.'
+  - `index.js:14012`: Catch parameter 'e' is caught but never used.
+  - `index.js:14219`: Expected expression to be used
+  - `index.js:14661`: Parameter 'open' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:14898`: Parameter 'options' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:14904`: 11 unexpected commas in middle of array
+  - `index.js:15037`: Do not use `new Array(singleArgument)`.
+  - `index.js:15041`: Do not use `new Array(singleArgument)`.
+  - `index.js:15080`: Do not use `new Array(singleArgument)`.
+  - `index.js:15083`: Do not use `new Array(singleArgument)`.
+  - `index.js:15268`: Unnecessary escape character '-'
+  - `index.js:15268`: Unnecessary escape character '/'
+  - `index.js:15472`: Unnecessary escape character '/'
+  - `index.js:15693`: Unnecessary escape character '/'
+  - `index.js:15709`: Unnecessary escape character '/'
+  - `index.js:15974`: Unexpected comma in middle of array
+  - `index.js:16106`: Do not use `new Array(singleArgument)`.
+  - `index.js:16110`: Do not use `new Array(singleArgument)`.
+  - `index.js:16149`: Do not use `new Array(singleArgument)`.
+  - `index.js:16152`: Do not use `new Array(singleArgument)`.
+  - `index.js:16352`: Unnecessary escape character '-'
+  - `index.js:16352`: Unnecessary escape character '/'
+  - `index.js:16556`: Unnecessary escape character '/'
+  - `index.js:16628`: Parameter 'open\_token' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:16628`: Parameter 'previous\_token' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:16637`: Parameter 'current\_token' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:16640`: Parameter 'current\_token' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:16643`: Parameter 'current\_token' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:16643`: Parameter 'open\_token' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:17535`: Unnecessary escape character '^'
+  - `index.js:17739`: Unnecessary escape character '!'
+  - `index.js:17751`: Unnecessary escape character '/'
+  - `index.js:17752`: Unnecessary escape character '@'
+  - `index.js:17775`: Parameter 'current\_token' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18175`: Expected expression to be used
+  - `index.js:18180`: Unnecessary escape character '"'
+  - `index.js:18195`: Unnecessary escape character ':'
+  - `index.js:18207`: Unnecessary escape character '#'
+  - `index.js:18207`: Prefer String#startsWith over a regex with a caret.
+  - `index.js:18210`: Prefer String#startsWith over a regex with a caret.
+  - `index.js:18251`: Catch parameter 'e' is caught but never used.
+  - `index.js:18369`: Expected expression to be used
+  - `index.js:18391`: Expected expression to be used
+  - `index.js:18401`: Unnecessary escape character '"'
+  - `index.js:18401`: Unnecessary escape character '\\''
+  - `index.js:18404`: Unnecessary escape character '"'
+  - `index.js:18404`: Unnecessary escape character '\\''
+  - `index.js:18592`: Expected expression to be used
+  - `index.js:32977`: Catch parameter 'ex' is caught but never used.
+  - `index.js:33894`: Catch parameter '\_e' is caught but never used.
+  - `index.js:34118`: Found a useless array length check
+  - `index.js:34340`: Catch parameter 'e' is caught but never used.
+  - `index.js:35217`: Empty fallbacks in spreads are unnecessary
+  - `index.js:35372`: Unnecessary escape character '"'
+  - `index.js:35918`: Unexpected constant truthiness on the left-hand side of a "&&" expression
+  - `index.js:36360`: Catch parameter '\_a' is caught but never used.
+  - `index.js:36631`: Expected a conditional expression and instead saw an assignment
+  - `index.js:36692`: Expected a conditional expression and instead saw an assignment
+  - `index.js:36720`: Expected a conditional expression and instead saw an assignment
+  - `index.js:38006`: Expected expression to be used
+  - `index.js:38328`: Expected a conditional expression and instead saw an assignment
+  - `index.js:38361`: Expected a conditional expression and instead saw an assignment
+  - `index.js:38411`: Expected a conditional expression and instead saw an assignment
+  - `index.js:38635`: Parameter 'config' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:39064`: Unnecessary escape character '-'
+  - `index.js:39108`: Expected a conditional expression and instead saw an assignment
+  - `index.js:39114`: Expected a conditional expression and instead saw an assignment
+  - `index.js:39314`: Expected expression to be used
+  - `index.js:39353`: Expected a conditional expression and instead saw an assignment
+  - `index.js:39508`: Expected expression to be used
+  - `index.js:39528`: Expected expression to be used
+  - `index.js:39530`: Expected expression to be used
+  - `index.js:39536`: Expected expression to be used
+  - `index.js:39538`: Expected expression to be used
+  - `index.js:39814`: Expected expression to be used
+  - `index.js:39832`: Expected expression to be used
+  - `index.js:39869`: Expected expression to be used
+  - `index.js:40277`: Expected expression to be used
+  - `index.js:40284`: Expected expression to be used
+  - `index.js:40350`: Unnecessary escape character '-'
+  - `index.js:40526`: Expected a conditional expression and instead saw an assignment
+  - `index.js:40593`: Expected a conditional expression and instead saw an assignment
+  - `index.js:40597`: Expected a conditional expression and instead saw an assignment
+  - `index.js:40602`: Expected a conditional expression and instead saw an assignment
+  - `index.js:41817`: 'RAL$1' is a function.
+  - `index.js:41956`: Catch parameter 'error' is caught but never used.
+  - `index.js:41970`: Catch parameter '\_a' is caught but never used.
+  - `index.js:42008`: this expression is assigned to itself
+  - `index.js:42035`: this expression is assigned to itself
+  - `index.js:42310`: Unexpected constant truthiness on the left-hand side of a "&&" expression
+  - `index.js:42315`: Expected expression to be used
+  - `index.js:42323`: Unnecessary escape character '.'
+  - `index.js:42323`: Unnecessary escape character '{'
+  - `index.js:42324`: Unnecessary escape character '.'
+  - `index.js:42326`: Unnecessary escape character '.'
+  - `index.js:42373`: Catch parameter 'e' is caught but never used.
+  - `index.js:42455`: Catch parameter 'e' is caught but never used.
+  - `index.js:42471`: Unnecessary escape character '.'
+  - `index.js:42478`: Unnecessary escape character '}'
+  - `index.js:42481`: Unnecessary escape character '}'
+  - `index.js:42484`: Unnecessary escape character '{'
+  - `index.js:42536`: Catch parameter 'e' is caught but never used.
+  - `index.js:42662`: Unnecessary escape character '('
+  - `index.js:42662`: Unnecessary escape character ')'
+  - `index.js:42662`: Unnecessary escape character '{'
+  - `index.js:42662`: Unnecessary escape character '{'
+  - `index.js:42662`: Unnecessary escape character '}'
+  - `index.js:42662`: Unnecessary escape character '}'
+  - `index.js:42662`: Unnecessary escape character '\*'
+  - `index.js:42662`: Unnecessary escape character '^'
+  - `index.js:42662`: Unnecessary escape character '+'
+  - `index.js:42663`: Unnecessary escape character '\*'
+  - `index.js:42663`: Unnecessary escape character '^'
+  - `index.js:42663`: Unnecessary escape character '+'
+  - `index.js:42664`: Unnecessary escape character '('
+  - `index.js:42664`: Unnecessary escape character ')'
+  - `index.js:42664`: Unnecessary escape character '\['
+  - `index.js:42665`: Unnecessary escape character '\*'
+  - `index.js:42665`: Unnecessary escape character '^'
+  - `index.js:42665`: Unnecessary escape character '+'
+  - `index.js:42996`: Catch parameter 'e' is caught but never used.
+  - `index.js:43013`: Catch parameter 'e' is caught but never used.
+  - `index.js:43033`: Catch parameter 'e' is caught but never used.
+  - `index.js:43575`: Catch parameter 'e' is caught but never used.
+  - `index.js:43801`: Unnecessary escape character '-'
+  - `index.js:43801`: Unnecessary escape character ','
+  - `index.js:43801`: Unnecessary escape character '?'
+  - `index.js:43801`: Unnecessary escape character '.'
+  - `index.js:43801`: Unnecessary escape character '('
+  - `index.js:43801`: Unnecessary escape character ')'
+  - `index.js:43801`: Unnecessary escape character '\['
+  - `index.js:43801`: Unnecessary escape character '{'
+  - `index.js:43801`: Unnecessary escape character '}'
+  - `index.js:43801`: Unnecessary escape character '\*'
+  - `index.js:43801`: Unnecessary escape character '#'
+  - `index.js:43801`: Unnecessary escape character '^'
+  - `index.js:43801`: Unnecessary escape character '+'
+  - `index.js:43801`: Unnecessary escape character '|'
+  - `index.js:43801`: Unnecessary escape character '$'
+  - `index.js:44337`: Unnecessary escape character '+'
+  - `index.js:45288`: Unnecessary escape character '.'
+  - `index.js:46439`: Unnecessary escape character '-'
+  - `index.js:46439`: Unnecessary escape character '-'
+  - `index.js:48712`: Catch parameter 'e' is caught but never used.
+  - `index.js:49215`: Unnecessary escape character '.'
+  - `index.js:49621`: Expected expression to be used
+  - `index.js:49982`: Do not use `new Array(singleArgument)`.
+  - `index.js:50856`: Parameter 'isRawLink' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:50912`: Catch parameter 'err' is caught but never used.
+  - `index.js:50923`: Catch parameter 'err' is caught but never used.
+  - `index.js:54372`: 11 unexpected commas in middle of array
+  - `index.js:54505`: Do not use `new Array(singleArgument)`.
+  - `index.js:54509`: Do not use `new Array(singleArgument)`.
+  - `index.js:54548`: Do not use `new Array(singleArgument)`.
+  - `index.js:54551`: Do not use `new Array(singleArgument)`.
+  - `index.js:54736`: Unnecessary escape character '-'
+  - `index.js:54736`: Unnecessary escape character '/'
+  - `index.js:54940`: Unnecessary escape character '/'
+  - `index.js:55161`: Unnecessary escape character '/'
+  - `index.js:55177`: Unnecessary escape character '/'
+  - `index.js:100388`: Catch parameter 'e' is caught but never used.
+  - `index.js:100640`: Empty fallbacks in spreads are unnecessary
+  - `index.js:100765`: Unnecessary escape character '/'
+  - `index.js:101149`: Unexpected double comparisons.
+  - `index.js:101778`: Expected a conditional expression and instead saw an assignment
+  - `index.js:102133`: Do not use `new Array(singleArgument)`.
+  - `index.js:103047`: Unnecessary escape character '/'
+  - `index.js:103047`: Unnecessary escape character '/'
+  - `index.js:103048`: Unnecessary escape character '/'
+  - `index.js:103048`: Unnecessary escape character '/'
+  - `index.js:106289`: Expected expression to be used
+  - `index.js:106432`: Catch parameter 'e' is caught but never used.
+  - `index.js:106583`: Catch parameter '\_b' is caught but never used.
+  - `index.js:107188`: Catch parameter 'error' is caught but never used.
+  - `index.js:107406`: Expected expression to be used
+  - `index.js:107765`: Using a spread operator here creates a new array unnecessarily.
+  - `index.js:108108`: Parameter '\_' is declared but never used.
+  - `index.js:108186`: Parameter '\_' is declared but never used.
+  - `index.js:109345`: Unnecessary escape character '.'
+  - `index.js:109401`: Expected expression to be used
+  - `index.js:110501`: Unnecessary escape character '/'
+  - `index.js:110501`: Unnecessary escape character '/'
+  - `index.js:110501`: Unnecessary escape character '/'
+  - `index.js:110502`: Unnecessary escape character '/'
+  - `index.js:110502`: Unnecessary escape character '/'
+  - `index.js:110502`: Unnecessary escape character '/'
+  - `index.js:110503`: Unnecessary escape character '/'
+  - `index.js:110503`: Unnecessary escape character '/'
+  - `index.js:110503`: Unnecessary escape character '/'
+  - `index.js:110503`: Unnecessary escape character '/'
+  - `index.js:110896`: Unnecessary escape character '/'
+  - `index.js:111790`: Unnecessary escape character ','
+  - `index.js:111790`: Unnecessary escape character ';'
+  - `index.js:111790`: Unnecessary escape character ':'
+  - `index.js:111790`: Unnecessary escape character '!'
+  - `index.js:111790`: Unnecessary escape character '?'
+  - `index.js:111790`: Unnecessary escape character '.'
+  - `index.js:111790`: Unnecessary escape character '"'
+  - `index.js:111790`: Unnecessary escape character '('
+  - `index.js:111790`: Unnecessary escape character ')'
+  - `index.js:111790`: Unnecessary escape character '\['
+  - `index.js:111790`: Unnecessary escape character '{'
+  - `index.js:111790`: Unnecessary escape character '}'
+  - `index.js:111790`: Unnecessary escape character '\*'
+  - `index.js:111790`: Unnecessary escape character '\\''
+  - `index.js:111790`: Unnecessary escape character '&'
+  - `index.js:111790`: Unnecessary escape character '%'
+  - `index.js:111790`: Unnecessary escape character '\`'
+  - `index.js:111790`: Unnecessary escape character '^'
+  - `index.js:111790`: Unnecessary escape character '+'
+  - `index.js:111790`: Unnecessary escape character '<'
+  - `index.js:111790`: Unnecessary escape character '='
+  - `index.js:111790`: Unnecessary escape character '>'
+  - `index.js:111790`: Unnecessary escape character '|'
+  - `index.js:111790`: Unnecessary escape character '~'
+  - `index.js:114303`: Unexpected control character
+  - `index.js:114527`: Unnecessary escape character '\*'
+  - `index.js:114527`: Unnecessary escape character '/'
+  - `index.js:114527`: Unnecessary escape character '/'
+  - `index.js:114527`: Unnecessary escape character '/'
+  - `index.js:114585`: Unnecessary escape character '\*'
+  - `index.js:114585`: Unnecessary escape character '/'
+  - `index.js:114585`: Unnecessary escape character '/'
+  - `index.js:114585`: Unnecessary escape character '/'
+  - `index.js:115513`: Expected expression to be used
+  - `index.js:115575`: Expected expression to be used
+  - `index.js:115576`: Expected expression to be used
+  - `index.js:115786`: Expected expression to be used
+  - `index.js:115901`: Expected expression to be used
+  - `index.js:115994`: Expected expression to be used
+  - `index.js:116263`: Catch parameter 'e' is caught but never used.
+  - `index.js:116600`: Catch parameter 'e' is caught but never used.
+  - `index.js:117668`: Parameter '\_' is declared but never used.
+  - `index.js:118012`: Parameter '\_' is declared but never used.
+  - `index.js:120122`: Catch parameter 'e' is caught but never used.
+  - `index.js:120175`: Catch parameter 'error' is caught but never used.
+  - `index.js:120320`: Catch parameter 'error' is caught but never used.
+  - `index.js:120335`: Catch parameter 'error' is caught but never used.
+  - `index.js:120389`: Expected expression to be used
+  - `index.js:132921`: Unnecessary escape character '/'
+  - `index.js:132921`: Unnecessary escape character '|'
+  - `index.js:133276`: Catch parameter 'error' is caught but never used.
+  - `index.js:133639`: Catch parameter 'e' is caught but never used.
+  - `index.js:134643`: Expected expression to be used
+  - `index.js:134787`: Catch parameter 'e' is caught but never used.
+  - `index.js:135590`: Parameter 'errors' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:135745`: 'RAL' is a function.
+  - `index.js:136064`: 'RIL' is a function.
+  - `index.js:137491`: Parameter '\_' is declared but never used.
+  - `index.js:137507`: Parameter '\_' is declared but never used.
+  - `index.js:141687`: Catch parameter 'e' is caught but never used.
+  - `index.js:142015`: Catch parameter 'e' is caught but never used.
+  - `index.js:142044`: Catch parameter 'e' is caught but never used.
+  - `index.js:142224`: Catch parameter 'e' is caught but never used.
+  - `index.js:142622`: Unnecessary escape character '/'
 
-- **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility), Composed content (Composition & Integration).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+  </details>
 
-## What it renders
-
-> [!WARNING]
->
-> Rhodist could not work out what this component renders. Accessibility is left out of its score rather than scored, because every accessibility check looks at what the component renders.
-
-## What it is built on
-
-This component renders no other component.
-
-## Measures the same as
-
-Rhodist measured this component as identical to 1 other component, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md) | identical |
-
-Where Rhodist could not read what a component renders, the match is based on the rest — its inputs, styles and package — so it means less.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Src
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    Src +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    AppCss +8 tied: [0.82, 0.51]
-    ColorSample: [0.70, 0.59]
-    DefaultRenderEmpty: [0.57, 0.79]
-    DraggableCore: [0.52, 0.39]
-    SwitchCardPreviewContent: [0.32, 0.90]
-    ScrollLock: [0.30, 0.62]
-    MockList +3 tied: [0.21, 0.75]
-    BadgeIntentPreview: [0.08, 0.90]
+    y-axis Scores lower --> Scores higher
+    Src: [0.93, 0.50] radius: 8, color: #1a7f37
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Too little of this component could be read to compare it with others.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+## What could not be checked
 
-### Closest matches
-
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 1 | [DirectiveTestHost](../angular-angular/angular-core-directivetesthost.md) |
-| 0.01 | 9 | [AppCss](../huntabyte-bits-ui/docs-appcss.md), [Fragment](../sveltejs-svelte/svelte-fragment.md), [IsUsingKeyboardTest](../sveltejs-kit/tests-isusingkeyboardtest.md), [Legacy](../sveltejs-svelte/svelte-legacy.md), [PortalWrapper](../react-component-util/rc-component-util-portalwrapper.md), [Render](../sveltejs-svelte/svelte-render.md) and 3 more |
-| 0.03 | 1 | [ColorSample](../leboncoin-spark-android/spark-catalog-colorsample.md) |
-| 0.04 | 1 | [DefaultRenderEmpty](../ant-design-ant-design/antd-defaultrenderempty.md) |
-| 0.05 | 1 | [DraggableCore](../react-grid-layout-react-draggable/react-draggable-draggablecore.md) |
-| 0.07 | 1 | [SwitchCardPreviewContent](../leboncoin-spark-android/spark-switchcardpreviewcontent.md) |
-| 0.07 | 1 | [ScrollLock](../huntabyte-bits-ui/bits-ui-scrolllock.md) |
-| 0.08 | 4 | [MockList](../react-component-virtual-list/rc-component-virtual-list-mocklist.md), [NumberFieldDecrement](../mui-base-ui/base-ui-react-numberfielddecrement.md), [NumberFieldIncrement](../mui-base-ui/base-ui-react-numberfieldincrement.md), [OperationNode](../react-component-tabs/rc-component-tabs-operationnode.md) |
-| 0.09 | 1 | [BadgeIntentPreview](../leboncoin-spark-android/spark-badgeintentpreview.md) |
-| 0.11 | 3 | [AccordionDemoMultiple](../huntabyte-bits-ui/docs-accordiondemomultiple.md), [AccordionDemoSingle](../huntabyte-bits-ui/docs-accordiondemosingle.md), [SegmentedGaugeMarkedSegmentView](../leboncoin-spark-ios/sparkcomponentsegmentedgauge-segmentedgaugemarkedsegmentview.md) |
-| 0.11 | 1 | [ButtonDemo](../huntabyte-bits-ui/docs-buttondemo.md) |
-| 0.11 | 3 | [FileUploadPreviewPDFViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewpdfviewer.md), [FileUploadPreviewVideoViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewvideoviewer.md), [NavigationTrackingSideEffect](../leboncoin-spark-android/spark-catalog-navigationtrackingsideeffect.md) |
-| 0.12 | 1 | [RenderSorter](../tusen-ai-naive-ui/naive-ui-rendersorter.md) |
-| 0.12 | 3 | [ButtonUISpinner](../leboncoin-spark-ios/spark-buttonuispinner.md), [IconButtonUIView](../leboncoin-spark-ios/spark-iconbuttonuiview.md), [SegmentedGaugeSegmentMarkerUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentmarkeruiview.md) |
-| 0.12 | 1 | [StepLabel](../leboncoin-spark-android/spark-steplabel.md) |
-| 0.12 | 1 | [SetUpEdgeToEdgeDialog](../leboncoin-spark-android/spark-setupedgetoedgedialog.md) |
-| 0.12 | 5 | [LegacyClient](../sveltejs-svelte/svelte-legacyclient.md), [LegacyServer](../sveltejs-svelte/svelte-legacyserver.md), [Migrate](../sveltejs-svelte/svelte-migrate.md), [Print](../sveltejs-svelte/svelte-print.md), [Server](../sveltejs-svelte/svelte-server.md) |
-| 0.12 | 1 | [CheckboxCardImageContentExample](../leboncoin-spark-android/spark-catalog-checkboxcardimagecontentexample.md) |
-| 0.12 | 1 | [MemoChildren](../react-component-dialog/rc-component-dialog-memochildren.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 9. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/src/index.js`
-- Read on 2026-12-04
-- Fingerprint `987862bbb770`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Semantic elements, Valid roles, Required annotations, Defined annotations, Annotation values, Exposed controls, Labels from the page, Button names, Link names, Form field names, Image names, Composed content.** Not checked, because Rhodist could not work out from the source code what this component renders. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

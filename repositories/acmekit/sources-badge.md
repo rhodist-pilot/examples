@@ -1,192 +1,97 @@
 ---
-component: AcmeKit#Sources/Badge.swift:Badge
 name: Badge
 repository: AcmeKit
-origin: installed
-owner: null
-ownerSource: null
-version: null
-score: 65.81
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 1
-  composition: 0.625
-  dependencies: 1
-  documentation: 0.5
-  i18n: 0
-  performance: 0.5
-  resilience: 1
-  security: 1
-  testing: 0
-  token-compliance: 0.7443
-  versioning: null
-findings: 11
-failing:
-  - border-tokens
-  - changelog
-  - edge-case-coverage
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - text-overflow-handling
-  - token-resolution-safety
-  - tree-shakability
-  - usage-examples
-  - usage-guidance
-similar:
-  - acme/design-system#installed-pods/Sources/Storefront/PriceTag.swift:PriceTag
-  - leboncoin/spark-ios#Modules/Components/Checkbox/Sources/Core/View/UIKit/CheckboxControlUIView.swift:CheckboxControlUIView
-  - leboncoin/spark-ios#Demo/Sources/Core/Scene/Other/Theme/Typography/TypographyItemView.swift:TypographyItemView
-  - leboncoin/spark-ios#Modules/Components/Badge/Sources/Core/View/Deprecated/BadgeUIView.swift:BadgeUIView
-  - leboncoin/spark-ios#Modules/Components/ProgressBar/Sources/Core/Single/View/Deprecated/ProgressBarMainUIViewDeprecated.swift:ProgressBarMainUIViewDeprecated
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 31756f730c91
+source: Sources/Badge.swift
+framework: UIKit
+written or installed: installed
+owner: none
+score: 85.31
+findings:
+  - border tokens
+  - few hardcoded values
+  - style overrides
+  - text overflow handling
+  - theme compatibility
+  - tree shakability
+very similar components: none
+component version: unknown
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Badge
 
-[← all components](../../README.md) · 65.8 · uikit · AcmeKit
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Badge
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Badge"]{0.744, 1.000, 0.500, 0.000, 0.500, 1.000, 1.000, 0.000, 1.000, 0.625, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["Badge"]{0.8157, 1.0000, 1.0000, 0.5000, 1.0000, 1.0000, 0.0000, 1.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 4 of 6 | 74% |
-| API Design | 0.10 | 70% | 4 of 4 | 100% |
-| Documentation | 0.10 | 70% | 2 of 6 | 50%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 2 | 100% |
-| Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Internationalization
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
-| Token resolution safety | Design Token Compliance | 0% | Every token the component references renders something sensible if the token is missing. | 3 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
-| Tree-shakability | Performance | 0% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+- **Text overflow.** Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. _Effort: medium._
 
-## What it renders
+#### Performance
 
-2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. _Effort: medium._
 
-```text
-UIView      accessibilityElement="true"  ·  2 styles, 1 hardcoded
-└─ UILabel  text="(dynamic)"  ·  2 styles
-```
+#### Composition & Integration
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-- (~) **UIView** — 1 hardcoded style value that could come from design tokens.
+#### Design Token Compliance
 
-## What it is built on
+- **Border tokens.** Replace hardcoded border properties with border tokens. _Effort: small._
+- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
+- **Hardcoded values.** Reduce the total hardcoded style values (1 found). Each one is a value that cannot respond to a token change. _Effort: small._
 
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Badge
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    Badge: [0.93, 0.50] radius: 8, color: #1a7f37
-    PriceTag: [0.82, 0.36]
-    CheckboxControlUIView: [0.40, 0.51]
-    TypographyItemView: [0.23, 0.55]
-    BadgeUIView: [0.22, 0.44]
-    ProgressBarMainUIViewDeprecated: [0.19, 0.65]
-    AvatarLetterState: [0.14, 0.71]
-    SparkUIDivider: [0.09, 0.76]
-    ContentView: [0.08, 0.90]
+    y-axis Scores lower --> Scores higher
+    Badge · AcmeKit: [0.93, 0.50] radius: 8, color: #1a7f37
+    PriceTag · fixture/installed-storefront: [0.39, 0.28]
+    ScrollNumber: [0.39, 0.33]
+    Badge · antd: [0.37, 0.40]
+    PriceTag · rhodist-pilot/known-components: [0.36, 0.18]
+    Callout: [0.35, 0.56]
+    LogLoader: [0.34, 0.10]
+    NzBadge: [0.29, 0.29]
+    NzBadgeSup: [0.29, 0.26]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [PriceTag · @fixture/installed-storefront](../rhodist-pilot-known-components/fixture-installed-storefront-pricetag.md) | @fixture/installed-storefront | React | 72.3 | Both can carry a label, and have text that can show content. | Only PriceTag · @fixture/installed-storefront can appear only sometimes. Not found in this one: what it is for. |
+| [ScrollNumber](../rhodist-pilot-ant-design/antd-scrollnumber.md) | antd | React | 75.1 | Both can carry a label, and have text that can show content. | Only ScrollNumber can appear only sometimes. Not found in this one: what it is for. |
+| [Badge · antd](../rhodist-pilot-ant-design/antd-badge.md) | antd | React | 79.1 | Both can carry a label, and have text that can show content. | Only Badge · antd can appear only sometimes, and has room for content in text. Not found in this one: what it is for. |
+| [PriceTag · rhodist-pilot/known-components](../rhodist-pilot-known-components/installed-pods-sources-storefront-pricetag.md) | rhodist-pilot/known-components | UIKit | 66.0 | Both can carry a label, and have text that can show content. | Not found in either: what it is for. |
+| [Callout](../rhodist-pilot-known-components/fixture-feature-vue-scss-callout.md) | @fixture/feature-vue-scss | Vue | 88.6 | Both can carry a label, and have text that can show content. | Only Callout can appear only sometimes, and has a button in a note and room for content in a note. Not found in this one: what it is for. |
+| [LogLoader](../rhodist-pilot-naive-ui/naive-ui-logloader.md) | naive-ui | Vue | 61.3 | Both can carry a label, and have text that can show content. | Only LogLoader can appear only sometimes, has an icon that can draw a picture, and has an icon in an image. Not found in either: what it is for. |
+| [NzBadge](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbadge.md) | ng-zorro-antd | Angular | 72.8 | Both can carry a label, and have text that can show content. | Only NzBadge can appear only sometimes. Not found in either: what it is for. |
+| [NzBadgeSup](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbadgesup.md) | ng-zorro-antd | Angular | 70.7 | Both can carry a label, and have text that can show content. | Only NzBadgeSup can appear only sometimes. Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.12 | 1 | [PriceTag](../acme-design-system/installed-pods-sources-storefront-pricetag.md) |
-| 0.19 | 1 | [CheckboxControlUIView](../leboncoin-spark-ios/spark-checkboxcontroluiview.md) |
-| 0.22 | 1 | [TypographyItemView](../leboncoin-spark-ios/sparkdemo-typographyitemview.md) |
-| 0.22 | 1 | [BadgeUIView](../leboncoin-spark-ios/spark-badgeuiview.md) |
-| 0.22 | 1 | [ProgressBarMainUIViewDeprecated](../leboncoin-spark-ios/spark-progressbarmainuiviewdeprecated.md) |
-| 0.23 | 1 | [AvatarLetterState](../leboncoin-spark-android/spark-avatarletterstate.md) |
-| 0.24 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
-| 0.24 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
-| 0.24 | 1 | [BorderItemView](../leboncoin-spark-ios/sparkdemo-borderitemview.md) |
-| 0.24 | 1 | [DimItemView](../leboncoin-spark-ios/sparkdemo-dimitemview.md) |
-| 0.24 | 1 | [LayoutSpacingItemView](../leboncoin-spark-ios/sparkdemo-layoutspacingitemview.md) |
-| 0.25 | 1 | [RadioButtonToggleUIView](../leboncoin-spark-ios/spark-radiobuttontoggleuiview.md) |
-| 0.26 | 1 | [SegmentedGaugeSegmentUIView](../leboncoin-spark-ios/spark-segmentedgaugesegmentuiview.md) |
-| 0.26 | 1 | [ButtonUIView](../leboncoin-spark-ios/spark-buttonuiview.md) |
-| 0.26 | 1 | [DividerSeparatorUIView](../leboncoin-spark-ios/spark-dividerseparatoruiview.md) |
-| 0.26 | 2 | [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md), [CardContent · spark-catalog](../leboncoin-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) |
-| 0.26 | 1 | [Item](../leboncoin-spark-android/spark-core-item.md) |
-| 0.26 | 1 | [DropShadowItemView](../leboncoin-spark-ios/sparkdemo-dropshadowitemview.md) |
-| 0.26 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
-| 0.26 | 1 | [CompanyAvatarPlaceholder](../leboncoin-spark-android/spark-companyavatarplaceholder.md) |
-| 0.27 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
-| 0.27 | 1 | [ProgressTrackerTrackUIView](../leboncoin-spark-ios/spark-progresstrackertrackuiview.md) |
-| 0.27 | 1 | [RefOptionList](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) |
-| 0.27 | 1 | [RatingStarUIView](../leboncoin-spark-ios/spark-ratingstaruiview.md) |
-| 0.27 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.27 | 1 | [ProgressBarContainerUIView](../leboncoin-spark-ios/spark-progressbarcontaineruiview.md) |
-| 0.27 | 1 | [ProgressTrackerIndicatorView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackerindicatorview.md) |
-| 0.27 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.27 | 1 | [SparkUISpinner](../leboncoin-spark-ios/spark-sparkuispinner.md) |
-| 0.27 | 1 | [SnackbarUIView](../leboncoin-spark-ios/spark-snackbaruiview.md) |
-| 0.27 | 1 | [ColorItem](../leboncoin-spark-android/spark-core-coloritem.md) |
-| 0.27 | 1 | [ColorIndicator](../tusen-ai-naive-ui/naive-ui-colorindicator.md) |
-| 0.27 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
-| 0.27 | 1 | [BenchmarkExampleItem](../leboncoin-spark-android/catalog-benchmarkexampleitem.md) |
-| 0.28 | 1 | [ButtonUIImageView](../leboncoin-spark-ios/spark-buttonuiimageview.md) |
-| 0.28 | 1 | [SpinnerUIView](../leboncoin-spark-ios/spark-spinneruiview.md) |
-| 0.28 | 1 | [ButtonGroupLayout](../leboncoin-spark-android/spark-catalog-buttongrouplayout.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `Sources/Badge.swift`
-- Read on 2026-12-04
-- Fingerprint `31756f730c91`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

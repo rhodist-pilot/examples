@@ -1,201 +1,126 @@
 ---
-component: vercel/next.js#dist/esm/client/components/redirect-boundary.js:RedirectErrorBoundary
 name: RedirectErrorBoundary
 repository: vercel/next.js
-origin: installed
-owner: null
-ownerSource: null
-version: 16.2.11
-score: 53.09
-dimensions:
-  accessibility: null
-  api-design: 0.4
-  code-quality: 0.9167
-  composition: 0.625
-  dependencies: 1
-  documentation: 0
-  i18n: null
-  performance: 0.4524
-  resilience: 0
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 15
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - element-access
-  - few-runtime-dependencies
-  - import-hygiene
-  - input-documentation
-  - required-input-defaults
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - leboncoin/spark-web#packages/components/src/dialog/DialogContext.tsx:DialogProvider
-  - leboncoin/spark-web#packages/components/src/drawer/DrawerContext.tsx:DrawerProvider
-  - ant-design/ant-design#components/tooltip/UniqueProvider/MotionContent.tsx:MotionContent
-  - react-component/menu#es/MenuItemGroup.js:MenuItemGroup
-  - react-component/menu#es/SubMenu/index.js:SubMenu
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: da989ae06d99
+source: dist/esm/client/components/redirect-boundary.js
+framework: React
+written or installed: installed
+owner: none
+score: 62.46
+findings:
+  - component description
+  - element access
+  - few runtime dependencies
+  - import hygiene
+  - input documentation
+  - required input defaults
+  - style overrides
+  - tree shakability
+  - typed inputs
+very similar components: none
+component version: 16.2.11
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # RedirectErrorBoundary
 
-[← all components](../../README.md) · 53.1 · react · vercel/next.js
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title RedirectErrorBoundary
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["RedirectErrorBoundary"]{1.000, 0.400, 0.000, 0.000, 0.452, 0.917, 1.000, 0.000, 0.625, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["RedirectErrorBoundary"]{1.0000, 0.4000, 0.0000, 0.4524, 0.9167, 1.0000, 0.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 2 | 45%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Accessibility, Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Documentation
 
-## What to do
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: redirect, reset, redirectType, children. _Effort: small._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: redirect, reset, redirectType, children. |
-| Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'redirect', 'reset', 'redirectType', 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: redirect, reset, redirectType, children. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
+#### Resilience & Error Handling
 
-## Could not be checked
+- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'redirect', 'reset', 'redirectType', 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### API Design
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **Typed inputs.** Add types to every public input. Untyped: redirect, reset, redirectType, children. _Effort: medium._
 
-## What it renders
+#### Performance
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Runtime dependencies.** The component declares 6 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
 
-```text
-HandleRedirect
+#### Composition & Integration
+
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+
+#### Code Quality
+
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["HandleRedirect"] --> c["RedirectErrorBoundary"]
 ```
 
-## What it is built on
+### Other versions in this audit
 
-| Component | From | Score |
+The organization also uses these versions of this component. Each is scored separately.
+
+| Version | Where | Score |
 | :--- | :--- | ---: |
-| HandleRedirect | — | _not audited_ |
+| 16.2.2 | installed from vercel/next.js | 56.3 |
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title RedirectErrorBoundary
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     RedirectErrorBoundary: [0.93, 0.50] radius: 8, color: #1a7f37
-    DialogProvider +1 tied: [0.82, 0.90]
-    MotionContent: [0.74, 0.53]
-    MenuItemGroup +1 tied: [0.54, 0.65]
-    ForcePortalRoot: [0.36, 0.76]
-    PageLoader +1 tied: [0.14, 0.42]
-    IdProvider +2 tied: [0.12, 0.64]
-    MainTreeProvider: [0.10, 0.85]
-    Dropdown: [0.08, 0.74]
+    AccessibleAnimationModifier: [0.30, 0.74]
+    Actions: [0.30, 0.67]
+    AdaptativeStackIllustrationView: [0.30, 0.81]
+    BackHandler: [0.30, 0.67]
+    BadgeView: [0.30, 0.88]
+    BorderView: [0.30, 0.77]
+    ButtonImageView: [0.30, 0.84]
+    CdkStep: [0.30, 0.80]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [AccessibleAnimationModifier](../rhodist-pilot-spark-ios/sparkcommon-accessibleanimationmodifier.md) | SparkCommon | SwiftUI | 77.1 | Both can appear only sometimes. | Not found in either: what it is for and what it is made of. |
+| [Actions](../ant-design-x/ant-design-x-actions.md) | @ant-design/x | React | 72.7 | Both can appear only sometimes. | Not found in this one: what it is for and what it is made of. Not found in Actions: what it is for. |
+| [AdaptativeStackIllustrationView](../rhodist-pilot-spark-ios/sparkdemo-adaptativestackillustrationview.md) | SparkDemo | SwiftUI | 81.0 | Both can appear only sometimes. | Not found in this one: what it is for and what it is made of. |
+| [BackHandler](../androidx-activity/activity-compose-backhandler.md) | activity-compose | Jetpack Compose | 72.9 | Both can appear only sometimes. | Not found in either: what it is for and what it is made of. |
+| [BadgeView](../rhodist-pilot-spark-ios/sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 85.4 | Both can appear only sometimes. | Not found in this one: what it is for and what it is made of. |
+| [BorderView](../rhodist-pilot-spark-ios/sparkdemo-borderview.md) | SparkDemo | SwiftUI | 78.8 | Both can appear only sometimes. | Not found in this one: what it is for and what it is made of. |
+| [ButtonImageView](../rhodist-pilot-spark-ios/sparkcomponentbutton-buttonimageview.md) | SparkComponentButton | SwiftUI | 83.1 | Both can appear only sometimes. | Not found in this one: what it is for and what it is made of. Not found in ButtonImageView: what it is for. |
+| [CdkStep](../angular-components/angular-cdk-cdkstep.md) | @angular/cdk | Angular | 80.4 | Both can appear only sometimes. | Not found in this one: what it is for and what it is made of. Not found in CdkStep: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.06 | 2 | [DialogProvider](../leboncoin-spark-web/spark-ui-components-dialogprovider.md), [DrawerProvider](../leboncoin-spark-web/spark-ui-components-drawerprovider.md) |
-| 0.07 | 1 | [MotionContent](../ant-design-ant-design/antd-motioncontent.md) |
-| 0.09 | 2 | [MenuItemGroup](../react-component-menu/rc-component-menu-menuitemgroup.md), [SubMenu](../react-component-menu/rc-component-menu-submenu.md) |
-| 0.11 | 1 | [ForcePortalRoot](../tailwindlabs-headlessui/headlessui-react-forceportalroot.md) |
-| 0.14 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
-| 0.14 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
-| 0.14 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
-| 0.14 | 1 | [Dropdown](../tusen-ai-naive-ui/naive-ui-dropdown.md) |
-| 0.14 | 1 | [SparkButtonImage](../leboncoin-spark-ios/sparkcomponentbutton-sparkbuttonimage.md) |
-| 0.14 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
-| 0.15 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
-| 0.15 | 4 | [CarouselImplementation](../leboncoin-spark-web/spark-carouselimplementation.md), [GracefulDegradeBoundary · next](next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](next-gracefuldegradeboundary.md), [ScrollingListImplementation](../leboncoin-spark-web/spark-scrollinglistimplementation.md) |
-| 0.15 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
-| 0.15 | 3 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md), [Upload](../react-component-upload/rc-component-upload-upload.md) |
-| 0.15 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
-| 0.15 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
-| 0.16 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
-| 0.16 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
-| 0.16 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
-| 0.16 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
-| 0.16 | 1 | [Ellipsis](../tusen-ai-naive-ui/naive-ui-ellipsis.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 8. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Other versions in this audit
-
-This page describes version 16.2.11 (installed). The organization also uses these versions of the same component. Each is scored separately and not compared with this one, because they are the same component at different points in time.
-
-| Version | Where | Score |
-| :--- | :--- | ---: |
-| 16.2.2 | installed from vercel/next.js | 47.8 |
-
-## Where these numbers came from
-
-- Source: `dist/esm/client/components/redirect-boundary.js`
-- Read on 2026-12-04
-- Fingerprint `da989ae06d99`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

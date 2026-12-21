@@ -1,8 +1,8 @@
 # react-component/util
 
-[← all repositories](../../README.md) · 2 components · average score 63.1 · 2 with at least one finding
+[← all components](../../README.md) · 2 components the organization installed, average score 72.3
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [PortalWrapper](rc-component-util-portalwrapper.md) | `@rc-component/util` | 61.6 | 9 |
-| [Portal](rc-component-util-portal.md) | `@rc-component/util` | 64.5 | 10 |
+| [PortalWrapper](rc-component-util-portalwrapper.md) | `@rc-component/util` | 70.5 | 7 |
+| [Portal](rc-component-util-portal.md) | `@rc-component/util` | 74.2 | 6 |

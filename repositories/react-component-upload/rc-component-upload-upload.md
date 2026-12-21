@@ -1,190 +1,112 @@
 ---
-component: react-component/upload#es/Upload.js:Upload
 name: Upload
 repository: react-component/upload
-origin: installed
-owner: null
-ownerSource: null
-version: 1.1.1
-score: 65.94
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 1
-  composition: 0.375
-  dependencies: 1
-  documentation: 0.5
-  i18n: null
-  performance: 0.6667
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 9
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - element-access
-  - style-overrides
-  - test-existence
-  - tree-shakability
-  - usage-examples
-similar:
-  - leboncoin/spark-web#packages/components/src/textarea/TextareaLeadingIcon.tsx:TextareaGroup.LeadingIcon
-  - leboncoin/spark-web#packages/components/src/textarea/TextareaTrailingIcon.tsx:TextareaGroup.TrailingIcon
-  - leboncoin/spark-web#e2e/components/carousel/index.tsx:CarouselImplementation
-  - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
-  - vercel/next.js#dist/esm/client/components/errors/graceful-degrade-boundary.js:GracefulDegradeBoundary
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 0bef8175c64b
+source: es/Upload.js
+framework: React
+written or installed: installed
+owner: none
+score: 70.57
+findings:
+  - component description
+  - composed content
+  - element access
+  - style overrides
+  - tree shakability
+very similar components:
+  - AjaxUploader
+component version: 1.1.1
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Upload
 
-[← all components](../../README.md) · 65.9 · react · react-component/upload
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Upload
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Upload"]{1.000, 0.500, 0.500, 0.000, 0.667, 1.000, 1.000, 0.375, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Composition & Integration"], a7["Security"]
+  curve c["Upload"]{1.0000, 0.5000, 0.0000, 0.6667, 1.0000, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 1 of 2 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 3 of 6 | 50%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 67% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Resilience & Error Handling, Versioning & Stability. Could not be checked: Accessibility, Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Documentation
 
-## What to do
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
+#### Composition & Integration
 
-## What the linter found
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-1 error from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### API Design
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/Upload.js:1` | `no-func-assign` | error | '_extends' is a function. |
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
 
-## Could not be checked
+#### Performance
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Dependency weight.** The component delivers 27.7 KB of code from outside its repository, most of it from @rc-component/util, is-mobile, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Bundle size.** The raw bundle is 17287 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Code Quality
 
-## What it renders
+- **Lint violations.** Fix this error. This does not affect the score. _Effort: medium._
+  - `Upload.js:1`: '\_extends' is a function.
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+### Impact
 
-```text
-AjaxUpload
+```mermaid
+flowchart LR
+  p0["AjaxUpload"] --> c["Upload"]
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| AjaxUpload | `./AjaxUploader` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## Measures the same as
-
-Rhodist measured this component as identical to 2 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md) | identical |
-| [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Upload
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    Upload +2 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CarouselImplementation +3 tied: [0.82, 0.40]
-    Page · repo/ssr-testing +1 tied: [0.65, 0.21]
-    DumiDemo: [0.56, 0.22]
-    PageLoader +1 tied: [0.55, 0.10]
-    Page · repo/ssr-testing +1 tied: [0.20, 0.21]
-    GradientColorBar: [0.15, 0.47]
-    Page · repo/ssr-testing: [0.10, 0.21]
-    ModeWatcherLite: [0.08, 0.49]
+    y-axis Scores lower --> Scores higher
+    Upload · rc-component/upload: [0.93, 0.50] radius: 8, color: #1a7f37
+    AjaxUploader: [0.81, 0.45]
+    FileUpload: [0.53, 0.66]
+    Upload · naive-ui: [0.41, 0.39]
+    NzUploadBtn: [0.34, 0.48]
+    ThemeEditor: [0.21, 0.34]
+    A11yFileUpload: [0.16, 0.18]
+    NzCronExpressionInput: [0.07, 0.45]
+    IconToggleButtonContrast: [0.07, 0.84]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is AjaxUploader. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [AjaxUploader](rc-component-upload-ajaxuploader.md) | @rc-component/upload | React | 67.5 | Both are file fields. Both have a file field that can be disabled, work in a form, take chosen kinds of file and take several choices. | — |
+| [FileUpload](../rhodist-pilot-spark-web/spark-ui-components-fileupload.md) | @spark-ui/components | React | 80.2 | Both are file fields. Both have a file field that can be disabled, work in a form, take chosen kinds of file and take several choices. | Only FileUpload has a file field that can carry a description, take focus and be marked invalid. |
+| [Upload · naive-ui](../rhodist-pilot-naive-ui/naive-ui-upload.md) | naive-ui | Vue | 64.2 | Both are file fields. Both can work in a form, and have a file field that can take chosen kinds of file, take several choices and change a value. | Only this one has a file field that can be disabled. Only Upload · naive-ui can scroll, has an image that can take drag and drop, and has text that can be disabled. |
+| [NzUploadBtn](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzuploadbtn.md) | ng-zorro-antd | Angular | 69.5 | Both have a file field that can take chosen kinds of file, take several choices and change a value. | This one is a file field and NzUploadBtn is a button. Only this one has a file field that can be disabled and work in a form. Only NzUploadBtn has a button that can take drag and drop, respond to keys and take focus. |
+| [ThemeEditor](../rhodist-pilot-naive-ui/naive-ui-themeeditor.md) | naive-ui | Vue | 60.7 | Both are file fields. Both can work in a form and be disabled, and have a file field that can change a value. | Only this one has a file field that can be disabled, take chosen kinds of file and take several choices. Only ThemeEditor has a text field that can scroll, set how many lines it shows and limit its length. |
+| [A11yFileUpload](../rhodist-pilot-spark-web/spark-a11yfileupload.md) | spark | React | 51.4 | Both have a file field that can be disabled, work in a form, take chosen kinds of file and take several choices. | This one is a file field and A11yFileUpload is a region. Only A11yFileUpload has a file field that can carry a description and take focus, and has a button that can be marked invalid. |
+| [NzCronExpressionInput](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcronexpressioninput.md) | ng-zorro-antd | Angular | 67.7 | Both can work in a form, change a value and be disabled. | This one is a file field and NzCronExpressionInput is a text field. Only this one can show content, and has a file field that can take chosen kinds of file and take several choices. Only NzCronExpressionInput has a text field that can react to focus and hold a value. |
+| [IconToggleButtonContrast](../rhodist-pilot-spark-android/spark-icontogglebuttoncontrast.md) | spark | Jetpack Compose | 91.1 | Both can change a value, be disabled and show content. | Only this one has a file field that can work in a form, take chosen kinds of file and take several choices. Only IconToggleButtonContrast can be on or off, and has text in a tooltip. Not found in IconToggleButtonContrast: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 2 | [TextareaGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-leadingicon.md), [TextareaGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-textareagroup-trailingicon.md) |
-| 0.02 | 4 | [CarouselImplementation](../leboncoin-spark-web/spark-carouselimplementation.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [GracefulDegradeBoundary · next](../vercel-next-js/next-gracefuldegradeboundary.md), [ScrollingListImplementation](../leboncoin-spark-web/spark-scrollinglistimplementation.md) |
-| 0.02 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-label-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-separator-page-page.md) |
-| 0.03 | 1 | [DumiDemo](../umijs-dumi/dumi-dumidemo.md) |
-| 0.03 | 2 | [PageLoader](../tailwindlabs-headlessui/playground-react-pageloader.md), [TableHeaderSelectionCheckbox](../leboncoin-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) |
-| 0.04 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-progress-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-switch-page-page.md) |
-| 0.04 | 1 | [GradientColorBar](../ant-design-ant-design/antd-gradientcolorbar.md) |
-| 0.05 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-avatar-page-page.md) |
-| 0.05 | 1 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) |
-| 0.06 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-checkbox-page-page.md) |
-| 0.06 | 1 | [Form.Provider](../ant-design-ant-design/antd-form-provider.md) |
-| 0.07 | 2 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-collapsible-page-page.md), [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-toggle-group-page-page.md) |
-| 0.08 | 20 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 14 more |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 20. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/Upload.js`
-- Read on 2026-12-04
-- Fingerprint `0bef8175c64b`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

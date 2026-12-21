@@ -1,262 +1,290 @@
 ---
-component: storybookjs/storybook#dist/manager-api/index.js:ManagerProvider
 name: ManagerProvider
 repository: storybookjs/storybook
-origin: installed
-owner: null
-ownerSource: null
-version: 10.5.4
-score: 53.99
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 0.4333
-  composition: 0.625
-  dependencies: 1
-  documentation: 0
-  i18n: 1
-  performance: 0.1667
-  resilience: 0.6349
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 19
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - few-inputs
-  - few-runtime-dependencies
-  - few-todos
-  - import-hygiene
-  - input-documentation
-  - loading-state-handling
-  - required-input-defaults
-  - simple-functions
-  - small-files
-  - ssr-compatibility
-  - state-coverage
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - vercel/next.js#dist/esm/pages/_document.js:Head
-  - vercel/next.js#dist/esm/pages/_document.js:Head
-  - storybookjs/storybook#dist/_browser-chunks/WithTooltip-7X4HQR7L.js:Tooltip
-  - leboncoin/spark-web#packages/components/src/dialog/DialogCloseButton.tsx:Dialog.CloseButton
-  - leboncoin/spark-web#packages/components/src/drawer/DrawerCloseButton.tsx:Drawer.CloseButton
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: e95be3851bf3
+source: dist/manager-api/index.js
+framework: React
+written or installed: installed
+owner: none
+score: 61.82
+findings:
+  - component description
+  - few inputs
+  - few runtime dependencies
+  - few todos
+  - import hygiene
+  - input documentation
+  - loading state handling
+  - no known vulnerabilities
+  - required input defaults
+  - simple functions
+  - small files
+  - ssr compatibility
+  - tree shakability
+  - typed inputs
+very similar components: none
+component version: 10.5.4
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # ManagerProvider
 
-[← all components](../../README.md) · 54.0 · react · storybookjs/storybook
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title ManagerProvider
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ManagerProvider"]{1.000, 0.500, 0.000, 0.000, 0.167, 0.433, 1.000, 1.000, 0.635, 0.625, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["ManagerProvider"]{1.0000, 0.5000, 0.0000, 0.1667, 0.4333, 0.8800, 1.0000, 0.6349, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
-| Code Quality | 0.08 | 70% | 2 of 6 | 43%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 2 of 4 | 63% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Accessibility, Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Documentation
 
-## What to do
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. _Effort: small._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 98 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
-| Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 17 runtime dependencies against a threshold of 3. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 168 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 3134 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 17% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'api', 'provider', 'store', 'fullAPI', 'provider', 'globalParameters', 'kindParameters', 'stories', 'value', 'store', 'provider', 'url', 'id', 'url', 'version', 'source', 'store', 'fullAPI', 'provider', 'globals', 'storyGlobals', 'userGlobals', 'globals', 'storyGlobals', 'userGlobals', 'globals', 'globalTypes', 'store', 'provider', 'store', 'notifications', 'notifications', 'provider', 'fullAPI', 'provider', 'store', 'navigate', 'fullAPI', 'store', 'fullAPI', 'provider', 'fullAPI', 'store', 'navigate', 'provider', 'viewMode', 'id', 'id', 'viewMode', 'id', 'id', 'kind', 'args', 'filters', 'store', 'navigate', 'provider', 'fullAPI', 'userGlobals', 'initialGlobals', 'store', 'versioned', 'renderer', 'fullAPI', 'store', 'provider', 'children', 'effect', 'children', 'universalTestProviderStore', 'useUniversalStore', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Deferred work | Code Quality | 20% | The component's source records little deferred work in comments. | Resolve or file issues for the 4 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 24 deep import(s) with imports from package entry points, which survive internal restructuring. |
+#### Performance
 
-### Not counted in the score
+- **Runtime dependencies.** The component declares 17 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Bundle size.** The raw bundle is 1410098 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 210672 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 313.8 KB of code from outside its repository, most of it from @storybook/icons, semver, @storybook/global. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+#### Code Quality
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 147 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Bundle size | Performance | 0% | Raw bundle is 1410098 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | Gzipped bundle is 210672 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-| Dependency weight | Performance | 24% | The component delivers 313.8 KB of code from outside its repository, most of it from @storybook/icons, semver, @storybook/global. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+- **Complexity.** The most complex function has a cyclomatic complexity of 168. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 3129 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Deferred work.** Resolve or file issues for the 4 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+- **Import hygiene.** Replace the 24 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Lint violations.** Fix these 147 errors. This does not affect the score. _Effort: medium._
 
-## What the linter found
+  <details>
+  <summary>All 147</summary>
 
-147 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+  - `index.js:89`: Expected expression to be used
+  - `index.js:112`: Expected expression to be used
+  - `index.js:114`: Expected expression to be used
+  - `index.js:117`: Expected expression to be used
+  - `index.js:121`: Expected expression to be used
+  - `index.js:122`: Expected expression to be used
+  - `index.js:129`: Expected expression to be used
+  - `index.js:131`: Expected expression to be used
+  - `index.js:133`: Expected expression to be used
+  - `index.js:136`: Expected expression to be used
+  - `index.js:156`: Expected expression to be used
+  - `index.js:201`: Expected expression to be used
+  - `index.js:240`: Expected expression to be used
+  - `index.js:269`: Expected expression to be used
+  - `index.js:299`: Expected expression to be used
+  - `index.js:329`: Expected expression to be used
+  - `index.js:332`: Expected expression to be used
+  - `index.js:352`: Expected expression to be used
+  - `index.js:398`: Expected expression to be used
+  - `index.js:408`: Expected expression to be used
+  - `index.js:453`: Expected expression to be used
+  - `index.js:456`: Expected expression to be used
+  - `index.js:469`: Expected expression to be used
+  - `index.js:513`: Parameter 'fullAPI' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:568`: Expected expression to be used
+  - `index.js:683`: this expression is assigned to itself
+  - `index.js:683`: Expected expression to be used
+  - `index.js:708`: Expected expression to be used
+  - `index.js:753`: Expected expression to be used
+  - `index.js:761`: Expected expression to be used
+  - `index.js:789`: Unnecessary escape character '/'
+  - `index.js:789`: Unnecessary escape character '/'
+  - `index.js:793`: Expected expression to be used
+  - `index.js:843`: Expected expression to be used
+  - `index.js:847`: Expected expression to be used
+  - `index.js:855`: Expected expression to be used
+  - `index.js:880`: Expected expression to be used
+  - `index.js:906`: Parameter 'ready' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:910`: Expected expression to be used
+  - `index.js:933`: Promise executor functions should not be `async`.
+  - `index.js:948`: Expected expression to be used
+  - `index.js:1006`: Expected expression to be used
+  - `index.js:1012`: Expected expression to be used
+  - `index.js:1020`: Expected expression to be used
+  - `index.js:1257`: Expected expression to be used
+  - `index.js:1260`: Expected expression to be used
+  - `index.js:1271`: Empty fallbacks in spreads are unnecessary
+  - `index.js:1318`: Expected expression to be used
+  - `index.js:1340`: Expected expression to be used
+  - `index.js:1348`: Expected expression to be used
+  - `index.js:1372`: Expected expression to be used
+  - `index.js:1374`: Expected expression to be used
+  - `index.js:1382`: Expected expression to be used
+  - `index.js:1417`: Expected expression to be used
+  - `index.js:1466`: Expected expression to be used
+  - `index.js:1482`: Expected expression to be used
+  - `index.js:1483`: Expected expression to be used
+  - `index.js:1588`: Expected expression to be used
+  - `index.js:1604`: Expected expression to be used
+  - `index.js:1612`: Expected expression to be used
+  - `index.js:1616`: Expected expression to be used
+  - `index.js:1631`: Expected expression to be used
+  - `index.js:1656`: Expected expression to be used
+  - `index.js:1659`: Expected expression to be used
+  - `index.js:1668`: Expected expression to be used
+  - `index.js:1671`: Expected expression to be used
+  - `index.js:1683`: Expected expression to be used
+  - `index.js:1707`: Expected expression to be used
+  - `index.js:1747`: Expected expression to be used
+  - `index.js:1748`: Expected expression to be used
+  - `index.js:1800`: Expected expression to be used
+  - `index.js:1804`: Expected expression to be used
+  - `index.js:1833`: Expected expression to be used
+  - `index.js:1901`: Expected expression to be used
+  - `index.js:1933`: Expected expression to be used
+  - `index.js:1954`: Expected expression to be used
+  - `index.js:2008`: Expected expression to be used
+  - `index.js:2018`: Expected expression to be used
+  - `index.js:2026`: Expected expression to be used
+  - `index.js:2063`: Expected expression to be used
+  - `index.js:2158`: Expected expression to be used
+  - `index.js:2167`: Expected expression to be used
+  - `index.js:2182`: Expected expression to be used
+  - `index.js:2191`: Expected expression to be used
+  - `index.js:2201`: Expected expression to be used
+  - `index.js:2215`: Expected expression to be used
+  - `index.js:2221`: Expected expression to be used
+  - `index.js:2224`: Expected expression to be used
+  - `index.js:2231`: Expected expression to be used
+  - `index.js:2238`: Expected expression to be used
+  - `index.js:2242`: Expected expression to be used
+  - `index.js:2254`: Expected expression to be used
+  - `index.js:2262`: Expected expression to be used
+  - `index.js:2269`: Expected expression to be used
+  - `index.js:2288`: Expected expression to be used
+  - `index.js:2304`: Expected expression to be used
+  - `index.js:2307`: Expected expression to be used
+  - `index.js:2321`: Expected expression to be used
+  - `index.js:2329`: Expected expression to be used
+  - `index.js:2379`: Expected expression to be used
+  - `index.js:2387`: Parameter 'err' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:2390`: Parameter 'err' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:2448`: Expected expression to be used
+  - `index.js:2483`: Expected expression to be used
+  - `index.js:2516`: Expected expression to be used
+  - `index.js:2541`: Expected expression to be used
+  - `index.js:2542`: Expected expression to be used
+  - `index.js:2546`: Expected expression to be used
+  - `index.js:2559`: Expected expression to be used
+  - `index.js:2564`: Expected expression to be used
+  - `index.js:2567`: Expected expression to be used
+  - `index.js:2603`: Empty fallbacks in spreads are unnecessary
+  - `index.js:2636`: Expected expression to be used
+  - `index.js:2641`: Expected expression to be used
+  - `index.js:2650`: Redundant double negation
+  - `index.js:2702`: Expected expression to be used
+  - `index.js:2709`: Expected expression to be used
+  - `index.js:2712`: Expected expression to be used
+  - `index.js:2737`: Expected expression to be used
+  - `index.js:2746`: Expected expression to be used
+  - `index.js:2757`: Expected expression to be used
+  - `index.js:2787`: Expected expression to be used
+  - `index.js:2810`: Expected expression to be used
+  - `index.js:2812`: Expected expression to be used
+  - `index.js:2821`: Expected expression to be used
+  - `index.js:2844`: Expected expression to be used
+  - `index.js:2846`: Expected expression to be used
+  - `index.js:2847`: Expected expression to be used
+  - `index.js:2864`: Expected expression to be used
+  - `index.js:2911`: Expected expression to be used
+  - `index.js:2950`: React Hook useMemo has a missing dependency: 'comboData'
+  - `index.js:2950`: React Hook useMemo has unnecessary dependency: managerContext.state
+  - `index.js:2950`: Using a spread operator here creates a new array unnecessarily.
+  - `index.js:2954`: React Hook useMemo was passed a dependency list that is not an array literal. This means we can't statically verify whether you've passed the correct dependencies.
+  - `index.js:2971`: React Hook useEffect was passed a dependency list that is not an array literal. This means we can't statically verify whether you've passed the correct dependencies.
+  - `index.js:2996`: Expected expression to be used
+  - `index.js:2997`: Expected expression to be used
+  - `index.js:2997`: React Hook useEffect has missing dependencies: 'api', 'defaultState', and 'stateId'
+  - `index.js:3008`: React Hook useMemo has missing dependencies: 'setState', 'api', and 'defaultState'
+  - `index.js:3013`: Expected expression to be used
+  - `index.js:3017`: Expected expression to be used
+  - `index.js:3067`: Expected to call `super()`.
+  - `index.js:3068`: Expected expression to be used
+  - `index.js:3089`: Expected expression to be used
+  - `index.js:3117`: Expected expression to be used
+  - `index.js:3120`: Expected expression to be used
+  - `index.js:3139`: Expected expression to be used
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/manager-api/index.js:89` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:112` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:114` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:117` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:121` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:122` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:129` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:131` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:133` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:136` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:156` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:201` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:240` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:269` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:299` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:329` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:332` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:352` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:398` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:408` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:453` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:456` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:469` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/manager-api/index.js:513` | `no-unused-vars` | error | Parameter 'fullAPI' is declared but never used. Unused parameters should start with a '_'. |
-| `dist/manager-api/index.js:568` | `no-unused-expressions` | error | Expected expression to be used |
+  </details>
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-122 more, by rule: `no-unused-expressions` ×104, `react/exhaustive-deps` ×6, `no-unused-vars` ×3, `no-useless-escape` ×2, `unicorn/no-useless-fallback-in-spread` ×2, `constructor-super` ×1, `no-async-promise-executor` ×1, `no-extra-boolean-cast` ×1, `no-self-assign` ×1, `unicorn/no-useless-spread` ×1.
+#### API Design
 
-## Could not be checked
+- **Input count.** The component takes 98 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Typed inputs.** Add types to every public input. Untyped: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Composition & Integration
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
-## What it renders
+#### Resilience & Error Handling
 
-4 elements, nested 4 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'api', 'provider', 'store', 'fullAPI', 'provider', 'globalParameters', 'kindParameters', 'stories', 'value', 'store', 'provider', 'url', 'id', 'url', 'version', 'source', 'store', 'fullAPI', 'provider', 'globals', 'storyGlobals', 'userGlobals', 'globals', 'storyGlobals', 'userGlobals', 'globals', 'globalTypes', 'store', 'provider', 'store', 'notifications', 'notifications', 'provider', 'fullAPI', 'provider', 'store', 'navigate', 'fullAPI', 'store', 'fullAPI', 'provider', 'fullAPI', 'store', 'navigate', 'provider', 'viewMode', 'id', 'id', 'viewMode', 'id', 'id', 'kind', 'args', 'filters', 'store', 'navigate', 'provider', 'fullAPI', 'userGlobals', 'initialGlobals', 'store', 'versioned', 'renderer', 'fullAPI', 'store', 'provider', 'children', 'effect', 'children', 'universalTestProviderStore', 'useUniversalStore', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
 
-```text
-EffectOnMount
-└─ ManagerContext.Provider
-   └─ ManagerConsumer       text from prop
-      └─ children           text from prop  ·  slot: default
+#### Dependencies
+
+- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: semver 7.8.0 (moderate, GHSA-rfgr-cjwv-66j6, fixed in 7.8.6). _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["EffectOnMount"] --> c["ManagerProvider"]
+  p1["ManagerConsumer"] --> c
+  p2["ManagerContext.Provider"] --> c
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| EffectOnMount | — | _not audited_ |
-| ManagerConsumer | — | _not audited_ |
-| ManagerContext.Provider | — | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title ManagerProvider
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     ManagerProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    Head · next +1 tied: [0.82, 0.45]
-    Tooltip · storybook: [0.71, 0.50]
-    Dialog.CloseButton +1 tied: [0.63, 0.90]
-    Document · next +1 tied: [0.55, 0.45]
-    Dropdown.Popover: [0.30, 0.87]
-    NextScript · next +1 tied: [0.17, 0.45]
-    DndContext: [0.11, 0.53]
-    MeterRoot +1 tied: [0.08, 0.74]
+    A: [0.14, 0.68]
+    Affix: [0.14, 0.56]
+    Ai: [0.14, 0.92]
+    AlertDescription: [0.14, 0.39]
+    AlertDialog: [0.14, 0.65]
+    AlertDialog.Body: [0.14, 0.78]
+    AlertDialogProvider: [0.14, 0.87]
+    AnimatedButtons: [0.14, 0.51]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Ai](../rhodist-pilot-spark-android/spark-ai.md) | spark | Jetpack Compose | 87.0 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDescription](../rhodist-pilot-bits-ui/docs-alertdescription.md) | docs | Svelte | 55.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialog.md) | @radix-ui/react-alert-dialog | React | 70.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog.Body](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-body.md) | @spark-ui/components | React | 78.6 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialogProvider](../rhodist-pilot-spark-web/spark-ui-components-alertdialogprovider.md) | @spark-ui/components | React | 83.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AnimatedButtons](../rhodist-pilot-spark-web/spark-animatedbuttons.md) | spark | React | 62.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.25 | 2 | [Head · next](../vercel-next-js/next-head.md), [Head · next](../vercel-next-js/next-head.md) |
-| 0.26 | 1 | [Tooltip · storybook](storybook-tooltip.md) |
-| 0.26 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
-| 0.27 | 2 | [Document · next](../vercel-next-js/next-document.md), [Document · next](../vercel-next-js/next-document.md) |
-| 0.29 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
-| 0.30 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
-| 0.30 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
-| 0.30 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
-| 0.31 | 1 | [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) |
-| 0.31 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
-| 0.31 | 2 | [Meter.Label](../leboncoin-spark-web/spark-ui-components-meter-label.md), [Progress.Label](../leboncoin-spark-web/spark-ui-components-progress-label.md) |
-| 0.32 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
-| 0.32 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
-| 0.32 | 1 | [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) |
-| 0.33 | 1 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) |
-| 0.33 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
-| 0.33 | 1 | [AlertDialogProvider](../leboncoin-spark-web/spark-ui-components-alertdialogprovider.md) |
-| 0.33 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
-| 0.33 | 1 | [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) |
-| 0.33 | 1 | [MenuSubTrigger](../huntabyte-bits-ui/bits-ui-menusubtrigger.md) |
-| 0.33 | 1 | [Tooltip · @rc-component/tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
-| 0.34 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
-| 0.34 | 1 | [Placeholder](../react-component-tour/rc-component-tour-placeholder.md) |
-| 0.34 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
-| 0.34 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
-| 0.34 | 1 | [CommandItem](../huntabyte-bits-ui/bits-ui-commanditem.md) |
-| 0.34 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
-| 0.34 | 1 | [RadioRoot](../mui-base-ui/base-ui-react-radioroot.md) |
-| 0.34 | 1 | [SelectItem](../huntabyte-bits-ui/bits-ui-selectitem.md) |
-| 0.34 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
-| 0.35 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
-| 0.35 | 1 | [MenuRadioItem](../huntabyte-bits-ui/bits-ui-menuradioitem.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/manager-api/index.js`
-- Read on 2026-12-04
-- Fingerprint `e95be3851bf3`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

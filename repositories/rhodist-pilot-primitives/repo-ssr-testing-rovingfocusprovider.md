@@ -1,210 +1,137 @@
 ---
-component: rhodist-pilot/primitives#apps/ssr-testing/app/roving-focus-group/roving-focus.client.tsx:RovingFocusProvider
 name: RovingFocusProvider
 repository: rhodist-pilot/primitives
-origin: written
-owner: null
-ownerSource: null
-version: 0.0.0
-score: 39.39
-dimensions:
-  accessibility: null
-  api-design: 0.6
-  code-quality: 0.9167
-  composition: 0.375
-  dependencies: 0.5
-  documentation: 0
-  i18n: 1
-  performance: 0.8571
-  resilience: 0
-  security: 1
-  testing: 0
-  token-compliance: 0.1778
-  versioning: null
-findings: 18
-failing:
-  - border-tokens
+source: apps/ssr-testing/app/roving-focus-group/roving-focus.client.tsx
+framework: React
+written or installed: written
+owner: none
+score: 45.37
+findings:
+  - border tokens
   - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - element-access
-  - import-hygiene
-  - input-defaults
-  - input-documentation
-  - no-known-vulnerabilities
-  - null-tolerance
-  - spacing-tokens
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - theme-compatibility
-  - usage-examples
-  - usage-guidance
-similar:
-  - rhodist-pilot/primitives#apps/ssr-testing/app/roving-focus-group/roving-focus.client.tsx:ButtonGroup
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/tokens/shapes/ShapeSample.kt:ShapeSample
-  - leboncoin/spark-web#packages/components/src/rating-display/RatingDisplayStar.tsx:RatingDisplayStar
-  - leboncoin/spark-android#catalog/src/main/kotlin/com/adevinta/spark/catalog/BenchmarkActivity.kt:AllComponentsShowcase
-  - leboncoin/spark-android#spark-catalog/src/main/kotlin/com/adevinta/spark/catalog/examples/samples/toggles/RadioButtonExamples.kt:HorizontalRadioButtonCardGroupExample
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: d47658adbc06
+  - component description
+  - edge case coverage
+  - element access
+  - few hardcoded values
+  - few runtime dependencies
+  - import hygiene
+  - input documentation
+  - no known vulnerabilities
+  - spacing tokens
+  - state coverage
+  - style overrides
+  - test existence
+  - theme compatibility
+  - usage examples
+  - usage guidance
+very similar components: none
+component version: 0.0.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # RovingFocusProvider
 
-[← all components](../../README.md) · 39.4 · react · rhodist-pilot/primitives
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title RovingFocusProvider
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RovingFocusProvider"]{0.178, 0.600, 0.000, 0.000, 0.857, 0.917, 0.500, 1.000, 0.000, 0.375, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
+  curve c["RovingFocusProvider"]{0.1778, 0.8000, 0.0000, 0.0000, 0.8571, 0.9167, 0.5000, 1.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 4 | 18%, below threshold |
-| API Design | 0.10 | 70% | 2 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 1 | 86% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Resilience & Error Handling, Versioning & Stability.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Border tokens | Design Token Compliance | 0% | Every border value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded border properties with border tokens. |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: defaultValue. |
-| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
-| Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Changelog.** Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. _Effort: small._
+- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-## What it renders
+#### Testing
 
-3 elements, nested 3 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
 
-```text
-div
-└─ RovingFocusContext  text from prop
-   └─ children         text from prop  ·  slot: default
+#### Design Token Compliance
+
+- **Border tokens.** Replace hardcoded border properties with border tokens. _Effort: small._
+- **Spacing tokens.** Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. _Effort: small._
+- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
+- **Hardcoded values.** Reduce the total hardcoded style values (5 found). Each one is a value that cannot respond to a token change. _Effort: small._
+
+#### Dependencies
+
+- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. _Effort: medium._
+
+#### Composition & Integration
+
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+
+#### API Design
+
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+
+#### Performance
+
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+
+#### Code Quality
+
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["RovingFocusContext"] --> c["RovingFocusProvider"]
+  c --> u0["Page"]
 ```
 
-## What it is built on
+**Components built on RovingFocusProvider**
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| RovingFocusContext | — | _not audited_ |
+- [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md)
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## What is built on it
-
-Fixing this component improves these too. They do not affect this component's own score.
-
-| Component | Score |
-| :--- | ---: |
-| [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | 40.7 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title RovingFocusProvider
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     RovingFocusProvider: [0.93, 0.50] radius: 8, color: #1a7f37
-    ButtonGroup: [0.82, 0.48]
-    ShapeSample: [0.70, 0.66]
-    RatingDisplayStar: [0.59, 0.90]
-    AllComponentsShowcase: [0.56, 0.61]
-    HorizontalRadioButtonCardGroupExample +3 tied: [0.46, 0.74]
-    Page · repo/ssr-testing: [0.36, 0.51]
-    SingleExampleShowcase: [0.27, 0.64]
-    RawPurePanel: [0.08, 0.83]
+    A: [0.14, 0.95]
+    Affix: [0.14, 0.84]
+    Ai: [0.14, 0.97]
+    AlertDescription: [0.14, 0.67]
+    AlertDialog: [0.14, 0.92]
+    AlertDialog.Body: [0.14, 0.97]
+    AlertDialogProvider: [0.14, 0.97]
+    AnimatedButtons: [0.14, 0.78]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
-
-### Closest matches
-
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.23 | 1 | [ButtonGroup](repo-ssr-testing-buttongroup.md) |
-| 0.24 | 1 | [ShapeSample](../leboncoin-spark-android/spark-catalog-shapesample.md) |
-| 0.24 | 1 | [RatingDisplayStar](../leboncoin-spark-web/spark-ui-components-ratingdisplaystar.md) |
-| 0.24 | 1 | [AllComponentsShowcase](../leboncoin-spark-android/catalog-allcomponentsshowcase.md) |
-| 0.25 | 4 | [HorizontalRadioButtonCardGroupExample](../leboncoin-spark-android/spark-catalog-horizontalradiobuttoncardgroupexample.md), [RadioButtonCardWithoutToggleExample](../leboncoin-spark-android/spark-catalog-radiobuttoncardwithouttoggleexample.md), [SwitchCardListExample](../leboncoin-spark-android/spark-catalog-switchcardlistexample.md), [VerticalCheckboxCardGroupExample](../leboncoin-spark-android/spark-catalog-verticalcheckboxcardgroupexample.md) |
-| 0.25 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-password-toggle-field-page-page.md) |
-| 0.26 | 1 | [SingleExampleShowcase](../leboncoin-spark-android/catalog-singleexampleshowcase.md) |
-| 0.27 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
-| 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
-| 0.27 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
-| 0.27 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.27 | 1 | [RatingInputSample](../leboncoin-spark-android/spark-catalog-ratinginputsample.md) |
-| 0.27 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
-| 0.27 | 2 | [LabeledCheckboxGroupExample](../leboncoin-spark-android/spark-catalog-labeledcheckboxgroupexample.md), [LabeledRadioButtonGroupExample](../leboncoin-spark-android/spark-catalog-labeledradiobuttongroupexample.md) |
-| 0.27 | 1 | [SparkSegmentedControlItemRenderer](../leboncoin-spark-ios/sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemrenderer.md) |
-| 0.27 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
-| 0.27 | 1 | [FileUploadPreviewGroupComponentView](../leboncoin-spark-ios/sparkdemo-fileuploadpreviewgroupcomponentview.md) |
-| 0.27 | 1 | [DotsIndicatorDot](../leboncoin-spark-ios/sparkcomponentdotsindicator-dotsindicatordot.md) |
-| 0.27 | 1 | [RatingFull](../leboncoin-spark-android/spark-catalog-ratingfull.md) |
-| 0.27 | 2 | [SparkSegmentedControlItemAccessibilityRenderer](../leboncoin-spark-ios/sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemaccessibilityrenderer.md), [SparkTabItemAccessibilityRenderer](../leboncoin-spark-ios/sparkcomponenttab-sparktabitemaccessibilityrenderer.md) |
-| 0.28 | 1 | [PopoverViewDeprecated](../leboncoin-spark-ios/sparkcomponentpopover-popoverviewdeprecated.md) |
-| 0.28 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
-| 0.28 | 2 | [ButtonSample](../leboncoin-spark-android/spark-buttonsample.md), [RatingsScenario](../leboncoin-spark-android/spark-catalog-ratingsscenario.md) |
-| 0.28 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
-| 0.28 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
-| 0.28 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
-| 0.29 | 1 | [MultiRowExample](../leboncoin-spark-android/spark-catalog-multirowexample.md) |
-| 0.29 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
-| 0.29 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
-| 0.29 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
-| 0.29 | 1 | [SingleRowExample](../leboncoin-spark-android/spark-catalog-singlerowexample.md) |
-| 0.29 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `apps/ssr-testing/app/roving-focus-group/roving-focus.client.tsx`
-- Read on 2026-12-04
-- Fingerprint `d47658adbc06`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Ai](../rhodist-pilot-spark-android/spark-ai.md) | spark | Jetpack Compose | 87.0 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDescription](../rhodist-pilot-bits-ui/docs-alertdescription.md) | docs | Svelte | 55.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog](radix-ui-react-alert-dialog-alertdialog.md) | @radix-ui/react-alert-dialog | React | 70.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog.Body](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-body.md) | @spark-ui/components | React | 78.6 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialogProvider](../rhodist-pilot-spark-web/spark-ui-components-alertdialogprovider.md) | @spark-ui/components | React | 83.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AnimatedButtons](../rhodist-pilot-spark-web/spark-animatedbuttons.md) | spark | React | 62.4 | Both can show content, and have room for content. | Not found in either: what it is for. |

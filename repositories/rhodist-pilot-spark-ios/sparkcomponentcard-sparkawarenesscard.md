@@ -1,0 +1,105 @@
+---
+name: SparkAwarenessCard
+repository: rhodist-pilot/spark-ios
+source: Modules/Components/Card/Sources/Core/Template/AwarenessCard/View/SparkAwarenessCard.swift
+framework: SwiftUI
+written or installed: written
+owner: none
+score: 81.18
+findings:
+  - accessibility tests
+  - edge case coverage
+  - input defaults
+  - input naming
+  - null tolerance
+  - style overrides
+  - usage examples
+very similar components: none
+component version: 2.5.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+---
+
+# SparkAwarenessCard
+
+[← all components](../../README.md)
+
+## Quality
+
+### Scores by dimension
+
+```mermaid
+radar-beta
+  title SparkAwarenessCard
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["SparkAwarenessCard"]{1.0000, 0.7222, 0.7857, 0.5000, 1.0000, 1.0000, 1.0000, 0.2857, 0.6250, 1.0000, 1.0000}
+  max 1
+  min 0
+  showLegend false
+```
+
+Does not apply to this component: Accessibility, Internationalization.
+
+### Findings
+
+#### Resilience & Error Handling
+
+- **Missing optional inputs.** Add defensive access for the 5 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+
+#### Testing
+
+- **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+
+#### Composition & Integration
+
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+
+#### API Design
+
+- **Input naming.** Rename inputs to follow the org's conventions: actionLabel (slot), descriptionLabel (slot), icon (slot), titleLabel (slot). _Effort: large._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+
+#### Documentation
+
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["SparkCard"] --> c["SparkAwarenessCard"]
+  p1["SparkHStack"] --> c
+  p2["SparkVStack"] --> c
+```
+
+## Similarity
+
+```mermaid
+quadrantChart
+    title SparkAwarenessCard
+    x-axis Less similar --> More similar
+    y-axis Scores lower --> Scores higher
+    SparkAwarenessCard: [0.93, 0.50] radius: 8, color: #1a7f37
+    SparkCard: [0.55, 0.50]
+    SparkChip: [0.51, 0.51]
+    ChipView: [0.50, 0.35]
+    ToastAction: [0.46, 0.20]
+    FocusSentinel: [0.46, 0.39]
+    TabGroup: [0.46, 0.46]
+    SliderHandleUIControlDeprecated: [0.46, 0.40]
+    ToastClose: [0.42, 0.27]
+```
+
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
+
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [SparkCard](sparkcomponentcard-sparkcard.md) | SparkComponentCard | SwiftUI | 81.2 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can be hidden. Not found in either: what it is for. |
+| [SparkChip](sparkcomponentchip-sparkchip.md) | SparkComponentChip | SwiftUI | 81.5 | Both can be hidden and appear only sometimes, and have a button that can be pressed. | Only this one can appear elsewhere on the page. Not found in this one: what it is for. |
+| [ChipView](sparkcomponentchip-chipview.md) | SparkComponentChip | SwiftUI | 72.3 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can be hidden. Only ChipView has text in a button. Not found in this one: what it is for. |
+| [ToastAction](../rhodist-pilot-primitives/radix-ui-react-toast-toastaction.md) | @radix-ui/react-toast | React | 63.2 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can be hidden. Only ToastAction has a button that can show content. Not found in either: what it is for. |
+| [FocusSentinel](../rhodist-pilot-headlessui/headlessui-vue-focussentinel.md) | @headlessui/vue | Vue | 74.4 | Both can be hidden and appear only sometimes, and have a button that can be pressed. | Only this one can appear elsewhere on the page. Only FocusSentinel can show content. Not found in this one: what it is for. Not found in FocusSentinel: what it is made of. |
+| [TabGroup](../rhodist-pilot-headlessui/headlessui-vue-tabgroup.md) | @headlessui/vue | Vue | 78.8 | Both can be hidden and appear only sometimes, and have a button that can be pressed. | Only this one can appear elsewhere on the page. Only TabGroup can show content. Not found in this one: what it is for. Not found in TabGroup: what it is made of. |
+| [SliderHandleUIControlDeprecated](spark-sliderhandleuicontroldeprecated.md) | Spark | UIKit | 75.4 | Both can be hidden, and have a button that can be pressed. | Only this one can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for. |
+| [ToastClose](../rhodist-pilot-primitives/radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 67.3 | Both can appear elsewhere on the page, and have a button that can be pressed. | Only this one can be hidden and appear only sometimes. Only ToastClose has a button that can show content. Not found in either: what it is for. |

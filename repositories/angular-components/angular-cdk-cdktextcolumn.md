@@ -1,207 +1,107 @@
 ---
-component: angular/components#fesm2022/table.mjs:CdkTextColumn
 name: CdkTextColumn
 repository: angular/components
-origin: installed
-owner: null
-ownerSource: null
-version: 22.3.0
-score: 56.49
-dimensions:
-  accessibility: null
-  api-design: 0.4
-  code-quality: 0.65
-  composition: 0.75
-  dependencies: 1
-  documentation: 0
-  i18n: 1
-  performance: 1
-  resilience: 0
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 17
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - error-containment
-  - import-hygiene
-  - input-defaults
-  - input-documentation
-  - loading-state-handling
-  - null-tolerance
-  - simple-functions
-  - small-files
-  - state-coverage
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - tusen-ai/naive-ui#src/table/src/Th.tsx:Th
-  - huntabyte/bits-ui#docs/src/lib/components/ui/table/table-head.svelte:TableHead
-  - huntabyte/bits-ui#docs/src/lib/components/markdown/th.svelte:Th
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/popper-layer/popper-content.svelte:PopperContent
-  - angular/angular#fesm2022/testing.mjs:RootCmp
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 4ca30ddbabbe
+source: fesm2022/table.mjs
+framework: Angular
+written or installed: installed
+owner: none
+score: 85.35
+findings:
+  - composed content
+  - error containment
+  - import hygiene
+  - input defaults
+  - loading state handling
+  - null tolerance
+  - simple functions
+  - small files
+very similar components: none
+component version: 22.3.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # CdkTextColumn
 
-[← all components](../../README.md) · 56.5 · angular · angular/components
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title CdkTextColumn
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CdkTextColumn"]{1.000, 0.400, 0.000, 0.000, 1.000, 0.650, 1.000, 1.000, 0.000, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["CdkTextColumn"]{1.0000, 0.8000, 1.0000, 1.0000, 0.6500, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 4 | 40%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
-| Code Quality | 0.08 | 70% | 3 of 6 | 65%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 3 | 0%, below threshold |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Resilience & Error Handling
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
-| Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: name, headerText, dataAccessor, justify. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 4 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 2597 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: name, headerText, dataAccessor, justify. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Complexity | Code Quality | 60% | No function in the component is too complex to follow. | The most complex function scores 18 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 4 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-### Not counted in the score
+#### Code Quality
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **File size.** The component is 2597 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Complexity.** The most complex function has a cyclomatic complexity of 18. Extract conditions into named helpers, or decompose the function. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Bundle size | Performance | 0% | Raw bundle is 151177 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | Gzipped bundle is 20168 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+#### Composition & Integration
 
-## Could not be checked
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### API Design
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-## What it renders
+#### Performance
 
-2 elements, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Bundle size.** The raw bundle is 151177 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 20168 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
 
-```text
-th  text from prop
-td  text from i18n
-```
-
-## What it is built on
-
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title CdkTextColumn
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     CdkTextColumn: [0.93, 0.50] radius: 8, color: #1a7f37
-    Th · naive-ui: [0.82, 0.90]
-    TableHead +1 tied: [0.51, 0.47]
-    PopperContent: [0.35, 0.58]
-    RootCmp: [0.28, 0.72]
-    ScrollAreaScrollbarVisible: [0.25, 0.71]
-    NzListItemAction: [0.24, 0.88]
-    Marquee: [0.15, 0.59]
-    Td: [0.08, 0.90]
+    TableHead: [0.49, 0.03]
+    Th · docs: [0.49, 0.03]
+    Th · naive-ui: [0.49, 0.28]
+    CalendarHeadCell: [0.46, 0.08]
+    TableCell: [0.34, 0.03]
+    Td · docs: [0.34, 0.03]
+    Td · naive-ui: [0.34, 0.28]
+    NzTableFixedRow: [0.32, 0.24]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [TableHead](../rhodist-pilot-bits-ui/docs-tablehead.md) | docs | Svelte | 55.4 | Both are column headers. Both have a column header that can show content. | Only this one has a cell that can show content. Only TableHead has room for content in a column header. |
+| [Th · docs](../rhodist-pilot-bits-ui/docs-th.md) | docs | Svelte | 55.4 | Both are column headers. Both have a column header that can show content. | Only this one has a cell that can show content. Only Th · docs has room for content in a column header. |
+| [Th · naive-ui](../rhodist-pilot-naive-ui/naive-ui-th.md) | naive-ui | Vue | 72.4 | Both are column headers. Both have a column header that can show content. | Only this one has a cell that can show content. Only Th · naive-ui has room for content in a column header. |
+| [CalendarHeadCell](../rhodist-pilot-bits-ui/bits-ui-calendarheadcell.md) | bits-ui | Svelte | 60.2 | Both are column headers. Both have a column header that can show content. | Only this one has a cell that can show content. Only CalendarHeadCell can appear only sometimes, and has room for content in a column header and room for content. |
+| [TableCell](../rhodist-pilot-bits-ui/docs-tablecell.md) | docs | Svelte | 55.4 | Both have a cell that can show content. | This one is a column header and TableCell is a cell. Only this one has a column header that can show content. Only TableCell has room for content in a cell. |
+| [Td · docs](../rhodist-pilot-bits-ui/docs-td.md) | docs | Svelte | 55.4 | Both have a cell that can show content. | This one is a column header and Td · docs is a cell. Only this one has a column header that can show content. Only Td · docs has room for content in a cell. |
+| [Td · naive-ui](../rhodist-pilot-naive-ui/naive-ui-td.md) | naive-ui | Vue | 72.4 | Both have a cell that can show content. | This one is a column header and Td · naive-ui is a cell. Only this one has a column header that can show content. Only Td · naive-ui has room for content in a cell. |
+| [NzTableFixedRow](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztablefixedrow.md) | ng-zorro-antd | Angular | 70.0 | Both have a cell that can show content. | This one is a column header and NzTableFixedRow is a cell. Only this one has a column header that can show content. Only NzTableFixedRow can appear only sometimes, and has room for content in a cell. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.24 | 1 | [Th · naive-ui](../tusen-ai-naive-ui/naive-ui-th.md) |
-| 0.26 | 2 | [TableHead](../huntabyte-bits-ui/docs-tablehead.md), [Th · docs](../huntabyte-bits-ui/docs-th.md) |
-| 0.27 | 1 | [PopperContent](../huntabyte-bits-ui/bits-ui-poppercontent.md) |
-| 0.27 | 1 | [RootCmp](../angular-angular/angular-router-rootcmp.md) |
-| 0.28 | 1 | [ScrollAreaScrollbarVisible](../huntabyte-bits-ui/bits-ui-scrollareascrollbarvisible.md) |
-| 0.28 | 1 | [NzListItemAction](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemaction.md) |
-| 0.28 | 1 | [Marquee](../tusen-ai-naive-ui/naive-ui-marquee.md) |
-| 0.29 | 1 | [Td](../tusen-ai-naive-ui/naive-ui-td.md) |
-| 0.29 | 1 | [MenubarMenu](../huntabyte-bits-ui/bits-ui-menubarmenu.md) |
-| 0.29 | 1 | [FileUploadPreviewImageViewer](../leboncoin-spark-ios/sparkcomponentfileupload-fileuploadpreviewimageviewer.md) |
-| 0.29 | 1 | [HOC](../storybookjs-storybook/storybook-addon-docs-hoc.md) |
-| 0.29 | 3 | [ScrollAreaScrollbarAuto](../huntabyte-bits-ui/bits-ui-scrollareascrollbarauto.md), [ScrollAreaScrollbarHover](../huntabyte-bits-ui/bits-ui-scrollareascrollbarhover.md), [ScrollAreaScrollbarScroll](../huntabyte-bits-ui/bits-ui-scrollareascrollbarscroll.md) |
-| 0.29 | 1 | [NzTableFixedRow](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nztablefixedrow.md) |
-| 0.29 | 2 | [ScrollAreaScrollbarX](../huntabyte-bits-ui/bits-ui-scrollareascrollbarx.md), [ScrollAreaScrollbarY](../huntabyte-bits-ui/bits-ui-scrollareascrollbary.md) |
-| 0.29 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
-| 0.29 | 6 | [CheckboxInput](../huntabyte-bits-ui/bits-ui-checkboxinput.md), [DateFieldHiddenInput](../huntabyte-bits-ui/bits-ui-datefieldhiddeninput.md), [RadioGroupInput](../huntabyte-bits-ui/bits-ui-radiogroupinput.md), [RatingGroupInput](../huntabyte-bits-ui/bits-ui-ratinggroupinput.md), [SwitchInput](../huntabyte-bits-ui/bits-ui-switchinput.md), [TimeFieldHiddenInput](../huntabyte-bits-ui/bits-ui-timefieldhiddeninput.md) |
-| 0.29 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-| 0.29 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.30 | 1 | [NzListItemExtra](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemextra.md) |
-| 0.30 | 1 | [ScrollAreaViewport](../mui-base-ui/base-ui-react-scrollareaviewport.md) |
-| 0.30 | 2 | [PropsBindableBadge](../huntabyte-bits-ui/docs-propsbindablebadge.md), [PropsRequiredBadge](../huntabyte-bits-ui/docs-propsrequiredbadge.md) |
-| 0.30 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
-| 0.30 | 1 | [RangeCalendarSpreadPropsTest](../sveltejs-kit/tests-rangecalendarspreadpropstest.md) |
-| 0.30 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
-| 0.30 | 3 | [CdkFooterRow](angular-cdk-cdkfooterrow.md), [CdkHeaderRow](angular-cdk-cdkheaderrow.md), [CdkRow](angular-cdk-cdkrow.md) |
-| 0.30 | 1 | [FormMessage](../radix-ui-primitives/radix-ui-react-form-formmessage.md) |
-| 0.30 | 1 | [App](../tailwindlabs-headlessui/playground-vue-app.md) |
-| 0.30 | 1 | [TableBodyCellRenderer](../leboncoin-spark-web/spark-ui-components-tablebodycellrenderer.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 6. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `fesm2022/table.mjs`
-- Read on 2026-12-04
-- Fingerprint `4ca30ddbabbe`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

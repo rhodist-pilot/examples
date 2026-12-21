@@ -1,258 +1,197 @@
 ---
-component: codesandbox/sandpack#dist/index.mjs:SandpackLayout
 name: SandpackLayout
 repository: codesandbox/sandpack
-origin: installed
-owner: CodeSandbox
-ownerSource: manifest
-version: 2.20.0
-score: 56.28
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 0.4333
-  composition: 0
-  dependencies: 1
-  documentation: 0
-  i18n: 1
-  performance: 0.1667
-  resilience: 0.5
-  security: 0.8696
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 18
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - few-runtime-dependencies
-  - import-hygiene
-  - loading-state-handling
-  - no-dead-code
-  - no-direct-markup
-  - simple-functions
-  - small-files
-  - ssr-compatibility
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - tree-shakability
-  - usage-examples
-  - usage-guidance
-similar:
-  - codesandbox/sandpack#dist/unstyled/index.mjs:SandpackLayout
-  - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:CssVariableValue
-  - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:CssVariableValueFirst
-  - leboncoin/spark-web#documentation/helpers/TokenPreview/index.tsx:SpacingValue
-  - react-component/select#es/OptionList.js:RefOptionList
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 8b92a3e99fe7
+source: dist/index.mjs
+framework: React
+written or installed: installed
+author: CodeSandbox
+score: 64.97
+findings:
+  - component description
+  - few runtime dependencies
+  - import hygiene
+  - input documentation
+  - loading state handling
+  - no dead code
+  - no direct markup
+  - null tolerance
+  - simple functions
+  - small files
+  - ssr compatibility
+  - style overrides
+  - tree shakability
+very similar components: none
+component version: 2.20.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # SandpackLayout
 
-[← all components](../../README.md) · 56.3 · react · codesandbox/sandpack
+[← all components](../../README.md)
 
-**Author:** `CodeSandbox` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title SandpackLayout
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SandpackLayout"]{1.000, 1.000, 0.000, 0.000, 0.167, 0.433, 1.000, 1.000, 0.500, 0.000, 0.870}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["SandpackLayout"]{1.0000, 1.0000, 0.0000, 0.1667, 0.4333, 1.0000, 1.0000, 0.2500, 0.2500, 0.8696}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 0 of 2 | 17%, below threshold |
-| Code Quality | 0.08 | 70% | 2 of 6 | 43%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 50% |
-| Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 6 of 7 | 87%, below threshold |
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 19 runtime dependencies against a threshold of 3. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Markup written around the framework | Security | 0% | The component writes content through its framework, never straight into the render tree. | Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 144 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 5337 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Dead code | Code Quality | 60% | The component holds no code that can never run or is never used. | Remove the 2 piece(s) of dead code — statements that can never run, and private declarations nothing uses. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. _Effort: small._
 
-### Not counted in the score
+#### Performance
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Runtime dependencies.** The component declares 19 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Bundle size.** The raw bundle is 228892 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 38578 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 1.4 MB of code from outside its repository, most of it from @codemirror/view, @codemirror/state, @codemirror/language. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 68 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Bundle size | Performance | 0% | Raw bundle is 228892 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | Gzipped bundle is 38578 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-| Dependency weight | Performance | 7% | The component delivers 1.4 MB of code from outside its repository, most of it from @codemirror/view, @codemirror/state, @codemirror/language. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+#### Composition & Integration
 
-## What the linter found
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-68 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Resilience & Error Handling
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/index.mjs:69` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:301` | `unicorn/no-new-array` | error | Do not use `new Array(singleArgument)`. |
-| `dist/index.mjs:475` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'setPreferredTheme' |
-| `dist/index.mjs:1612` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1613` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1650` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1651` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1671` | `no-extra-boolean-cast` | error | Redundant double negation |
-| `dist/index.mjs:1702` | `react/exhaustive-deps` | error | React Hook useCallback has missing dependencies: 'options.experimental_enableServiceWorker', 'options.experimental_enableStableServiceWorkerId', 'options.logLevel', 'handleMessage', 'setState', 'options.bundlerURL', 'asyncSandpackId', 'customSetup', 'options.fileResolver', 'options.externalResources', 'options.skipEval', 'options.bundlerTimeOut', 'customSetup.npmRegistries', 'options.startRoute', 'options', 'unregisterAllClients', 'sandboxId', and 'teamId' |
-| `dist/index.mjs:1745` | `react/exhaustive-deps` | error | React Hook useCallback has a missing dependency: 'unregisterBundler' |
-| `dist/index.mjs:1769` | `react/exhaustive-deps` | error | React Hook useCallback has a missing dependency: 'setState' |
-| `dist/index.mjs:1784` | `react/exhaustive-deps` | error | React Hook useCallback has missing dependencies: 'options', 'options.initModeObserverOptions', and 'options.autorun' |
-| `dist/index.mjs:1792` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1802` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1803` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1812` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1819` | `react/exhaustive-deps` | error | React Hook useCallback has unnecessary dependency: unregisterAllClients |
-| `dist/index.mjs:1820` | `react/exhaustive-deps` | error | React Hook useCallback has a complex expression in the dependency array. |
-| `dist/index.mjs:1821` | `react/exhaustive-deps` | error | React Hook useCallback has a complex expression in the dependency array. |
-| `dist/index.mjs:1850` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:1971` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/index.mjs:2040` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'setState' |
-| `dist/index.mjs:2084` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'setState', and 'props' |
-| `dist/index.mjs:2181` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'clientOperations' |
-| `dist/index.mjs:2435` | `no-unused-expressions` | error | Expected expression to be used |
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-43 more, by rule: `no-unused-expressions` ×19, `react/exhaustive-deps` ×18, `no-unused-vars` ×4, `react/no-children-prop` ×1, `unicorn/no-new-array` ×1.
+#### Code Quality
 
-## Could not be checked
+- **Complexity.** The most complex function has a cyclomatic complexity of 144. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 5256 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Dead code.** Remove the 2 pieces of dead code — statements that can never run, and private declarations nothing uses. _Effort: small._
+- **Lint violations.** Fix these 68 errors. This does not affect the score. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+  <details>
+  <summary>All 68</summary>
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+  - `index.mjs:69`: Expected expression to be used
+  - `index.mjs:301`: Do not use `new Array(singleArgument)`.
+  - `index.mjs:475`: React Hook useEffect has a missing dependency: 'setPreferredTheme'
+  - `index.mjs:1612`: Expected expression to be used
+  - `index.mjs:1613`: Expected expression to be used
+  - `index.mjs:1650`: Expected expression to be used
+  - `index.mjs:1651`: Expected expression to be used
+  - `index.mjs:1671`: Redundant double negation
+  - `index.mjs:1702`: React Hook useCallback has missing dependencies: 'options.experimental\_enableServiceWorker', 'options.experimental\_enableStableServiceWorkerId', 'options.logLevel', 'handleMessage', 'setState', 'options.bundlerURL', 'asyncSandpackId', 'customSetup', 'options.fileResolver', 'options.externalResources', 'options.skipEval', 'options.bundlerTimeOut', 'customSetup.npmRegistries', 'options.startRoute', 'options', 'unregisterAllClients', 'sandboxId', and 'teamId'
+  - `index.mjs:1745`: React Hook useCallback has a missing dependency: 'unregisterBundler'
+  - `index.mjs:1769`: React Hook useCallback has a missing dependency: 'setState'
+  - `index.mjs:1784`: React Hook useCallback has missing dependencies: 'options', 'options.initModeObserverOptions', and 'options.autorun'
+  - `index.mjs:1792`: Expected expression to be used
+  - `index.mjs:1802`: Expected expression to be used
+  - `index.mjs:1803`: Expected expression to be used
+  - `index.mjs:1812`: Expected expression to be used
+  - `index.mjs:1819`: React Hook useCallback has unnecessary dependency: unregisterAllClients
+  - `index.mjs:1820`: React Hook useCallback has a complex expression in the dependency array.
+  - `index.mjs:1821`: React Hook useCallback has a complex expression in the dependency array.
+  - `index.mjs:1850`: Expected expression to be used
+  - `index.mjs:1971`: Expected expression to be used
+  - `index.mjs:2040`: React Hook useEffect has a missing dependency: 'setState'
+  - `index.mjs:2084`: React Hook useEffect has missing dependencies: 'setState', and 'props'
+  - `index.mjs:2181`: React Hook useEffect has a missing dependency: 'clientOperations'
+  - `index.mjs:2435`: Expected expression to be used
+  - `index.mjs:2444`: Expected expression to be used
+  - `index.mjs:2452`: Expected expression to be used
+  - `index.mjs:2459`: Expected expression to be used
+  - `index.mjs:2496`: Expected expression to be used
+  - `index.mjs:2500`: Expected expression to be used
+  - `index.mjs:2753`: Parameter 'update' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.mjs:2883`: Avoid passing children using a prop.
+  - `index.mjs:2930`: React Hook useEffect has a missing dependency: 'setShouldInitEditor'
+  - `index.mjs:2970`: Expected expression to be used
+  - `index.mjs:3033`: Expected expression to be used
+  - `index.mjs:3087`: React hook useEffect depends on `extensions`, which changes every render
+  - `index.mjs:3087`: React hook useEffect depends on `extensionsKeymap`, which changes every render
+  - `index.mjs:3119`: Expected expression to be used
+  - `index.mjs:3126`: React Hook useEffect has a missing dependency: 'filePath'
+  - `index.mjs:3128`: Expected expression to be used
+  - `index.mjs:3284`: React Hook useEffect has a missing dependency: 'setState'
+  - `index.mjs:3350`: React Hook useEffect has missing dependencies: 'sandpack', and 'clientPropsOverride'
+  - `index.mjs:3408`: React Hook useEffect has missing dependencies: 'setLoadingMessage', 'setTotalDependencies', 'listen', and 'setIsReady'
+  - `index.mjs:3450`: Expected expression to be used
+  - `index.mjs:3454`: React Hook useEffect has missing dependencies: 'listen', and 'setLogs'
+  - `index.mjs:3797`: React Hook useEffect has a missing dependency: 'setParamsValues'
+  - `index.mjs:3910`: React Hook useEffect has a missing dependency: 'setShouldShowStdout'
+  - `index.mjs:4023`: Expected expression to be used
+  - `index.mjs:4100`: React Hook useEffect has missing dependencies: 'updateFile', 'deleteFile', and 'listen'
+  - `index.mjs:4255`: Expected expression to be used
+  - `index.mjs:4425`: Expected expression to be used
+  - `index.mjs:4760`: React Hook useCallback has a missing dependency: 'setState'
+  - `index.mjs:4767`: React Hook useCallback has a missing dependency: 'setState'
+  - `index.mjs:4801`: React Hook useEffect has missing dependencies: 'setState', 'listen', 'runAllTests', and 'onComplete'
+  - `index.mjs:4947`: React Hook useEffect has a missing dependency: 'listen'
+  - `index.mjs:5050`: Catch parameter '\_b' is caught but never used.
+  - `index.mjs:5056`: Catch parameter 'e' is caught but never used.
+  - `index.mjs:5237`: Do not use `new Array(singleArgument)`.
+  - `index.mjs:5245`: Catch parameter '\_b' is caught but never used.
+  - `index.mjs:5393`: React Hook useEffect has missing dependencies: 'listen', and 'setLogs'
+  - `index.mjs:5447`: Expected expression to be used
+  - `index.mjs:5466`: Expected expression to be used
+  - `index.mjs:5527`: Expected expression to be used
+  - `index.mjs:5528`: Expected expression to be used
+  - `index.mjs:5529`: Expected expression to be used
+  - `index.mjs:5530`: Expected expression to be used
+  - `index.mjs:5641`: React Hook useEffect has a missing dependency: 'onDragMove'
+  - `index.mjs:5650`: React Hook useEffect has missing dependencies: 'options', and 'setConsoleVisibility'
 
-## What it renders
+  </details>
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+#### Security
 
-```text
-div          text from prop
-└─ children  text from prop  ·  slot: default
-```
+- **Markup written around the framework.** Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. _Effort: medium._
 
-## What it is built on
-
-This component renders no other component.
-
-## Measures the same as
-
-Rhodist measured this component as identical to 1 other component, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [SandpackLayout](codesandbox-sandpack-react-dist-unstyled-index-sandpacklayout.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title SandpackLayout
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    SandpackLayout · codesandbox/sandpack-react +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    CssVariableValue +2 tied: [0.82, 0.20]
-    RefOptionList: [0.62, 0.74]
-    DateTimePicker: [0.32, 0.73]
-    DismissableLayerBranch: [0.32, 0.90]
-    ExtraContent: [0.14, 0.57]
-    RelativeLineHeight: [0.14, 0.23]
-    CheckboxDemo +1 tied: [0.09, 0.53]
-    Overlay: [0.08, 0.61]
+    y-axis Scores lower --> Scores higher
+    SandpackLayout: [0.93, 0.50] radius: 8, color: #1a7f37
+    A: [0.14, 0.62]
+    Affix: [0.14, 0.51]
+    Ai: [0.14, 0.87]
+    AlertDescription: [0.14, 0.34]
+    AlertDialog: [0.14, 0.60]
+    AlertDialog.Body: [0.14, 0.73]
+    AlertDialogProvider: [0.14, 0.81]
+    AnimatedButtons: [0.14, 0.46]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Ai](../rhodist-pilot-spark-android/spark-ai.md) | spark | Jetpack Compose | 87.0 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDescription](../rhodist-pilot-bits-ui/docs-alertdescription.md) | docs | Svelte | 55.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialog.md) | @radix-ui/react-alert-dialog | React | 70.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog.Body](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-body.md) | @spark-ui/components | React | 78.6 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialogProvider](../rhodist-pilot-spark-web/spark-ui-components-alertdialogprovider.md) | @spark-ui/components | React | 83.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AnimatedButtons](../rhodist-pilot-spark-web/spark-animatedbuttons.md) | spark | React | 62.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 1 | [SandpackLayout · @codesandbox/sandpack-react](codesandbox-sandpack-react-dist-unstyled-index-sandpacklayout.md) |
-| 0.17 | 3 | [CssVariableValue](../leboncoin-spark-web/spark-cssvariablevalue.md), [CssVariableValueFirst](../leboncoin-spark-web/spark-cssvariablevaluefirst.md), [SpacingValue](../leboncoin-spark-web/spark-spacingvalue.md) |
-| 0.18 | 1 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) |
-| 0.19 | 1 | [DateTimePicker](../coderhaoxin-react-flatpickr/react-flatpickr-datetimepicker.md) |
-| 0.19 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
-| 0.20 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
-| 0.20 | 1 | [RelativeLineHeight](../leboncoin-spark-web/spark-relativelineheight.md) |
-| 0.20 | 2 | [CheckboxDemo](../huntabyte-bits-ui/docs-checkboxdemo.md), [LabelDemo](../huntabyte-bits-ui/docs-labeldemo.md) |
-| 0.20 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
-| 0.20 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
-| 0.20 | 1 | [SwitchDemo](../huntabyte-bits-ui/docs-switchdemo.md) |
-| 0.20 | 1 | [ToggleDemo](../huntabyte-bits-ui/docs-toggledemo.md) |
-| 0.20 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
-| 0.20 | 3 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md), [BorderRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-borderradiusillustrationview.md), [CornerRadiusIllustrationView](../leboncoin-spark-ios/sparkdemo-cornerradiusillustrationview.md) |
-| 0.20 | 1 | [LabeledSwitchGroupExample](../leboncoin-spark-android/spark-catalog-labeledswitchgroupexample.md) |
-| 0.21 | 1 | [BitsConfigDirInheritTest](../sveltejs-kit/tests-bitsconfigdirinherittest.md) |
-| 0.21 | 1 | [FormFieldDynamicUIView](../leboncoin-spark-ios/spark-formfielddynamicuiview.md) |
-| 0.21 | 1 | [FormValidityState](../radix-ui-primitives/radix-ui-react-form-formvaliditystate.md) |
-| 0.21 | 1 | [ColorItemShape](../leboncoin-spark-ios/sparkdemo-coloritemshape.md) |
-| 0.21 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
-| 0.21 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
-| 0.22 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
-| 0.22 | 2 | [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md), [FloatingOverlay · @floating-ui/react](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) |
-| 0.22 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
-| 0.22 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
-| 0.22 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
-| 0.22 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
-| 0.22 | 1 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.22 | 1 | [TrackScrollJank](../leboncoin-spark-android/spark-catalog-trackscrolljank.md) |
-| 0.22 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
-| 0.22 | 1 | [TooltipDemoCustomAnchor](../huntabyte-bits-ui/docs-tooltipdemocustomanchor.md) |
-| 0.22 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
-| 0.22 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/index.mjs`
-- Read on 2026-12-04
-- Fingerprint `8b92a3e99fe7`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

@@ -1,0 +1,115 @@
+---
+name: TriStateCheckbox
+repository: compose/material3
+source: commonMain/androidx/compose/material3/Checkbox.kt
+framework: Jetpack Compose
+written or installed: installed
+owner: none
+score: 82.97
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - few todos
+  - form field name
+  - form integration
+  - input defaults
+  - simple functions
+  - small files
+  - tree shakability
+very similar components:
+  - Checkbox · material3
+  - Checkbox · spark
+  - SparkCheckbox
+  - Standalone
+component version: 1.4.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+---
+
+# TriStateCheckbox
+
+[← all components](../../README.md)
+
+## Quality
+
+### Scores by dimension
+
+```mermaid
+radar-beta
+  title TriStateCheckbox
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["TriStateCheckbox"]{0.7895, 1.0000, 0.9583, 0.5714, 0.5477, 0.7914, 1.0000, 1.0000, 0.6000, 1.0000}
+  max 1
+  min 0
+  showLegend false
+```
+
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
+
+### Findings
+
+#### Performance
+
+- **Runtime dependencies.** The component declares 7 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: it is published as a module consumers can import from. Publish it so the build can leave the rest behind. _Effort: medium._
+
+#### Documentation
+
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
+
+#### Accessibility
+
+- **Form field names.** Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. _Effort: small._
+
+#### Code Quality
+
+- **Deferred work.** Resolve or file issues for the 5 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+- **File size.** The component is 481 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Complexity.** The most complex function has a cyclomatic complexity of 16. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+
+#### API Design
+
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+
+## Similarity
+
+```mermaid
+quadrantChart
+    title TriStateCheckbox
+    x-axis Less similar --> More similar
+    y-axis Scores lower --> Scores higher
+    TriStateCheckbox: [0.93, 0.50] radius: 8, color: #1a7f37
+    Checkbox · material3: [0.88, 0.51]
+    Checkbox · spark: [0.88, 0.66]
+    SparkCheckbox: [0.88, 0.48]
+    Standalone: [0.88, 0.66]
+    CheckboxLabelled: [0.69, 0.60]
+    Checkbox · acme/react: [0.68, 0.20]
+    ConfigedCheckbox: [0.63, 0.26]
+    CheckboxTrigger: [0.58, 0.24]
+```
+
+The most similar is Checkbox · material3. Further right is more similar; higher scores more than this component.
+
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Checkbox · material3](material3-checkbox.md) | material3 | Jetpack Compose | 83.6 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | — |
+| [Checkbox · spark](../rhodist-pilot-spark-android/spark-checkbox.md) | spark | Jetpack Compose | 92.6 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | — |
+| [SparkCheckbox](../rhodist-pilot-spark-android/spark-sparkcheckbox.md) | spark | Jetpack Compose | 81.6 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | — |
+| [Standalone](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-standalone.md) | spark | Jetpack Compose | 92.3 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | — |
+| [CheckboxLabelled](../rhodist-pilot-spark-android/spark-checkboxlabelled.md) | spark | Jetpack Compose | 88.8 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | Only CheckboxLabelled can show content, has a checkbox that can be marked invalid, and has room for content. |
+| [Checkbox · @acme/react](../rhodist-pilot-acme-design-system/acme-react-checkbox.md) | @acme/react | React | 64.8 | Both are checkboxes. Both have a checkbox that can be disabled, change a value and be on or off. | Only this one has a checkbox that can be pressed. Only Checkbox · @acme/react has text that can show content. |
+| [ConfigedCheckbox](../rhodist-pilot-spark-android/spark-catalog-configedcheckbox.md) | spark-catalog | Jetpack Compose | 68.7 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | Only ConfigedCheckbox can appear only sometimes, has a checkbox that can be marked invalid, and has text that can show content. |
+| [CheckboxTrigger](../rhodist-pilot-primitives/radix-ui-react-checkbox-checkboxtrigger.md) | @radix-ui/react-checkbox | React | 67.3 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | Only CheckboxTrigger has a checkbox that can show content, be required and respond to keys. |
+
+## What could not be checked
+
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

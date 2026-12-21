@@ -1,219 +1,143 @@
 ---
-component: clauderic/dnd-kit#dist/core.esm.js:DndContext
 name: DndContext
 repository: clauderic/dnd-kit
-origin: installed
-owner: Claudéric Demers
-ownerSource: manifest
-version: 6.3.1
-score: 55.84
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 0.45
-  composition: 0.625
-  dependencies: 1
-  documentation: 0.1429
-  i18n: 0.6667
-  performance: 0.6667
-  resilience: 0.4
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 17
-failing:
-  - component-description
-  - edge-case-coverage
-  - element-access
-  - error-containment
-  - input-documentation
-  - loading-state-handling
-  - locale-aware-formatting
-  - no-dead-code
-  - required-input-defaults
-  - simple-functions
-  - small-files
-  - ssr-compatibility
-  - state-coverage
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - xyflow/xyflow#dist/esm/index.js:EdgeText
-  - clauderic/dnd-kit#dist/core.esm.js:DragOverlay
-  - storybookjs/storybook#dist/_browser-chunks/WithTooltip-7X4HQR7L.js:Tooltip
-  - leboncoin/spark-web#packages/components/src/input/InputIcon.tsx:InputIcon
-  - leboncoin/spark-web#packages/components/src/dropdown/DropdownPopover.tsx:Dropdown.Popover
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: d7c0f53ad061
+source: dist/core.esm.js
+framework: React
+written or installed: installed
+author: Claudéric Demers
+score: 60.02
+findings:
+  - component description
+  - element access
+  - empty state handling
+  - error containment
+  - few inputs
+  - input defaults
+  - input documentation
+  - loading state handling
+  - locale aware formatting
+  - no dead code
+  - null tolerance
+  - pluralization
+  - simple functions
+  - small files
+  - ssr compatibility
+  - tree shakability
+very similar components: none
+component version: 6.3.1
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # DndContext
 
-[← all components](../../README.md) · 55.8 · react · clauderic/dnd-kit
+[← all components](../../README.md)
 
-**Author:** `Claudéric Demers` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title DndContext
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["DndContext"]{1.000, 0.500, 0.143, 0.000, 0.667, 0.450, 1.000, 0.667, 0.400, 0.625, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["DndContext"]{1.0000, 0.6292, 0.0000, 0.6667, 0.4500, 1.0000, 0.5714, 0.0750, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 14%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 67% |
-| Code Quality | 0.08 | 70% | 3 of 6 | 45%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 2 | 67% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 40%, below threshold |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id, accessibility, autoScroll, children, sensors, collisionDetection, measuring, modifiers. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Locale-aware formatting | Internationalization | 0% | Dates, numbers and currency are formatted for the reader's locale. | Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. |
-| Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'id', 'accessibility', 'children', 'measuring', 'modifiers', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 64 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 3383 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: id, accessibility, autoScroll, children, sensors, collisionDetection, measuring, modifiers. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Dead code | Code Quality | 20% | The component holds no code that can never run or is never used. | Remove the 4 piece(s) of dead code — statements that can never run, and private declarations nothing uses. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id, accessibility, autoScroll, cancelDrop, children, collisionDetection, measuring, modifiers, sensors, onDragAbort, onDragPending, onDragStart, onDragMove, onDragOver, onDragEnd, onDragCancel. _Effort: small._
 
-### Not counted in the score
+#### Resilience & Error Handling
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Empty state.** Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. _Effort: medium._
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 13 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Bundle size | Performance | 0% | Raw bundle is 100104 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 16% | Gzipped bundle is 13707 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+#### Code Quality
 
-## Could not be checked
+- **Complexity.** The most complex function has a cyclomatic complexity of 64. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 3367 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Dead code.** Remove the 4 pieces of dead code — statements that can never run, and private declarations nothing uses. _Effort: small._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Internationalization
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Locale-aware formatting.** Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. _Effort: medium._
+- **Pluralization.** Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. _Effort: medium._
 
-## What it renders
+#### Composition & Integration
 
-7 elements, nested 5 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
-```text
-DndMonitorContext.Provider
-├─ InternalContext.Provider
-│  ├─ PublicContext.Provider
-│  │  └─ ActiveDraggableContext.Provider  text from prop
-│  │     └─ children                      text from prop  ·  slot: default
-│  └─ RestoreFocus
-└─ Accessibility
+#### API Design
+
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input count.** The component takes 16 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+
+#### Performance
+
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Bundle size.** The raw bundle is 100104 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 13707 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Accessibility"] --> c["DndContext"]
+  p1["ActiveDraggableContext.Provider"] --> c
+  p2["DndMonitorContext.Provider"] --> c
+  p3["HiddenText"] --> c
+  p4["InternalContext.Provider"] --> c
+  p5["LiveRegion"] --> c
+  p6["PublicContext.Provider"] --> c
+  p7["RestoreFocus"] --> c
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| Accessibility | — | _not audited_ |
-| ActiveDraggableContext.Provider | — | _not audited_ |
-| DndMonitorContext.Provider | — | _not audited_ |
-| InternalContext.Provider | — | _not audited_ |
-| PublicContext.Provider | — | _not audited_ |
-| RestoreFocus | — | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title DndContext
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     DndContext: [0.93, 0.50] radius: 8, color: #1a7f37
-    EdgeText: [0.82, 0.52]
-    DragOverlay: [0.69, 0.48]
-    Tooltip: [0.38, 0.48]
-    InputIcon: [0.12, 0.80]
-    Dropdown.Popover: [0.10, 0.87]
-    Dialog.CloseButton +1 tied: [0.09, 0.90]
-    Combobox.Portal +2 tied: [0.08, 0.76]
-    CircularMeter.Value +1 tied: [0.08, 0.75]
+    Announce: [0.55, 0.80]
+    ComboboxOptions: [0.55, 0.69]
+    ContextMenuPortal: [0.55, 0.64]
+    DragOverlay: [0.55, 0.55]
+    DropdownMenuPortal: [0.55, 0.66]
+    EdgeText: [0.55, 0.61]
+    HoverCardPortal: [0.55, 0.63]
+    MenubarPortal: [0.55, 0.62]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Announce](../rhodist-pilot-primitives/radix-ui-react-announce-announce.md) | @radix-ui/react-announce | React | 78.2 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [ComboboxOptions](../rhodist-pilot-headlessui/headlessui-react-comboboxoptions.md) | @headlessui/react | React | 71.6 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [ContextMenuPortal](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenuportal.md) | @radix-ui/react-context-menu | React | 68.2 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [DragOverlay](dnd-kit-core-dragoverlay.md) | @dnd-kit/core | React | 63.2 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [DropdownMenuPortal](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuportal.md) | @radix-ui/react-dropdown-menu | React | 69.4 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) | @xyflow/react | React | 66.4 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [HoverCardPortal](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardportal.md) | @radix-ui/react-hover-card | React | 67.9 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [MenubarPortal](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarportal.md) | @radix-ui/react-menubar | React | 67.3 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.13 | 1 | [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) |
-| 0.16 | 1 | [DragOverlay](dnd-kit-core-dragoverlay.md) |
-| 0.22 | 1 | [Tooltip](../storybookjs-storybook/storybook-tooltip.md) |
-| 0.27 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
-| 0.27 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
-| 0.27 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
-| 0.27 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
-| 0.27 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
-| 0.28 | 1 | [Panel](../xyflow-xyflow/xyflow-react-panel.md) |
-| 0.28 | 1 | [RootLayout](../tailwindlabs-headlessui/playground-react-rootlayout.md) |
-| 0.28 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
-| 0.28 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
-| 0.29 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
-| 0.29 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
-| 0.29 | 1 | [ToastProvider](../leboncoin-spark-web/spark-ui-components-toastprovider.md) |
-| 0.29 | 1 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) |
-| 0.29 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
-| 0.29 | 1 | [NzAlertMarquee](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzalertmarquee.md) |
-| 0.29 | 1 | [WaTabPanel](../shoelace-style-webawesome/awesome-me-webawesome-watabpanel.md) |
-| 0.29 | 1 | [Announce](../radix-ui-primitives/radix-ui-react-announce-announce.md) |
-| 0.30 | 8 | [Combobox.LeadingIcon](../leboncoin-spark-web/spark-ui-components-combobox-leadingicon.md), [ComboboxGroupProvider](../leboncoin-spark-web/spark-ui-components-comboboxgroupprovider.md), [Dropdown.LeadingIcon](../leboncoin-spark-web/spark-ui-components-dropdown-leadingicon.md), [DropdownGroupProvider](../leboncoin-spark-web/spark-ui-components-dropdowngroupprovider.md), [Select.LeadingIcon](../leboncoin-spark-web/spark-ui-components-select-leadingicon.md), [SelectGroupProvider](../leboncoin-spark-web/spark-ui-components-selectgroupprovider.md) and 2 more |
-| 0.30 | 2 | [Meter.Label](../leboncoin-spark-web/spark-ui-components-meter-label.md), [Progress.Label](../leboncoin-spark-web/spark-ui-components-progress-label.md) |
-| 0.30 | 1 | [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) |
-| 0.30 | 1 | [PressResponder](../adobe-react-spectrum/react-aria-interactions-pressresponder.md) |
-| 0.30 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
-| 0.30 | 1 | [NzListItemExtra](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemextra.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 8. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/core.esm.js`
-- Read on 2026-12-04
-- Fingerprint `d7c0f53ad061`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

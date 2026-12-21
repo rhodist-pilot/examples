@@ -1,8 +1,8 @@
 # react-component/resize-observer
 
-[← all repositories](../../README.md) · 2 components · average score 58.6 · 2 with at least one finding
+[← all components](../../README.md) · 2 components the organization installed, average score 72.5
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [RefSingleObserver](rc-component-resize-observer-refsingleobserver.md) | `@rc-component/resize-observer` | 57.6 | 11 |
-| [RefResizeObserver](rc-component-resize-observer-refresizeobserver.md) | `@rc-component/resize-observer` | 59.6 | 11 |
+| [RefResizeObserver](rc-component-resize-observer-refresizeobserver.md) | `@rc-component/resize-observer` | 72.3 | 11 |
+| [RefSingleObserver](rc-component-resize-observer-refsingleobserver.md) | `@rc-component/resize-observer` | 72.7 | 7 |

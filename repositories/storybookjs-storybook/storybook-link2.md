@@ -1,233 +1,875 @@
 ---
-component: storybookjs/storybook#dist/components/index.js:Link2
 name: Link2
 repository: storybookjs/storybook
-origin: installed
-owner: null
-ownerSource: null
-version: 10.5.4
-score: 55.56
-dimensions:
-  accessibility: null
-  api-design: 0.6
-  code-quality: 0.45
-  composition: 0.625
-  dependencies: 1
-  documentation: 0
-  i18n: 1
-  performance: 0.5
-  resilience: 0.6667
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 16
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - few-runtime-dependencies
-  - few-todos
-  - import-hygiene
-  - input-documentation
-  - loading-state-handling
-  - simple-functions
-  - small-files
-  - ssr-compatibility
-  - state-coverage
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - react-component/util#es/Portal.js:Portal
-  - mui/base-ui#toast/description/ToastDescription.mjs:ToastDescription
-  - mui/base-ui#toast/title/ToastTitle.mjs:ToastTitle
-  - floating-ui/floating-ui#dist/floating-ui.react.mjs:CompositeItem
-  - mui/base-ui#slider/value/SliderValue.mjs:SliderValue
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 6853704b2456
+source: dist/components/index.js
+framework: React
+written or installed: installed
+owner: none
+score: 70.26
+findings:
+  - component description
+  - few runtime dependencies
+  - few todos
+  - import hygiene
+  - input documentation
+  - loading state handling
+  - no known vulnerabilities
+  - simple functions
+  - small files
+  - ssr compatibility
+  - typed inputs
+very similar components: none
+component version: 10.5.4
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Link2
 
-[← all components](../../README.md) · 55.6 · react · storybookjs/storybook
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Link2
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Link2"]{1.000, 0.600, 0.000, 0.000, 0.500, 0.450, 1.000, 1.000, 0.667, 0.625, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["Link2"]{1.0000, 1.0000, 0.6000, 0.0000, 0.5000, 0.4500, 0.8800, 1.0000, 0.6667, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 13 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 2 of 6 | 45%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 67% |
-| Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Documentation
 
-## What to do
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: cancel, children, onClick, withArrow, containsIcon, className, isButton, href. _Effort: small._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 17 runtime dependencies against a threshold of 3. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: cancel, children, onClick, withArrow, containsIcon, className, isButton, href. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 328 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 15635 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: cancel, children, onClick, withArrow, containsIcon, className, isButton, href. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Deferred work | Code Quality | 40% | The component's source records little deferred work in comments. | Resolve or file issues for the 3 TODO/FIXME/HACK comment(s). Deferred work belongs in the issue tracker, not the source. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 90 deep import(s) with imports from package entry points, which survive internal restructuring. |
+#### Code Quality
 
-### Not counted in the score
+- **Complexity.** The most complex function has a cyclomatic complexity of 328. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 15586 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Deferred work.** Resolve or file issues for the 3 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+- **Import hygiene.** Replace the 90 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Lint violations.** Fix these 739 errors. This does not affect the score. _Effort: medium._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+  <details>
+  <summary>All 739</summary>
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 739 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Bundle size | Performance | 0% | Raw bundle is 2370780 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | Gzipped bundle is 350680 bytes against a 10240 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-| Dependency weight | Performance | 28% | The component delivers 253.4 KB of code from outside its repository, most of it from @storybook/icons, use-sync-external-store, @storybook/global. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+  - `index.js:98`: Prefer String#startsWith over a regex with a caret.
+  - `index.js:674`: Expected expression to be used
+  - `index.js:1137`: Expected expression to be used
+  - `index.js:1155`: Identifier 'React7' is imported but never used.
+  - `index.js:1159`: Expected expression to be used
+  - `index.js:1171`: Expected expression to be used
+  - `index.js:1189`: Expected expression to be used
+  - `index.js:1216`: Variable 'Slottable' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:1224`: Expected expression to be used
+  - `index.js:1280`: Expected expression to be used
+  - `index.js:1283`: Expected expression to be used
+  - `index.js:1286`: Expected expression to be used
+  - `index.js:1300`: Identifier '$670gB$useLayoutEffect' is imported but never used.
+  - `index.js:1300`: Identifier '$670gB$useMemo' is imported but never used.
+  - `index.js:1313`: Expected expression to be used
+  - `index.js:1324`: Expected expression to be used
+  - `index.js:1339`: Parameter 'onStoreChange' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:1349`: Expected expression to be used
+  - `index.js:1356`: Expected expression to be used
+  - `index.js:1363`: Expected expression to be used
+  - `index.js:1370`: Expected expression to be used
+  - `index.js:1385`: Expected expression to be used
+  - `index.js:1401`: Expected expression to be used
+  - `index.js:1430`: Expected expression to be used
+  - `index.js:1457`: Expected expression to be used
+  - `index.js:1462`: Expected expression to be used
+  - `index.js:1540`: Expected expression to be used
+  - `index.js:1576`: Expected expression to be used
+  - `index.js:1577`: Expected expression to be used
+  - `index.js:1581`: Expected expression to be used
+  - `index.js:1595`: Expected expression to be used
+  - `index.js:1613`: Expected expression to be used
+  - `index.js:1620`: Expected expression to be used
+  - `index.js:1683`: Expected expression to be used
+  - `index.js:1694`: Expected expression to be used
+  - `index.js:1715`: Expected expression to be used
+  - `index.js:1728`: Expected expression to be used
+  - `index.js:1769`: Identifier '$g3jFn$react' is imported but never used.
+  - `index.js:1769`: Identifier '$g3jFn$useMemo' is imported but never used.
+  - `index.js:1788`: Expected expression to be used
+  - `index.js:1804`: Expected expression to be used
+  - `index.js:1811`: Expected expression to be used
+  - `index.js:1831`: Expected expression to be used
+  - `index.js:1845`: Expected expression to be used
+  - `index.js:1856`: Expected expression to be used
+  - `index.js:1858`: Expected expression to be used
+  - `index.js:1861`: Expected expression to be used
+  - `index.js:1865`: Expected expression to be used
+  - `index.js:1870`: Identifier '$1rnCS$useRef' is imported but never used.
+  - `index.js:1877`: Expected expression to be used
+  - `index.js:1879`: Expected expression to be used
+  - `index.js:1888`: Expected expression to be used
+  - `index.js:1927`: Expected expression to be used
+  - `index.js:1941`: Expected expression to be used
+  - `index.js:1964`: Identifier '$9vW05$useEffect' is imported but never used.
+  - `index.js:1964`: Identifier '$9vW05$useRef' is imported but never used.
+  - `index.js:1970`: Expected expression to be used
+  - `index.js:1973`: Expected expression to be used
+  - `index.js:1989`: Expected expression to be used
+  - `index.js:1994`: Expected expression to be used
+  - `index.js:2011`: Expected expression to be used
+  - `index.js:2034`: Expected expression to be used
+  - `index.js:2058`: Identifier '$fuDHA$useEffect' is imported but never used.
+  - `index.js:2058`: Identifier '$fuDHA$useState' is imported but never used.
+  - `index.js:2059`: Variable '$5df64b3807dc15ee$var$visualViewport' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:2075`: Expected expression to be used
+  - `index.js:2081`: Expected expression to be used
+  - `index.js:2111`: Expected expression to be used
+  - `index.js:2129`: Expected expression to be used
+  - `index.js:2134`: Expected expression to be used
+  - `index.js:2140`: Expected expression to be used
+  - `index.js:2160`: Identifier '$jtQ6z$useRef' is imported but never used.
+  - `index.js:2163`: Identifier '$8rM3G$useEffect' is imported but never used.
+  - `index.js:2166`: Identifier '$hDRkU$useCallback' is imported but never used.
+  - `index.js:2166`: Identifier '$hDRkU$useRef' is imported but never used.
+  - `index.js:2169`: Identifier '$7FoZl$useRef' is imported but never used.
+  - `index.js:2188`: Expected expression to be used
+  - `index.js:2198`: Expected expression to be used
+  - `index.js:2202`: Expected expression to be used
+  - `index.js:2224`: Expected expression to be used
+  - `index.js:2303`: Expected expression to be used
+  - `index.js:2313`: Expected expression to be used
+  - `index.js:2336`: Expected expression to be used
+  - `index.js:2350`: Expected expression to be used
+  - `index.js:2364`: Expected expression to be used
+  - `index.js:2366`: Expected expression to be used
+  - `index.js:2371`: Expected expression to be used
+  - `index.js:2373`: Expected expression to be used
+  - `index.js:2398`: Expected expression to be used
+  - `index.js:2400`: Expected expression to be used
+  - `index.js:2402`: Expected expression to be used
+  - `index.js:2404`: Expected expression to be used
+  - `index.js:2406`: Expected expression to be used
+  - `index.js:2408`: Expected expression to be used
+  - `index.js:2419`: Expected expression to be used
+  - `index.js:2424`: Expected expression to be used
+  - `index.js:2430`: Expected expression to be used
+  - `index.js:2434`: Expected expression to be used
+  - `index.js:2440`: Expected expression to be used
+  - `index.js:2477`: Expected expression to be used
+  - `index.js:2503`: Expected expression to be used
+  - `index.js:2515`: Expected expression to be used
+  - `index.js:2521`: Expected expression to be used
+  - `index.js:2541`: Expected expression to be used
+  - `index.js:2547`: Expected expression to be used
+  - `index.js:2551`: Expected expression to be used
+  - `index.js:2555`: Expected expression to be used
+  - `index.js:2570`: Expected expression to be used
+  - `index.js:2575`: Expected expression to be used
+  - `index.js:2577`: Expected expression to be used
+  - `index.js:2581`: Expected expression to be used
+  - `index.js:2588`: Expected expression to be used
+  - `index.js:2591`: Expected expression to be used
+  - `index.js:2593`: Expected expression to be used
+  - `index.js:2597`: Expected expression to be used
+  - `index.js:2598`: Expected expression to be used
+  - `index.js:2605`: Expected expression to be used
+  - `index.js:2608`: Expected expression to be used
+  - `index.js:2610`: Expected expression to be used
+  - `index.js:2617`: Expected expression to be used
+  - `index.js:2619`: Expected expression to be used
+  - `index.js:2624`: Expected expression to be used
+  - `index.js:2628`: Expected expression to be used
+  - `index.js:2637`: Expected expression to be used
+  - `index.js:2639`: Expected expression to be used
+  - `index.js:2641`: Expected expression to be used
+  - `index.js:2646`: Expected expression to be used
+  - `index.js:2651`: Expected expression to be used
+  - `index.js:2653`: Expected expression to be used
+  - `index.js:2655`: Expected expression to be used
+  - `index.js:2661`: Expected expression to be used
+  - `index.js:2663`: Expected expression to be used
+  - `index.js:2671`: Expected expression to be used
+  - `index.js:2674`: Expected expression to be used
+  - `index.js:2682`: Expected expression to be used
+  - `index.js:2688`: Expected expression to be used
+  - `index.js:2692`: Expected expression to be used
+  - `index.js:2694`: Expected expression to be used
+  - `index.js:2702`: Expected expression to be used
+  - `index.js:2705`: Expected expression to be used
+  - `index.js:2709`: Expected expression to be used
+  - `index.js:2717`: Expected expression to be used
+  - `index.js:2725`: Expected expression to be used
+  - `index.js:2727`: Expected expression to be used
+  - `index.js:2730`: Expected expression to be used
+  - `index.js:2739`: Expected expression to be used
+  - `index.js:2762`: Expected expression to be used
+  - `index.js:2775`: Expected expression to be used
+  - `index.js:2882`: Expected expression to be used
+  - `index.js:2885`: Expected expression to be used
+  - `index.js:2888`: Expected expression to be used
+  - `index.js:2891`: Expected expression to be used
+  - `index.js:2894`: Expected expression to be used
+  - `index.js:2899`: Expected expression to be used
+  - `index.js:2900`: Expected expression to be used
+  - `index.js:2911`: Expected expression to be used
+  - `index.js:2919`: Expected expression to be used
+  - `index.js:2954`: Expected expression to be used
+  - `index.js:2956`: Expected expression to be used
+  - `index.js:2970`: Expected expression to be used
+  - `index.js:2986`: Expected expression to be used
+  - `index.js:3014`: Expected expression to be used
+  - `index.js:3023`: Expected expression to be used
+  - `index.js:3058`: Expected expression to be used
+  - `index.js:3086`: Expected expression to be used
+  - `index.js:3125`: Expected expression to be used
+  - `index.js:3151`: Expected expression to be used
+  - `index.js:3155`: Expected expression to be used
+  - `index.js:3176`: Expected expression to be used
+  - `index.js:3186`: Expected expression to be used
+  - `index.js:3226`: Expected expression to be used
+  - `index.js:3231`: Expected expression to be used
+  - `index.js:3236`: Expected expression to be used
+  - `index.js:3252`: Expected expression to be used
+  - `index.js:3253`: Expected expression to be used
+  - `index.js:3263`: Expected expression to be used
+  - `index.js:3270`: Expected expression to be used
+  - `index.js:3272`: Expected expression to be used
+  - `index.js:3276`: Expected expression to be used
+  - `index.js:3278`: Expected expression to be used
+  - `index.js:3293`: Expected expression to be used
+  - `index.js:3311`: Expected expression to be used
+  - `index.js:3313`: Expected expression to be used
+  - `index.js:3321`: Expected expression to be used
+  - `index.js:3324`: Expected expression to be used
+  - `index.js:3328`: Expected expression to be used
+  - `index.js:3330`: Expected expression to be used
+  - `index.js:3333`: Expected expression to be used
+  - `index.js:3353`: Identifier '$5GN7j$useMemo' is imported but never used.
+  - `index.js:3353`: Identifier '$5GN7j$useRef' is imported but never used.
+  - `index.js:3356`: Identifier '$nrdL2$useCallback' is imported but never used.
+  - `index.js:3369`: Expected expression to be used
+  - `index.js:3379`: Expected expression to be used
+  - `index.js:3391`: Expected expression to be used
+  - `index.js:3485`: Expected expression to be used
+  - `index.js:3488`: Expected expression to be used
+  - `index.js:3499`: Variable '$44f671af83e7d9e0$export$746d02f47f4d381' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:3505`: Expected expression to be used
+  - `index.js:3513`: Expected expression to be used
+  - `index.js:3546`: Expected expression to be used
+  - `index.js:3548`: Expected expression to be used
+  - `index.js:3552`: Expected expression to be used
+  - `index.js:3563`: Expected expression to be used
+  - `index.js:3565`: Expected expression to be used
+  - `index.js:3567`: Expected expression to be used
+  - `index.js:3569`: Expected expression to be used
+  - `index.js:3571`: Expected expression to be used
+  - `index.js:3623`: Expected expression to be used
+  - `index.js:3627`: Expected expression to be used
+  - `index.js:3629`: Expected expression to be used
+  - `index.js:3631`: Expected expression to be used
+  - `index.js:3672`: Expected expression to be used
+  - `index.js:3688`: Expected expression to be used
+  - `index.js:3718`: Expected expression to be used
+  - `index.js:3721`: Expected expression to be used
+  - `index.js:3725`: Expected expression to be used
+  - `index.js:3729`: Expected expression to be used
+  - `index.js:3747`: Expected expression to be used
+  - `index.js:3781`: Expected expression to be used
+  - `index.js:3807`: Expected expression to be used
+  - `index.js:3890`: Expected expression to be used
+  - `index.js:3910`: Expected expression to be used
+  - `index.js:3926`: Expected expression to be used
+  - `index.js:3933`: Expected expression to be used
+  - `index.js:3936`: Expected expression to be used
+  - `index.js:3941`: Expected expression to be used
+  - `index.js:3983`: Stateless functional components should not use `this`
+  - `index.js:4003`: Expected expression to be used
+  - `index.js:4009`: Expected expression to be used
+  - `index.js:4013`: Expected expression to be used
+  - `index.js:4116`: Expected expression to be used
+  - `index.js:4119`: Expected expression to be used
+  - `index.js:4122`: Expected expression to be used
+  - `index.js:4125`: Expected expression to be used
+  - `index.js:4262`: Expected expression to be used
+  - `index.js:4265`: Expected expression to be used
+  - `index.js:4277`: Expected expression to be used
+  - `index.js:4281`: Expected expression to be used
+  - `index.js:4285`: Expected expression to be used
+  - `index.js:4302`: Expected expression to be used
+  - `index.js:4305`: Expected expression to be used
+  - `index.js:4308`: Expected expression to be used
+  - `index.js:4365`: Expected expression to be used
+  - `index.js:4373`: Expected expression to be used
+  - `index.js:4375`: Expected expression to be used
+  - `index.js:5803`: Expected expression to be used
+  - `index.js:5809`: Expected expression to be used
+  - `index.js:5831`: Expected expression to be used
+  - `index.js:5845`: Expected expression to be used
+  - `index.js:5922`: Expected expression to be used
+  - `index.js:5932`: Expected expression to be used
+  - `index.js:5940`: Expected expression to be used
+  - `index.js:5940`: Stateless functional components should not use `this`
+  - `index.js:5940`: Stateless functional components should not use `this`
+  - `index.js:5940`: Stateless functional components should not use `this`
+  - `index.js:5940`: Stateless functional components should not use `this`
+  - `index.js:5940`: Stateless functional components should not use `this`
+  - `index.js:5940`: Stateless functional components should not use `this`
+  - `index.js:5959`: Expected expression to be used
+  - `index.js:6073`: Expected expression to be used
+  - `index.js:6159`: Expected expression to be used
+  - `index.js:6197`: Expected expression to be used
+  - `index.js:6244`: Expected expression to be used
+  - `index.js:6290`: Expected expression to be used
+  - `index.js:6296`: Expected expression to be used
+  - `index.js:6306`: Expected expression to be used
+  - `index.js:6317`: Expected expression to be used
+  - `index.js:6321`: Expected expression to be used
+  - `index.js:6357`: Expected expression to be used
+  - `index.js:6413`: Expected expression to be used
+  - `index.js:6414`: Expected expression to be used
+  - `index.js:6418`: Expected expression to be used
+  - `index.js:6430`: Expected expression to be used
+  - `index.js:6479`: Expected expression to be used
+  - `index.js:6508`: Expected expression to be used
+  - `index.js:6519`: Expected expression to be used
+  - `index.js:6543`: Expected expression to be used
+  - `index.js:6556`: Expected expression to be used
+  - `index.js:6646`: Variable 'IntlMessageFormat' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:6650`: Expected expression to be used
+  - `index.js:6652`: Stateless functional components should not use `this`
+  - `index.js:6656`: Stateless functional components should not use `this`
+  - `index.js:6664`: Stateless functional components should not use `this`
+  - `index.js:6666`: Stateless functional components should not use `this`
+  - `index.js:6671`: Stateless functional components should not use `this`
+  - `index.js:6673`: Stateless functional components should not use `this`
+  - `index.js:6673`: Stateless functional components should not use `this`
+  - `index.js:6674`: Stateless functional components should not use `this`
+  - `index.js:6676`: Variable 'formatters' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:6677`: Stateless functional components should not use `this`
+  - `index.js:6677`: Stateless functional components should not use `this`
+  - `index.js:6679`: Stateless functional components should not use `this`
+  - `index.js:6680`: Stateless functional components should not use `this`
+  - `index.js:6682`: Expected expression to be used
+  - `index.js:6682`: Stateless functional components should not use `this`
+  - `index.js:6682`: Stateless functional components should not use `this`
+  - `index.js:6682`: Stateless functional components should not use `this`
+  - `index.js:6758`: Identifier '$eZWU1$useCallback' is imported but never used.
+  - `index.js:6758`: Identifier '$eZWU1$useMemo' is imported but never used.
+  - `index.js:6789`: Expected expression to be used
+  - `index.js:6815`: Expected expression to be used
+  - `index.js:6830`: Expected expression to be used
+  - `index.js:6853`: Identifier '$l9VVR$useMemo' is imported but never used.
+  - `index.js:6860`: Variable '$fae977aafc393c5c$var$requiredDurationGroups' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:6869`: Variable '$7c5f6fbf42389787$var$MONTH\_PARTS' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:6872`: Identifier '$6wxND$useMemo' is imported but never used.
+  - `index.js:6957`: Expected expression to be used
+  - `index.js:6992`: Variable '$6c7bd7858deea686$var$CURRENCY\_SIGN\_REGEX' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:7014`: Identifier '$21ck9$useCallback' is imported but never used.
+  - `index.js:7014`: Identifier '$21ck9$useMemo' is imported but never used.
+  - `index.js:7038`: Expected expression to be used
+  - `index.js:7061`: Expected expression to be used
+  - `index.js:7087`: Expected expression to be used
+  - `index.js:7097`: Expected expression to be used
+  - `index.js:7101`: Expected expression to be used
+  - `index.js:7104`: Expected expression to be used
+  - `index.js:7110`: Expected expression to be used
+  - `index.js:7165`: Expected expression to be used
+  - `index.js:7169`: Expected expression to be used
+  - `index.js:7171`: Expected expression to be used
+  - `index.js:7177`: Expected expression to be used
+  - `index.js:7184`: Expected expression to be used
+  - `index.js:7193`: Expected expression to be used
+  - `index.js:7194`: Expected expression to be used
+  - `index.js:7201`: Expected expression to be used
+  - `index.js:7296`: Expected expression to be used
+  - `index.js:7299`: Expected expression to be used
+  - `index.js:7312`: Expected expression to be used
+  - `index.js:7314`: Expected expression to be used
+  - `index.js:7316`: Expected expression to be used
+  - `index.js:7323`: Expected expression to be used
+  - `index.js:7324`: Expected expression to be used
+  - `index.js:7329`: Expected expression to be used
+  - `index.js:7335`: Expected expression to be used
+  - `index.js:7393`: Expected expression to be used
+  - `index.js:7405`: Expected expression to be used
+  - `index.js:7408`: Expected expression to be used
+  - `index.js:7426`: Expected expression to be used
+  - `index.js:7430`: Expected expression to be used
+  - `index.js:7433`: Expected expression to be used
+  - `index.js:7457`: Expected expression to be used
+  - `index.js:7461`: Expected expression to be used
+  - `index.js:7508`: Expected expression to be used
+  - `index.js:7531`: Expected expression to be used
+  - `index.js:7580`: Expected expression to be used
+  - `index.js:7597`: Expected expression to be used
+  - `index.js:7607`: Expected expression to be used
+  - `index.js:7609`: Expected expression to be used
+  - `index.js:7623`: Expected expression to be used
+  - `index.js:7629`: Expected expression to be used
+  - `index.js:7632`: Expected expression to be used
+  - `index.js:7635`: Expected expression to be used
+  - `index.js:7646`: Expected expression to be used
+  - `index.js:7651`: Expected expression to be used
+  - `index.js:7670`: Identifier '$hAmeg$react' is imported but never used.
+  - `index.js:7706`: Expected expression to be used
+  - `index.js:7709`: Expected expression to be used
+  - `index.js:7717`: Expected expression to be used
+  - `index.js:7738`: Expected expression to be used
+  - `index.js:7745`: Expected expression to be used
+  - `index.js:7747`: Expected expression to be used
+  - `index.js:7749`: Expected expression to be used
+  - `index.js:7751`: Expected expression to be used
+  - `index.js:7761`: Expected expression to be used
+  - `index.js:7764`: Expected expression to be used
+  - `index.js:7782`: Expected expression to be used
+  - `index.js:7785`: Expected expression to be used
+  - `index.js:7807`: Expected expression to be used
+  - `index.js:7821`: Expected expression to be used
+  - `index.js:7823`: Expected expression to be used
+  - `index.js:7825`: Expected expression to be used
+  - `index.js:7837`: Expected expression to be used
+  - `index.js:7842`: Expected expression to be used
+  - `index.js:7855`: Expected expression to be used
+  - `index.js:7868`: Expected expression to be used
+  - `index.js:7883`: Expected expression to be used
+  - `index.js:7895`: Expected expression to be used
+  - `index.js:7925`: Identifier '$4AOtR$useEffect' is imported but never used.
+  - `index.js:7933`: Expected expression to be used
+  - `index.js:7936`: Expected expression to be used
+  - `index.js:8254`: Variable 'isFocusable' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:8254`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:8264`: Expected expression to be used
+  - `index.js:8285`: Expected expression to be used
+  - `index.js:8299`: Expected expression to be used
+  - `index.js:8304`: Expected expression to be used
+  - `index.js:8306`: Expected expression to be used
+  - `index.js:8314`: Expected expression to be used
+  - `index.js:8337`: Expected expression to be used
+  - `index.js:8339`: Expected expression to be used
+  - `index.js:8482`: Expected expression to be used
+  - `index.js:8484`: Expected expression to be used
+  - `index.js:8486`: Expected expression to be used
+  - `index.js:8487`: Expected expression to be used
+  - `index.js:8489`: Expected expression to be used
+  - `index.js:8492`: Expected expression to be used
+  - `index.js:8493`: Expected expression to be used
+  - `index.js:8501`: Expected expression to be used
+  - `index.js:8507`: Expected expression to be used
+  - `index.js:8596`: Identifier 'useState' is imported but never used.
+  - `index.js:8599`: Variable 'Container' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:8636`: Expected expression to be used
+  - `index.js:8639`: Expected expression to be used
+  - `index.js:8722`: Expected expression to be used
+  - `index.js:8728`: Expected expression to be used
+  - `index.js:8732`: Expected expression to be used
+  - `index.js:8732`: React Hook useEffect has a missing dependency: 'setIsAnimating'
+  - `index.js:8869`: Using a spread operator here creates a new object unnecessarily.
+  - `index.js:9130`: Expected expression to be used
+  - `index.js:9145`: Expected expression to be used
+  - `index.js:9149`: Expected expression to be used
+  - `index.js:9290`: Expected expression to be used
+  - `index.js:9297`: Expected expression to be used
+  - `index.js:9313`: Expected expression to be used
+  - `index.js:9318`: Expected expression to be used
+  - `index.js:9321`: Expected expression to be used
+  - `index.js:9329`: Expected expression to be used
+  - `index.js:9335`: Identifier 'useCallback5' is imported but never used.
+  - `index.js:9335`: Identifier 'useRef2' is imported but never used.
+  - `index.js:9335`: Identifier 'useState6' is imported but never used.
+  - `index.js:9376`: Variable '$4e85f108e88277b8$export$265015d6dc85bf21' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:9376`: Variable '$4e85f108e88277b8$export$44644b8a16031b5b' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:9376`: Variable '$4e85f108e88277b8$export$717b2c0a523a0b53' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:9376`: Variable '$4e85f108e88277b8$export$b085522c77523c51' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:9376`: Variable '$4e85f108e88277b8$export$ebe63fadcdce34ed' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:9512`: Expected expression to be used
+  - `index.js:9603`: Expected expression to be used
+  - `index.js:9616`: Expected expression to be used
+  - `index.js:9638`: Expected expression to be used
+  - `index.js:9640`: Expected expression to be used
+  - `index.js:9648`: Expected expression to be used
+  - `index.js:9762`: Expected expression to be used
+  - `index.js:9772`: Expected expression to be used
+  - `index.js:9775`: Expected expression to be used
+  - `index.js:9787`: Expected expression to be used
+  - `index.js:9813`: Expected expression to be used
+  - `index.js:9819`: Expected expression to be used
+  - `index.js:9842`: Expected expression to be used
+  - `index.js:9847`: Expected expression to be used
+  - `index.js:9919`: Expected expression to be used
+  - `index.js:10126`: Parameter 'align' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:10126`: Parameter 'size' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:10126`: Parameter 'valid' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:10327`: Expected expression to be used
+  - `index.js:10352`: Expected expression to be used
+  - `index.js:10354`: Expected expression to be used
+  - `index.js:10359`: Expected expression to be used
+  - `index.js:10361`: Expected expression to be used
+  - `index.js:10403`: Expected expression to be used
+  - `index.js:10425`: Expected expression to be used
+  - `index.js:10437`: Expected expression to be used
+  - `index.js:10442`: Expected expression to be used
+  - `index.js:10449`: Expected expression to be used
+  - `index.js:10462`: Parameter 'align' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:10462`: Parameter 'size' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:10462`: Parameter 'valid' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:10631`: Unexpected constant nullishness on the left-hand side of a "??" expression
+  - `index.js:10656`: Expected expression to be used
+  - `index.js:10711`: Expected expression to be used
+  - `index.js:10714`: Expected expression to be used
+  - `index.js:10720`: Expected expression to be used
+  - `index.js:10741`: Expected expression to be used
+  - `index.js:10747`: Expected expression to be used
+  - `index.js:10759`: Expected expression to be used
+  - `index.js:10771`: Expected expression to be used
+  - `index.js:10777`: Expected expression to be used
+  - `index.js:10781`: Expected expression to be used
+  - `index.js:10788`: Expected expression to be used
+  - `index.js:10795`: Expected expression to be used
+  - `index.js:10796`: Expected expression to be used
+  - `index.js:10815`: Expected expression to be used
+  - `index.js:10863`: Expected expression to be used
+  - `index.js:10868`: Expected expression to be used
+  - `index.js:10898`: Expected expression to be used
+  - `index.js:10942`: Expected expression to be used
+  - `index.js:10950`: Expected expression to be used
+  - `index.js:10997`: Expected expression to be used
+  - `index.js:11008`: Expected expression to be used
+  - `index.js:11012`: Expected expression to be used
+  - `index.js:11019`: Expected expression to be used
+  - `index.js:11030`: Expected expression to be used
+  - `index.js:11034`: Expected expression to be used
+  - `index.js:11048`: Expected expression to be used
+  - `index.js:11054`: Expected expression to be used
+  - `index.js:11060`: Expected expression to be used
+  - `index.js:11066`: Expected expression to be used
+  - `index.js:11072`: Expected expression to be used
+  - `index.js:11078`: Expected expression to be used
+  - `index.js:11085`: Expected expression to be used
+  - `index.js:11090`: Expected expression to be used
+  - `index.js:11094`: Expected expression to be used
+  - `index.js:11098`: Expected expression to be used
+  - `index.js:11101`: Expected expression to be used
+  - `index.js:11128`: Expected expression to be used
+  - `index.js:11135`: Expected expression to be used
+  - `index.js:11152`: Expected expression to be used
+  - `index.js:11158`: Expected expression to be used
+  - `index.js:11175`: Expected expression to be used
+  - `index.js:11187`: Expected expression to be used
+  - `index.js:11189`: Expected expression to be used
+  - `index.js:11202`: Expected to call `super()`.
+  - `index.js:11203`: Expected expression to be used
+  - `index.js:11234`: Expected expression to be used
+  - `index.js:11235`: Expected expression to be used
+  - `index.js:11238`: Expected expression to be used
+  - `index.js:11243`: Expected expression to be used
+  - `index.js:11252`: Expected expression to be used
+  - `index.js:11254`: Expected to call `super()`.
+  - `index.js:11255`: Expected expression to be used
+  - `index.js:11273`: Expected expression to be used
+  - `index.js:11381`: Expected expression to be used
+  - `index.js:11467`: Variable '$01b77f81d0f07f68$export$b04be29aa201d4f5' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:11482`: Expected expression to be used
+  - `index.js:11530`: Variable '$0393f8ab869a0f1a$export$c17561cb55d4db30' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:11564`: Expected expression to be used
+  - `index.js:11595`: Expected expression to be used
+  - `index.js:11613`: Identifier '$k3LOe$useRef' is imported but never used.
+  - `index.js:11613`: Identifier '$k3LOe$useState' is imported but never used.
+  - `index.js:11617`: Variable '$d2b4bc8c273e7be6$export$353f5b6fc5456de1' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:11618`: Expected expression to be used
+  - `index.js:11634`: Expected expression to be used
+  - `index.js:11640`: Expected expression to be used
+  - `index.js:11720`: Expected expression to be used
+  - `index.js:11721`: Expected expression to be used
+  - `index.js:11726`: Expected expression to be used
+  - `index.js:11804`: Variable '$7135fc7d473fd974$export$6e2c8f0811a474ce' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:11834`: Expected expression to be used
+  - `index.js:11846`: Expected expression to be used
+  - `index.js:11868`: Variable '$72a5793c14baf454$export$8b251419efc915eb' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:11878`: Variable '$63df2425e2108aa8$export$16e4d70cc375e707' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:11915`: Variable '$431f98aba6844401$export$1ff3c3f08ae963c0' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:11918`: Expected expression to be used
+  - `index.js:12140`: Variable '$2cbb7ca666678a14$exports' is assigned a value but never used. Unused variables should start with a '\_'.
+  - `index.js:12211`: Expected expression to be used
+  - `index.js:12213`: Expected expression to be used
+  - `index.js:12244`: Expected expression to be used
+  - `index.js:12248`: Expected expression to be used
+  - `index.js:12256`: Expected expression to be used
+  - `index.js:12263`: Expected expression to be used
+  - `index.js:12270`: Expected expression to be used
+  - `index.js:12277`: Expected expression to be used
+  - `index.js:12285`: Expected expression to be used
+  - `index.js:12293`: Expected expression to be used
+  - `index.js:12299`: Expected expression to be used
+  - `index.js:12305`: Expected expression to be used
+  - `index.js:12309`: Expected expression to be used
+  - `index.js:12312`: Expected expression to be used
+  - `index.js:12322`: Expected expression to be used
+  - `index.js:12324`: Expected expression to be used
+  - `index.js:12342`: Expected expression to be used
+  - `index.js:12349`: Expected expression to be used
+  - `index.js:12352`: Expected expression to be used
+  - `index.js:12353`: Expected expression to be used
+  - `index.js:12356`: Expected expression to be used
+  - `index.js:12362`: Expected expression to be used
+  - `index.js:12366`: Expected expression to be used
+  - `index.js:12373`: Expected expression to be used
+  - `index.js:12375`: Expected expression to be used
+  - `index.js:12378`: Expected expression to be used
+  - `index.js:12384`: Expected expression to be used
+  - `index.js:12386`: Expected expression to be used
+  - `index.js:12393`: Expected expression to be used
+  - `index.js:12401`: Expected expression to be used
+  - `index.js:12403`: Expected expression to be used
+  - `index.js:12411`: Expected expression to be used
+  - `index.js:12415`: Expected expression to be used
+  - `index.js:12420`: Expected expression to be used
+  - `index.js:12421`: Expected expression to be used
+  - `index.js:12426`: Expected expression to be used
+  - `index.js:12428`: Expected expression to be used
+  - `index.js:12430`: Expected expression to be used
+  - `index.js:12437`: Expected expression to be used
+  - `index.js:12443`: Expected expression to be used
+  - `index.js:12445`: Expected expression to be used
+  - `index.js:12467`: Expected expression to be used
+  - `index.js:12471`: Expected expression to be used
+  - `index.js:12474`: Expected expression to be used
+  - `index.js:12475`: Expected expression to be used
+  - `index.js:12485`: Expected expression to be used
+  - `index.js:12488`: Expected expression to be used
+  - `index.js:12496`: Expected expression to be used
+  - `index.js:12500`: Expected expression to be used
+  - `index.js:12505`: Expected expression to be used
+  - `index.js:12507`: Expected expression to be used
+  - `index.js:12509`: Expected expression to be used
+  - `index.js:12514`: Expected expression to be used
+  - `index.js:12516`: Expected expression to be used
+  - `index.js:12518`: Expected expression to be used
+  - `index.js:12521`: Expected expression to be used
+  - `index.js:12524`: Expected expression to be used
+  - `index.js:12534`: Expected expression to be used
+  - `index.js:12536`: Expected expression to be used
+  - `index.js:12540`: Expected expression to be used
+  - `index.js:12543`: Expected expression to be used
+  - `index.js:12545`: Expected expression to be used
+  - `index.js:12690`: Expected expression to be used
+  - `index.js:12694`: Expected expression to be used
+  - `index.js:12706`: Expected expression to be used
+  - `index.js:12710`: Expected expression to be used
+  - `index.js:12729`: Expected expression to be used
+  - `index.js:12731`: Expected expression to be used
+  - `index.js:12732`: Expected expression to be used
+  - `index.js:12771`: Expected expression to be used
+  - `index.js:12796`: Expected expression to be used
+  - `index.js:12804`: Parameter 'props' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:12809`: Expected expression to be used
+  - `index.js:12823`: Expected expression to be used
+  - `index.js:12840`: Parameter 'props' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:12861`: Expected expression to be used
+  - `index.js:12888`: Expected expression to be used
+  - `index.js:12897`: Expected expression to be used
+  - `index.js:12906`: Expected expression to be used
+  - `index.js:12945`: Expected expression to be used
+  - `index.js:12964`: Expected expression to be used
+  - `index.js:12975`: Expected expression to be used
+  - `index.js:12978`: Expected expression to be used
+  - `index.js:13005`: Expected expression to be used
+  - `index.js:13011`: Expected expression to be used
+  - `index.js:13026`: Expected expression to be used
+  - `index.js:13028`: Expected expression to be used
+  - `index.js:13091`: Expected expression to be used
+  - `index.js:13102`: Expected expression to be used
+  - `index.js:13121`: Expected expression to be used
+  - `index.js:13136`: Expected expression to be used
+  - `index.js:13138`: Expected expression to be used
+  - `index.js:13140`: Expected expression to be used
+  - `index.js:13145`: Expected expression to be used
+  - `index.js:13147`: Expected expression to be used
+  - `index.js:13171`: Expected expression to be used
+  - `index.js:13183`: Expected expression to be used
+  - `index.js:13189`: Expected expression to be used
+  - `index.js:13195`: Expected expression to be used
+  - `index.js:13280`: Expected expression to be used
+  - `index.js:13284`: Expected expression to be used
+  - `index.js:13286`: Expected expression to be used
+  - `index.js:13288`: Expected expression to be used
+  - `index.js:13289`: Expected expression to be used
+  - `index.js:13304`: Expected expression to be used
+  - `index.js:13319`: Expected expression to be used
+  - `index.js:13323`: Expected expression to be used
+  - `index.js:13325`: Expected expression to be used
+  - `index.js:13333`: Expected expression to be used
+  - `index.js:13350`: Expected expression to be used
+  - `index.js:13354`: Expected expression to be used
+  - `index.js:13356`: Expected expression to be used
+  - `index.js:13367`: Expected expression to be used
+  - `index.js:13370`: Expected expression to be used
+  - `index.js:13374`: Expected expression to be used
+  - `index.js:13391`: Expected expression to be used
+  - `index.js:13394`: Expected expression to be used
+  - `index.js:13401`: Expected expression to be used
+  - `index.js:13403`: Expected expression to be used
+  - `index.js:13405`: Expected expression to be used
+  - `index.js:13411`: Expected expression to be used
+  - `index.js:13443`: Expected expression to be used
+  - `index.js:13449`: Expected expression to be used
+  - `index.js:13452`: Expected expression to be used
+  - `index.js:13478`: Expected expression to be used
+  - `index.js:13484`: Expected expression to be used
+  - `index.js:13490`: Expected expression to be used
+  - `index.js:13557`: Expected expression to be used
+  - `index.js:13564`: Expected expression to be used
+  - `index.js:13572`: Expected to call `super()`.
+  - `index.js:13573`: Expected expression to be used
+  - `index.js:13593`: Expected expression to be used
+  - `index.js:13596`: Expected expression to be used
+  - `index.js:13608`: Expected expression to be used
+  - `index.js:13617`: Expected expression to be used
+  - `index.js:13621`: Expected expression to be used
+  - `index.js:13683`: Expected expression to be used
+  - `index.js:13726`: Expected expression to be used
+  - `index.js:13735`: Expected expression to be used
+  - `index.js:13768`: Expected expression to be used
+  - `index.js:13805`: Expected expression to be used
+  - `index.js:13838`: Expected expression to be used
+  - `index.js:13840`: Expected expression to be used
+  - `index.js:13851`: Expected expression to be used
+  - `index.js:13857`: Expected expression to be used
+  - `index.js:13863`: Expected expression to be used
+  - `index.js:13866`: Expected expression to be used
+  - `index.js:13906`: Expected expression to be used
+  - `index.js:13908`: Expected expression to be used
+  - `index.js:13923`: Expected expression to be used
+  - `index.js:13944`: Identifier '$kM2ZM$useCallback' is imported but never used.
+  - `index.js:13944`: Identifier '$kM2ZM$useState' is imported but never used.
+  - `index.js:13957`: Variable '$3674c52c6b3c5bce$export$ecabc99eeffab7ca' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14002`: Variable '$3674c52c6b3c5bce$export$d9b273488cd8ce6f' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14032`: Expected expression to be used
+  - `index.js:14119`: Expected to call `super()`.
+  - `index.js:14120`: Expected expression to be used
+  - `index.js:14160`: Variable '$3674c52c6b3c5bce$export$2ce376c2cc3355c8' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14160`: Variable '$3674c52c6b3c5bce$export$4b1545b4f2016d26' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14229`: Expected expression to be used
+  - `index.js:14249`: Expected expression to be used
+  - `index.js:14265`: Expected expression to be used
+  - `index.js:14304`: Variable '$de32f1b87079253c$export$3ddf2d174ce01153' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14313`: Expected expression to be used
+  - `index.js:14375`: Expected expression to be used
+  - `index.js:14380`: Expected expression to be used
+  - `index.js:14471`: Parameter 'active' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:14471`: Parameter 'disabled' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:14471`: Parameter 'loading' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:14508`: Parameter 'theme' is declared but never used. Unused parameters should start with a '\_'.
+  - `index.js:14596`: Variable 'href' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14597`: Variable 'onClick' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14600`: Variable 'LinkWrapper' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:14913`: Expected expression to be used
+  - `index.js:14971`: Expected expression to be used
+  - `index.js:15048`: Expected to call `super()`.
+  - `index.js:15049`: Expected expression to be used
+  - `index.js:15055`: Expected expression to be used
+  - `index.js:15105`: Expected expression to be used
+  - `index.js:15123`: Expected expression to be used
+  - `index.js:15216`: Expected expression to be used
+  - `index.js:15218`: Expected expression to be used
+  - `index.js:15220`: Expected expression to be used
+  - `index.js:15224`: Expected expression to be used
+  - `index.js:15227`: Expected expression to be used
+  - `index.js:15232`: Expected expression to be used
+  - `index.js:15291`: Expected expression to be used
+  - `index.js:15375`: Expected expression to be used
+  - `index.js:15382`: Expected expression to be used
+  - `index.js:15387`: Expected expression to be used
+  - `index.js:15525`: Expected expression to be used
+  - `index.js:15535`: Expected expression to be used
+  - `index.js:15538`: Expected expression to be used
+  - `index.js:15546`: Expected expression to be used
+  - `index.js:15648`: Expected expression to be used
+  - `index.js:15655`: Expected expression to be used
+  - `index.js:15714`: Expected expression to be used
+  - `index.js:15744`: Expected expression to be used
+  - `index.js:15765`: Expected expression to be used
+  - `index.js:15772`: Expected expression to be used
+  - `index.js:15785`: Expected expression to be used
+  - `index.js:15996`: Variable 'id' is declared but never used. Unused variables should start with a '\_'.
+  - `index.js:16076`: Expected expression to be used
+  - `index.js:16086`: Expected expression to be used
+  - `index.js:16089`: Expected expression to be used
+  - `index.js:16097`: Expected expression to be used
 
-## What the linter found
+  </details>
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-739 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Performance
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/components/index.js:98` | `unicorn/prefer-string-starts-ends-with` | error | Prefer String#startsWith over a regex with a caret. |
-| `dist/components/index.js:674` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1137` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1155` | `no-unused-vars` | error | Identifier 'React7' is imported but never used. |
-| `dist/components/index.js:1159` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1171` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1189` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1216` | `no-unused-vars` | error | Variable 'Slottable' is declared but never used. Unused variables should start with a '_'. |
-| `dist/components/index.js:1224` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1280` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1283` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1286` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1300` | `no-unused-vars` | error | Identifier '$670gB$useLayoutEffect' is imported but never used. |
-| `dist/components/index.js:1300` | `no-unused-vars` | error | Identifier '$670gB$useMemo' is imported but never used. |
-| `dist/components/index.js:1313` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1324` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1339` | `no-unused-vars` | error | Parameter 'onStoreChange' is declared but never used. Unused parameters should start with a '_'. |
-| `dist/components/index.js:1349` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1356` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1363` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1370` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1385` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1401` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1430` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/components/index.js:1457` | `no-unused-expressions` | error | Expected expression to be used |
+- **Runtime dependencies.** The component declares 17 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 2370780 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 350680 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 253.4 KB of code from outside its repository, most of it from @storybook/icons, use-sync-external-store, @storybook/global. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-714 more, by rule: `no-unused-expressions` ×609, `no-unused-vars` ×75, `react/no-this-in-sfc` ×22, `constructor-super` ×5, `no-constant-binary-expression` ×1, `react/exhaustive-deps` ×1, `unicorn/no-useless-spread` ×1.
+#### API Design
 
-## Could not be checked
+- **Typed inputs.** Add types to every public input. Untyped: cancel, children, onClick, withArrow, containsIcon, className, isButton, href. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Composition & Integration
 
-- **Read what the component renders.** Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. Left out: Semantic elements (Accessibility), Valid roles (Accessibility), Required annotations (Accessibility), Defined annotations (Accessibility), Annotation values (Accessibility), Exposed controls (Accessibility), Labels from the page (Accessibility), Keyboard operability (Accessibility), Focus management (Accessibility), Button names (Accessibility), Link names (Accessibility), Form field names (Accessibility), Image names (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
-## What it renders
+#### Resilience & Error Handling
 
-> [!WARNING]
->
-> Rhodist could not work out what this component renders. Accessibility is left out of its score rather than scored, because every accessibility check looks at what the component renders.
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
 
-## What it is built on
+#### Dependencies
 
-This component renders no other component.
+- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: semver 7.8.0 (moderate, GHSA-rfgr-cjwv-66j6, fixed in 7.8.6). _Effort: medium._
 
-## How it compares
+### Impact
+
+```mermaid
+flowchart LR
+  p0["A2"] --> c["Link2"]
+  p1["ChevronRightIcon"] --> c
+  p2["LinkInner"] --> c
+```
+
+## Similarity
 
 ```mermaid
 quadrantChart
     title Link2
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Link2: [0.93, 0.50] radius: 8, color: #1a7f37
-    Portal: [0.82, 0.81]
-    ToastDescription +1 tied: [0.81, 0.80]
-    CompositeItem: [0.69, 0.54]
-    SliderValue: [0.65, 0.90]
-    ComboboxEmpty +8 tied: [0.51, 0.83]
-    ContextMenuTrigger: [0.21, 0.70]
-    NumberFieldScrubAreaCursor: [0.12, 0.75]
-    Tooltip: [0.08, 0.46]
+    Button: [0.55, 0.47]
+    ChipView: [0.47, 0.53]
+    TabItemViewDeprecated: [0.46, 0.68]
+    TabSingleItemDeprecated: [0.46, 0.76]
+    ExtendedFloatingActionButton: [0.43, 0.72]
+    AlertDialogAction: [0.41, 0.42]
+    AlertDialogCancel: [0.41, 0.44]
+    ComboboxTrigger: [0.41, 0.44]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Button](../rhodist-pilot-bits-ui/bits-ui-button.md) | bits-ui | Svelte | 68.5 | Both are buttons. Both have a button that can go somewhere and be pressed, and have room for content in a button. | Only this one can appear elsewhere on the page and appear only sometimes. Only Button has a button that can take focus, be disabled and show content. |
+| [ChipView](../rhodist-pilot-spark-ios/sparkcomponentchip-chipview.md) | SparkComponentChip | SwiftUI | 72.3 | Both are buttons. Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can show content, has a button that can go somewhere, and has room for content in a button. Only ChipView has text in a button. |
+| [TabItemViewDeprecated](../rhodist-pilot-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) | SparkComponentTab | SwiftUI | 80.8 | Both are buttons. Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can show content, and has a button that can go somewhere. Only TabItemViewDeprecated can carry a label, and has text. |
+| [TabSingleItemDeprecated](../rhodist-pilot-spark-ios/sparkcomponenttab-tabsingleitemdeprecated.md) | SparkComponentTab | SwiftUI | 86.1 | Both are buttons. Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can show content, and has a button that can go somewhere. Only TabSingleItemDeprecated can carry a label, and has text. |
+| [ExtendedFloatingActionButton](../compose-material3/material3-extendedfloatingactionbutton.md) | material3 | Jetpack Compose | 83.6 | Both are buttons. Both can show content, have a button that can be pressed, and have room for content in a button. | Only this one can appear elsewhere on the page and appear only sometimes, and has a button that can go somewhere. |
+| [AlertDialogAction](../rhodist-pilot-bits-ui/bits-ui-alertdialogaction.md) | bits-ui | Svelte | 65.6 | Both are buttons. Both can appear only sometimes, have a button that can be pressed, and have room for content in a button. | Only this one can appear elsewhere on the page, and has a button that can go somewhere. Only AlertDialogAction has a button that can show content, and has room for content. |
+| [AlertDialogCancel](../rhodist-pilot-bits-ui/bits-ui-alertdialogcancel.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, have a button that can be pressed, and have room for content in a button. | Only this one can appear elsewhere on the page, and has a button that can go somewhere. Only AlertDialogCancel has a button that can show content, and has room for content. |
+| [ComboboxTrigger](../rhodist-pilot-bits-ui/bits-ui-comboboxtrigger.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, have a button that can be pressed, and have room for content in a button. | Only this one can appear elsewhere on the page, and has a button that can go somewhere. Only ComboboxTrigger has a button that can show content, and has room for content. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.28 | 1 | [Portal](../react-component-util/rc-component-util-portal.md) |
-| 0.28 | 2 | [ToastDescription](../mui-base-ui/base-ui-react-toastdescription.md), [ToastTitle](../mui-base-ui/base-ui-react-toasttitle.md) |
-| 0.28 | 1 | [CompositeItem](../floating-ui-floating-ui/floating-ui-react-compositeitem.md) |
-| 0.28 | 1 | [SliderValue](../mui-base-ui/base-ui-react-slidervalue.md) |
-| 0.29 | 9 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md), [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md), [DialogViewport](../mui-base-ui/base-ui-react-dialogviewport.md), [MenuViewport](../mui-base-ui/base-ui-react-menuviewport.md), [MeterValue](../mui-base-ui/base-ui-react-metervalue.md), [PopoverViewport](../mui-base-ui/base-ui-react-popoverviewport.md) and 3 more |
-| 0.29 | 1 | [ContextMenuTrigger](../mui-base-ui/base-ui-react-contextmenutrigger.md) |
-| 0.29 | 1 | [NumberFieldScrubAreaCursor](../mui-base-ui/base-ui-react-numberfieldscrubareacursor.md) |
-| 0.30 | 1 | [Tooltip](storybook-tooltip.md) |
-| 0.30 | 2 | [Stepper.DecrementButton](../leboncoin-spark-web/spark-ui-components-stepper-decrementbutton.md), [Stepper.IncrementButton](../leboncoin-spark-web/spark-ui-components-stepper-incrementbutton.md) |
-| 0.30 | 1 | [FilterDropdownInput](../mui-base-ui/base-ui-react-filterdropdowninput.md) |
-| 0.30 | 2 | [AccordionPanel](../mui-base-ui/base-ui-react-accordionpanel.md), [CollapsiblePanel](../mui-base-ui/base-ui-react-collapsiblepanel.md) |
-| 0.31 | 1 | [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) |
-| 0.31 | 1 | [SelectValue](../mui-base-ui/base-ui-react-selectvalue.md) |
-| 0.31 | 4 | [FieldError](../mui-base-ui/base-ui-react-fielderror.md), [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md), [OTPFieldInput](../mui-base-ui/base-ui-react-otpfieldinput.md), [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) |
-| 0.31 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
-| 0.31 | 4 | [DrawerSwipeArea](../mui-base-ui/base-ui-react-drawerswipearea.md), [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md), [ToastAction](../mui-base-ui/base-ui-react-toastaction.md), [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) |
-| 0.31 | 1 | [AvatarImage](../mui-base-ui/base-ui-react-avatarimage.md) |
-| 0.31 | 1 | [NavigationMenuContent](../huntabyte-bits-ui/bits-ui-navigationmenucontent.md) |
-| 0.31 | 1 | [NavigationMenuIndicator](../huntabyte-bits-ui/bits-ui-navigationmenuindicator.md) |
-| 0.31 | 3 | [ComboboxGroupLabel](../mui-base-ui/base-ui-react-comboboxgrouplabel.md), [DialogDescription](../mui-base-ui/base-ui-react-dialogdescription.md), [DialogTitle](../mui-base-ui/base-ui-react-dialogtitle.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 9. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/components/index.js`
-- Read on 2026-12-04
-- Fingerprint `6853704b2456`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

@@ -1,172 +1,128 @@
 ---
-component: react-component/menu#es/MenuItem.js:MenuItem
 name: MenuItem
 repository: react-component/menu
-origin: installed
-owner: yiminghe@gmail.com, hualei5280@gmail.com
-ownerSource: manifest
-version: 1.6.3
-score: 64.62
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 0.9
-  composition: 0.375
-  dependencies: 1
-  documentation: 0.375
-  i18n: null
-  performance: 0.5238
-  resilience: 1
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 11
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - input-documentation
-  - simple-functions
-  - style-overrides
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - react-component/select#es/SelectInput/Content/MultipleContent.js:MultipleContent
-  - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
-  - ant-design/ant-design-icons#es/icons/AccountBookOutlined.js:AccountBookOutlined
-  - ant-design/ant-design-icons#es/icons/AccountBookTwoTone.js:AccountBookTwoTone
-  - ant-design/ant-design-icons#es/icons/AimOutlined.js:AimOutlined
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: d82347df09bf
+source: es/MenuItem.js
+framework: React
+written or installed: installed
+author: yiminghe@gmail.com, hualei5280@gmail.com
+score: 77.96
+findings:
+  - component description
+  - few inputs
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - input naming
+  - null tolerance
+  - simple functions
+  - tree shakability
+very similar components:
+  - Menu.Item
+component version: 1.6.3
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # MenuItem
 
-[← all components](../../README.md) · 64.6 · react · react-component/menu
+[← all components](../../README.md)
 
-**Authors:** <yiminghe@gmail.com>, <hualei5280@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title MenuItem
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["MenuItem"]{1.000, 0.500, 0.375, 0.000, 0.524, 0.900, 1.000, 1.000, 0.375, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["MenuItem"]{1.0000, 1.0000, 0.7714, 0.0000, 0.5238, 0.9000, 1.0000, 1.0000, 0.2143, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 3 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 3 of 7 | 38%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 90% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Could not be checked: Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: eventKey. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: eventKey. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Usage examples | Documentation | 33% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 1 of 3 found. |
-| Complexity | Code Quality | 60% | No function in the component is too complex to follow. | The most complex function scores 18 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, eventKey, warnKey, attribute, itemData, type, disabled, itemIcon, extra, onMouseEnter, onMouseLeave, onClick, style, className. _Effort: small._
 
-### Not counted in the score
+#### Resilience & Error Handling
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Missing optional inputs.** Add defensive access for the 11 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 58% | The component delivers 71.9 KB of code from outside its repository, most of it from @rc-component/util, @rc-component/overflow, react-is. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+#### Performance
 
-## What the linter found
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 71.9 KB of code from outside its repository, most of it from @rc-component/util, @rc-component/overflow, react-is. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-2 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### API Design
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/MenuItem.js:1` | `no-func-assign` | error | '_extends' is a function. |
-| `es/MenuItem.js:206` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'measure', and 'eventKey' |
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input count.** The component takes 14 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Input naming.** Rename inputs to follow the org's conventions: extra (slot). _Effort: large._
 
-## Could not be checked
+#### Code Quality
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Complexity.** The most complex function has a cyclomatic complexity of 18. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Lint violations.** Fix these 2 errors. This does not affect the score. _Effort: medium._
+  - `MenuItem.js:1`: '\_extends' is a function.
+  - `MenuItem.js:206`: React Hook useEffect has missing dependencies: 'measure', and 'eventKey'
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+### Impact
 
-## What it renders
-
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
-
-```text
-InternalMenuItem
+```mermaid
+flowchart LR
+  p0["Icon"] --> c["MenuItem"]
+  p1["InternalMenuItem"] --> c
+  p2["LegacyMenuItem"] --> c
+  p3["Overflow.Item"] --> c
+  c --> u0["Menu.Item"]
 ```
 
-## What it is built on
+**Components built on MenuItem**
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| InternalMenuItem | — | _not audited_ |
+- [Menu.Item](../rhodist-pilot-ant-design/antd-menu-item.md)
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title MenuItem
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     MenuItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    MultipleContent: [0.82, 0.10]
-    AccountBookFilled +38 tied: [0.08, 0.60]
+    Menu.Item: [0.80, 0.45]
+    Toast · radix-ui/react-toast: [0.47, 0.39]
+    NzPaginationItem: [0.35, 0.50]
+    Breadcrumb.Item: [0.34, 0.46]
+    NavigationMenuItem · base-ui/react: [0.34, 0.54]
+    NavigationMenuItem · radix-ui/react-navigation-menu: [0.34, 0.30]
+    Toast · svelte-sonner: [0.31, 0.36]
+    NavigationMenuItem · bits-ui: [0.30, 0.35]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is Menu.Item. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Menu.Item](../rhodist-pilot-ant-design/antd-menu-item.md) | antd | React | 74.8 | Both are list items. Both have a list item that can react to focus, respond to keys, take focus and be disabled. | Only Menu.Item has text that can show content, and has room for content in text. |
+| [Toast · @radix-ui/react-toast](../rhodist-pilot-primitives/radix-ui-react-toast-toast.md) | @radix-ui/react-toast | React | 71.5 | Both are list items. Both have a list item that can respond to keys, take focus, be pressed and show content. | Only this one has a list item that can react to focus and be disabled. Only Toast · @radix-ui/react-toast can appear elsewhere on the page, has a list item that can react to hover, and has a status that can show content. |
+| [NzPaginationItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzpaginationitem.md) | ng-zorro-antd | Angular | 77.8 | Both are list items. Both can be disabled, and have a list item that can be pressed and show content. | Only this one has a list item that can react to focus, respond to keys and take focus. Only NzPaginationItem has a list item that can carry a label, and has a button that can carry a label and be disabled. |
+| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. |
+| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
+| [Toast · svelte-sonner](../wobsoriano-svelte-sonner/svelte-sonner-toast.md) | svelte-sonner | Svelte | 69.7 | Both are list items. Both can appear only sometimes, and have a list item that can take focus and be pressed. | Only this one has a list item that can react to focus, respond to keys and be disabled. Only Toast · svelte-sonner has a list item that can announce changes, take drag and drop and react to hover. |
+| [NavigationMenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenuitem.md) | bits-ui | Svelte | 68.7 | Both are list items. Both can appear only sometimes, and have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. Only NavigationMenuItem · bits-ui has room for content in a list item and room for content. |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.02 | 1 | [MultipleContent](../react-component-select/rc-component-select-multiplecontent.md) |
-| 0.02 | 39 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 33 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 39. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/MenuItem.js`
-- Read on 2026-12-04
-- Fingerprint `d82347df09bf`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

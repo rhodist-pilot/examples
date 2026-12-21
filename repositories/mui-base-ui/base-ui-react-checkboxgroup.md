@@ -1,213 +1,136 @@
 ---
-component: mui/base-ui#checkbox-group/CheckboxGroup.mjs:CheckboxGroup
 name: CheckboxGroup
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 67.07
-dimensions:
-  accessibility: null
-  api-design: 0.7143
-  code-quality: 0.8917
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: 1
-  performance: 0.8572
-  resilience: 0.7083
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 10
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - input-documentation
-  - required-input-defaults
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - mui/base-ui#menu/radio-group/MenuRadioGroup.mjs:MenuRadioGroupPlain
-  - mui/base-ui#tabs/root/TabsRoot.mjs:TabsRoot
-  - mui/base-ui#toggle-group/ToggleGroup.mjs:ToggleGroup
-  - mui/base-ui#accordion/root/AccordionRoot.mjs:AccordionRoot
-  - mui/base-ui#radio-group/RadioGroup.mjs:RadioGroup
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: ef9d2c211bf2
+source: checkbox-group/CheckboxGroup.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 79.48
+findings:
+  - component description
+  - composed content
+  - empty state handling
+  - error containment
+  - few runtime dependencies
+  - import hygiene
+  - input defaults
+  - input documentation
+  - null tolerance
+  - pluralization
+  - simple functions
+very similar components:
+  - BadgeGroup
+  - ChipGroup
+  - Dropdown.Group
+  - MenuFilterGroup
+  - MenuGroupPlain
+  - SelectGroup
+  - Slider
+  - SliderRoot
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # CheckboxGroup
 
-[← all components](../../README.md) · 67.1 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title CheckboxGroup
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CheckboxGroup"]{1.000, 0.714, 0.214, 0.000, 0.857, 0.892, 1.000, 1.000, 0.708, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["CheckboxGroup"]{1.0000, 1.0000, 0.8750, 0.5079, 0.8572, 0.8917, 1.0000, 0.0000, 0.1111, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 5 of 6 | 71% |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 89% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 71% |
-| Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Internationalization
 
-## What to do
+- **Pluralization.** Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. _Effort: medium._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: allValues, className, defaultValue, disabled, id, onValueChange, render, value, style. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: allValues, className, defaultValue, disabled, id, onValueChange, render, value, style. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 13% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'allValues', 'className', 'defaultValue', 'id', 'render', 'value', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
+#### Resilience & Error Handling
 
-### Not counted in the score
+- **Empty state.** Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. _Effort: medium._
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 7 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+#### Documentation
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id. _Effort: small._
 
-## What the linter found
+#### Composition & Integration
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `checkbox-group/CheckboxGroup.mjs:31` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
-| `checkbox-group/CheckboxGroup.mjs:36` | `no-unused-vars` | error | Variable 'render' is declared but never used. Unused variables should start with a '_'. |
-| `checkbox-group/CheckboxGroup.mjs:38` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
+#### Performance
 
-## Could not be checked
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### API Design
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-## What it renders
+#### Code Quality
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Import hygiene.** Replace the 6 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Complexity.** The most complex function has a cyclomatic complexity of 12. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `CheckboxGroup.mjs:31`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
+  - `CheckboxGroup.mjs:36`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
+  - `CheckboxGroup.mjs:38`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-```text
-CheckboxGroupContext.Provider  text from prop
+### Impact
+
+```mermaid
+flowchart LR
+  p0["CheckboxGroupContext.Provider"] --> c["CheckboxGroup"]
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| CheckboxGroupContext.Provider | `./CheckboxGroupContext.mjs` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title CheckboxGroup
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     CheckboxGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuRadioGroupPlain: [0.82, 0.50]
-    TabsRoot: [0.71, 0.38]
-    ToggleGroup: [0.71, 0.27]
-    AccordionRoot: [0.70, 0.49]
-    RadioGroup: [0.39, 0.10]
-    FieldControl: [0.27, 0.47]
-    CollapsibleRoot: [0.26, 0.50]
-    AccordionItem: [0.08, 0.46]
+    MenuFilterGroup: [0.84, 0.49]
+    MenuGroupPlain: [0.84, 0.37]
+    SelectGroup: [0.84, 0.56]
+    SliderRoot: [0.84, 0.54]
+    Slider: [0.81, 0.56]
+    BadgeGroup: [0.79, 0.48]
+    ChipGroup: [0.79, 0.61]
+    Dropdown.Group: [0.79, 0.50]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is MenuFilterGroup. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [MenuFilterGroup](base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [MenuGroupPlain](base-ui-react-menugroupplain.md) | @base-ui/react | React | 71.6 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [SelectGroup](base-ui-react-selectgroup.md) | @base-ui/react | React | 82.8 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [SliderRoot](base-ui-react-sliderroot.md) | @base-ui/react | React | 81.7 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [Slider](../rhodist-pilot-spark-web/spark-ui-components-slider.md) | @spark-ui/components | React | 83.2 | Both are groups. Both have a group that can carry a label and show content. | Only Slider has room for content. |
+| [BadgeGroup](../rhodist-pilot-known-components/fixture-feature-react-wrapper-badgegroup.md) | @fixture/feature-react-wrapper | React | 78.5 | Both are groups. Both have a group that can carry a label and show content. | Only BadgeGroup has room for content in a group. |
+| [ChipGroup](../rhodist-pilot-known-components/fixture-feature-vue-indirection-chipgroup.md) | @fixture/feature-vue-indirection | Vue | 86.3 | Both are groups. Both have a group that can carry a label and show content. | Only ChipGroup has room for content in a group. |
+| [Dropdown.Group](../rhodist-pilot-spark-web/spark-ui-components-dropdown-group.md) | @spark-ui/components | React | 79.8 | Both are groups. Both have a group that can carry a label and show content. | Only Dropdown.Group has room for content in a group. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.04 | 1 | [MenuRadioGroupPlain](base-ui-react-menuradiogroupplain.md) |
-| 0.07 | 1 | [TabsRoot](base-ui-react-tabsroot.md) |
-| 0.07 | 1 | [ToggleGroup](base-ui-react-togglegroup.md) |
-| 0.07 | 1 | [AccordionRoot](base-ui-react-accordionroot.md) |
-| 0.14 | 1 | [RadioGroup](base-ui-react-radiogroup.md) |
-| 0.17 | 1 | [FieldControl](base-ui-react-fieldcontrol.md) |
-| 0.17 | 1 | [CollapsibleRoot](base-ui-react-collapsibleroot.md) |
-| 0.22 | 1 | [AccordionItem](base-ui-react-accordionitem.md) |
-| 0.22 | 1 | [SliderRoot](base-ui-react-sliderroot.md) |
-| 0.24 | 1 | [SelectItem](base-ui-react-selectitem.md) |
-| 0.24 | 1 | [Toggle](base-ui-react-toggle.md) |
-| 0.25 | 1 | [NavigationMenuItem](base-ui-react-navigationmenuitem.md) |
-| 0.26 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
-| 0.26 | 2 | [MeterRoot](base-ui-react-meterroot.md), [ProgressRoot](base-ui-react-progressroot.md) |
-| 0.26 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
-| 0.26 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
-| 0.27 | 1 | [MenuCheckboxItem](base-ui-react-menucheckboxitem.md) |
-| 0.27 | 1 | [NavigationMenuRoot](base-ui-react-navigationmenuroot.md) |
-| 0.27 | 1 | [ToolbarButton](base-ui-react-toolbarbutton.md) |
-| 0.27 | 1 | [ToolbarRoot](base-ui-react-toolbarroot.md) |
-| 0.27 | 1 | [ScrollAreaScrollbar](base-ui-react-scrollareascrollbar.md) |
-| 0.27 | 1 | [ComboboxGroup](base-ui-react-comboboxgroup.md) |
-| 0.27 | 1 | [ScrollAreaRoot](base-ui-react-scrollarearoot.md) |
-| 0.27 | 2 | [NavigationMenuLink](base-ui-react-navigationmenulink.md), [ToolbarInput](base-ui-react-toolbarinput.md) |
-| 0.27 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
-| 0.28 | 2 | [FieldsetRoot](base-ui-react-fieldsetroot.md), [ToolbarGroup](base-ui-react-toolbargroup.md) |
-| 0.28 | 1 | [TabsList](base-ui-react-tabslist.md) |
-| 0.28 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
-| 0.28 | 1 | [FieldItem](base-ui-react-fielditem.md) |
-| 0.28 | 5 | [AvatarRoot](base-ui-react-avatarroot.md), [ComboboxChip](base-ui-react-comboboxchip.md), [ComboboxRow](base-ui-react-comboboxrow.md), [MenuGroupPlain](base-ui-react-menugroupplain.md), [SelectGroup](base-ui-react-selectgroup.md) |
-| 0.28 | 1 | [InputField](../leboncoin-spark-web/spark-inputfield.md) |
-| 0.28 | 1 | [ToolbarLink](base-ui-react-toolbarlink.md) |
-| 0.28 | 1 | [ComboboxPositioner](base-ui-react-comboboxpositioner.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 5. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `checkbox-group/CheckboxGroup.mjs`
-- Read on 2026-12-04
-- Fingerprint `ef9d2c211bf2`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

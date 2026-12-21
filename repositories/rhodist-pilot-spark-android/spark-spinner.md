@@ -1,0 +1,107 @@
+---
+name: Spinner
+repository: rhodist-pilot/spark-android
+source: spark/src/main/kotlin/com/adevinta/spark/components/progress/Spinner.kt
+framework: Jetpack Compose
+written or installed: written
+owner: "@soulcramer, @leboncoin/android"
+score: 88.61
+findings:
+  - component description
+  - composed content
+  - edge case coverage
+  - few runtime dependencies
+  - tree shakability
+  - usage examples
+  - usage guidance
+  - visual regression baseline
+very similar components: none
+component version: 5.1.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+---
+
+# Spinner
+
+[← all components](../../README.md)
+
+## Quality
+
+### Scores by dimension
+
+```mermaid
+radar-beta
+  title Spinner
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
+  curve c["Spinner"]{1.0000, 1.0000, 0.6875, 0.8600, 0.3334, 1.0000, 1.0000, 0.7500, 1.0000, 1.0000}
+  max 1
+  min 0
+  showLegend false
+```
+
+Does not apply to this component: Accessibility, Internationalization, Resilience & Error Handling.
+
+### Findings
+
+#### Performance
+
+- **Runtime dependencies.** The component declares 18 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: it is published as a module consumers can import from. Publish it so the build can leave the rest behind. _Effort: medium._
+
+#### Documentation
+
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. 2 found. _Effort: small._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+
+#### Testing
+
+- **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: boundary. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["SparkSpinner"] --> c["Spinner"]
+```
+
+## Similarity
+
+```mermaid
+quadrantChart
+    title Spinner
+    x-axis Less similar --> More similar
+    y-axis Scores lower --> Scores higher
+    Spinner: [0.93, 0.50] radius: 8, color: #1a7f37
+    CircularProgressIndicator · material3: [0.29, 0.36]
+    CircularProgressIndicator · spark: [0.29, 0.49]
+    LinearProgressIndicator · material3: [0.29, 0.45]
+    LinearProgressIndicator · spark: [0.29, 0.50]
+    LinearProgressIndicatorIndeterminate: [0.29, 0.50]
+    Progress: [0.29, 0.37]
+    Progressbar: [0.29, 0.49]
+    ProgressbarIndeterminate: [0.29, 0.49]
+```
+
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
+
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [CircularProgressIndicator · material3](../compose-material3/material3-circularprogressindicator.md) | material3 | Jetpack Compose | 80.4 | Both are progress bars. Both have a progress bar. | — |
+| [CircularProgressIndicator · spark](spark-circularprogressindicator.md) | spark | Jetpack Compose | 87.8 | Both are progress bars. Both have a progress bar. | Only CircularProgressIndicator · spark can appear only sometimes, and has a progress bar that can hold a value. |
+| [LinearProgressIndicator · material3](../compose-material3/material3-linearprogressindicator.md) | material3 | Jetpack Compose | 85.5 | Both are progress bars. Both have a progress bar. | — |
+| [LinearProgressIndicator · spark](spark-linearprogressindicator.md) | spark | Jetpack Compose | 88.6 | Both are progress bars. Both have a progress bar. | Only LinearProgressIndicator · spark can appear only sometimes, and has a progress bar that can hold a value. |
+| [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) | spark | Jetpack Compose | 88.6 | Both are progress bars. Both have a progress bar. | Only LinearProgressIndicatorIndeterminate can appear only sometimes, and has a progress bar that can hold a value. |
+| [Progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both are progress bars. Both have a progress bar. | Only Progress has a progress bar that can describe its value in words, show content and keep a value within limits. |
+| [Progressbar](spark-progressbar.md) | spark | Jetpack Compose | 87.8 | Both are progress bars. Both have a progress bar. | Only Progressbar can appear only sometimes, and has a progress bar that can hold a value. |
+| [ProgressbarIndeterminate](spark-progressbarindeterminate.md) | spark | Jetpack Compose | 87.8 | Both are progress bars. Both have a progress bar. | Only ProgressbarIndeterminate can appear only sometimes, and has a progress bar that can hold a value. |
+
+## What could not be checked
+
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

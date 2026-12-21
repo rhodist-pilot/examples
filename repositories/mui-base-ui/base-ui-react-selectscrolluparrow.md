@@ -1,155 +1,107 @@
 ---
-component: mui/base-ui#select/scroll-up-arrow/SelectScrollUpArrow.mjs:SelectScrollUpArrow
 name: SelectScrollUpArrow
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 74.33
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 0.9167
-  composition: 0.375
-  dependencies: 1
-  documentation: 0.6
-  i18n: null
-  performance: 0.8572
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 7
-failing:
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - style-overrides
-  - test-existence
-  - usage-examples
-  - usage-guidance
-similar:
-  - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
-  - ant-design/ant-design-icons#es/icons/AccountBookOutlined.js:AccountBookOutlined
-  - ant-design/ant-design-icons#es/icons/AccountBookTwoTone.js:AccountBookTwoTone
-  - ant-design/ant-design-icons#es/icons/AimOutlined.js:AimOutlined
-  - ant-design/ant-design-icons#es/icons/AlertFilled.js:AlertFilled
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 2f6a9cf989b3
+source: select/scroll-up-arrow/SelectScrollUpArrow.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 86.57
+findings:
+  - composed content
+  - few runtime dependencies
+  - import hygiene
+  - input defaults
+  - null tolerance
+very similar components: none
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # SelectScrollUpArrow
 
-[← all components](../../README.md) · 74.3 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title SelectScrollUpArrow
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SelectScrollUpArrow"]{1.000, 1.000, 0.600, 0.000, 0.857, 0.917, 1.000, 0.375, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["SelectScrollUpArrow"]{1.0000, 0.8000, 1.0000, 0.8572, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 3 of 5 | 60%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Resilience & Error Handling
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Missing optional inputs.** Add defensive access for the 4 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-## Could not be checked
+#### Composition & Integration
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### API Design
 
-## What it renders
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+#### Performance
 
-```text
-SelectScrollArrow
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 23595 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+
+#### Code Quality
+
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["SelectScrollArrow"] --> c["SelectScrollUpArrow"]
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [SelectScrollArrow](base-ui-react-selectscrollarrow.md) | `../scroll-arrow/SelectScrollArrow.mjs` | 58.9 |
-
-## Measures the same as
-
-Rhodist measured this component as identical to at least 6 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md) | identical |
-| [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md) | identical |
-| [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md) | identical |
-| [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md) | identical |
-| [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md) | identical |
-| [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title SelectScrollUpArrow
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    SelectScrollUpArrow +40 identical: [0.93, 0.50] radius: 8, color: #1a7f37
+    y-axis Scores lower --> Scores higher
+    SelectScrollUpArrow: [0.93, 0.50] radius: 8, color: #1a7f37
+    SelectScrollArrow: [0.29, 0.23]
+    SelectScrollDownArrow: [0.29, 0.50]
+    SelectScrollDownButton: [0.24, 0.22]
+    SelectScrollUpButton: [0.24, 0.22]
+    Countdown: [0.23, 0.26]
+    NzMessage: [0.23, 0.27]
+    NzMessageContainer: [0.23, 0.17]
+    Statistic: [0.23, 0.42]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [SelectScrollArrow](base-ui-react-selectscrollarrow.md) | @base-ui/react | React | 70.5 | Both can react to hover, be hidden, appear only sometimes and show content. | Not found in either: what it is for and what it is made of. |
+| [SelectScrollDownArrow](base-ui-react-selectscrolldownarrow.md) | @base-ui/react | React | 86.6 | Both can react to hover, be hidden, appear only sometimes and show content. | Not found in either: what it is for and what it is made of. |
+| [SelectScrollDownButton](../rhodist-pilot-bits-ui/bits-ui-selectscrolldownbutton.md) | bits-ui | Svelte | 69.8 | Both can react to hover, be hidden, appear only sometimes and show content. | Only SelectScrollDownButton can be pressed. Not found in this one: what it is for and what it is made of. Not found in SelectScrollDownButton: what it is for. |
+| [SelectScrollUpButton](../rhodist-pilot-bits-ui/bits-ui-selectscrollupbutton.md) | bits-ui | Svelte | 69.8 | Both can react to hover, be hidden, appear only sometimes and show content. | Only SelectScrollUpButton can be pressed. Not found in this one: what it is for and what it is made of. Not found in SelectScrollUpButton: what it is for. |
+| [Countdown](../rhodist-pilot-ant-design/antd-countdown.md) | antd | React | 72.2 | Both can react to hover, appear only sometimes and show content. | Only this one can be hidden. Not found in this one: what it is for and what it is made of. Not found in Countdown: what it is for. |
+| [NzMessage](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmessage.md) | ng-zorro-antd | Angular | 73.0 | Both can react to hover, appear only sometimes and show content. | Only this one can be hidden. Not found in this one: what it is for and what it is made of. Not found in NzMessage: what it is for. |
+| [NzMessageContainer](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmessagecontainer.md) | ng-zorro-antd | Angular | 66.5 | Both can react to hover, appear only sometimes and show content. | Only this one can be hidden. Not found in this one: what it is for and what it is made of. Not found in NzMessageContainer: what it is for. |
+| [Statistic](../rhodist-pilot-ant-design/antd-statistic.md) | antd | React | 81.9 | Both can react to hover, appear only sometimes and show content. | Only this one can be hidden. Not found in this one: what it is for and what it is made of. Not found in Statistic: what it is for. |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 40 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 34 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 40. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `select/scroll-up-arrow/SelectScrollUpArrow.mjs`
-- Read on 2026-12-04
-- Fingerprint `2f6a9cf989b3`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

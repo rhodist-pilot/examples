@@ -1,189 +1,126 @@
 ---
-component: rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:LinkButton
 name: LinkButton
 repository: rhodist-pilot/primitives
-origin: written
-owner: null
-ownerSource: null
-version: 0.0.0
-score: 50.04
-dimensions:
-  accessibility: 0.5
-  api-design: 1
-  code-quality: 1
-  composition: 0.375
-  dependencies: 0.5
-  documentation: 0
-  i18n: 1
-  performance: 0.8571
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 0.24
-  versioning: null
-findings: 13
-failing:
+source: apps/ssr-testing/app/slot/client.tsx
+framework: React
+written or installed: written
+owner: none
+score: 58.2
+findings:
   - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - keyboard-operability
-  - no-known-vulnerabilities
-  - spacing-tokens
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - theme-compatibility
-  - usage-examples
-  - usage-guidance
-similar:
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:LinkButton
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:IconButtonNestedSlottable
-  - ant-design/ant-design#components/date-picker/PickerButton.tsx:PickerButton
-  - ant-design/ant-design#components/color-picker/components/PanelPresets.tsx:PanelPresets
-  - rhodist-pilot/primitives#apps/ssr-testing/app/scroll-area/page.tsx:Page
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 2044de3a0905
+  - component description
+  - composed content
+  - edge case coverage
+  - few hardcoded values
+  - few runtime dependencies
+  - no known vulnerabilities
+  - spacing tokens
+  - state coverage
+  - style overrides
+  - test existence
+  - theme compatibility
+  - usage examples
+  - usage guidance
+very similar components: none
+component version: 0.0.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # LinkButton
 
-[← all components](../../README.md) · 50.0 · react · rhodist-pilot/primitives
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title LinkButton
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["LinkButton"]{0.500, 0.240, 1.000, 0.000, 0.000, 0.857, 1.000, 0.500, 1.000, 0.375, 1.000}
+  curve c["LinkButton"]{1.0000, 0.2400, 1.0000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 of 2 | 50%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 3 | 24%, below threshold |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 1 | 86% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Resilience & Error Handling, Versioning & Stability.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
-| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+- **Changelog.** Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-## What it renders
+#### Testing
 
-2 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
 
-```text
-Button
-└─ Link  text from prop
+#### Design Token Compliance
+
+- **Spacing tokens.** Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. _Effort: small._
+- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
+- **Hardcoded values.** Reduce the total hardcoded style values (4 found). Each one is a value that cannot respond to a token change. _Effort: small._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+
+#### Dependencies
+
+- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. _Effort: medium._
+
+#### Performance
+
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Button"] --> c["LinkButton"]
+  p1["Link"] --> c
+  c --> u0["Page"]
 ```
 
-## What it is built on
+**Components built on LinkButton**
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| Button | — | _not audited_ |
-| Link | — | _not audited_ |
+- [Page](repo-ssr-testing-apps-ssr-testing-app-slot-page-page.md)
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## Measures the same as
-
-Rhodist measured this component as identical to 1 other component, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [LinkButton](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title LinkButton
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    LinkButton · repo/ssr-testing +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButtonNestedSlottable · repo/ssr-testing: [0.82, 0.35]
-    PickerButton: [0.47, 0.90]
-    PanelPresets: [0.46, 0.66]
-    Page · repo/ssr-testing: [0.33, 0.30]
-    CloseButton: [0.29, 0.77]
-    CheckboxProvider +2 tied: [0.15, 0.53]
-    IconButtonNestedSlottable · repo/ssr-testing: [0.12, 0.27]
-    Steps: [0.08, 0.81]
+    y-axis Scores lower --> Scores higher
+    LinkButton: [0.93, 0.50] radius: 8, color: #1a7f37
+    Accordion: [0.06, 0.90]
+    Accordion.Item: [0.06, 0.85]
+    AccordionItem · base-ui/react: [0.06, 0.87]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.82]
+    AccordionRoot: [0.06, 0.87]
+    AlertDialog: [0.06, 0.90]
+    AlertDialog.Trigger: [0.06, 0.87]
+    App: [0.06, 0.52]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
-
-### Closest matches
-
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 1 | [LinkButton · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
-| 0.17 | 1 | [IconButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-iconbuttonnestedslottable.md) |
-| 0.22 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
-| 0.22 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.23 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-scroll-area-page-page.md) |
-| 0.24 | 1 | [CloseButton](../tailwindlabs-headlessui/headlessui-react-closebutton.md) |
-| 0.25 | 3 | [CheckboxProvider](../radix-ui-primitives/radix-ui-react-checkbox-checkboxprovider.md), [RadioProvider](../radix-ui-primitives/radix-ui-react-radio-group-radioprovider.md), [SwitchProvider](../radix-ui-primitives/radix-ui-react-switch-switchprovider.md) |
-| 0.26 | 1 | [IconButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-iconbuttonnestedslottable.md) |
-| 0.26 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.26 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
-| 0.26 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
-| 0.26 | 1 | [TextArea](../ant-design-x/ant-design-x-textarea.md) |
-| 0.26 | 1 | [Page · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slider-page-page.md) |
-| 0.27 | 1 | [NavProgressBar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navprogressbar.md) |
-| 0.27 | 3 | [CheckboxBubbleInput](../radix-ui-primitives/radix-ui-react-checkbox-checkboxbubbleinput.md), [RadioBubbleInput](../radix-ui-primitives/radix-ui-react-radio-group-radiobubbleinput.md), [SwitchBubbleInput](../radix-ui-primitives/radix-ui-react-switch-switchbubbleinput.md) |
-| 0.27 | 1 | [ProgressTrackerTrackView](../leboncoin-spark-ios/sparkcomponentprogresstracker-progresstrackertrackview.md) |
-| 0.27 | 2 | [DialogForm](../leboncoin-spark-web/spark-dialogform.md), [DrawerForm](../leboncoin-spark-web/spark-drawerform.md) |
-| 0.27 | 1 | [ScrollAreaCorner](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareacorner.md) |
-| 0.27 | 1 | [IconButtonBellShakeScenario](../leboncoin-spark-android/spark-catalog-iconbuttonbellshakescenario.md) |
-| 0.28 | 1 | [FieldRoot](../mui-base-ui/base-ui-react-fieldroot.md) |
-| 0.28 | 14 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 8 more |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 14. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `apps/ssr-testing/app/slot/client.tsx`
-- Read on 2026-12-04
-- Fingerprint `2044de3a0905`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in this one: what it is for. Not found in Accordion: what it is for and what it is made of. |
+| [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in this one: what it is for. Not found in Accordion.Item: what it is for and what it is made of. |
+| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in this one: what it is for. Not found in AccordionItem · @base-ui/react: what it is for and what it is made of. |
+| [AccordionItem · @radix-ui/react-accordion](radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in this one: what it is for. Not found in AccordionItem · @radix-ui/react-accordion: what it is for and what it is made of. |
+| [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in this one: what it is for. Not found in AccordionRoot: what it is for and what it is made of. |
+| [AlertDialog](../rhodist-pilot-spark-web/spark-ui-components-alertdialog.md) | @spark-ui/components | React | 82.2 | Both can show content. | Not found in this one: what it is for. Not found in AlertDialog: what it is for and what it is made of. |
+| [AlertDialog.Trigger](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-trigger.md) | @spark-ui/components | React | 80.5 | Both can show content. | Not found in this one: what it is for. Not found in AlertDialog.Trigger: what it is for and what it is made of. |
+| [App](../vercel-next-js/next-app.md) | next | React | 59.1 | Both can show content. | Not found in this one: what it is for. Not found in App: what it is for and what it is made of. |

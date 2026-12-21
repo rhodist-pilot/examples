@@ -1,212 +1,120 @@
 ---
-component: react-component/tree-select#es/OptionList.js:RefOptionList
 name: RefOptionList
 repository: react-component/tree-select
-origin: installed
-owner: smith3816@gmail.com
-ownerSource: manifest
-version: 1.19.0
-score: 69.75
-dimensions:
-  accessibility: 1
-  api-design: 1
-  code-quality: 0.7472
-  composition: 0.375
-  dependencies: 1
-  documentation: 0.3
-  i18n: 0.5
-  performance: 0.5952
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 9
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - simple-functions
-  - style-overrides
-  - test-existence
-  - tree-shakability
-  - usage-examples
-similar:
-  - rhodist-pilot/primitives#apps/ssr-testing/app/portal/custom-portal-container.tsx:CustomPortalContainer
-  - huntabyte/bits-ui#docs/src/lib/components/demos/meter-demo.svelte:MeterDemo
-  - tailwindlabs/headlessui#playgrounds/vue/src/components/switch/switch.vue:Switch
-  - leboncoin/spark-ios#Modules/Components/InputOTP/Sources/Core/View/Internal/InputOTPSlot.swift:InputOTPSlot
-  - huntabyte/bits-ui#docs/src/lib/components/demos/slider-demo.svelte:SliderDemo
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: e20723850347
+source: es/OptionList.js
+framework: React
+written or installed: installed
+author: smith3816@gmail.com
+score: 72.71
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - focus management
+  - form field name
+  - form integration
+  - simple functions
+  - small files
+  - style overrides
+  - tree shakability
+very similar components: none
+component version: 1.19.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # RefOptionList
 
-[← all components](../../README.md) · 69.8 · react · react-component/tree-select
+[← all components](../../README.md)
 
-**Author:** <smith3816@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title RefOptionList
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["RefOptionList"]{1.000, 1.000, 1.000, 0.300, 0.000, 0.595, 0.747, 1.000, 0.500, 0.375, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
+  curve c["RefOptionList"]{0.7143, 1.0000, 1.0000, 0.0000, 0.5952, 0.7472, 1.0000, 1.0000, 0.3000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 2 of 2 | 100% |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 75% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 50% |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Resilience & Error Handling, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 60 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
 
-### Not counted in the score
+#### Composition & Integration
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 18% | The component delivers 442.1 KB of code from outside its repository, most of it from @rc-component/select, @rc-component/tree, @rc-component/trigger. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+#### Performance
 
-## What the linter found
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 442.1 KB of code from outside its repository, most of it from @rc-component/select, @rc-component/tree, @rc-component/trigger. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-1 error from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Accessibility
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/OptionList.js:1` | `no-func-assign` | error | '_extends' is a function. |
+- **Focus management.** Move focus into the overlay when it opens, contain focus while it is open, and return focus to the triggering element when it closes. _Effort: medium._
+- **Form field names.** Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. _Effort: small._
 
-## Could not be checked
+#### Code Quality
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Complexity.** The most complex function has a cyclomatic complexity of 60. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 310 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Lint violations.** Fix this error. This does not affect the score. _Effort: medium._
+  - `OptionList.js:1`: '\_extends' is a function.
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+### Impact
 
-## What it renders
-
-4 elements, nested 3 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
-
-```text
-div                          text from computed
-├─ span                      text from prop  ·  when activeEntity is true and open is true  ·  aria-live="assertive"
-└─ UnstableContext.Provider
-   └─ Tree
+```mermaid
+flowchart LR
+  p0["Tree"] --> c["RefOptionList"]
+  p1["UnstableContext.Provider"] --> c
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [Tree](../react-component-tree/rc-component-tree-tree.md) | `@rc-component/tree` | 56.1 |
-| UnstableContext.Provider | `@rc-component/tree` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title RefOptionList
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     RefOptionList · rc-component/tree-select: [0.93, 0.50] radius: 8, color: #1a7f37
-    CustomPortalContainer: [0.82, 0.10]
-    MeterDemo: [0.30, 0.23]
-    Switch: [0.23, 0.14]
-    InputOTPSlot: [0.15, 0.56]
-    SliderDemo +1 tied: [0.09, 0.29]
-    ProgressDemo: [0.09, 0.21]
-    SwitchOff +1 tied: [0.08, 0.30]
-    LogLoader: [0.08, 0.28]
+    ComboboxOptions: [0.38, 0.61]
+    SelectContent: [0.36, 0.53]
+    RefOptionList · rc-component/select: [0.34, 0.40]
+    CommandList: [0.31, 0.33]
+    FormField.CharactersCount: [0.30, 0.63]
+    SelectList: [0.28, 0.64]
+    ListboxOptions: [0.27, 0.66]
+    Carousel: [0.22, 0.27]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [ComboboxOptions](../rhodist-pilot-headlessui/headlessui-vue-comboboxoptions.md) | @headlessui/vue | Vue | 79.3 | Both are list boxes. Both can appear only sometimes, and have a list box that can be pressed and show content. | Only this one can be hidden, and has text that can announce changes and show content. Only ComboboxOptions has a list box that can take several choices and carry a label, and has room for content in a list box. |
+| [SelectContent](../rhodist-pilot-primitives/radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one can be hidden, has text that can announce changes, and has a list box that can be pressed. Only SelectContent can appear elsewhere on the page, respond to keys and take focus. |
+| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both are list boxes. Both can appear only sometimes, and have a list box that can be pressed and show content. | Only this one can be hidden, and has text that can announce changes. Only RefOptionList · @rc-component/select can be selected and scroll, and has a group that can carry a label. |
+| [CommandList](../rhodist-pilot-bits-ui/bits-ui-commandlist.md) | bits-ui | Svelte | 62.7 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one has text that can announce changes and show content, and has a list box that can be pressed. Only CommandList has a list box that can carry a label, and has room for content in a list box. |
+| [FormField.CharactersCount](../rhodist-pilot-spark-web/spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 80.7 | Both can be hidden and appear only sometimes, and have text that can announce changes and show content. | This one is a list box and FormField.CharactersCount is text. Only this one has a list box that can be pressed and show content, and has a tree. Only FormField.CharactersCount has text that can be hidden. |
+| [SelectList](../mui-base-ui/base-ui-react-selectlist.md) | @base-ui/react | React | 81.0 | Both are list boxes. Both have a list box that can show content. | Only this one has text that can announce changes and show content, and has a list box that can be pressed. Only SelectList has a list box that can be read-only, scroll and take several choices. |
+| [ListboxOptions](../rhodist-pilot-headlessui/headlessui-vue-listboxoptions.md) | @headlessui/vue | Vue | 82.1 | Both are list boxes. Both have a list box that can show content. | Only this one has text that can announce changes and show content, and has a list box that can be pressed. Only ListboxOptions has a list box that can track an active item, run in a set direction and respond to keys. |
+| [Carousel](../rhodist-pilot-naive-ui/naive-ui-carousel.md) | naive-ui | Vue | 59.2 | Both are list boxes. Both can be pressed, appear only sometimes and show content, and have a list box. | Only this one has text that can announce changes, and has a list box that can be pressed and show content. Only Carousel has a button that can be selected, react to hover and respond to keys. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.09 | 1 | [CustomPortalContainer](../rhodist-pilot-primitives/repo-ssr-testing-customportalcontainer.md) |
-| 0.13 | 1 | [MeterDemo](../huntabyte-bits-ui/docs-meterdemo.md) |
-| 0.14 | 1 | [Switch](../tailwindlabs-headlessui/playground-vue-switch.md) |
-| 0.14 | 1 | [InputOTPSlot](../leboncoin-spark-ios/sparkcomponentinputotp-inputotpslot.md) |
-| 0.15 | 2 | [SliderDemo](../huntabyte-bits-ui/docs-sliderdemo.md), [SliderDemoVertical](../huntabyte-bits-ui/docs-sliderdemovertical.md) |
-| 0.15 | 1 | [ProgressDemo](../huntabyte-bits-ui/docs-progressdemo.md) |
-| 0.15 | 2 | [SwitchOff](../huntabyte-bits-ui/docs-switchoff.md), [SwitchOn](../huntabyte-bits-ui/docs-switchon.md) |
-| 0.15 | 1 | [LogLoader](../tusen-ai-naive-ui/naive-ui-logloader.md) |
-| 0.15 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2015-ui-removescroll.md) |
-| 0.15 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) |
-| 0.16 | 1 | [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) |
-| 0.16 | 1 | [ContentView](../leboncoin-spark-ios/spark-contentview.md) |
-| 0.16 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) |
-| 0.16 | 1 | [SparkUIDivider](../leboncoin-spark-ios/spark-sparkuidivider.md) |
-| 0.16 | 1 | [Page · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-visually-hidden-page-page.md) |
-| 0.16 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-dropdown-65b5fff2-home.md) |
-| 0.17 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tooltip-purepanel-purepanel.md) |
-| 0.17 | 1 | [Shell](../tailwindlabs-headlessui/playground-react-shell.md) |
-| 0.17 | 1 | [RawPurePanel](../ant-design-ant-design/antd-rawpurepanel.md) |
-| 0.18 | 3 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md), [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-home.md) |
-| 0.18 | 2 | [DataAttrsValueContent](../huntabyte-bits-ui/docs-dataattrsvaluecontent.md), [PropsTypeContent](../huntabyte-bits-ui/docs-propstypecontent.md) |
-| 0.18 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-disclosure-disclosure-home.md) |
-| 0.18 | 1 | [Field](../acme-design-system/fixture-feature-react-composition-field.md) |
-| 0.18 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) |
-| 0.18 | 1 | [CalendarDemoPresets](../huntabyte-bits-ui/docs-calendardemopresets.md) |
-| 0.18 | 1 | [FilterExample](../leboncoin-spark-android/spark-catalog-filterexample.md) |
-| 0.18 | 1 | [ConditionalPortal](../rhodist-pilot-primitives/repo-ssr-testing-conditionalportal.md) |
-| 0.19 | 1 | [ContextMenuTrigger](../radix-ui-primitives/radix-ui-react-context-menu-contextmenutrigger.md) |
-| 0.19 | 1 | [MultiRowExample](../leboncoin-spark-android/spark-catalog-multirowexample.md) |
-| 0.19 | 1 | [SingleRowExample](../leboncoin-spark-android/spark-catalog-singlerowexample.md) |
-| 0.19 | 1 | [PriceLevelExample](../leboncoin-spark-android/spark-catalog-pricelevelexample.md) |
-| 0.19 | 1 | [EnergyRatingExample](../leboncoin-spark-android/spark-catalog-energyratingexample.md) |
-| 0.19 | 1 | [DevModeView](../leboncoin-spark-ios/sparkdemo-devmodeview.md) |
-| 0.19 | 1 | [NzCronExpressionLabel](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcronexpressionlabel.md) |
-| 0.19 | 1 | [Home · playground-react](../tailwindlabs-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/OptionList.js`
-- Read on 2026-12-04
-- Fingerprint `e20723850347`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

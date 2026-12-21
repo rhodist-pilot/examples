@@ -1,9 +1,9 @@
 # react-component/collapse
 
-[← all repositories](../../README.md) · 3 components · average score 59.7 · 3 with at least one finding
+[← all components](../../README.md) · 3 components the organization installed, average score 63.5
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [PanelContent](rc-component-collapse-panelcontent.md) | `@rc-component/collapse` | 58.1 | 10 |
-| [Collapse](rc-component-collapse-collapse.md) | `@rc-component/collapse` | 58.5 | 11 |
-| [CollapsePanel](rc-component-collapse-collapsepanel.md) | `@rc-component/collapse` | 62.5 | 11 |
+| [PanelContent](rc-component-collapse-panelcontent.md) | `@rc-component/collapse` | 58.8 | 9 |
+| [Collapse](rc-component-collapse-collapse.md) | `@rc-component/collapse` | 61.0 | 12 |
+| [CollapsePanel](rc-component-collapse-collapsepanel.md) | `@rc-component/collapse` | 70.7 | 10 |

@@ -1,179 +1,104 @@
 ---
-component: framer/motion#dist/es/components/Reorder/Item.mjs:Item
 name: Item
 repository: framer/motion
-origin: installed
-owner: Framer
-ownerSource: manifest
-version: 6.5.1
-score: 68.17
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 0.975
-  composition: 0.375
-  dependencies: 1
-  documentation: 0
-  i18n: 1
-  performance: 0.7857
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 10
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - few-runtime-dependencies
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - usage-examples
-  - usage-guidance
-similar:
-  - framer/motion#dist/es/components/Reorder/Group.mjs:Group
-  - ant-design/antd-style#es/factories/createThemeProvider/AntdProvider.js:AntdProvider
-  - leboncoin/spark-web#packages/components/src/rating-display/RatingDisplayContext.tsx:RatingDisplayProvider
-  - ant-design/ant-design#components/typography/Paragraph.tsx:Typography.Paragraph
-  - ant-design/ant-design#components/typography/Link.tsx:Typography.Link
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: b6a5f41fb70a
+source: dist/es/components/Reorder/Item.mjs
+framework: React
+written or installed: installed
+author: Framer
+score: 80.38
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - simple functions
+  - style overrides
+very similar components: none
+component version: 6.5.1
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Item
 
-[← all components](../../README.md) · 68.2 · react · framer/motion
+[← all components](../../README.md)
 
-**Author:** `Framer` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Item
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["Item"]{1.000, 1.000, 0.000, 0.000, 0.786, 0.975, 1.000, 1.000, 0.375, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Composition & Integration"], a8["Security"]
+  curve c["Item"]{1.0000, 1.0000, 0.0000, 0.7857, 0.9750, 1.0000, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 0 of 5 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 79% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Resilience & Error Handling, Versioning & Stability. Could not be checked: Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Runtime dependencies | Performance | 57% | The component depends on few packages at run time. | The component declares 6 runtime dependencies against a threshold of 3. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
 
-### Not counted in the score
+#### Composition & Integration
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Bundle size | Performance | 0% | Raw bundle is 221811 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | Gzipped bundle is 31621 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Dependency weight | Performance | 60% | The component delivers 66.8 KB of code from outside its repository, most of it from popmotion, tslib, style-value-types. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+#### Performance
 
-## What the linter found
+- **Runtime dependencies.** The component declares 6 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 221811 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 31621 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 66.8 KB of code from outside its repository, most of it from popmotion, tslib, style-value-types. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Code Quality
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/es/components/Reorder/Item.mjs:32` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'registerItem', and 'value' |
-| `dist/es/components/Reorder/Item.mjs:36` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/es/components/Reorder/Item.mjs:38` | `no-unused-expressions` | error | Expected expression to be used |
+- **Complexity.** The most complex function has a cyclomatic complexity of 12. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `Item.mjs:32`: React Hook useEffect has missing dependencies: 'registerItem', and 'value'
+  - `Item.mjs:36`: Expected expression to be used
+  - `Item.mjs:38`: Expected expression to be used
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-## Could not be checked
-
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
-
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-
-## What it renders
-
-2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
-
-```text
-Component    text from prop
-└─ children  text from prop  ·  slot: default
-```
-
-## What it is built on
-
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Item
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Item: [0.93, 0.50] radius: 8, color: #1a7f37
-    Group: [0.82, 0.51]
-    AntdProvider +1 tied: [0.49, 0.56]
-    Typography.Paragraph: [0.23, 0.90]
-    Typography.Link: [0.17, 0.68]
-    FieldRoot: [0.11, 0.53]
-    AccountBookFilled +33 tied: [0.08, 0.46]
+    A: [0.14, 0.37]
+    Affix: [0.14, 0.26]
+    Ai: [0.14, 0.61]
+    AlertDescription: [0.14, 0.08]
+    AlertDialog: [0.14, 0.34]
+    AlertDialog.Body: [0.14, 0.47]
+    AlertDialogProvider: [0.14, 0.56]
+    AnimatedButtons: [0.14, 0.20]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [Ai](../rhodist-pilot-spark-android/spark-ai.md) | spark | Jetpack Compose | 87.0 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDescription](../rhodist-pilot-bits-ui/docs-alertdescription.md) | docs | Svelte | 55.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialog.md) | @radix-ui/react-alert-dialog | React | 70.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialog.Body](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-body.md) | @spark-ui/components | React | 78.6 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AlertDialogProvider](../rhodist-pilot-spark-web/spark-ui-components-alertdialogprovider.md) | @spark-ui/components | React | 83.8 | Both can show content, and have room for content. | Not found in either: what it is for. |
+| [AnimatedButtons](../rhodist-pilot-spark-web/spark-animatedbuttons.md) | spark | React | 62.4 | Both can show content, and have room for content. | Not found in either: what it is for. |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.03 | 1 | [Group](framer-motion-group.md) |
-| 0.08 | 2 | [AntdProvider](../ant-design-antd-style/antd-style-antdprovider.md), [RatingDisplayProvider](../leboncoin-spark-web/spark-ui-components-ratingdisplayprovider.md) |
-| 0.11 | 1 | [Typography.Paragraph](../ant-design-ant-design/antd-typography-paragraph.md) |
-| 0.12 | 1 | [Typography.Link](../ant-design-ant-design/antd-typography-link.md) |
-| 0.13 | 1 | [FieldRoot](../mui-base-ui/base-ui-react-fieldroot.md) |
-| 0.13 | 34 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 28 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 34. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/es/components/Reorder/Item.mjs`
-- Read on 2026-12-04
-- Fingerprint `b6a5f41fb70a`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

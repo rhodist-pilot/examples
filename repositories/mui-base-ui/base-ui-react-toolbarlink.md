@@ -1,189 +1,113 @@
 ---
-component: mui/base-ui#toolbar/link/ToolbarLink.mjs:ToolbarLink
 name: ToolbarLink
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 60.02
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 0.9167
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: null
-  performance: 0.8572
-  resilience: 0
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 10
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - input-documentation
-  - required-input-defaults
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - mui/base-ui#avatar/root/AvatarRoot.mjs:AvatarRoot
-  - mui/base-ui#combobox/chip/ComboboxChip.mjs:ComboboxChip
-  - mui/base-ui#combobox/row/ComboboxRow.mjs:ComboboxRow
-  - mui/base-ui#menu/group/MenuGroup.mjs:MenuGroupPlain
-  - mui/base-ui#select/group/SelectGroup.mjs:SelectGroup
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: a42dceafd724
+source: toolbar/link/ToolbarLink.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 80.27
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - import hygiene
+  - input defaults
+  - null tolerance
+very similar components: none
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # ToolbarLink
 
-[← all components](../../README.md) · 60.0 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title ToolbarLink
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ToolbarLink"]{1.000, 0.500, 0.214, 0.000, 0.857, 0.917, 1.000, 0.000, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["ToolbarLink"]{1.0000, 0.8000, 0.5714, 0.8572, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 3 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Accessibility, Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Resilience & Error Handling
 
-## What to do
+- **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Expand the component description to at least 20 words — describe its purpose, primary use cases and key behaviors, not just its name. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: className, render, style. |
-| Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'className', 'render', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: className, render, style. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
+#### Documentation
 
-## Could not be checked
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Composition & Integration
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-## What it renders
+#### API Design
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-```text
-CompositeItem
+#### Performance
+
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 15765 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+
+#### Code Quality
+
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["CompositeItem"] --> c["ToolbarLink"]
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [CompositeItem](../floating-ui-floating-ui/floating-ui-react-compositeitem.md) | `../../internals/composite/item/CompositeItem.mjs` | 56.7 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title ToolbarLink
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     ToolbarLink: [0.93, 0.50] radius: 8, color: #1a7f37
-    AvatarRoot +4 tied: [0.82, 0.59]
-    NavigationMenuList: [0.70, 0.46]
-    ComboboxGroup: [0.60, 0.69]
-    FieldsetRoot +1 tied: [0.58, 0.90]
-    ScrollAreaRoot: [0.53, 0.20]
-    NavigationMenuLink +1 tied: [0.29, 0.81]
-    ComboboxChips: [0.19, 0.61]
-    ScrollAreaScrollbar: [0.08, 0.77]
+    A · docs: [0.03, 0.22]
+    A · naive-ui: [0.03, 0.37]
+    A11yAccordion: [0.03, 0.16]
+    A11yAlertDialog: [0.03, 0.16]
+    A11yAvatar: [0.03, 0.11]
+    A11yBadge: [0.03, 0.16]
+    A11yBreadcrumb: [0.03, 0.16]
+    A11yButton: [0.03, 0.16]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A · docs](../rhodist-pilot-bits-ui/docs-a.md) | docs | Svelte | 63.6 | — | Only A · docs has a link that can open somewhere else, show content and go somewhere. Not found in this one: what it is for and what it is made of. |
+| [A · naive-ui](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | — | Only A · naive-ui can show content. Not found in this one: what it is for and what it is made of. Not found in A · naive-ui: what it is for. |
+| [A11yAccordion](../rhodist-pilot-spark-web/spark-a11yaccordion.md) | spark | React | 59.7 | — | Only A11yAccordion has a region that can carry a label, and has a button that can control another part and open and close. Not found in this one: what it is for and what it is made of. |
+| [A11yAlertDialog](../rhodist-pilot-spark-web/spark-a11yalertdialog.md) | spark | React | 59.7 | — | Only A11yAlertDialog has an alert dialog that can show content, has text that can control another part, and has a region that can show content. Not found in this one: what it is for and what it is made of. |
+| [A11yAvatar](../rhodist-pilot-spark-web/spark-a11yavatar.md) | spark | React | 56.8 | — | Only A11yAvatar has a status that can carry a label and show content, and has an image that can be hidden. Not found in this one: what it is for and what it is made of. |
+| [A11yBadge](../rhodist-pilot-spark-web/spark-a11ybadge.md) | spark | React | 59.7 | — | Only A11yBadge has a status that can carry a label and show content, and has a button that can announce changes. Not found in this one: what it is for and what it is made of. |
+| [A11yBreadcrumb](../rhodist-pilot-spark-web/spark-a11ybreadcrumb.md) | spark | React | 59.7 | — | Only A11yBreadcrumb has a link that can mark the current item, has a navigation that can carry a label, and has a list that can show content. Not found in this one: what it is for and what it is made of. |
+| [A11yButton](../rhodist-pilot-spark-web/spark-a11ybutton.md) | spark | React | 59.7 | — | Only A11yButton has a button that can announce changes, show that it is busy and be disabled. Not found in this one: what it is for and what it is made of. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.03 | 5 | [AvatarRoot](base-ui-react-avatarroot.md), [ComboboxChip](base-ui-react-comboboxchip.md), [ComboboxRow](base-ui-react-comboboxrow.md), [MenuGroupPlain](base-ui-react-menugroupplain.md), [SelectGroup](base-ui-react-selectgroup.md) |
-| 0.03 | 1 | [NavigationMenuList](base-ui-react-navigationmenulist.md) |
-| 0.03 | 1 | [ComboboxGroup](base-ui-react-comboboxgroup.md) |
-| 0.04 | 2 | [FieldsetRoot](base-ui-react-fieldsetroot.md), [ToolbarGroup](base-ui-react-toolbargroup.md) |
-| 0.04 | 1 | [ScrollAreaRoot](base-ui-react-scrollarearoot.md) |
-| 0.05 | 2 | [NavigationMenuLink](base-ui-react-navigationmenulink.md), [ToolbarInput](base-ui-react-toolbarinput.md) |
-| 0.05 | 1 | [ComboboxChips](base-ui-react-comboboxchips.md) |
-| 0.05 | 1 | [ScrollAreaScrollbar](base-ui-react-scrollareascrollbar.md) |
-| 0.05 | 1 | [FieldItem](base-ui-react-fielditem.md) |
-| 0.06 | 1 | [TabsList](base-ui-react-tabslist.md) |
-| 0.06 | 1 | [ToolbarButton](base-ui-react-toolbarbutton.md) |
-| 0.07 | 1 | [ToolbarRoot](base-ui-react-toolbarroot.md) |
-| 0.09 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
-| 0.11 | 5 | [AlertDialog.Portal](../leboncoin-spark-web/spark-ui-components-alertdialog-portal.md), [Dialog.Portal](../leboncoin-spark-web/spark-ui-components-dialog-portal.md), [Drawer.Portal](../leboncoin-spark-web/spark-ui-components-drawer-portal.md), [InputGroup.LeadingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-leadingicon.md), [InputGroup.TrailingIcon](../leboncoin-spark-web/spark-ui-components-inputgroup-trailingicon.md) |
-| 0.11 | 1 | [LoadingButton](../ant-design-x/ant-design-x-loadingbutton.md) |
-| 0.11 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
-| 0.11 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
-| 0.13 | 1 | [NavigationMenuContent](base-ui-react-navigationmenucontent.md) |
-| 0.13 | 1 | [ScrollAreaViewport](base-ui-react-scrollareaviewport.md) |
-| 0.13 | 1 | [NavigationMenuItem](base-ui-react-navigationmenuitem.md) |
-| 0.13 | 1 | [ComboboxList](base-ui-react-comboboxlist.md) |
-| 0.13 | 1 | [ComboboxPopup](base-ui-react-comboboxpopup.md) |
-| 0.13 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.13 | 1 | [NavigationMenuViewport](base-ui-react-navigationmenuviewport.md) |
-| 0.13 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
-| 0.13 | 2 | [DialogPopup](base-ui-react-dialogpopup.md), [DrawerPopup](base-ui-react-drawerpopup.md) |
-| 0.13 | 1 | [ToastRoot](base-ui-react-toastroot.md) |
-| 0.13 | 1 | [ToastPositioner](base-ui-react-toastpositioner.md) |
-| 0.13 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 5. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `toolbar/link/ToolbarLink.mjs`
-- Read on 2026-12-04
-- Fingerprint `a42dceafd724`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

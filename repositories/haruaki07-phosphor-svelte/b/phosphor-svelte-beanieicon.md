@@ -1,185 +1,108 @@
 ---
-component: haruaki07/phosphor-svelte#lib/BeanieIcon.svelte:BeanieIcon
 name: BeanieIcon
 repository: haruaki07/phosphor-svelte
-origin: installed
-owner: haruaki07
-ownerSource: manifest
-version: 3.1.1
-score: 57.47
-dimensions:
-  accessibility: 0.625
-  api-design: 0.2
-  code-quality: 1
-  composition: 1
-  dependencies: 1
-  documentation: 0.2143
-  i18n: null
-  performance: 0.6667
-  resilience: 0
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 13
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - element-access
-  - input-defaults
-  - input-documentation
-  - labels-from-page
-  - null-tolerance
-  - semantic-elements
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - haruaki07/phosphor-svelte#lib/Acorn.svelte:Acorn
-  - haruaki07/phosphor-svelte#lib/AcornIcon.svelte:AcornIcon
-  - haruaki07/phosphor-svelte#lib/AddressBook.svelte:AddressBook
-  - haruaki07/phosphor-svelte#lib/AddressBookIcon.svelte:AddressBookIcon
-  - haruaki07/phosphor-svelte#lib/AddressBookTabs.svelte:AddressBookTabs
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 77344ea8a0b7
+source: lib/BeanieIcon.svelte
+framework: Svelte
+written or installed: installed
+author: haruaki07
+score: 67.1
+findings:
+  - component description
+  - element access
+  - input defaults
+  - input documentation
+  - labels from page
+  - null tolerance
+  - translatable text
+  - tree shakability
+very similar components: none
+component version: 3.1.1
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # BeanieIcon
 
-[← all components](../../../README.md) · 57.5 · svelte · haruaki07/phosphor-svelte
+[← all components](../../../README.md)
 
-**Author:** `haruaki07` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title BeanieIcon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["BeanieIcon"]{0.625, 1.000, 0.200, 0.214, 0.000, 0.667, 1.000, 1.000, 0.000, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["BeanieIcon"]{0.7692, 1.0000, 0.6000, 0.0000, 0.6667, 1.0000, 1.0000, 0.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 3 of 5 | 63%, below threshold |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 1 of 4 | 20%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 67% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
-| Composition & Integration | 0.03 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Input defaults | API Design | 0% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
-| Labels from the page | Accessibility | 0% | A label or description the page writes on the component reaches the element that carries its role. | Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there; in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. |
-| Missing optional inputs | Resilience & Error Handling | 0% | Every optional input can be left out without breaking the component. | Add defensive access for the 1 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, color, size, weight, mirrored. _Effort: small._
 
-## Could not be checked
+#### Internationalization
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Translatable text.** Wrap the 0 hardcoded strings in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. _Effort: medium._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Resilience & Error Handling
 
-## What it renders
+- **Missing optional inputs.** Add defensive access for the 5 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-10 elements, nested 2 deep: 0 interactive, 8 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+#### API Design
 
-```text
-svg      role="img"
-├─ slot  slot: default  ·  when children is true
-├─ rect
-├─ path  when weight is 'bold'
-├─ path  when weight is not 'bold' and weight is 'duotone'
-├─ path  when weight is not 'bold' and weight is 'duotone'
-├─ path  when weight is not 'bold' and weight is not 'duotone' and weight is 'fill'
-├─ path  when weight is not 'bold' and weight is not 'duotone' and weight is not 'fill' and weight is 'light'
-├─ path  when weight is not 'bold' and weight is not 'duotone' and weight is not 'fill' and weight is not 'light' and weight is 'regular'
-└─ path  when weight is not 'bold' and weight is not 'duotone' and weight is not 'fill' and weight is not 'light' and weight is not 'regular' and weight is 'thin'
-```
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+#### Performance
 
-- (~) **rect** — Rhodist could not tell what kind of element \<rect> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
-- (~) **path** — Rhodist could not tell what kind of element \<path> is.
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
 
-## What it is built on
+#### Accessibility
 
-This component renders no other component.
+- **Labels from the page.** Put the label the screen gives the component on the element that carries its role: on the web, pass its attributes there; in Jetpack Compose, apply its Modifier there, or merge the element it is applied to with semantics(mergeDescendants = true); in SwiftUI, don't group that element's container into one accessibility element; in UIKit and Android Views, make the component's own view that element, or override accessibilityLabel or setContentDescription and set it there. Or accept a label and a description as inputs and set them there. _Effort: medium._
 
-## Measures the same as
-
-Rhodist measured this component as identical to at least 6 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [Acorn](../a/phosphor-svelte-acorn.md) | identical |
-| [AcornIcon](../a/phosphor-svelte-acornicon.md) | identical |
-| [AddressBook](../a/phosphor-svelte-addressbook.md) | identical |
-| [AddressBookIcon](../a/phosphor-svelte-addressbookicon.md) | identical |
-| [AddressBookTabs](../a/phosphor-svelte-addressbooktabs.md) | identical |
-| [AddressBookTabsIcon](../a/phosphor-svelte-addressbooktabsicon.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title BeanieIcon
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    BeanieIcon +40 identical: [0.93, 0.50] radius: 8, color: #1a7f37
+    y-axis Scores lower --> Scores higher
+    BeanieIcon: [0.93, 0.50] radius: 8, color: #1a7f37
+    CellSignalNone: [0.49, 0.50]
+    CellSignalNoneIcon: [0.49, 0.50]
+    WifiNone: [0.49, 0.50]
+    WifiNoneIcon: [0.49, 0.50]
+    Acorn: [0.49, 0.50]
+    AcornIcon: [0.49, 0.50]
+    AddressBook: [0.49, 0.50]
+    AddressBookIcon: [0.49, 0.50]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [CellSignalNone](../c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [CellSignalNoneIcon](../c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [WifiNone](../w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [WifiNoneIcon](../w/phosphor-svelte-wifinoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [Acorn](../a/phosphor-svelte-acorn.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [AcornIcon](../a/phosphor-svelte-acornicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [AddressBook](../a/phosphor-svelte-addressbook.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [AddressBookIcon](../a/phosphor-svelte-addressbookicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 40 | [Acorn](../a/phosphor-svelte-acorn.md), [AcornIcon](../a/phosphor-svelte-acornicon.md), [AddressBook](../a/phosphor-svelte-addressbook.md), [AddressBookIcon](../a/phosphor-svelte-addressbookicon.md), [AddressBookTabs](../a/phosphor-svelte-addressbooktabs.md), [AddressBookTabsIcon](../a/phosphor-svelte-addressbooktabsicon.md) and 34 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 40. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `lib/BeanieIcon.svelte`
-- Read on 2026-12-04
-- Fingerprint `77344ea8a0b7`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

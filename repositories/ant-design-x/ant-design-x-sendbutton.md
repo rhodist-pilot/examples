@@ -1,161 +1,117 @@
 ---
-component: ant-design/x#es/sender/components/SendButton.js:SendButton
 name: SendButton
 repository: ant-design/x
-origin: installed
-owner: null
-ownerSource: null
-version: 2.10.0
-score: 66.61
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 0.9167
-  composition: 0.375
-  dependencies: 1
-  documentation: 0.2
-  i18n: null
-  performance: 0.5
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 10
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - few-runtime-dependencies
-  - import-hygiene
-  - style-overrides
-  - test-existence
-  - usage-examples
-  - usage-guidance
-similar:
-  - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
-  - ant-design/ant-design-icons#es/icons/AccountBookOutlined.js:AccountBookOutlined
-  - ant-design/ant-design-icons#es/icons/AccountBookTwoTone.js:AccountBookTwoTone
-  - ant-design/ant-design-icons#es/icons/AimOutlined.js:AimOutlined
-  - ant-design/ant-design-icons#es/icons/AlertFilled.js:AlertFilled
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: be92f076039d
+source: es/sender/components/SendButton.js
+framework: React
+written or installed: installed
+owner: none
+score: 76.12
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - import hygiene
+  - style overrides
+very similar components:
+  - ActionButton · @ant-design/x
+  - ActionButton · antd
+  - Button
+  - ClearButton
+  - ConfirmCancelBtn
+  - ConfirmOkBtn
+  - LoadingButton
+  - NormalCancelBtn
+component version: 2.10.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # SendButton
 
-[← all components](../../README.md) · 66.6 · react · ant-design/x
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title SendButton
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["SendButton"]{1.000, 1.000, 0.200, 0.000, 0.500, 0.917, 1.000, 0.375, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Composition & Integration"], a7["Security"]
+  curve c["SendButton"]{1.0000, 1.0000, 0.0000, 0.5000, 0.9167, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 1 of 5 | 20%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Internationalization, Resilience & Error Handling, Versioning & Stability. Could not be checked: Testing.
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 13 runtime dependencies against a threshold of 3. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
 
-## Could not be checked
+#### Composition & Integration
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Performance
 
-## What it renders
+- **Runtime dependencies.** The component declares 13 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 13.0 KB of code from outside its repository, most of it from @ant-design/icons, @ant-design/icons-svg, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+#### Code Quality
 
-```text
-ActionButton
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["ActionButton"] --> c["SendButton"]
+  c --> u0["Sender"]
 ```
 
-## What it is built on
+**Components built on SendButton**
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [ActionButton](ant-design-x-actionbutton.md) | `./ActionButton` | 57.2 |
+- [Sender](ant-design-x-sender.md)
 
-## Measures the same as
-
-Rhodist measured this component as identical to at least 6 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md) | identical |
-| [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md) | identical |
-| [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md) | identical |
-| [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md) | identical |
-| [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md) | identical |
-| [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title SendButton
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    SendButton +40 identical: [0.93, 0.50] radius: 8, color: #1a7f37
+    y-axis Scores lower --> Scores higher
+    SendButton: [0.93, 0.50] radius: 8, color: #1a7f37
+    Button: [0.88, 0.64]
+    ActionButton · ant-design/x: [0.87, 0.52]
+    ActionButton · antd: [0.87, 0.55]
+    ClearButton: [0.87, 0.50]
+    ConfirmCancelBtn: [0.87, 0.30]
+    ConfirmOkBtn: [0.87, 0.30]
+    LoadingButton: [0.87, 0.31]
+    NormalCancelBtn: [0.87, 0.41]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is Button. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Button](../rhodist-pilot-ant-design/antd-button.md) | antd | React | 84.8 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
+| [ActionButton · @ant-design/x](ant-design-x-actionbutton.md) | @ant-design/x | React | 77.1 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
+| [ActionButton · antd](../rhodist-pilot-ant-design/antd-actionbutton.md) | antd | React | 79.2 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
+| [ClearButton](ant-design-x-clearbutton.md) | @ant-design/x | React | 76.1 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
+| [ConfirmCancelBtn](../rhodist-pilot-ant-design/antd-confirmcancelbtn.md) | antd | React | 63.9 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
+| [ConfirmOkBtn](../rhodist-pilot-ant-design/antd-confirmokbtn.md) | antd | React | 63.9 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
+| [LoadingButton](ant-design-x-loadingbutton.md) | @ant-design/x | React | 64.8 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
+| [NormalCancelBtn](../rhodist-pilot-ant-design/antd-normalcancelbtn.md) | antd | React | 70.9 | Both are buttons. Both have a link that can take focus, be disabled, be pressed and show content. | — |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 40 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 34 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 40. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/sender/components/SendButton.js`
-- Read on 2026-12-04
-- Fingerprint `be92f076039d`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

@@ -1,198 +1,109 @@
 ---
-component: ant-design/ant-design-icons#es/components/Icon.js:Icon
 name: Icon
 repository: ant-design/ant-design-icons
-origin: installed
-owner: null
-ownerSource: null
-version: 6.3.4
-score: 64.97
-dimensions:
-  accessibility: 0.7273
-  api-design: 0.6
-  code-quality: 0.975
-  composition: 1
-  dependencies: 1
-  documentation: 0
-  i18n: 1
-  performance: 0.9286
-  resilience: 0.3333
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 12
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - input-documentation
-  - keyboard-operability
-  - required-input-defaults
-  - semantic-elements
-  - state-coverage
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - ant-design/ant-design-icons#es/components/AntdIcon.js:Icon
-  - ant-design/ant-design-icons#es/components/AntdIconLight.js:Icon
-  - ant-design/x#es/sender/components/ActionButton.js:ActionButton
-  - ant-design/x#es/thought-chain/Item.js:ThoughtChain.Item
-  - ant-design/ant-design#components/flex/index.tsx:Flex
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 6f68d2d2ccac
+source: es/components/Icon.js
+framework: React
+written or installed: installed
+owner: none
+score: 79.38
+findings:
+  - component description
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - keyboard operability
+  - null tolerance
+  - simple functions
+very similar components: none
+component version: 6.3.4
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Icon
 
-[← all components](../../README.md) · 65.0 · react · ant-design/ant-design-icons
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Icon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Icon"]{0.727, 1.000, 0.600, 0.000, 0.000, 0.929, 0.975, 1.000, 1.000, 0.333, 1.000, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["Icon"]{0.8800, 1.0000, 0.8333, 0.0000, 0.9286, 0.9750, 1.0000, 1.0000, 0.3000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 5 of 7 | 73%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 93% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 33%, below threshold |
-| Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: className, component, color, viewBox, spin, rotate, tabIndex, onClick, children. |
-| Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
-| Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: className, component, color, viewBox, spin, rotate, tabIndex, onClick, children. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 33% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'className', 'component', 'color', 'spin', 'tabIndex', 'onClick', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: viewBox, component, ariaLabel, spin, rotate, className, color, tabIndex, onClick, children. _Effort: small._
 
-## What the linter found
+#### Resilience & Error Handling
 
-1 error from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Missing optional inputs.** Add defensive access for the 7 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/components/Icon.js:1` | `no-func-assign` | error | '_extends' is a function. |
+#### API Design
 
-## Could not be checked
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Accessibility
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Keyboard operability.** Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. _Effort: medium._
 
-## What it renders
+#### Performance
 
-1 element, nested 1 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 0.4 KB of code from outside its repository, most of it from clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-```text
-span  text from i18n  ·  role="img"
-```
+#### Code Quality
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+- **Complexity.** The most complex function has a cyclomatic complexity of 12. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Lint violations.** Fix this error. This does not affect the score. _Effort: medium._
+  - `Icon.js:1`: '\_extends' is a function.
 
-- (!) **span** — Responds to pointer input but not to the keyboard.
-
-## What it is built on
-
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Icon
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    Icon · ant-design/icons: [0.93, 0.50] radius: 8, color: #1a7f37
-    Icon · ant-design/icons +1 tied: [0.82, 0.34]
-    ActionButton: [0.30, 0.13]
-    ThoughtChain.Item: [0.15, 0.10]
-    Flex: [0.13, 0.90]
-    AddButton: [0.12, 0.37]
-    ScrollingList.NextButton +1 tied: [0.12, 0.72]
-    ToastDescription +1 tied: [0.10, 0.47]
-    SliderValue: [0.08, 0.60]
+    y-axis Scores lower --> Scores higher
+    Icon: [0.93, 0.50] radius: 8, color: #1a7f37
+    AccountBookFilled: [0.53, 0.36]
+    AccountBookOutlined: [0.53, 0.36]
+    AccountBookTwoTone: [0.53, 0.36]
+    AimOutlined: [0.53, 0.36]
+    AlertFilled: [0.53, 0.36]
+    AlertOutlined: [0.53, 0.36]
+    AlertTwoTone: [0.53, 0.36]
+    AlibabaOutlined: [0.53, 0.36]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [AccountBookFilled](ant-design-icons-accountbookfilled.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AccountBookFilled has an image that can carry a label. |
+| [AccountBookOutlined](ant-design-icons-accountbookoutlined.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AccountBookOutlined has an image that can carry a label. |
+| [AccountBookTwoTone](ant-design-icons-accountbooktwotone.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AccountBookTwoTone has an image that can carry a label. |
+| [AimOutlined](ant-design-icons-aimoutlined.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AimOutlined has an image that can carry a label. |
+| [AlertFilled](ant-design-icons-alertfilled.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AlertFilled has an image that can carry a label. |
+| [AlertOutlined](ant-design-icons-alertoutlined.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AlertOutlined has an image that can carry a label. |
+| [AlertTwoTone](ant-design-icons-alerttwotone.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AlertTwoTone has an image that can carry a label. |
+| [AlibabaOutlined](ant-design-icons-alibabaoutlined.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus and be pressed. | Only this one has an icon that can be hidden, show content and draw a picture. Only AlibabaOutlined has an image that can carry a label. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.21 | 2 | [Icon · @ant-design/icons](ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](ant-design-icons-es-components-antdiconlight-icon.md) |
-| 0.30 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
-| 0.33 | 1 | [ThoughtChain.Item](../ant-design-x/ant-design-x-thoughtchain-item.md) |
-| 0.33 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
-| 0.33 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.33 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
-| 0.33 | 2 | [ToastDescription](../mui-base-ui/base-ui-react-toastdescription.md), [ToastTitle](../mui-base-ui/base-ui-react-toasttitle.md) |
-| 0.34 | 1 | [SliderValue](../mui-base-ui/base-ui-react-slidervalue.md) |
-| 0.34 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
-| 0.34 | 1 | [IconButton](../leboncoin-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) |
-| 0.34 | 1 | [MobileLink](../huntabyte-bits-ui/docs-mobilelink.md) |
-| 0.34 | 9 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md), [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md), [DialogViewport](../mui-base-ui/base-ui-react-dialogviewport.md), [MenuViewport](../mui-base-ui/base-ui-react-menuviewport.md), [MeterValue](../mui-base-ui/base-ui-react-metervalue.md), [PopoverViewport](../mui-base-ui/base-ui-react-popoverviewport.md) and 3 more |
-| 0.34 | 1 | [NIcon](../tusen-ai-naive-ui/naive-ui-nicon.md) |
-| 0.34 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
-| 0.34 | 1 | [Button · docs](../huntabyte-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) |
-| 0.34 | 1 | [A](../huntabyte-bits-ui/docs-a.md) |
-| 0.35 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
-| 0.35 | 1 | [Cell](../react-component-table/rc-component-table-cell.md) |
-| 0.35 | 1 | [Input](../tailwindlabs-headlessui/playground-react-input.md) |
-| 0.35 | 1 | [FilterDropdownInput](../mui-base-ui/base-ui-react-filterdropdowninput.md) |
-| 0.35 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
-| 0.35 | 1 | [Button · playground-react](../tailwindlabs-headlessui/playground-react-button.md) |
-| 0.35 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.35 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
-| 0.35 | 2 | [AccordionPanel](../mui-base-ui/base-ui-react-accordionpanel.md), [CollapsiblePanel](../mui-base-ui/base-ui-react-collapsiblepanel.md) |
-| 0.35 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
-| 0.35 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 9. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/components/Icon.js`
-- Read on 2026-12-04
-- Fingerprint `6f68d2d2ccac`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

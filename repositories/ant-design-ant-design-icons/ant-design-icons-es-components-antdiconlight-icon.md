@@ -1,223 +1,850 @@
 ---
-component: ant-design/ant-design-icons#es/components/AntdIconLight.js:Icon
 name: Icon
 repository: ant-design/ant-design-icons
-origin: installed
-owner: null
-ownerSource: null
-version: 6.3.4
-score: 61.62
-dimensions:
-  accessibility: 0.76
-  api-design: 0.6
-  code-quality: 0.975
-  composition: 0.75
-  dependencies: 1
-  documentation: 0
-  i18n: null
-  performance: 0.9286
-  resilience: 0.1429
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 13
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - input-documentation
-  - keyboard-operability
-  - required-input-defaults
-  - semantic-elements
-  - state-coverage
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - ant-design/ant-design-icons#es/components/AntdIcon.js:Icon
-  - ant-design/ant-design-icons#es/components/Icon.js:Icon
-  - ant-design/x#es/sender/components/ActionButton.js:ActionButton
-  - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListNextButton.tsx:ScrollingList.NextButton
-  - leboncoin/spark-web#packages/components/src/scrolling-list/ScrollingListPrevButton.tsx:ScrollingList.PrevButton
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: fdac6f14cbc1
+source: es/components/AntdIconLight.js
+framework: React
+written or installed: installed
+owner: none
+score: 73.78
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - keyboard operability
+  - null tolerance
+  - semantic elements
+  - simple functions
+very similar components:
+  - AccountBookFilled
+  - AccountBookOutlined
+  - AccountBookTwoTone
+  - AimOutlined
+  - AlertFilled
+  - AlertOutlined
+  - AlertTwoTone
+  - Icon · @ant-design/icons
+component version: 6.3.4
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Icon
 
-[← all components](../../README.md) · 61.6 · react · ant-design/ant-design-icons
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Icon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Icon"]{0.760, 1.000, 0.600, 0.000, 0.000, 0.929, 0.975, 1.000, 0.143, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["Icon"]{0.7600, 1.0000, 0.8333, 0.0000, 0.9286, 0.9750, 1.0000, 0.1667, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 6 of 8 | 76%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 93% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 98% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 14%, below threshold |
-| Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: className, icon, spin, rotate, tabIndex, onClick, twoToneColor. |
-| Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
-| Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: className, icon, spin, rotate, tabIndex, onClick, twoToneColor. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 14% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'className', 'icon', 'spin', 'tabIndex', 'onClick', 'twoToneColor', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: icon, twoToneColor, spin, rotate, className, tabIndex, onClick. _Effort: small._
 
-## What the linter found
+#### Resilience & Error Handling
 
-2 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Missing optional inputs.** Add defensive access for the 5 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/components/AntdIconLight.js:3` | `no-func-assign` | error | '_extends' is a function. |
-| `es/components/Icon.js:1` | `no-func-assign` | error | '_extends' is a function. |
+#### Composition & Integration
 
-## Could not be checked
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Accessibility
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Keyboard operability.** Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. _Effort: medium._
+- **Semantic elements.** Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. _Effort: medium._
 
-## What it renders
+#### API Design
 
-2 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-```text
-span          role="img"  ·  aria-label="(dynamic)"
-└─ ReactIcon
+#### Performance
+
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 0.4 KB of code from outside its repository, most of it from clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+
+#### Code Quality
+
+- **Complexity.** The most complex function has a cyclomatic complexity of 12. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Lint violations.** Fix these 2 errors. This does not affect the score. _Effort: medium._
+  - `AntdIconLight.js:3`: '\_extends' is a function.
+  - `Icon.js:1`: '\_extends' is a function.
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["ReactIcon"] --> c["Icon"]
+  c --> u0["AccountBookFilled"]
+  c --> u1["AccountBookOutlined"]
+  c --> u2["AimOutlined"]
+  c --> u3["AlertFilled"]
+  c --> u4["AlertOutlined"]
+  c --> u5["AlibabaOutlined"]
+  c --> u6["AlignCenterOutlined"]
+  c --> u7["AlignLeftOutlined"]
+  c --> u8["AlignRightOutlined"]
+  c --> u9["AlipayCircleFilled"]
+  c --> u10["688 more"]
 ```
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+**Components built on Icon**
 
-- (!) **span** — Responds to pointer input but not to the keyboard.
+- [AccountBookFilled](ant-design-icons-accountbookfilled.md)
+- [AccountBookOutlined](ant-design-icons-accountbookoutlined.md)
+- [AimOutlined](ant-design-icons-aimoutlined.md)
+- [AlertFilled](ant-design-icons-alertfilled.md)
+- [AlertOutlined](ant-design-icons-alertoutlined.md)
+- [AlibabaOutlined](ant-design-icons-alibabaoutlined.md)
+- [AlignCenterOutlined](ant-design-icons-aligncenteroutlined.md)
+- [AlignLeftOutlined](ant-design-icons-alignleftoutlined.md)
+- [AlignRightOutlined](ant-design-icons-alignrightoutlined.md)
+- [AlipayCircleFilled](ant-design-icons-alipaycirclefilled.md)
 
-## What it is built on
+<details>
+<summary>688 more</summary>
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| ReactIcon | `./IconBase` | _not audited_ |
+- [AlipayCircleOutlined](ant-design-icons-alipaycircleoutlined.md)
+- [AlipayOutlined](ant-design-icons-alipayoutlined.md)
+- [AlipaySquareFilled](ant-design-icons-alipaysquarefilled.md)
+- [AliwangwangFilled](ant-design-icons-aliwangwangfilled.md)
+- [AliwangwangOutlined](ant-design-icons-aliwangwangoutlined.md)
+- [AliyunOutlined](ant-design-icons-aliyunoutlined.md)
+- [AmazonCircleFilled](ant-design-icons-amazoncirclefilled.md)
+- [AmazonOutlined](ant-design-icons-amazonoutlined.md)
+- [AmazonSquareFilled](ant-design-icons-amazonsquarefilled.md)
+- [AndroidFilled](ant-design-icons-androidfilled.md)
+- [AndroidOutlined](ant-design-icons-androidoutlined.md)
+- [AntCloudOutlined](ant-design-icons-antcloudoutlined.md)
+- [AntDesignOutlined](ant-design-icons-antdesignoutlined.md)
+- [AnthropicFilled](ant-design-icons-anthropicfilled.md)
+- [ApartmentOutlined](ant-design-icons-apartmentoutlined.md)
+- [ApiFilled](ant-design-icons-apifilled.md)
+- [ApiOutlined](ant-design-icons-apioutlined.md)
+- [AppleFilled](ant-design-icons-applefilled.md)
+- [AppleOutlined](ant-design-icons-appleoutlined.md)
+- [AppstoreAddOutlined](ant-design-icons-appstoreaddoutlined.md)
+- [AppstoreFilled](ant-design-icons-appstorefilled.md)
+- [AppstoreOutlined](ant-design-icons-appstoreoutlined.md)
+- [AreaChartOutlined](ant-design-icons-areachartoutlined.md)
+- [ArrowDownOutlined](ant-design-icons-arrowdownoutlined.md)
+- [ArrowLeftOutlined](ant-design-icons-arrowleftoutlined.md)
+- [ArrowRightOutlined](ant-design-icons-arrowrightoutlined.md)
+- [ArrowsAltOutlined](ant-design-icons-arrowsaltoutlined.md)
+- [ArrowUpOutlined](ant-design-icons-arrowupoutlined.md)
+- [AudioFilled](ant-design-icons-audiofilled.md)
+- [AudioMutedOutlined](ant-design-icons-audiomutedoutlined.md)
+- [AudioOutlined](ant-design-icons-audiooutlined.md)
+- [AuditOutlined](ant-design-icons-auditoutlined.md)
+- [BackwardFilled](ant-design-icons-backwardfilled.md)
+- [BackwardOutlined](ant-design-icons-backwardoutlined.md)
+- [BaiduOutlined](ant-design-icons-baiduoutlined.md)
+- [BankFilled](ant-design-icons-bankfilled.md)
+- [BankOutlined](ant-design-icons-bankoutlined.md)
+- [BarChartOutlined](ant-design-icons-barchartoutlined.md)
+- [BarcodeOutlined](ant-design-icons-barcodeoutlined.md)
+- [BarsOutlined](ant-design-icons-barsoutlined.md)
+- [BehanceCircleFilled](ant-design-icons-behancecirclefilled.md)
+- [BehanceOutlined](ant-design-icons-behanceoutlined.md)
+- [BehanceSquareFilled](ant-design-icons-behancesquarefilled.md)
+- [BehanceSquareOutlined](ant-design-icons-behancesquareoutlined.md)
+- [BellFilled](ant-design-icons-bellfilled.md)
+- [BellOutlined](ant-design-icons-belloutlined.md)
+- [BgColorsOutlined](ant-design-icons-bgcolorsoutlined.md)
+- [BilibiliFilled](ant-design-icons-bilibilifilled.md)
+- [BilibiliOutlined](ant-design-icons-bilibilioutlined.md)
+- [BlockOutlined](ant-design-icons-blockoutlined.md)
+- [BoldOutlined](ant-design-icons-boldoutlined.md)
+- [BookFilled](ant-design-icons-bookfilled.md)
+- [BookOutlined](ant-design-icons-bookoutlined.md)
+- [BorderBottomOutlined](ant-design-icons-borderbottomoutlined.md)
+- [BorderHorizontalOutlined](ant-design-icons-borderhorizontaloutlined.md)
+- [BorderInnerOutlined](ant-design-icons-borderinneroutlined.md)
+- [BorderLeftOutlined](ant-design-icons-borderleftoutlined.md)
+- [BorderlessTableOutlined](ant-design-icons-borderlesstableoutlined.md)
+- [BorderOuterOutlined](ant-design-icons-borderouteroutlined.md)
+- [BorderOutlined](ant-design-icons-borderoutlined.md)
+- [BorderRightOutlined](ant-design-icons-borderrightoutlined.md)
+- [BorderTopOutlined](ant-design-icons-bordertopoutlined.md)
+- [BorderVerticleOutlined](ant-design-icons-borderverticleoutlined.md)
+- [BoxPlotFilled](ant-design-icons-boxplotfilled.md)
+- [BoxPlotOutlined](ant-design-icons-boxplotoutlined.md)
+- [BranchesOutlined](ant-design-icons-branchesoutlined.md)
+- [BugFilled](ant-design-icons-bugfilled.md)
+- [BugOutlined](ant-design-icons-bugoutlined.md)
+- [BuildFilled](ant-design-icons-buildfilled.md)
+- [BuildOutlined](ant-design-icons-buildoutlined.md)
+- [BulbFilled](ant-design-icons-bulbfilled.md)
+- [BulbOutlined](ant-design-icons-bulboutlined.md)
+- [CalculatorFilled](ant-design-icons-calculatorfilled.md)
+- [CalculatorOutlined](ant-design-icons-calculatoroutlined.md)
+- [CalendarFilled](ant-design-icons-calendarfilled.md)
+- [CalendarOutlined](ant-design-icons-calendaroutlined.md)
+- [CameraFilled](ant-design-icons-camerafilled.md)
+- [CameraOutlined](ant-design-icons-cameraoutlined.md)
+- [CaretDownFilled](ant-design-icons-caretdownfilled.md)
+- [CaretDownOutlined](ant-design-icons-caretdownoutlined.md)
+- [CaretLeftFilled](ant-design-icons-caretleftfilled.md)
+- [CaretLeftOutlined](ant-design-icons-caretleftoutlined.md)
+- [CaretRightFilled](ant-design-icons-caretrightfilled.md)
+- [CaretRightOutlined](ant-design-icons-caretrightoutlined.md)
+- [CaretUpFilled](ant-design-icons-caretupfilled.md)
+- [CaretUpOutlined](ant-design-icons-caretupoutlined.md)
+- [CarFilled](ant-design-icons-carfilled.md)
+- [CarOutlined](ant-design-icons-caroutlined.md)
+- [CarryOutFilled](ant-design-icons-carryoutfilled.md)
+- [CarryOutOutlined](ant-design-icons-carryoutoutlined.md)
+- [CheckCircleFilled](ant-design-icons-checkcirclefilled.md)
+- [CheckCircleOutlined](ant-design-icons-checkcircleoutlined.md)
+- [CheckOutlined](ant-design-icons-checkoutlined.md)
+- [CheckSquareFilled](ant-design-icons-checksquarefilled.md)
+- [CheckSquareOutlined](ant-design-icons-checksquareoutlined.md)
+- [ChromeFilled](ant-design-icons-chromefilled.md)
+- [ChromeOutlined](ant-design-icons-chromeoutlined.md)
+- [CiCircleFilled](ant-design-icons-cicirclefilled.md)
+- [CiCircleOutlined](ant-design-icons-cicircleoutlined.md)
+- [CiOutlined](ant-design-icons-cioutlined.md)
+- [ClaudeFilled](ant-design-icons-claudefilled.md)
+- [ClearOutlined](ant-design-icons-clearoutlined.md)
+- [ClockCircleFilled](ant-design-icons-clockcirclefilled.md)
+- [ClockCircleOutlined](ant-design-icons-clockcircleoutlined.md)
+- [CloseCircleFilled](ant-design-icons-closecirclefilled.md)
+- [CloseCircleOutlined](ant-design-icons-closecircleoutlined.md)
+- [CloseOutlined](ant-design-icons-closeoutlined.md)
+- [CloseSquareFilled](ant-design-icons-closesquarefilled.md)
+- [CloseSquareOutlined](ant-design-icons-closesquareoutlined.md)
+- [CloudDownloadOutlined](ant-design-icons-clouddownloadoutlined.md)
+- [CloudFilled](ant-design-icons-cloudfilled.md)
+- [CloudOutlined](ant-design-icons-cloudoutlined.md)
+- [CloudServerOutlined](ant-design-icons-cloudserveroutlined.md)
+- [CloudSyncOutlined](ant-design-icons-cloudsyncoutlined.md)
+- [CloudUploadOutlined](ant-design-icons-clouduploadoutlined.md)
+- [ClusterOutlined](ant-design-icons-clusteroutlined.md)
+- [CodeFilled](ant-design-icons-codefilled.md)
+- [CodeOutlined](ant-design-icons-codeoutlined.md)
+- [CodepenCircleFilled](ant-design-icons-codepencirclefilled.md)
+- [CodepenCircleOutlined](ant-design-icons-codepencircleoutlined.md)
+- [CodepenOutlined](ant-design-icons-codepenoutlined.md)
+- [CodepenSquareFilled](ant-design-icons-codepensquarefilled.md)
+- [CodeSandboxCircleFilled](ant-design-icons-codesandboxcirclefilled.md)
+- [CodeSandboxOutlined](ant-design-icons-codesandboxoutlined.md)
+- [CodeSandboxSquareFilled](ant-design-icons-codesandboxsquarefilled.md)
+- [CoffeeOutlined](ant-design-icons-coffeeoutlined.md)
+- [ColumnHeightOutlined](ant-design-icons-columnheightoutlined.md)
+- [ColumnWidthOutlined](ant-design-icons-columnwidthoutlined.md)
+- [CommentOutlined](ant-design-icons-commentoutlined.md)
+- [CompassFilled](ant-design-icons-compassfilled.md)
+- [CompassOutlined](ant-design-icons-compassoutlined.md)
+- [CompressOutlined](ant-design-icons-compressoutlined.md)
+- [ConsoleSqlOutlined](ant-design-icons-consolesqloutlined.md)
+- [ContactsFilled](ant-design-icons-contactsfilled.md)
+- [ContactsOutlined](ant-design-icons-contactsoutlined.md)
+- [ContainerFilled](ant-design-icons-containerfilled.md)
+- [ContainerOutlined](ant-design-icons-containeroutlined.md)
+- [ControlFilled](ant-design-icons-controlfilled.md)
+- [ControlOutlined](ant-design-icons-controloutlined.md)
+- [CopyFilled](ant-design-icons-copyfilled.md)
+- [CopyOutlined](ant-design-icons-copyoutlined.md)
+- [CopyrightCircleFilled](ant-design-icons-copyrightcirclefilled.md)
+- [CopyrightCircleOutlined](ant-design-icons-copyrightcircleoutlined.md)
+- [CopyrightOutlined](ant-design-icons-copyrightoutlined.md)
+- [CreditCardFilled](ant-design-icons-creditcardfilled.md)
+- [CreditCardOutlined](ant-design-icons-creditcardoutlined.md)
+- [CrownFilled](ant-design-icons-crownfilled.md)
+- [CrownOutlined](ant-design-icons-crownoutlined.md)
+- [CustomerServiceFilled](ant-design-icons-customerservicefilled.md)
+- [CustomerServiceOutlined](ant-design-icons-customerserviceoutlined.md)
+- [DashboardFilled](ant-design-icons-dashboardfilled.md)
+- [DashboardOutlined](ant-design-icons-dashboardoutlined.md)
+- [DashOutlined](ant-design-icons-dashoutlined.md)
+- [DatabaseFilled](ant-design-icons-databasefilled.md)
+- [DatabaseOutlined](ant-design-icons-databaseoutlined.md)
+- [DeepSeekFilled](ant-design-icons-deepseekfilled.md)
+- [DeleteColumnOutlined](ant-design-icons-deletecolumnoutlined.md)
+- [DeleteFilled](ant-design-icons-deletefilled.md)
+- [DeleteOutlined](ant-design-icons-deleteoutlined.md)
+- [DeleteRowOutlined](ant-design-icons-deleterowoutlined.md)
+- [DeliveredProcedureOutlined](ant-design-icons-deliveredprocedureoutlined.md)
+- [DeploymentUnitOutlined](ant-design-icons-deploymentunitoutlined.md)
+- [DesktopOutlined](ant-design-icons-desktopoutlined.md)
+- [DiffFilled](ant-design-icons-difffilled.md)
+- [DiffOutlined](ant-design-icons-diffoutlined.md)
+- [DingdingOutlined](ant-design-icons-dingdingoutlined.md)
+- [DingtalkCircleFilled](ant-design-icons-dingtalkcirclefilled.md)
+- [DingtalkOutlined](ant-design-icons-dingtalkoutlined.md)
+- [DingtalkSquareFilled](ant-design-icons-dingtalksquarefilled.md)
+- [DisconnectOutlined](ant-design-icons-disconnectoutlined.md)
+- [DiscordFilled](ant-design-icons-discordfilled.md)
+- [DiscordOutlined](ant-design-icons-discordoutlined.md)
+- [DislikeFilled](ant-design-icons-dislikefilled.md)
+- [DislikeOutlined](ant-design-icons-dislikeoutlined.md)
+- [DockerOutlined](ant-design-icons-dockeroutlined.md)
+- [DollarCircleFilled](ant-design-icons-dollarcirclefilled.md)
+- [DollarCircleOutlined](ant-design-icons-dollarcircleoutlined.md)
+- [DollarOutlined](ant-design-icons-dollaroutlined.md)
+- [DotChartOutlined](ant-design-icons-dotchartoutlined.md)
+- [DotNetOutlined](ant-design-icons-dotnetoutlined.md)
+- [DoubleLeftOutlined](ant-design-icons-doubleleftoutlined.md)
+- [DoubleRightOutlined](ant-design-icons-doublerightoutlined.md)
+- [DownCircleFilled](ant-design-icons-downcirclefilled.md)
+- [DownCircleOutlined](ant-design-icons-downcircleoutlined.md)
+- [DownloadOutlined](ant-design-icons-downloadoutlined.md)
+- [DownOutlined](ant-design-icons-downoutlined.md)
+- [DownSquareFilled](ant-design-icons-downsquarefilled.md)
+- [DownSquareOutlined](ant-design-icons-downsquareoutlined.md)
+- [DragOutlined](ant-design-icons-dragoutlined.md)
+- [DribbbleCircleFilled](ant-design-icons-dribbblecirclefilled.md)
+- [DribbbleOutlined](ant-design-icons-dribbbleoutlined.md)
+- [DribbbleSquareFilled](ant-design-icons-dribbblesquarefilled.md)
+- [DribbbleSquareOutlined](ant-design-icons-dribbblesquareoutlined.md)
+- [DropboxCircleFilled](ant-design-icons-dropboxcirclefilled.md)
+- [DropboxOutlined](ant-design-icons-dropboxoutlined.md)
+- [DropboxSquareFilled](ant-design-icons-dropboxsquarefilled.md)
+- [EditFilled](ant-design-icons-editfilled.md)
+- [EditOutlined](ant-design-icons-editoutlined.md)
+- [ElevenLabsFilled](ant-design-icons-elevenlabsfilled.md)
+- [EllipsisOutlined](ant-design-icons-ellipsisoutlined.md)
+- [EnterOutlined](ant-design-icons-enteroutlined.md)
+- [EnvironmentFilled](ant-design-icons-environmentfilled.md)
+- [EnvironmentOutlined](ant-design-icons-environmentoutlined.md)
+- [EuroCircleFilled](ant-design-icons-eurocirclefilled.md)
+- [EuroCircleOutlined](ant-design-icons-eurocircleoutlined.md)
+- [EuroOutlined](ant-design-icons-eurooutlined.md)
+- [ExceptionOutlined](ant-design-icons-exceptionoutlined.md)
+- [ExclamationCircleFilled](ant-design-icons-exclamationcirclefilled.md)
+- [ExclamationCircleOutlined](ant-design-icons-exclamationcircleoutlined.md)
+- [ExclamationOutlined](ant-design-icons-exclamationoutlined.md)
+- [ExpandAltOutlined](ant-design-icons-expandaltoutlined.md)
+- [ExpandOutlined](ant-design-icons-expandoutlined.md)
+- [ExperimentFilled](ant-design-icons-experimentfilled.md)
+- [ExperimentOutlined](ant-design-icons-experimentoutlined.md)
+- [ExportOutlined](ant-design-icons-exportoutlined.md)
+- [EyeFilled](ant-design-icons-eyefilled.md)
+- [EyeInvisibleFilled](ant-design-icons-eyeinvisiblefilled.md)
+- [EyeInvisibleOutlined](ant-design-icons-eyeinvisibleoutlined.md)
+- [EyeOutlined](ant-design-icons-eyeoutlined.md)
+- [FacebookFilled](ant-design-icons-facebookfilled.md)
+- [FacebookOutlined](ant-design-icons-facebookoutlined.md)
+- [FallOutlined](ant-design-icons-falloutlined.md)
+- [FastBackwardFilled](ant-design-icons-fastbackwardfilled.md)
+- [FastBackwardOutlined](ant-design-icons-fastbackwardoutlined.md)
+- [FastForwardFilled](ant-design-icons-fastforwardfilled.md)
+- [FastForwardOutlined](ant-design-icons-fastforwardoutlined.md)
+- [FieldBinaryOutlined](ant-design-icons-fieldbinaryoutlined.md)
+- [FieldNumberOutlined](ant-design-icons-fieldnumberoutlined.md)
+- [FieldStringOutlined](ant-design-icons-fieldstringoutlined.md)
+- [FieldTimeOutlined](ant-design-icons-fieldtimeoutlined.md)
+- [FileAddFilled](ant-design-icons-fileaddfilled.md)
+- [FileAddOutlined](ant-design-icons-fileaddoutlined.md)
+- [FileDoneOutlined](ant-design-icons-filedoneoutlined.md)
+- [FileExcelFilled](ant-design-icons-fileexcelfilled.md)
+- [FileExcelOutlined](ant-design-icons-fileexceloutlined.md)
+- [FileExclamationFilled](ant-design-icons-fileexclamationfilled.md)
+- [FileExclamationOutlined](ant-design-icons-fileexclamationoutlined.md)
+- [FileFilled](ant-design-icons-filefilled.md)
+- [FileGifOutlined](ant-design-icons-filegifoutlined.md)
+- [FileImageFilled](ant-design-icons-fileimagefilled.md)
+- [FileImageOutlined](ant-design-icons-fileimageoutlined.md)
+- [FileJpgOutlined](ant-design-icons-filejpgoutlined.md)
+- [FileMarkdownFilled](ant-design-icons-filemarkdownfilled.md)
+- [FileMarkdownOutlined](ant-design-icons-filemarkdownoutlined.md)
+- [FileOutlined](ant-design-icons-fileoutlined.md)
+- [FilePdfFilled](ant-design-icons-filepdffilled.md)
+- [FilePdfOutlined](ant-design-icons-filepdfoutlined.md)
+- [FilePptFilled](ant-design-icons-filepptfilled.md)
+- [FilePptOutlined](ant-design-icons-filepptoutlined.md)
+- [FileProtectOutlined](ant-design-icons-fileprotectoutlined.md)
+- [FileSearchOutlined](ant-design-icons-filesearchoutlined.md)
+- [FileSyncOutlined](ant-design-icons-filesyncoutlined.md)
+- [FileTextFilled](ant-design-icons-filetextfilled.md)
+- [FileTextOutlined](ant-design-icons-filetextoutlined.md)
+- [FileUnknownFilled](ant-design-icons-fileunknownfilled.md)
+- [FileUnknownOutlined](ant-design-icons-fileunknownoutlined.md)
+- [FileWordFilled](ant-design-icons-filewordfilled.md)
+- [FileWordOutlined](ant-design-icons-filewordoutlined.md)
+- [FileZipFilled](ant-design-icons-filezipfilled.md)
+- [FileZipOutlined](ant-design-icons-filezipoutlined.md)
+- [FilterFilled](ant-design-icons-filterfilled.md)
+- [FilterOutlined](ant-design-icons-filteroutlined.md)
+- [FireFilled](ant-design-icons-firefilled.md)
+- [FireOutlined](ant-design-icons-fireoutlined.md)
+- [FlagFilled](ant-design-icons-flagfilled.md)
+- [FlagOutlined](ant-design-icons-flagoutlined.md)
+- [FolderAddFilled](ant-design-icons-folderaddfilled.md)
+- [FolderAddOutlined](ant-design-icons-folderaddoutlined.md)
+- [FolderFilled](ant-design-icons-folderfilled.md)
+- [FolderOpenFilled](ant-design-icons-folderopenfilled.md)
+- [FolderOpenOutlined](ant-design-icons-folderopenoutlined.md)
+- [FolderOutlined](ant-design-icons-folderoutlined.md)
+- [FolderViewOutlined](ant-design-icons-folderviewoutlined.md)
+- [FontColorsOutlined](ant-design-icons-fontcolorsoutlined.md)
+- [FontSizeOutlined](ant-design-icons-fontsizeoutlined.md)
+- [ForkOutlined](ant-design-icons-forkoutlined.md)
+- [FormatPainterFilled](ant-design-icons-formatpainterfilled.md)
+- [FormatPainterOutlined](ant-design-icons-formatpainteroutlined.md)
+- [FormOutlined](ant-design-icons-formoutlined.md)
+- [ForwardFilled](ant-design-icons-forwardfilled.md)
+- [ForwardOutlined](ant-design-icons-forwardoutlined.md)
+- [FrownFilled](ant-design-icons-frownfilled.md)
+- [FrownOutlined](ant-design-icons-frownoutlined.md)
+- [FullscreenExitOutlined](ant-design-icons-fullscreenexitoutlined.md)
+- [FullscreenOutlined](ant-design-icons-fullscreenoutlined.md)
+- [FunctionOutlined](ant-design-icons-functionoutlined.md)
+- [FundFilled](ant-design-icons-fundfilled.md)
+- [FundOutlined](ant-design-icons-fundoutlined.md)
+- [FundProjectionScreenOutlined](ant-design-icons-fundprojectionscreenoutlined.md)
+- [FundViewOutlined](ant-design-icons-fundviewoutlined.md)
+- [FunnelPlotFilled](ant-design-icons-funnelplotfilled.md)
+- [FunnelPlotOutlined](ant-design-icons-funnelplotoutlined.md)
+- [GatewayOutlined](ant-design-icons-gatewayoutlined.md)
+- [GeminiFilled](ant-design-icons-geminifilled.md)
+- [GifOutlined](ant-design-icons-gifoutlined.md)
+- [GiftFilled](ant-design-icons-giftfilled.md)
+- [GiftOutlined](ant-design-icons-giftoutlined.md)
+- [GithubFilled](ant-design-icons-githubfilled.md)
+- [GithubOutlined](ant-design-icons-githuboutlined.md)
+- [GitlabFilled](ant-design-icons-gitlabfilled.md)
+- [GitlabOutlined](ant-design-icons-gitlaboutlined.md)
+- [GlobalOutlined](ant-design-icons-globaloutlined.md)
+- [GoldenFilled](ant-design-icons-goldenfilled.md)
+- [GoldFilled](ant-design-icons-goldfilled.md)
+- [GoldOutlined](ant-design-icons-goldoutlined.md)
+- [GoogleCircleFilled](ant-design-icons-googlecirclefilled.md)
+- [GoogleOutlined](ant-design-icons-googleoutlined.md)
+- [GooglePlusCircleFilled](ant-design-icons-googlepluscirclefilled.md)
+- [GooglePlusOutlined](ant-design-icons-googleplusoutlined.md)
+- [GooglePlusSquareFilled](ant-design-icons-googleplussquarefilled.md)
+- [GoogleSquareFilled](ant-design-icons-googlesquarefilled.md)
+- [GroupOutlined](ant-design-icons-groupoutlined.md)
+- [HarmonyOSOutlined](ant-design-icons-harmonyosoutlined.md)
+- [HddFilled](ant-design-icons-hddfilled.md)
+- [HddOutlined](ant-design-icons-hddoutlined.md)
+- [HeartFilled](ant-design-icons-heartfilled.md)
+- [HeartOutlined](ant-design-icons-heartoutlined.md)
+- [HeatMapOutlined](ant-design-icons-heatmapoutlined.md)
+- [HighlightFilled](ant-design-icons-highlightfilled.md)
+- [HighlightOutlined](ant-design-icons-highlightoutlined.md)
+- [HistoryOutlined](ant-design-icons-historyoutlined.md)
+- [HolderOutlined](ant-design-icons-holderoutlined.md)
+- [HomeFilled](ant-design-icons-homefilled.md)
+- [HomeOutlined](ant-design-icons-homeoutlined.md)
+- [HourglassFilled](ant-design-icons-hourglassfilled.md)
+- [HourglassOutlined](ant-design-icons-hourglassoutlined.md)
+- [Html5Filled](ant-design-icons-html5filled.md)
+- [Html5Outlined](ant-design-icons-html5outlined.md)
+- [HuggingFaceFilled](ant-design-icons-huggingfacefilled.md)
+- [IdcardFilled](ant-design-icons-idcardfilled.md)
+- [IdcardOutlined](ant-design-icons-idcardoutlined.md)
+- [IeCircleFilled](ant-design-icons-iecirclefilled.md)
+- [IeOutlined](ant-design-icons-ieoutlined.md)
+- [IeSquareFilled](ant-design-icons-iesquarefilled.md)
+- [ImportOutlined](ant-design-icons-importoutlined.md)
+- [InboxOutlined](ant-design-icons-inboxoutlined.md)
+- [InfoCircleFilled](ant-design-icons-infocirclefilled.md)
+- [InfoCircleOutlined](ant-design-icons-infocircleoutlined.md)
+- [InfoOutlined](ant-design-icons-infooutlined.md)
+- [InsertRowAboveOutlined](ant-design-icons-insertrowaboveoutlined.md)
+- [InsertRowBelowOutlined](ant-design-icons-insertrowbelowoutlined.md)
+- [InsertRowLeftOutlined](ant-design-icons-insertrowleftoutlined.md)
+- [InsertRowRightOutlined](ant-design-icons-insertrowrightoutlined.md)
+- [InstagramFilled](ant-design-icons-instagramfilled.md)
+- [InstagramOutlined](ant-design-icons-instagramoutlined.md)
+- [InsuranceFilled](ant-design-icons-insurancefilled.md)
+- [InsuranceOutlined](ant-design-icons-insuranceoutlined.md)
+- [InteractionFilled](ant-design-icons-interactionfilled.md)
+- [InteractionOutlined](ant-design-icons-interactionoutlined.md)
+- [IssuesCloseOutlined](ant-design-icons-issuescloseoutlined.md)
+- [ItalicOutlined](ant-design-icons-italicoutlined.md)
+- [JavaOutlined](ant-design-icons-javaoutlined.md)
+- [JavaScriptOutlined](ant-design-icons-javascriptoutlined.md)
+- [KeyOutlined](ant-design-icons-keyoutlined.md)
+- [KubernetesOutlined](ant-design-icons-kubernetesoutlined.md)
+- [LaptopOutlined](ant-design-icons-laptopoutlined.md)
+- [LayoutFilled](ant-design-icons-layoutfilled.md)
+- [LayoutOutlined](ant-design-icons-layoutoutlined.md)
+- [LeftCircleFilled](ant-design-icons-leftcirclefilled.md)
+- [LeftCircleOutlined](ant-design-icons-leftcircleoutlined.md)
+- [LeftOutlined](ant-design-icons-leftoutlined.md)
+- [LeftSquareFilled](ant-design-icons-leftsquarefilled.md)
+- [LeftSquareOutlined](ant-design-icons-leftsquareoutlined.md)
+- [LikeFilled](ant-design-icons-likefilled.md)
+- [LikeOutlined](ant-design-icons-likeoutlined.md)
+- [LineChartOutlined](ant-design-icons-linechartoutlined.md)
+- [LineHeightOutlined](ant-design-icons-lineheightoutlined.md)
+- [LineOutlined](ant-design-icons-lineoutlined.md)
+- [LinkedinFilled](ant-design-icons-linkedinfilled.md)
+- [LinkedinOutlined](ant-design-icons-linkedinoutlined.md)
+- [LinkOutlined](ant-design-icons-linkoutlined.md)
+- [LinuxOutlined](ant-design-icons-linuxoutlined.md)
+- [Loading3QuartersOutlined](ant-design-icons-loading3quartersoutlined.md)
+- [LoadingOutlined](ant-design-icons-loadingoutlined.md)
+- [LockFilled](ant-design-icons-lockfilled.md)
+- [LockOutlined](ant-design-icons-lockoutlined.md)
+- [LoginOutlined](ant-design-icons-loginoutlined.md)
+- [LogoutOutlined](ant-design-icons-logoutoutlined.md)
+- [MacCommandFilled](ant-design-icons-maccommandfilled.md)
+- [MacCommandOutlined](ant-design-icons-maccommandoutlined.md)
+- [MailFilled](ant-design-icons-mailfilled.md)
+- [MailOutlined](ant-design-icons-mailoutlined.md)
+- [ManOutlined](ant-design-icons-manoutlined.md)
+- [MastodonFilled](ant-design-icons-mastodonfilled.md)
+- [MedicineBoxFilled](ant-design-icons-medicineboxfilled.md)
+- [MedicineBoxOutlined](ant-design-icons-medicineboxoutlined.md)
+- [MediumCircleFilled](ant-design-icons-mediumcirclefilled.md)
+- [MediumOutlined](ant-design-icons-mediumoutlined.md)
+- [MediumSquareFilled](ant-design-icons-mediumsquarefilled.md)
+- [MediumWorkmarkOutlined](ant-design-icons-mediumworkmarkoutlined.md)
+- [MehFilled](ant-design-icons-mehfilled.md)
+- [MehOutlined](ant-design-icons-mehoutlined.md)
+- [MenuFoldOutlined](ant-design-icons-menufoldoutlined.md)
+- [MenuOutlined](ant-design-icons-menuoutlined.md)
+- [MenuUnfoldOutlined](ant-design-icons-menuunfoldoutlined.md)
+- [MergeCellsOutlined](ant-design-icons-mergecellsoutlined.md)
+- [MergeFilled](ant-design-icons-mergefilled.md)
+- [MergeOutlined](ant-design-icons-mergeoutlined.md)
+- [MessageFilled](ant-design-icons-messagefilled.md)
+- [MessageOutlined](ant-design-icons-messageoutlined.md)
+- [MetaFilled](ant-design-icons-metafilled.md)
+- [MinusCircleFilled](ant-design-icons-minuscirclefilled.md)
+- [MinusCircleOutlined](ant-design-icons-minuscircleoutlined.md)
+- [MinusOutlined](ant-design-icons-minusoutlined.md)
+- [MinusSquareFilled](ant-design-icons-minussquarefilled.md)
+- [MinusSquareOutlined](ant-design-icons-minussquareoutlined.md)
+- [MistralFilled](ant-design-icons-mistralfilled.md)
+- [MobileFilled](ant-design-icons-mobilefilled.md)
+- [MobileOutlined](ant-design-icons-mobileoutlined.md)
+- [MoneyCollectFilled](ant-design-icons-moneycollectfilled.md)
+- [MoneyCollectOutlined](ant-design-icons-moneycollectoutlined.md)
+- [MonitorOutlined](ant-design-icons-monitoroutlined.md)
+- [MoonFilled](ant-design-icons-moonfilled.md)
+- [MoonOutlined](ant-design-icons-moonoutlined.md)
+- [MoreOutlined](ant-design-icons-moreoutlined.md)
+- [MutedFilled](ant-design-icons-mutedfilled.md)
+- [MutedOutlined](ant-design-icons-mutedoutlined.md)
+- [NetflixFilled](ant-design-icons-netflixfilled.md)
+- [NodeCollapseOutlined](ant-design-icons-nodecollapseoutlined.md)
+- [NodeExpandOutlined](ant-design-icons-nodeexpandoutlined.md)
+- [NodeIndexOutlined](ant-design-icons-nodeindexoutlined.md)
+- [NotificationFilled](ant-design-icons-notificationfilled.md)
+- [NotificationOutlined](ant-design-icons-notificationoutlined.md)
+- [NumberOutlined](ant-design-icons-numberoutlined.md)
+- [OllamaFilled](ant-design-icons-ollamafilled.md)
+- [OneToOneOutlined](ant-design-icons-onetooneoutlined.md)
+- [OpenAIFilled](ant-design-icons-openaifilled.md)
+- [OpenAIOutlined](ant-design-icons-openaioutlined.md)
+- [OrderedListOutlined](ant-design-icons-orderedlistoutlined.md)
+- [PaperClipOutlined](ant-design-icons-paperclipoutlined.md)
+- [PartitionOutlined](ant-design-icons-partitionoutlined.md)
+- [PauseCircleFilled](ant-design-icons-pausecirclefilled.md)
+- [PauseCircleOutlined](ant-design-icons-pausecircleoutlined.md)
+- [PauseOutlined](ant-design-icons-pauseoutlined.md)
+- [PayCircleFilled](ant-design-icons-paycirclefilled.md)
+- [PayCircleOutlined](ant-design-icons-paycircleoutlined.md)
+- [PercentageOutlined](ant-design-icons-percentageoutlined.md)
+- [PerplexityFilled](ant-design-icons-perplexityfilled.md)
+- [PhoneFilled](ant-design-icons-phonefilled.md)
+- [PhoneOutlined](ant-design-icons-phoneoutlined.md)
+- [PicCenterOutlined](ant-design-icons-piccenteroutlined.md)
+- [PicLeftOutlined](ant-design-icons-picleftoutlined.md)
+- [PicRightOutlined](ant-design-icons-picrightoutlined.md)
+- [PictureFilled](ant-design-icons-picturefilled.md)
+- [PictureOutlined](ant-design-icons-pictureoutlined.md)
+- [PieChartFilled](ant-design-icons-piechartfilled.md)
+- [PieChartOutlined](ant-design-icons-piechartoutlined.md)
+- [PinterestFilled](ant-design-icons-pinterestfilled.md)
+- [PinterestOutlined](ant-design-icons-pinterestoutlined.md)
+- [PlayCircleFilled](ant-design-icons-playcirclefilled.md)
+- [PlayCircleOutlined](ant-design-icons-playcircleoutlined.md)
+- [PlaySquareFilled](ant-design-icons-playsquarefilled.md)
+- [PlaySquareOutlined](ant-design-icons-playsquareoutlined.md)
+- [PlusCircleFilled](ant-design-icons-pluscirclefilled.md)
+- [PlusCircleOutlined](ant-design-icons-pluscircleoutlined.md)
+- [PlusOutlined](ant-design-icons-plusoutlined.md)
+- [PlusSquareFilled](ant-design-icons-plussquarefilled.md)
+- [PlusSquareOutlined](ant-design-icons-plussquareoutlined.md)
+- [PoundCircleFilled](ant-design-icons-poundcirclefilled.md)
+- [PoundCircleOutlined](ant-design-icons-poundcircleoutlined.md)
+- [PoundOutlined](ant-design-icons-poundoutlined.md)
+- [PoweroffOutlined](ant-design-icons-poweroffoutlined.md)
+- [PrinterFilled](ant-design-icons-printerfilled.md)
+- [PrinterOutlined](ant-design-icons-printeroutlined.md)
+- [ProductFilled](ant-design-icons-productfilled.md)
+- [ProductOutlined](ant-design-icons-productoutlined.md)
+- [ProfileFilled](ant-design-icons-profilefilled.md)
+- [ProfileOutlined](ant-design-icons-profileoutlined.md)
+- [ProjectFilled](ant-design-icons-projectfilled.md)
+- [ProjectOutlined](ant-design-icons-projectoutlined.md)
+- [PropertySafetyFilled](ant-design-icons-propertysafetyfilled.md)
+- [PropertySafetyOutlined](ant-design-icons-propertysafetyoutlined.md)
+- [PullRequestOutlined](ant-design-icons-pullrequestoutlined.md)
+- [PushpinFilled](ant-design-icons-pushpinfilled.md)
+- [PushpinOutlined](ant-design-icons-pushpinoutlined.md)
+- [PythonOutlined](ant-design-icons-pythonoutlined.md)
+- [QqCircleFilled](ant-design-icons-qqcirclefilled.md)
+- [QqOutlined](ant-design-icons-qqoutlined.md)
+- [QqSquareFilled](ant-design-icons-qqsquarefilled.md)
+- [QrcodeOutlined](ant-design-icons-qrcodeoutlined.md)
+- [QuestionCircleFilled](ant-design-icons-questioncirclefilled.md)
+- [QuestionCircleOutlined](ant-design-icons-questioncircleoutlined.md)
+- [QuestionOutlined](ant-design-icons-questionoutlined.md)
+- [QwenFilled](ant-design-icons-qwenfilled.md)
+- [RadarChartOutlined](ant-design-icons-radarchartoutlined.md)
+- [RadiusBottomleftOutlined](ant-design-icons-radiusbottomleftoutlined.md)
+- [RadiusBottomrightOutlined](ant-design-icons-radiusbottomrightoutlined.md)
+- [RadiusSettingOutlined](ant-design-icons-radiussettingoutlined.md)
+- [RadiusUpleftOutlined](ant-design-icons-radiusupleftoutlined.md)
+- [RadiusUprightOutlined](ant-design-icons-radiusuprightoutlined.md)
+- [ReadFilled](ant-design-icons-readfilled.md)
+- [ReadOutlined](ant-design-icons-readoutlined.md)
+- [ReconciliationFilled](ant-design-icons-reconciliationfilled.md)
+- [ReconciliationOutlined](ant-design-icons-reconciliationoutlined.md)
+- [RedditCircleFilled](ant-design-icons-redditcirclefilled.md)
+- [RedditOutlined](ant-design-icons-redditoutlined.md)
+- [RedditSquareFilled](ant-design-icons-redditsquarefilled.md)
+- [RedEnvelopeFilled](ant-design-icons-redenvelopefilled.md)
+- [RedEnvelopeOutlined](ant-design-icons-redenvelopeoutlined.md)
+- [RedoOutlined](ant-design-icons-redooutlined.md)
+- [ReloadOutlined](ant-design-icons-reloadoutlined.md)
+- [ReplicateFilled](ant-design-icons-replicatefilled.md)
+- [RestFilled](ant-design-icons-restfilled.md)
+- [RestOutlined](ant-design-icons-restoutlined.md)
+- [RetweetOutlined](ant-design-icons-retweetoutlined.md)
+- [RightCircleFilled](ant-design-icons-rightcirclefilled.md)
+- [RightCircleOutlined](ant-design-icons-rightcircleoutlined.md)
+- [RightOutlined](ant-design-icons-rightoutlined.md)
+- [RightSquareFilled](ant-design-icons-rightsquarefilled.md)
+- [RightSquareOutlined](ant-design-icons-rightsquareoutlined.md)
+- [RiseOutlined](ant-design-icons-riseoutlined.md)
+- [RobotFilled](ant-design-icons-robotfilled.md)
+- [RobotOutlined](ant-design-icons-robotoutlined.md)
+- [RocketFilled](ant-design-icons-rocketfilled.md)
+- [RocketOutlined](ant-design-icons-rocketoutlined.md)
+- [RollbackOutlined](ant-design-icons-rollbackoutlined.md)
+- [RotateLeftOutlined](ant-design-icons-rotateleftoutlined.md)
+- [RotateRightOutlined](ant-design-icons-rotaterightoutlined.md)
+- [RubyOutlined](ant-design-icons-rubyoutlined.md)
+- [SafetyCertificateFilled](ant-design-icons-safetycertificatefilled.md)
+- [SafetyCertificateOutlined](ant-design-icons-safetycertificateoutlined.md)
+- [SafetyOutlined](ant-design-icons-safetyoutlined.md)
+- [SaveFilled](ant-design-icons-savefilled.md)
+- [SaveOutlined](ant-design-icons-saveoutlined.md)
+- [ScanOutlined](ant-design-icons-scanoutlined.md)
+- [ScheduleFilled](ant-design-icons-schedulefilled.md)
+- [ScheduleOutlined](ant-design-icons-scheduleoutlined.md)
+- [ScissorOutlined](ant-design-icons-scissoroutlined.md)
+- [SearchOutlined](ant-design-icons-searchoutlined.md)
+- [SecurityScanFilled](ant-design-icons-securityscanfilled.md)
+- [SecurityScanOutlined](ant-design-icons-securityscanoutlined.md)
+- [SelectOutlined](ant-design-icons-selectoutlined.md)
+- [SendOutlined](ant-design-icons-sendoutlined.md)
+- [SettingFilled](ant-design-icons-settingfilled.md)
+- [SettingOutlined](ant-design-icons-settingoutlined.md)
+- [ShakeOutlined](ant-design-icons-shakeoutlined.md)
+- [ShareAltOutlined](ant-design-icons-sharealtoutlined.md)
+- [ShopFilled](ant-design-icons-shopfilled.md)
+- [ShopOutlined](ant-design-icons-shopoutlined.md)
+- [ShoppingCartOutlined](ant-design-icons-shoppingcartoutlined.md)
+- [ShoppingFilled](ant-design-icons-shoppingfilled.md)
+- [ShoppingOutlined](ant-design-icons-shoppingoutlined.md)
+- [ShrinkOutlined](ant-design-icons-shrinkoutlined.md)
+- [SignalFilled](ant-design-icons-signalfilled.md)
+- [SignatureFilled](ant-design-icons-signaturefilled.md)
+- [SignatureOutlined](ant-design-icons-signatureoutlined.md)
+- [SisternodeOutlined](ant-design-icons-sisternodeoutlined.md)
+- [SketchCircleFilled](ant-design-icons-sketchcirclefilled.md)
+- [SketchOutlined](ant-design-icons-sketchoutlined.md)
+- [SketchSquareFilled](ant-design-icons-sketchsquarefilled.md)
+- [SkinFilled](ant-design-icons-skinfilled.md)
+- [SkinOutlined](ant-design-icons-skinoutlined.md)
+- [SkypeFilled](ant-design-icons-skypefilled.md)
+- [SkypeOutlined](ant-design-icons-skypeoutlined.md)
+- [SlackCircleFilled](ant-design-icons-slackcirclefilled.md)
+- [SlackOutlined](ant-design-icons-slackoutlined.md)
+- [SlackSquareFilled](ant-design-icons-slacksquarefilled.md)
+- [SlackSquareOutlined](ant-design-icons-slacksquareoutlined.md)
+- [SlidersFilled](ant-design-icons-slidersfilled.md)
+- [SlidersOutlined](ant-design-icons-slidersoutlined.md)
+- [SmallDashOutlined](ant-design-icons-smalldashoutlined.md)
+- [SmileFilled](ant-design-icons-smilefilled.md)
+- [SmileOutlined](ant-design-icons-smileoutlined.md)
+- [SnapchatFilled](ant-design-icons-snapchatfilled.md)
+- [SnippetsFilled](ant-design-icons-snippetsfilled.md)
+- [SnippetsOutlined](ant-design-icons-snippetsoutlined.md)
+- [SolutionOutlined](ant-design-icons-solutionoutlined.md)
+- [SortAscendingOutlined](ant-design-icons-sortascendingoutlined.md)
+- [SortDescendingOutlined](ant-design-icons-sortdescendingoutlined.md)
+- [SoundFilled](ant-design-icons-soundfilled.md)
+- [SoundOutlined](ant-design-icons-soundoutlined.md)
+- [SplitCellsOutlined](ant-design-icons-splitcellsoutlined.md)
+- [SpotifyFilled](ant-design-icons-spotifyfilled.md)
+- [SpotifyOutlined](ant-design-icons-spotifyoutlined.md)
+- [StarFilled](ant-design-icons-starfilled.md)
+- [StarOutlined](ant-design-icons-staroutlined.md)
+- [StepBackwardFilled](ant-design-icons-stepbackwardfilled.md)
+- [StepBackwardOutlined](ant-design-icons-stepbackwardoutlined.md)
+- [StepForwardFilled](ant-design-icons-stepforwardfilled.md)
+- [StepForwardOutlined](ant-design-icons-stepforwardoutlined.md)
+- [StockOutlined](ant-design-icons-stockoutlined.md)
+- [StopFilled](ant-design-icons-stopfilled.md)
+- [StopOutlined](ant-design-icons-stopoutlined.md)
+- [StrikethroughOutlined](ant-design-icons-strikethroughoutlined.md)
+- [SubnodeOutlined](ant-design-icons-subnodeoutlined.md)
+- [SunFilled](ant-design-icons-sunfilled.md)
+- [SunOutlined](ant-design-icons-sunoutlined.md)
+- [SwapLeftOutlined](ant-design-icons-swapleftoutlined.md)
+- [SwapOutlined](ant-design-icons-swapoutlined.md)
+- [SwapRightOutlined](ant-design-icons-swaprightoutlined.md)
+- [SwitcherFilled](ant-design-icons-switcherfilled.md)
+- [SwitcherOutlined](ant-design-icons-switcheroutlined.md)
+- [SyncOutlined](ant-design-icons-syncoutlined.md)
+- [TableOutlined](ant-design-icons-tableoutlined.md)
+- [TabletFilled](ant-design-icons-tabletfilled.md)
+- [TabletOutlined](ant-design-icons-tabletoutlined.md)
+- [TagFilled](ant-design-icons-tagfilled.md)
+- [TagOutlined](ant-design-icons-tagoutlined.md)
+- [TagsFilled](ant-design-icons-tagsfilled.md)
+- [TagsOutlined](ant-design-icons-tagsoutlined.md)
+- [TaobaoCircleFilled](ant-design-icons-taobaocirclefilled.md)
+- [TaobaoCircleOutlined](ant-design-icons-taobaocircleoutlined.md)
+- [TaobaoOutlined](ant-design-icons-taobaooutlined.md)
+- [TaobaoSquareFilled](ant-design-icons-taobaosquarefilled.md)
+- [TeamOutlined](ant-design-icons-teamoutlined.md)
+- [TelegramFilled](ant-design-icons-telegramfilled.md)
+- [ThreadsFilled](ant-design-icons-threadsfilled.md)
+- [ThunderboltFilled](ant-design-icons-thunderboltfilled.md)
+- [ThunderboltOutlined](ant-design-icons-thunderboltoutlined.md)
+- [TikTokFilled](ant-design-icons-tiktokfilled.md)
+- [TikTokOutlined](ant-design-icons-tiktokoutlined.md)
+- [ToolFilled](ant-design-icons-toolfilled.md)
+- [ToolOutlined](ant-design-icons-tooloutlined.md)
+- [ToTopOutlined](ant-design-icons-totopoutlined.md)
+- [TrademarkCircleFilled](ant-design-icons-trademarkcirclefilled.md)
+- [TrademarkCircleOutlined](ant-design-icons-trademarkcircleoutlined.md)
+- [TrademarkOutlined](ant-design-icons-trademarkoutlined.md)
+- [TransactionOutlined](ant-design-icons-transactionoutlined.md)
+- [TranslationOutlined](ant-design-icons-translationoutlined.md)
+- [TrophyFilled](ant-design-icons-trophyfilled.md)
+- [TrophyOutlined](ant-design-icons-trophyoutlined.md)
+- [TruckFilled](ant-design-icons-truckfilled.md)
+- [TruckOutlined](ant-design-icons-truckoutlined.md)
+- [TwitchFilled](ant-design-icons-twitchfilled.md)
+- [TwitchOutlined](ant-design-icons-twitchoutlined.md)
+- [TwitterCircleFilled](ant-design-icons-twittercirclefilled.md)
+- [TwitterOutlined](ant-design-icons-twitteroutlined.md)
+- [TwitterSquareFilled](ant-design-icons-twittersquarefilled.md)
+- [UnderlineOutlined](ant-design-icons-underlineoutlined.md)
+- [UndoOutlined](ant-design-icons-undooutlined.md)
+- [UngroupOutlined](ant-design-icons-ungroupoutlined.md)
+- [UnlockFilled](ant-design-icons-unlockfilled.md)
+- [UnlockOutlined](ant-design-icons-unlockoutlined.md)
+- [UnorderedListOutlined](ant-design-icons-unorderedlistoutlined.md)
+- [UpCircleFilled](ant-design-icons-upcirclefilled.md)
+- [UpCircleOutlined](ant-design-icons-upcircleoutlined.md)
+- [UploadOutlined](ant-design-icons-uploadoutlined.md)
+- [UpOutlined](ant-design-icons-upoutlined.md)
+- [UpSquareFilled](ant-design-icons-upsquarefilled.md)
+- [UpSquareOutlined](ant-design-icons-upsquareoutlined.md)
+- [UsbFilled](ant-design-icons-usbfilled.md)
+- [UsbOutlined](ant-design-icons-usboutlined.md)
+- [UserAddOutlined](ant-design-icons-useraddoutlined.md)
+- [UserDeleteOutlined](ant-design-icons-userdeleteoutlined.md)
+- [UsergroupAddOutlined](ant-design-icons-usergroupaddoutlined.md)
+- [UsergroupDeleteOutlined](ant-design-icons-usergroupdeleteoutlined.md)
+- [UserOutlined](ant-design-icons-useroutlined.md)
+- [UserSwitchOutlined](ant-design-icons-userswitchoutlined.md)
+- [VerifiedOutlined](ant-design-icons-verifiedoutlined.md)
+- [VerticalAlignBottomOutlined](ant-design-icons-verticalalignbottomoutlined.md)
+- [VerticalAlignMiddleOutlined](ant-design-icons-verticalalignmiddleoutlined.md)
+- [VerticalAlignTopOutlined](ant-design-icons-verticalaligntopoutlined.md)
+- [VerticalLeftOutlined](ant-design-icons-verticalleftoutlined.md)
+- [VerticalRightOutlined](ant-design-icons-verticalrightoutlined.md)
+- [VideoCameraAddOutlined](ant-design-icons-videocameraaddoutlined.md)
+- [VideoCameraFilled](ant-design-icons-videocamerafilled.md)
+- [VideoCameraOutlined](ant-design-icons-videocameraoutlined.md)
+- [WalletFilled](ant-design-icons-walletfilled.md)
+- [WalletOutlined](ant-design-icons-walletoutlined.md)
+- [WarningFilled](ant-design-icons-warningfilled.md)
+- [WarningOutlined](ant-design-icons-warningoutlined.md)
+- [WechatFilled](ant-design-icons-wechatfilled.md)
+- [WechatOutlined](ant-design-icons-wechatoutlined.md)
+- [WechatWorkFilled](ant-design-icons-wechatworkfilled.md)
+- [WechatWorkOutlined](ant-design-icons-wechatworkoutlined.md)
+- [WeiboCircleFilled](ant-design-icons-weibocirclefilled.md)
+- [WeiboCircleOutlined](ant-design-icons-weibocircleoutlined.md)
+- [WeiboOutlined](ant-design-icons-weibooutlined.md)
+- [WeiboSquareFilled](ant-design-icons-weibosquarefilled.md)
+- [WeiboSquareOutlined](ant-design-icons-weibosquareoutlined.md)
+- [WhatsAppOutlined](ant-design-icons-whatsappoutlined.md)
+- [WifiOutlined](ant-design-icons-wifioutlined.md)
+- [WindowsFilled](ant-design-icons-windowsfilled.md)
+- [WindowsOutlined](ant-design-icons-windowsoutlined.md)
+- [WomanOutlined](ant-design-icons-womanoutlined.md)
+- [XFilled](ant-design-icons-xfilled.md)
+- [XOutlined](ant-design-icons-xoutlined.md)
+- [YahooFilled](ant-design-icons-yahoofilled.md)
+- [YahooOutlined](ant-design-icons-yahoooutlined.md)
+- [YoutubeFilled](ant-design-icons-youtubefilled.md)
+- [YoutubeOutlined](ant-design-icons-youtubeoutlined.md)
+- [YuqueFilled](ant-design-icons-yuquefilled.md)
+- [YuqueOutlined](ant-design-icons-yuqueoutlined.md)
+- [ZhihuCircleFilled](ant-design-icons-zhihucirclefilled.md)
+- [ZhihuOutlined](ant-design-icons-zhihuoutlined.md)
+- [ZhihuSquareFilled](ant-design-icons-zhihusquarefilled.md)
+- [ZoomInOutlined](ant-design-icons-zoominoutlined.md)
+- [ZoomOutOutlined](ant-design-icons-zoomoutoutlined.md)
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
+</details>
 
-## Measures the same as
-
-Rhodist measured this component as identical to 1 other component, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [Icon](ant-design-icons-es-components-antdicon-icon.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Icon
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    Icon · ant-design/icons +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    Icon · ant-design/icons: [0.82, 0.67]
-    ActionButton: [0.64, 0.28]
-    ScrollingList.NextButton +1 tied: [0.50, 0.90]
-    ThoughtChain.Item: [0.21, 0.25]
-    NMenuOption: [0.16, 0.82]
-    Steps: [0.16, 0.67]
-    AddButton: [0.09, 0.53]
-    NzSelectClear: [0.08, 0.77]
+    y-axis Scores lower --> Scores higher
+    Icon · ant-design/icons: [0.93, 0.50] radius: 8, color: #1a7f37
+    Icon · ant-design/icons: [0.81, 0.49]
+    AccountBookFilled: [0.81, 0.45]
+    AccountBookOutlined: [0.81, 0.45]
+    AccountBookTwoTone: [0.81, 0.45]
+    AimOutlined: [0.81, 0.45]
+    AlertFilled: [0.81, 0.45]
+    AlertOutlined: [0.81, 0.45]
+    AlertTwoTone: [0.81, 0.45]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is Icon · @ant-design/icons. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Icon · @ant-design/icons](ant-design-icons-es-components-antdicon-icon.md) | @ant-design/icons | React | 73.4 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | — |
+| [AccountBookFilled](ant-design-icons-accountbookfilled.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | Only AccountBookFilled can show content. |
+| [AccountBookOutlined](ant-design-icons-accountbookoutlined.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | Only AccountBookOutlined can show content. |
+| [AccountBookTwoTone](ant-design-icons-accountbooktwotone.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | Only AccountBookTwoTone can show content. |
+| [AimOutlined](ant-design-icons-aimoutlined.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | Only AimOutlined can show content. |
+| [AlertFilled](ant-design-icons-alertfilled.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | Only AlertFilled can show content. |
+| [AlertOutlined](ant-design-icons-alertoutlined.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | Only AlertOutlined can show content. |
+| [AlertTwoTone](ant-design-icons-alerttwotone.md) | @ant-design/icons | React | 70.7 | Both are images. Both can appear only sometimes, and have an image that can take focus, be pressed and carry a label. | Only AlertTwoTone can show content. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 1 | [Icon · @ant-design/icons](ant-design-icons-es-components-antdicon-icon.md) |
-| 0.21 | 1 | [Icon · @ant-design/icons](ant-design-icons-es-components-icon-icon.md) |
-| 0.23 | 1 | [ActionButton](../ant-design-x/ant-design-x-actionbutton.md) |
-| 0.25 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
-| 0.28 | 1 | [ThoughtChain.Item](../ant-design-x/ant-design-x-thoughtchain-item.md) |
-| 0.29 | 1 | [NMenuOption](../tusen-ai-naive-ui/naive-ui-nmenuoption.md) |
-| 0.29 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.29 | 1 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) |
-| 0.29 | 1 | [NzSelectClear](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzselectclear.md) |
-| 0.30 | 1 | [Sparkline](../vendor-chart-kit/vendor-chart-kit-sparkline.md) |
-| 0.30 | 1 | [Loading](../tusen-ai-naive-ui/naive-ui-loading.md) |
-| 0.30 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
-| 0.31 | 1 | [UpNavigationIcon](../leboncoin-spark-android/spark-upnavigationicon.md) |
-| 0.31 | 1 | [ThemingIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-themingicon.md) |
-| 0.31 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
-| 0.31 | 1 | [Input](../tailwindlabs-headlessui/playground-react-input.md) |
-| 0.31 | 1 | [Img](../huntabyte-bits-ui/docs-img.md) |
-| 0.31 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
-| 0.31 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
-| 0.31 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
-| 0.31 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.31 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
-| 0.31 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
-| 0.31 | 1 | [CopyCodeButton](../huntabyte-bits-ui/docs-copycodebutton.md) |
-| 0.31 | 1 | [Button](../tailwindlabs-headlessui/playground-react-button.md) |
-| 0.31 | 1 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) |
-| 0.31 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
-| 0.31 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
-| 0.31 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
-| 0.31 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
-| 0.31 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
-| 0.31 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
-| 0.32 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
-| 0.32 | 1 | [MiniMapNode](../xyflow-xyflow/xyflow-react-minimapnode.md) |
-| 0.32 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
-| 0.32 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/components/AntdIconLight.js`
-- Read on 2026-12-04
-- Fingerprint `fdac6f14cbc1`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

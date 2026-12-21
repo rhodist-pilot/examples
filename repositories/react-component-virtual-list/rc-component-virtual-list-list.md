@@ -1,237 +1,145 @@
 ---
-component: react-component/virtual-list#es/List.js:List
 name: List
 repository: react-component/virtual-list
-origin: installed
-owner: smith3816@gmail.com
-ownerSource: manifest
-version: 1.6.1
-score: 63.65
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 0.7092
-  composition: 1
-  dependencies: 1
-  documentation: 0.4375
-  i18n: 0.5
-  performance: 0.5952
-  resilience: 0.8333
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 10
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - few-inputs
-  - input-documentation
-  - simple-functions
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - react-component/table#es/FixedHolder/index.js:FixedHolder
-  - theKashey/react-remove-scroll#dist/es2019/UI.js:RemoveScroll
-  - react-component/collapse#es/Panel.js:CollapsePanel
-  - react-component/tooltip#es/Tooltip.js:Tooltip
-  - ant-design/x#es/think/Think.js:Think
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: d4cfe3877d1f
+source: es/List.js
+framework: React
+written or installed: installed
+author: smith3816@gmail.com
+score: 72.28
+findings:
+  - component description
+  - empty state handling
+  - error containment
+  - few inputs
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - input naming
+  - null tolerance
+  - pluralization
+  - simple functions
+  - small files
+  - tree shakability
+very similar components: none
+component version: 1.6.1
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # List
 
-[← all components](../../README.md) · 63.6 · react · react-component/virtual-list
+[← all components](../../README.md)
 
-**Author:** <smith3816@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title List
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["List"]{1.000, 0.500, 0.438, 0.000, 0.595, 0.709, 1.000, 0.500, 0.833, 1.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["List"]{1.0000, 0.7313, 0.1905, 0.5952, 0.7095, 1.0000, 0.8000, 0.3056, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 60%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 71% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 50% |
-| Resilience & Error Handling | 0.05 | 50% | 2 of 2 | 83% |
-| Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 20 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, height, itemHeight, fullHeight, style, data, children, itemKey, virtual, direction, scrollWidth, component, onScroll, onVirtualScroll, onVisibleChange, innerProps, extraRender, styles, showScrollBar. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 62 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: prefixCls, className, height, itemHeight, fullHeight, style, data, children, itemKey, virtual, direction, scrollWidth, component, onScroll, onVirtualScroll, onVisibleChange, innerProps, extraRender, styles, showScrollBar. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Usage examples | Documentation | 67% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 2 of 3 found. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, children, data, height, itemHeight, itemKey, component, direction, styles, showScrollBar, onScroll, ref, className, style. _Effort: small._
 
-### Not counted in the score
+#### Resilience & Error Handling
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Empty state.** Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. _Effort: medium._
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 7 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 9 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+#### Performance
 
-## What the linter found
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 47.5 KB of code from outside its repository, most of it from @rc-component/util, react-is, @rc-component/resize-observer. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Bundle size.** The raw bundle is 47787 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
 
-9 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Code Quality
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/List.js:1` | `no-func-assign` | error | '_extends' is a function. |
-| `es/List.js:64` | `react/exhaustive-deps` | error | React Hook useMemo has unnecessary dependency: heights.id |
-| `es/List.js:148` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'heights', 'itemHeight', and 'getKey' |
-| `es/List.js:182` | `react/exhaustive-deps` | error | React Hook useMemo has unnecessary dependency: heightUpdatedMark |
-| `es/List.js:196` | `react/exhaustive-deps` | error | React Hook useLayoutEffect has missing dependencies: 'mergedData', 'heights', 'start', 'itemHeight', and 'getKey' |
-| `es/List.js:294` | `no-extra-boolean-cast` | error | Redundant double negation |
-| `es/List.js:364` | `react/exhaustive-deps` | error | React Hook useLayoutEffect has missing dependencies: 'onRawWheel', and 'onFireFoxScroll' |
-| `es/List.js:383` | `react/exhaustive-deps` | error | React Hook useLayoutEffect has missing dependencies: 'keepInHorizontalRange', 'offsetLeft', and 'triggerScroll' |
-| `es/List.js:422` | `react/exhaustive-deps` | error | React Hook useLayoutEffect has a missing dependency: 'onVisibleChange' |
+- **Complexity.** The most complex function has a cyclomatic complexity of 62. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 446 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Lint violations.** Fix these 9 errors. This does not affect the score. _Effort: medium._
+  - `List.js:1`: '\_extends' is a function.
+  - `List.js:64`: React Hook useMemo has unnecessary dependency: heights.id
+  - `List.js:148`: React Hook useMemo has missing dependencies: 'heights', 'itemHeight', and 'getKey'
+  - `List.js:182`: React Hook useMemo has unnecessary dependency: heightUpdatedMark
+  - `List.js:196`: React Hook useLayoutEffect has missing dependencies: 'mergedData', 'heights', 'start', 'itemHeight', and 'getKey'
+  - `List.js:294`: Redundant double negation
+  - `List.js:364`: React Hook useLayoutEffect has missing dependencies: 'onRawWheel', and 'onFireFoxScroll'
+  - `List.js:383`: React Hook useLayoutEffect has missing dependencies: 'keepInHorizontalRange', 'offsetLeft', and 'triggerScroll'
+  - `List.js:422`: React Hook useLayoutEffect has a missing dependency: 'onVisibleChange'
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-## Could not be checked
+#### API Design
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Input count.** The component takes 21 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input naming.** Rename inputs to follow the org's conventions: extraRender (slot). _Effort: large._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Internationalization
 
-## What it renders
+- **Pluralization.** Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. _Effort: medium._
 
-6 elements, nested 4 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+### Impact
 
-```text
-div                text from computed
-├─ ResizeObserver
-│  └─ Component
-│     └─ Filler    text from prop
-├─ ScrollBar       when inVirtual is true and scrollHeight is greater than height
-└─ ScrollBar       when inVirtual is true and scrollWidth is greater than size.width
+```mermaid
+flowchart LR
+  p0["Filler"] --> c["List"]
+  p1["ResizeObserver"] --> c
+  p2["ScrollBar"] --> c
+  c --> u0["RefOptionList"]
 ```
 
-## What it is built on
+**Components built on List**
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [Filler](rc-component-virtual-list-filler.md) | `./Filler` | 60.7 |
-| ResizeObserver | `@rc-component/resize-observer` | _not audited_ |
-| [ScrollBar](rc-component-virtual-list-scrollbar.md) | `./ScrollBar` | 56.2 |
+- [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md)
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## What is built on it
-
-Fixing this component improves these too. They do not affect this component's own score.
-
-| Component | Score |
-| :--- | ---: |
-| [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) | 65.2 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title List
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     List: [0.93, 0.50] radius: 8, color: #1a7f37
-    FixedHolder: [0.82, 0.30]
-    RemoveScroll: [0.26, 0.90]
-    CollapsePanel: [0.19, 0.44]
-    Tooltip: [0.17, 0.78]
-    Think: [0.15, 0.19]
-    RawListWithRef: [0.15, 0.38]
-    ForwardBubbleList: [0.10, 0.35]
-    Sources: [0.08, 0.18]
+    BaseAnchor: [0.26, 0.40]
+    InfiniteScroll: [0.26, 0.39]
+    NotificationContainer: [0.26, 0.35]
+    NScrollbar: [0.26, 0.34]
+    Scrollbar: [0.26, 0.31]
+    VirtualList: [0.26, 0.41]
+    XScrollbar: [0.26, 0.31]
+    ContextMenuTrigger: [0.21, 0.55]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [BaseAnchor](../rhodist-pilot-naive-ui/naive-ui-baseanchor.md) | naive-ui | Vue | 66.3 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only BaseAnchor can be hidden. Not found in either: what it is for. |
+| [InfiniteScroll](../rhodist-pilot-naive-ui/naive-ui-infinitescroll.md) | naive-ui | Vue | 65.9 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only InfiniteScroll can be hidden. Not found in either: what it is for. |
+| [NotificationContainer](../rhodist-pilot-naive-ui/naive-ui-notificationcontainer.md) | naive-ui | Vue | 63.1 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only NotificationContainer can be hidden. Not found in either: what it is for. |
+| [NScrollbar](../rhodist-pilot-naive-ui/naive-ui-nscrollbar.md) | naive-ui | Vue | 62.7 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only NScrollbar can be hidden. Not found in either: what it is for. |
+| [Scrollbar](../rhodist-pilot-naive-ui/naive-ui-scrollbar.md) | naive-ui | Vue | 60.6 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only Scrollbar can be hidden. Not found in either: what it is for. |
+| [VirtualList](../rhodist-pilot-naive-ui/naive-ui-virtuallist.md) | naive-ui | Vue | 67.2 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only VirtualList can be hidden. Not found in either: what it is for. |
+| [XScrollbar](../rhodist-pilot-naive-ui/naive-ui-xscrollbar.md) | naive-ui | Vue | 60.6 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only XScrollbar can be hidden. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one can scroll. Only ContextMenuTrigger has text that can show content. Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.26 | 1 | [FixedHolder](../react-component-table/rc-component-table-fixedholder.md) |
-| 0.32 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
-| 0.33 | 1 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) |
-| 0.33 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
-| 0.33 | 1 | [Think](../ant-design-x/ant-design-x-think.md) |
-| 0.33 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
-| 0.34 | 1 | [ForwardBubbleList](../ant-design-x/ant-design-x-forwardbubblelist.md) |
-| 0.34 | 1 | [Sources](../ant-design-x/ant-design-x-sources.md) |
-| 0.34 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
-| 0.35 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
-| 0.35 | 1 | [Marquee](../justin-chu-react-fast-marquee/react-fast-marquee-marquee.md) |
-| 0.35 | 1 | [ScrollBar](rc-component-virtual-list-scrollbar.md) |
-| 0.35 | 1 | [ImgCrop](../nanxiaobei-antd-img-crop/antd-img-crop-imgcrop.md) |
-| 0.36 | 1 | [Tabs](../react-component-tabs/rc-component-tabs-tabs.md) |
-| 0.36 | 1 | [ThoughtChain](../ant-design-x/ant-design-x-thoughtchain.md) |
-| 0.36 | 1 | [Filler](rc-component-virtual-list-filler.md) |
-| 0.37 | 1 | [ThoughtChain.Item](../ant-design-x/ant-design-x-thoughtchain-item.md) |
-| 0.37 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
-| 0.37 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
-| 0.37 | 1 | [Collapse](../react-component-collapse/rc-component-collapse-collapse.md) |
-| 0.37 | 1 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) |
-| 0.37 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
-| 0.38 | 1 | [UploadList](../ant-design-ant-design/antd-uploadlist.md) |
-| 0.39 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.39 | 1 | [Notifications](../react-component-notification/rc-component-notification-notifications.md) |
-| 0.39 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
-| 0.39 | 1 | [Cell](../react-component-table/rc-component-table-cell.md) |
-| 0.40 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
-| 0.40 | 1 | [NodeResizeControl](../xyflow-xyflow/xyflow-react-noderesizecontrol.md) |
-| 0.40 | 1 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) |
-| 0.40 | 2 | [NextScript · next](../vercel-next-js/next-nextscript.md), [NextScript · next](../vercel-next-js/next-nextscript.md) |
-| 0.40 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
-| 0.40 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.40 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
-| 0.40 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
-| 0.40 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.41 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
-| 0.41 | 1 | [Bubble](../ant-design-x/ant-design-x-bubble.md) |
-| 0.41 | 1 | [MotionTreeNode](../react-component-tree/rc-component-tree-motiontreenode.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/List.js`
-- Read on 2026-12-04
-- Fingerprint `d4cfe3877d1f`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

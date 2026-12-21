@@ -1,194 +1,119 @@
 ---
-component: mui/base-ui#dialog/portal/DialogPortal.mjs:DialogPortal
 name: DialogPortal
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 64.3
-dimensions:
-  accessibility: null
-  api-design: 0.6
-  code-quality: 0.9167
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: 0
-  performance: 0.8572
-  resilience: 1
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 10
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - input-documentation
-  - test-existence
-  - translatable-text
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - mui/base-ui#combobox/portal/ComboboxPortal.mjs:ComboboxPortal
-  - mui/base-ui#menu/portal/MenuPortal.mjs:MenuPortal
-  - mui/base-ui#navigation-menu/portal/NavigationMenuPortal.mjs:NavigationMenuPortal
-  - mui/base-ui#popover/portal/PopoverPortal.mjs:PopoverPortal
-  - mui/base-ui#preview-card/portal/PreviewCardPortal.mjs:PreviewCardPortal
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 77bb3243df35
+source: dialog/portal/DialogPortal.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 89.26
+findings:
+  - composed content
+  - few runtime dependencies
+  - import hygiene
+  - input defaults
+  - null tolerance
+very similar components: none
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # DialogPortal
 
-[← all components](../../README.md) · 64.3 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title DialogPortal
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["DialogPortal"]{1.000, 0.600, 0.214, 0.000, 0.857, 0.917, 1.000, 0.000, 1.000, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["DialogPortal"]{1.0000, 0.8400, 1.0000, 0.8572, 0.9167, 1.0000, 1.0000, 0.2000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Resilience & Error Handling
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: keepMounted. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: keepMounted. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Missing optional inputs.** Add defensive access for the 4 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-### Not counted in the score
+#### Composition & Integration
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Bundle size | Performance | 48% | Raw bundle is 31253 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+#### API Design
 
-## Could not be checked
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Performance
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 31253 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 5.8 KB of code from outside its repository, most of it from @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-## What it renders
+#### Code Quality
 
-3 elements, nested 3 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Import hygiene.** Replace the 2 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
 
-```text
-DialogPortalContext.Provider
-└─ FloatingPortal             text from computed
-   └─ InternalBackdrop        when mounted is true and modal is true
+### Impact
+
+```mermaid
+flowchart LR
+  p0["DialogPortalContext.Provider"] --> c["DialogPortal"]
+  p1["FloatingPortal"] --> c
+  p2["InternalBackdrop"] --> c
+  c --> u0["AlertDialog.Portal"]
+  c --> u1["Dialog.Portal"]
+  c --> u2["Drawer.Portal"]
 ```
 
-## What it is built on
+**Components built on DialogPortal**
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| DialogPortalContext.Provider | `./DialogPortalContext.mjs` | _not audited_ |
-| [FloatingPortal](base-ui-react-floatingportal.md) | `../../floating-ui-react/index.mjs` | 57.6 |
-| [InternalBackdrop](base-ui-react-internalbackdrop.md) | `../../utils/InternalBackdrop.mjs` | 66.3 |
+- [AlertDialog.Portal](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-portal.md)
+- [Dialog.Portal](../rhodist-pilot-spark-web/spark-ui-components-dialog-portal.md)
+- [Drawer.Portal](../rhodist-pilot-spark-web/spark-ui-components-drawer-portal.md)
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title DialogPortal
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     DialogPortal: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxPortal +5 tied: [0.82, 0.65]
-    RadioButton: [0.69, 0.78]
-    NzGraphDefs: [0.50, 0.87]
-    NzEmptySimple: [0.42, 0.65]
-    NzFormItemFeedbackIcon: [0.36, 0.90]
-    ToastPositioner: [0.18, 0.39]
-    TsConfigProvider: [0.16, 0.55]
-    ImageIcon: [0.08, 0.23]
+    AlertDialog.Portal: [0.71, 0.14]
+    Dialog.Portal: [0.71, 0.14]
+    Drawer.Portal: [0.71, 0.14]
+    ComboboxPortal: [0.67, 0.49]
+    FloatingPortal: [0.67, 0.19]
+    Menu.Portal: [0.67, 0.33]
+    MenuPortal: [0.67, 0.49]
+    NavigationMenuPortal: [0.67, 0.49]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [AlertDialog.Portal](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-portal.md) | @spark-ui/components | React | 67.6 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Not found in either: what it is for. |
+| [Dialog.Portal](../rhodist-pilot-spark-web/spark-ui-components-dialog-portal.md) | @spark-ui/components | React | 67.6 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Not found in either: what it is for. |
+| [Drawer.Portal](../rhodist-pilot-spark-web/spark-ui-components-drawer-portal.md) | @spark-ui/components | React | 67.6 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Not found in either: what it is for. |
+| [ComboboxPortal](base-ui-react-comboboxportal.md) | @base-ui/react | React | 88.6 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Only ComboboxPortal has room for content. Not found in either: what it is for. |
+| [FloatingPortal](base-ui-react-floatingportal.md) | @base-ui/react | React | 71.0 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Only FloatingPortal has room for content. Not found in either: what it is for. |
+| [Menu.Portal](../rhodist-pilot-spark-web/spark-ui-components-menu-portal.md) | @spark-ui/components | React | 79.0 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Only Menu.Portal has room for content. Not found in either: what it is for. |
+| [MenuPortal](base-ui-react-menuportal.md) | @base-ui/react | React | 88.6 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Only MenuPortal has room for content. Not found in either: what it is for. |
+| [NavigationMenuPortal](base-ui-react-navigationmenuportal.md) | @base-ui/react | React | 88.6 | Both can appear elsewhere on the page, and have text that can control another part, take focus and be hidden. | Only NavigationMenuPortal has room for content. Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.04 | 6 | [ComboboxPortal](base-ui-react-comboboxportal.md), [MenuPortal](base-ui-react-menuportal.md), [NavigationMenuPortal](base-ui-react-navigationmenuportal.md), [PopoverPortal](base-ui-react-popoverportal.md), [PreviewCardPortal](base-ui-react-previewcardportal.md), [TooltipPortal](base-ui-react-tooltipportal.md) |
-| 0.05 | 1 | [RadioButton](../ant-design-ant-design/antd-radiobutton.md) |
-| 0.06 | 1 | [NzGraphDefs](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphdefs.md) |
-| 0.06 | 1 | [NzEmptySimple](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptysimple.md) |
-| 0.06 | 1 | [NzFormItemFeedbackIcon](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitemfeedbackicon.md) |
-| 0.07 | 1 | [ToastPositioner](base-ui-react-toastpositioner.md) |
-| 0.07 | 1 | [TsConfigProvider](../tusen-ai-naive-ui/naive-ui-tusimple-theme-tsconfigprovider.md) |
-| 0.07 | 1 | [ImageIcon](../ant-design-x/ant-design-x-imageicon.md) |
-| 0.07 | 1 | [FilterButton](../tusen-ai-naive-ui/naive-ui-filterbutton.md) |
-| 0.08 | 4 | [FormItemCol](../tusen-ai-naive-ui/naive-ui-formitemcol.md), [FormItemGridItem](../tusen-ai-naive-ui/naive-ui-formitemgriditem.md), [FormItemRow](../tusen-ai-naive-ui/naive-ui-formitemrow.md), [Tooltip](../tusen-ai-naive-ui/naive-ui-tooltip.md) |
-| 0.08 | 1 | [AnchorAdapter](../tusen-ai-naive-ui/naive-ui-anchoradapter.md) |
-| 0.08 | 1 | [ListyWithForwardRef](../react-component-listy/rc-component-listy-listywithforwardref.md) |
-| 0.08 | 1 | [NzEmptyDefault](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzemptydefault.md) |
-| 0.09 | 1 | [NzGraphMinimap](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzgraphminimap.md) |
-| 0.10 | 1 | [SelectionMenu](../tusen-ai-naive-ui/naive-ui-selectionmenu.md) |
-| 0.10 | 1 | [PurePanel](../ant-design-ant-design/antd-components-tour-purepanel-purepanel.md) |
-| 0.10 | 2 | [Carousel.NextButton](../leboncoin-spark-web/spark-ui-components-carousel-nextbutton.md), [Carousel.PrevButton](../leboncoin-spark-web/spark-ui-components-carousel-prevbutton.md) |
-| 0.10 | 1 | [DropdownGroup](../tusen-ai-naive-ui/naive-ui-dropdowngroup.md) |
-| 0.11 | 1 | [Menu.Separator](../leboncoin-spark-web/spark-ui-components-menu-separator.md) |
-| 0.11 | 1 | [Progress.Track](../leboncoin-spark-web/spark-ui-components-progress-track.md) |
-| 0.11 | 1 | [CheckboxLabel](../leboncoin-spark-web/spark-ui-components-checkboxlabel.md) |
-| 0.12 | 1 | [BaseAnchor](../tusen-ai-naive-ui/naive-ui-baseanchor.md) |
-| 0.12 | 9 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md), [NzFormSplit](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformsplit.md) and 3 more |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 9. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dialog/portal/DialogPortal.mjs`
-- Read on 2026-12-04
-- Fingerprint `77bb3243df35`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

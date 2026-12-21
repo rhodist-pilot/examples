@@ -4,6 +4,105 @@
 
 Every setting in this organization's contract that differs from Rhodist's default, with each change that set it, newest first. A setting not listed here uses Rhodist's default. Pull request titles and descriptions are shown as they were when this page was last updated.
 
+## `dimensions.accessibility.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.8` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.8` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.api-design.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.7` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.7` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.code-quality.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.7` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.7` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.composition.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.5` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.dependencies.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.7` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.7` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.documentation.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.7` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.7` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.i18n.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.5` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.performance.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.6` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.6` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.resilience.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.5` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.security.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.9` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.9` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.testing.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.6` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.6` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.token-compliance.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.6` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-24 | `0.7` | `0.6` | [#3 Flag token compliance below 0.6](https://github.com/rhodist-pilot/rhodist-results/pull/3) by @ddamato, with no approvals | Our themes resolve most colors through one wrapper token, so 0.7 flags components that are fine. |
+| 2026-10-13 | not set | `0.7` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `dimensions.versioning.threshold`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `0.5` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `0.5` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `orgConfig.accessibilityResults`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `null` | not set | pushed directly by Donnie D'Amato, without review | Remove contract settings Rhodist no longer reads, and refresh its comments |
+| 2026-10-13 | not set | `null` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
 ## `dimensions.dependencies.rules.peer-dependency-correctness.weight`
 
 | When | From | To | Decided by | Why |
@@ -212,8 +311,14 @@ Every setting in this organization's contract that differs from Rhodist's defaul
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-10-24 | `1` | `1.5` | [#4 Weigh semantic elements at 1.5](https://github.com/rhodist-pilot/rhodist-results/pull/4) by @ddamato, with no approvals | A generic container dressed up with a role is the commonest accessibility defect in our components. |
 
-## `dimensions.token-compliance.threshold`
+## `orgConfig.namingConventions.event`
 
 | When | From | To | Decided by | Why |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-10-24 | `0.7` | `0.6` | [#3 Flag token compliance below 0.6](https://github.com/rhodist-pilot/rhodist-results/pull/3) by @ddamato, with no approvals | Our themes resolve most colors through one wrapper token, so 0.7 flags components that are fine. |
+| 2026-10-13 | `"^(on[A-Za-z]\|action$\|\\w+Action$)"` | `"^on[A-Z]"` | pushed directly by rhodist[bot], without review | Add the starter contract |
+
+## `orgConfig.namingConventions.slot`
+
+| When | From | To | Decided by | Why |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-10-13 | not set | `"^(children\|render[A-Z]\\w*)$"` | pushed directly by rhodist[bot], without review | Add the starter contract |

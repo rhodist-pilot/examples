@@ -1,214 +1,129 @@
 ---
-component: react-component/qrcode#es/QRCodeCanvas.js:QRCodeCanvas
 name: QRCodeCanvas
 repository: react-component/qrcode
-origin: installed
-owner: null
-ownerSource: null
-version: 2.0.0
-score: 65.02
-dimensions:
-  accessibility: 0.7692
-  api-design: 0.58
-  code-quality: 0.8292
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: null
-  performance: 0.6667
-  resilience: 0.7333
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 13
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - input-documentation
-  - required-input-defaults
-  - semantic-elements
-  - simple-functions
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - react-component/cascader#es/OptionList/List.js:RawOptionList
-  - react-component/notification#es/NotificationList/Content.js:Content
-  - tusen-ai/naive-ui#src/legacy-grid/src/Col.tsx:Col
-  - react-component/qrcode#es/QRCodeSVG.js:QRCodeSVG
-  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 5fc4b679cd84
+source: es/QRCodeCanvas.js
+framework: React
+written or installed: installed
+owner: none
+score: 72.28
+findings:
+  - component description
+  - composed content
+  - few inputs
+  - import hygiene
+  - input documentation
+  - required input defaults
+  - semantic elements
+  - simple functions
+  - tree shakability
+  - typed inputs
+very similar components: none
+component version: 2.0.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # QRCodeCanvas
 
-[← all components](../../README.md) · 65.0 · react · react-component/qrcode
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title QRCodeCanvas
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["QRCodeCanvas"]{0.769, 1.000, 0.580, 0.214, 0.000, 0.667, 0.829, 1.000, 0.733, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["QRCodeCanvas"]{0.7692, 1.0000, 0.5800, 0.0000, 0.6667, 0.8292, 1.0000, 0.7333, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 3 of 4 | 77%, below threshold |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 58%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 67% |
-| Code Quality | 0.08 | 70% | 4 of 6 | 83% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 73% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: value, size, level, bgColor, fgColor, includeMargin, minVersion, marginSize, style, imageSettings, boostLevel. |
-| Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: value, size, level, bgColor, fgColor, includeMargin, minVersion, marginSize, style, imageSettings, boostLevel. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Missing required inputs | Resilience & Error Handling | 20% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'value', 'marginSize', 'style', 'boostLevel', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Complexity | Code Quality | 65% | No function in the component is too complex to follow. | The most complex function scores 17 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: value, size, level, bgColor, fgColor, includeMargin, minVersion, marginSize, style, imageSettings, boostLevel. _Effort: small._
 
-### Not counted in the score
+#### API Design
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Typed inputs.** Add types to every public input. Untyped: value, size, level, bgColor, fgColor, includeMargin, minVersion, marginSize, style, imageSettings, boostLevel. _Effort: medium._
+- **Input count.** The component takes 11 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Bundle size | Performance | 15% | Raw bundle is 41590 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
+#### Performance
 
-## Could not be checked
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Bundle size.** The raw bundle is 41590 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 5786 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 1.8 KB of code from outside its repository, most of it from @babel/runtime. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Resilience & Error Handling
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'value', 'marginSize', 'style', 'boostLevel', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
 
-## What it renders
+#### Composition & Integration
 
-2 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-```text
-Fragment
-└─ canvas  role="img"
+#### Accessibility
+
+- **Semantic elements.** Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. _Effort: medium._
+
+#### Code Quality
+
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Complexity.** The most complex function has a cyclomatic complexity of 17. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  c["QRCodeCanvas"] --> u0["QRCode"]
 ```
 
-## What it is built on
+**Components built on QRCodeCanvas**
 
-This component renders no other component.
+- [QRCode](../rhodist-pilot-ant-design/antd-qrcode.md)
 
-## What is built on it
-
-Fixing this component improves these too. They do not affect this component's own score.
-
-| Component | Score |
-| :--- | ---: |
-| [QRCode](../ant-design-ant-design/antd-qrcode.md) | 70.6 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title QRCodeCanvas
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     QRCodeCanvas: [0.93, 0.50] radius: 8, color: #1a7f37
-    RawOptionList: [0.82, 0.34]
-    Content: [0.62, 0.51]
-    Col: [0.37, 0.62]
-    QRCodeSVG: [0.35, 0.52]
-    GroupHeaderWithRef: [0.23, 0.10]
-    TabPane: [0.22, 0.21]
-    ComboboxInput: [0.15, 0.32]
-    Badge: [0.08, 0.70]
+    WaAvatar: [0.65, 0.57]
+    FileUpload.PreviewImage: [0.64, 0.67]
+    NzQrcodeCanvas: [0.64, 0.23]
+    NzAvatar: [0.54, 0.51]
+    NzListItemMetaAvatar: [0.54, 0.43]
+    Avatar: [0.51, 0.62]
+    Avatar.Group: [0.51, 0.51]
+    Avatar.Image: [0.50, 0.65]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both have an image that can load something, show an image or media, carry a label and show content. | Only WaAvatar has room for content. Not found in this one: what it is for. |
+| [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Not found in either: what it is for. |
+| [NzQrcodeCanvas](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Not found in this one: what it is for. |
+| [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only NzAvatar has text that can show content, and has room for content. Not found in either: what it is for. |
+| [NzListItemMetaAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only NzListItemMetaAvatar has text that can show content, and has room for content. Not found in either: what it is for. |
+| [Avatar](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only Avatar has text that can show content, and has an image in text. Not found in this one: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only Avatar.Group has text that can show content, and has an image in text. Not found in either: what it is for. |
+| [Avatar.Image](../rhodist-pilot-spark-web/spark-ui-components-avatar-image.md) | @spark-ui/components | React | 81.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only Avatar.Image has an image that can be hidden. Not found in this one: what it is for. Not found in Avatar.Image: what it is for and what it is made of. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.19 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
-| 0.20 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
-| 0.21 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.22 | 1 | [QRCodeSVG](rc-component-qrcode-qrcodesvg.md) |
-| 0.22 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.22 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.23 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.23 | 1 | [Badge](../tusen-ai-naive-ui/naive-ui-badge.md) |
-| 0.23 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
-| 0.24 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
-| 0.25 | 1 | [QrCode](../tusen-ai-naive-ui/naive-ui-qrcode.md) |
-| 0.25 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.25 | 1 | [Affix](../tusen-ai-naive-ui/naive-ui-affix.md) |
-| 0.25 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.25 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
-| 0.25 | 1 | [NzSliderTrack](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzslidertrack.md) |
-| 0.25 | 1 | [SelectItem](../mui-base-ui/base-ui-react-selectitem.md) |
-| 0.26 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
-| 0.26 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.26 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
-| 0.26 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
-| 0.26 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
-| 0.26 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
-| 0.26 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.26 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.26 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
-| 0.26 | 1 | [TransferListItem · naive-ui](../tusen-ai-naive-ui/naive-ui-src-legacy-transfer-src-transferlistitem-transferlistitem.md) |
-| 0.26 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.26 | 1 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) |
-| 0.26 | 1 | [PairPreset](../tusen-ai-naive-ui/naive-ui-pairpreset.md) |
-| 0.26 | 1 | [ColorInput](../tusen-ai-naive-ui/naive-ui-colorinput.md) |
-| 0.26 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
-| 0.26 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
-| 0.27 | 1 | [InputPreset](../tusen-ai-naive-ui/naive-ui-inputpreset.md) |
-| 0.27 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
-| 0.27 | 1 | [ColorPickerSwatches](../tusen-ai-naive-ui/naive-ui-colorpickerswatches.md) |
-| 0.27 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.27 | 1 | [DropdownMenu](../tusen-ai-naive-ui/naive-ui-dropdownmenu.md) |
-| 0.27 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
-| 0.27 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
-
-## Where these numbers came from
-
-- Source: `es/QRCodeCanvas.js`
-- Read on 2026-12-04
-- Fingerprint `5fc4b679cd84`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

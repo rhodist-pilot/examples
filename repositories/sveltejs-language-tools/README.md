@@ -1,7 +1,7 @@
 # sveltejs/language-tools
 
-[← all repositories](../../README.md) · 1 component · average score 56.6 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 65.4
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [Src](svelte-check-src.md) | `svelte-check` | 56.6 | 11 |
+| [Src](svelte-check-src.md) | `svelte-check` | 65.4 | 7 |

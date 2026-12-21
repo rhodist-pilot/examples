@@ -1,248 +1,500 @@
 ---
-components: 8165
-pages: 8146
-repositories: 88
-score: 63.91
-withFindings: 8164
-dimensions:
-  accessibility:
-    mean: 0.7113
-    below: 3424
-    scored: 4600
-  api-design:
-    mean: 0.5494
-    below: 5024
-    scored: 8165
-  code-quality:
-    mean: 0.9548
-    below: 262
-    scored: 8165
-  composition:
-    mean: 0.7414
-    below: 2588
-    scored: 8165
-  dependencies:
-    mean: 0.9762
-    below: 317
-    scored: 8165
-  documentation:
-    mean: 0.1837
-    below: 7900
-    scored: 8165
-  i18n:
-    mean: 0.413
-    below: 949
-    scored: 1705
-  performance:
-    mean: 0.6809
-    below: 2100
-    scored: 8165
-  resilience:
-    mean: 0.2013
-    below: 4473
-    scored: 5776
-  security:
-    mean: 0.9934
-    below: 327
-    scored: 8165
-  testing:
-    mean: 0.1572
-    below: 6792
-    scored: 8165
-  token-compliance:
-    mean: 0.9853
-    below: 151
-    scored: 8165
-  versioning:
-    mean: 0.9973
-    below: 1
-    scored: 1656
-resembling:
-  within: 0.1
-  components: 6307
-  of: 8146
-closest:
-  - - acme/design-system#calibration-lit/src/Button/Button.ts:Button
-    - acme/design-system#calibration-webcomponents/src/Button/Button.ts:Button
-  - - adobe/react-spectrum#src/PressResponder.tsx:ClearPressResponder
-    - leboncoin/spark-web#packages/components/src/form-field/FormFieldProvider.tsx:FormFieldProvider
-  - - adobe/react-spectrum#src/PressResponder.tsx:ClearPressResponder
-    - leboncoin/spark-web#packages/components/src/radio-group/RadioGroupProvider.tsx:RadioGroupProvider
-  - - angular/angular#fesm2022/testing.mjs:DirectiveTestHost
-    - sveltejs/language-tools#dist/src/index.js:Src
-  - - angular/components#fesm2022/table.mjs:CdkFooterRow
-    - angular/components#fesm2022/table.mjs:CdkHeaderRow
-  - - angular/components#fesm2022/table.mjs:CdkFooterRow
-    - angular/components#fesm2022/table.mjs:CdkRow
-  - - angular/components#fesm2022/table.mjs:CdkHeaderRow
-    - angular/components#fesm2022/table.mjs:CdkRow
-  - - ant-design/ant-design-icons#es/components/AntdIcon.js:Icon
-    - ant-design/ant-design-icons#es/components/AntdIconLight.js:Icon
-  - - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
-    - ant-design/ant-design-icons#es/icons/AccountBookOutlined.js:AccountBookOutlined
-  - - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
-    - ant-design/ant-design-icons#es/icons/AccountBookTwoTone.js:AccountBookTwoTone
-unreadable: 0
-withheldFromComparison: 0
-folded: 0
-contract: 0.1.0
-rhodist: source-144cbd3ed743
-rose: 962
-fell: 296
-added: 6
-removed: 0
+date: 2026-12-21
+repositories: 100
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+written by the organization:
+  components: 3377
+  average: 69.6
+installed from a package:
+  components: 17278
+  average: 77.7
 ---
 
-# Component audit
+## Quality
 
-8165 components, with an average score of 63.9. 8164 have at least one finding. Scored against contract 0.1.0 on 2026-12-04.
+### Components the organization wrote
 
-## Since the last report
+#### Scores by dimension
 
-8140 components are in both reports: 962 scored higher and 296 lower. 6 are new. 19 more are other versions or copies of components counted here, and are not compared on their own. The average score went from 63.6 to 63.9. Of that change, +0.3 came from changes to the components in both reports, and 0.0 from components arriving and leaving.
+| Dimension | Average score | Previous score | Components meeting expectations | Most common finding | Improvable components | Effort |
+| :--- | ---: | ---: | ---: | :--- | ---: | :--- |
+| Documentation | 25.1 | — | 1% | Component description | 3115 | Small |
+| Testing | 38.1 | — | <1% | Edge-case tests | 3374 | Medium |
+| Internationalization | 42.6 | — | 32% | Translatable text | 641 | Medium |
+| Resilience & Error Handling | 43.3 | — | 20% | Missing optional inputs | 1395 | Medium |
+| Performance | 58.4 | — | 30% | Runtime dependencies | 2368 | Large |
+| Composition & Integration | 68.4 | — | 30% | Composed content | 1947 | Large |
+| API Design | 72.3 | — | 15% | Element access | 1568 | Medium |
+| Accessibility | 89.8 | — | 68% | Semantic elements | 157 | Medium |
+| Code Quality | 93.5 | — | 50% | Import hygiene | 1012 | Small |
+| Dependencies | 94.5 | — | 82% | Dependency tree size | 473 | Large |
+| Design Token Compliance | 96.9 | — | 94% | Hardcoded values | 192 | Small |
+| Security | 98.6 | — | 91% | Raw markup | 208 | Medium |
+| Versioning & Stability | 99.5 | — | 99% | Deprecations | 19 | Small |
 
-For which components changed and why, see [progress since the last report](progress.md).
+#### Scores by package
 
-## Quick wins
+<details>
+<summary>139 packages, lowest average score first</summary>
 
-### Closest pairs
+| Package | Repository | Components | Average score | Previous score | Unused components can be left out |
+| :--- | :--- | ---: | ---: | ---: | :--- |
+| `@fixture/scoring-button-bad` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 33.4 | — | No |
+| `playground-react` | [rhodist-pilot/headlessui](repositories/rhodist-pilot-headlessui/README.md) | 54 | 50.4 | — | Not checked |
+| `catalog` | [rhodist-pilot/spark-android](repositories/rhodist-pilot-spark-android/README.md) | 5 | 51.4 | — | Not checked |
+| `@repo/ssr-testing` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 58 | 52.3 | — | Not checked |
+| `playground-vue` | [rhodist-pilot/headlessui](repositories/rhodist-pilot-headlessui/README.md) | 35 | 57.3 | — | Not checked |
+| `spark-catalog` | [rhodist-pilot/spark-android](repositories/rhodist-pilot-spark-android/README.md) | 189 | 58.1 | — | Not checked |
+| `spark` | [rhodist-pilot/spark-web](repositories/rhodist-pilot-spark-web/README.md) | 74 | 58.6 | — | Not checked |
+| `docs` | [rhodist-pilot/bits-ui](repositories/rhodist-pilot-bits-ui/README.md) | 269 | 58.8 | — | Not checked |
+| `@radix-ui/react-menu` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 16 | 58.9 | — | Yes |
+| `@radix-ui/react-roving-focus` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 2 | 60.5 | — | Yes |
+| `@acme/storefront` | [rhodist-pilot/acme-storefront](repositories/rhodist-pilot-acme-storefront/README.md) | 5 | 61.0 | — | Not checked |
+| `@spark-ui/icons` | [rhodist-pilot/spark-web](repositories/rhodist-pilot-spark-web/README.md) | 197 | 61.9 | — | Yes |
+| `AcmeBanner` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 63.1 | — | Yes |
+| `spark-core` | [rhodist-pilot/spark-android](repositories/rhodist-pilot-spark-android/README.md) | 24 | 64.1 | — | No |
+| `@radix-ui/react-switch` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 5 | 64.2 | — | Yes |
+| `@radix-ui/react-checkbox` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 5 | 64.7 | — | Yes |
+| `@radix-ui/react-direction` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 65.0 | — | Yes |
+| `@radix-ui/react-toast` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 7 | 65.5 | — | Yes |
+| `@naive-ui/tusimple-theme` | [rhodist-pilot/naive-ui](repositories/rhodist-pilot-naive-ui/README.md) | 1 | 65.8 | — | No |
+| — | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 66.0 | — | No |
+| `@radix-ui/react-scroll-area` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 6 | 66.0 | — | Yes |
+| `bits-ui` | [rhodist-pilot/bits-ui](repositories/rhodist-pilot-bits-ui/README.md) | 227 | 66.3 | — | Yes |
+| `@acme/react` | [rhodist-pilot/acme-design-system](repositories/rhodist-pilot-acme-design-system/README.md) | 13 | 66.5 | — | Yes |
+| `naive-ui` | [rhodist-pilot/naive-ui](repositories/rhodist-pilot-naive-ui/README.md) | 283 | 66.7 | — | No |
+| `SparkComponentSwitch` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 1 | 67.6 | — | Yes |
+| `@radix-ui/react-hover-card` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 5 | 67.9 | — | Yes |
+| `@radix-ui/react-popper` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 4 | 68.1 | — | Yes |
+| `SparkComponentStepper` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 1 | 69.5 | — | Yes |
+| `@radix-ui/react-slider` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 7 | 70.0 | — | Yes |
+| `@radix-ui/react-select` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 18 | 70.1 | — | Yes |
+| `@repo/storybook` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 70.1 | — | Not checked |
+| `AcmeTag` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 2 | 70.2 | — | Yes |
+| `AcmeRatingKit` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 2 | 70.3 | — | Yes |
+| `ng-zorro-antd` | [rhodist-pilot/ng-zorro-antd](repositories/rhodist-pilot-ng-zorro-antd/README.md) | 260 | 70.5 | — | No |
+| `@radix-ui/react-radio-group` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 11 | 70.6 | — | Yes |
+| `@radix-ui/react-context-menu` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 16 | 70.8 | — | Yes |
+| `@radix-ui/react-menubar` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 17 | 71.0 | — | Yes |
+| `tests` | [rhodist-pilot/bits-ui](repositories/rhodist-pilot-bits-ui/README.md) | 165 | 71.2 | — | Not checked |
+| `@radix-ui/react-navigation-menu` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 9 | 72.1 | — | Yes |
+| `SparkComponentAvatar` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 3 | 72.2 | — | Yes |
+| `@fixture/installed-storefront` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 72.3 | — | No |
+| `@headlessui/react` | [rhodist-pilot/headlessui](repositories/rhodist-pilot-headlessui/README.md) | 50 | 72.3 | — | Yes |
+| `@radix-ui/react-tooltip` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 6 | 72.5 | — | Yes |
+| `@radix-ui/react-dropdown-menu` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 16 | 72.5 | — | Yes |
+| `@radix-ui/react-form` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 7 | 72.6 | — | Yes |
+| `@radix-ui/react-focus-scope` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 2 | 72.6 | — | Yes |
+| `@radix-ui/react-password-toggle-field` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 4 | 72.7 | — | Yes |
+| `acme-field-views` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 72.7 | — | Yes |
+| `@radix-ui/react-popover` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 9 | 72.8 | — | Yes |
+| `@radix-ui/react-one-time-password-field` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 3 | 72.9 | — | Yes |
+| `@fixture/feature-npm-delivered` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 2 | 73.2 | — | Yes |
+| `@radix-ui/react-alert-dialog` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 9 | 73.3 | — | Yes |
+| `@awesome.me/webawesome` | [rhodist-pilot/webawesome](repositories/rhodist-pilot-webawesome/README.md) | 83 | 73.6 | — | No |
+| `AcmeUI` | [rhodist-pilot/acme-ios](repositories/rhodist-pilot-acme-ios/README.md) | 2 | 73.9 | — | Yes |
+| `antd` | [rhodist-pilot/ant-design](repositories/rhodist-pilot-ant-design/README.md) | 229 | 74.0 | — | Yes |
+| `@radix-ui/react-dialog` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 8 | 74.1 | — | Yes |
+| `acme-field` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 74.1 | — | Yes |
+| `@radix-ui/react-avatar` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 3 | 74.3 | — | Yes |
+| `@radix-ui/react-accordion` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 5 | 74.3 | — | Yes |
+| `@fixture/feature-react-composition` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 4 | 74.5 | — | Yes |
+| `@radix-ui/react-dismissable-layer` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 2 | 74.6 | — | Yes |
+| `@radix-ui/react-toolbar` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 6 | 74.6 | — | Yes |
+| `@fixture/feature-rendered-by-tag` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 4 | 75.5 | — | Yes |
+| `SparkComponentProgressTracker` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 5 | 75.8 | — | Yes |
+| `@radix-ui/react-label` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 75.9 | — | Yes |
+| `@radix-ui/react-primitive` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 75.9 | — | Yes |
+| `@radix-ui/react-visually-hidden` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 75.9 | — | Yes |
+| `@radix-ui/react-toggle-group` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 2 | 76.2 | — | Yes |
+| `SparkComponentTextInput` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 7 | 76.2 | — | Yes |
+| `@fixture/feature-unshipped-demo` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 76.5 | — | Yes |
+| `SparkComponentRadioButton` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 76.7 | — | Yes |
+| `@radix-ui/react-accessible-icon` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 76.7 | — | Yes |
+| `SparkComponentButton` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 6 | 76.7 | — | Yes |
+| `@fixture/feature-stated-role` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 3 | 76.9 | — | Yes |
+| `SparkComponentSlider` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 1 | 76.9 | — | Yes |
+| `SparkComponentChip` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 76.9 | — | Yes |
+| `@radix-ui/react-collapsible` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 3 | 76.9 | — | Yes |
+| `SparkComponentFileUpload` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 8 | 76.9 | — | Yes |
+| `@radix-ui/react-aspect-ratio` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 77.3 | — | Yes |
+| `@radix-ui/react-progress` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 2 | 77.5 | — | Yes |
+| `SparkDemo` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 54 | 77.5 | — | Yes |
+| `@fixture/feature-barrel-compound` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 3 | 77.6 | — | Yes |
+| `@spark-ui/components` | [rhodist-pilot/spark-web](repositories/rhodist-pilot-spark-web/README.md) | 310 | 78.1 | — | No |
+| `@radix-ui/react-announce` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 78.2 | — | Yes |
+| `@radix-ui/react-tabs` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 4 | 78.7 | — | Yes |
+| `SparkComponentInputOTP` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 78.9 | — | Yes |
+| `SparkComponentDotsIndicator` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 79.3 | — | Yes |
+| `@radix-ui/react-portal` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 79.5 | — | Yes |
+| `Spark` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 68 | 79.6 | — | Yes |
+| `SparkComponentSnackbar` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 79.9 | — | Yes |
+| `@headlessui/vue` | [rhodist-pilot/headlessui](repositories/rhodist-pilot-headlessui/README.md) | 46 | 79.9 | — | Yes |
+| `SparkComponentPopover` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 1 | 79.9 | — | Not checked |
+| `@fixture/feature-lit-base-class` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 3 | 80.2 | — | Yes |
+| `@fixture/feature-npm-peers` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 80.5 | — | Yes |
+| `SparkComponentCheckbox` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 1 | 80.5 | — | Yes |
+| `SparkComponentTag` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 80.8 | — | Yes |
+| `@fixture/feature-markdown-outliers` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 2 | 80.9 | — | Yes |
+| `SparkComponentCard` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 81.2 | — | Yes |
+| `SparkComponentFormField` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 81.4 | — | Yes |
+| `SparkComponentTab` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 10 | 81.5 | — | Yes |
+| `SparkComponentDivider` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 81.7 | — | Yes |
+| `SparkComponentTextLink` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 82.0 | — | Yes |
+| `@fixture/feature-react-wrapper` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 2 | 82.2 | — | Yes |
+| `spark` | [rhodist-pilot/spark-android](repositories/rhodist-pilot-spark-android/README.md) | 283 | 82.2 | — | No |
+| `@radix-ui/react-arrow` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 82.7 | — | Yes |
+| `SparkComponentSelectionControls` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 6 | 82.8 | — | Yes |
+| `SparkComponentBadge` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 83.0 | — | Yes |
+| `SparkComponentIcon` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 83.2 | — | Yes |
+| `SparkComponentCircularMeter` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 1 | 83.4 | — | Yes |
+| `@fixture/feature-rhodist-ignore` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 83.5 | — | Yes |
+| `SparkComponentRating` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 5 | 83.5 | — | Yes |
+| `SparkCommon` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 9 | 83.9 | — | Yes |
+| `SparkComponentSpinner` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 85.2 | — | Yes |
+| `@radix-ui/react-toggle` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 85.4 | — | Yes |
+| `@fixture/scoring-layout-primitive` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 85.7 | — | Yes |
+| `SparkComponentSegmentedControl` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 4 | 85.7 | — | Yes |
+| `@fixture/feature-vue-imported-props` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 86.1 | — | Yes |
+| `@radix-ui/react-separator` | [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 1 | 86.9 | — | Yes |
+| `SparkComponentSegmentedGauge` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 2 | 87.1 | — | Yes |
+| `@fixture/feature-vue-indirection` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 2 | 87.2 | — | Yes |
+| `@fixture/feature-vue-jsx` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 2 | 88.3 | — | Yes |
+| `@fixture/feature-vue-scss` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 88.6 | — | Yes |
+| `SparkComponentProgressBar` | [rhodist-pilot/spark-ios](repositories/rhodist-pilot-spark-ios/README.md) | 4 | 90.0 | — | Yes |
+| `AcmeButtonUIKit` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 91.1 | — | Yes |
+| `AcmeButton` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 92.0 | — | Yes |
+| `@fixture/feature-vue-compound` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 3 | 92.0 | — | Yes |
+| `acme-button-views` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 93.0 | — | Yes |
+| `acme-button` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 94.1 | — | Yes |
+| `@fixture/scoring-date-picker` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 94.6 | — | Yes |
+| `@fixture/calibration-lit` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 95.1 | — | Yes |
+| `@fixture/feature-webcomponents-host` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 95.5 | — | Yes |
+| `@fixture/calibration-angular` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 95.8 | — | Yes |
+| `@fixture/calibration-webcomponents` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 95.8 | — | Yes |
+| `@fixture/feature-angular-host` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 96.2 | — | Yes |
+| `@fixture/calibration-react` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 96.6 | — | Yes |
+| `@fixture/calibration-svelte` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 97.2 | — | Yes |
+| `@fixture/calibration-svelte4` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 97.9 | — | Yes |
+| `@fixture/calibration-vue` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 97.9 | — | Yes |
+| `@fixture/scoring-button-good` | [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 99.4 | — | Yes |
 
-The pairs of components that are most alike, closest first. A smaller distance means more alike. A pair may be one component built twice, or two components that should be made more different. Rhodist can measure how alike they are, but not what each is for, so deciding which is your call. Each component's page lists every component it is close to.
+</details>
 
-| Component | Score | Closest to | Score | Distance |
-| :--- | ---: | :--- | ---: | ---: |
-| [Button](repositories/acme-design-system/fixture-calibration-lit-button.md) (acme/design-system) | 95.1 | [Button](repositories/acme-design-system/fixture-calibration-webcomponents-button.md) (acme/design-system) | 95.8 | 0.00 |
-| [ClearPressResponder](repositories/adobe-react-spectrum/react-aria-interactions-clearpressresponder.md) (adobe/react-spectrum) | 67.3 | [FormFieldProvider](repositories/leboncoin-spark-web/spark-ui-components-formfieldprovider.md) (leboncoin/spark-web) | 80.4 | 0.00 |
-| [ClearPressResponder](repositories/adobe-react-spectrum/react-aria-interactions-clearpressresponder.md) (adobe/react-spectrum) | 67.3 | [RadioGroupProvider](repositories/leboncoin-spark-web/spark-ui-components-radiogroupprovider.md) (leboncoin/spark-web) | 81.0 | 0.00 |
-| [DirectiveTestHost](repositories/angular-angular/angular-core-directivetesthost.md) (angular/angular) | 56.7 | [Src](repositories/sveltejs-language-tools/svelte-check-src.md) (sveltejs/language-tools) | 56.6 | 0.00 |
-| [CdkFooterRow](repositories/angular-components/angular-cdk-cdkfooterrow.md) (angular/components) | 63.3 | [CdkHeaderRow](repositories/angular-components/angular-cdk-cdkheaderrow.md) (angular/components) | 63.3 | 0.00 |
-| [CdkFooterRow](repositories/angular-components/angular-cdk-cdkfooterrow.md) (angular/components) | 63.3 | [CdkRow](repositories/angular-components/angular-cdk-cdkrow.md) (angular/components) | 63.3 | 0.00 |
-| [CdkHeaderRow](repositories/angular-components/angular-cdk-cdkheaderrow.md) (angular/components) | 63.3 | [CdkRow](repositories/angular-components/angular-cdk-cdkrow.md) (angular/components) | 63.3 | 0.00 |
-| [Icon](repositories/ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md) (ant-design/ant-design-icons) | 61.6 | [Icon](repositories/ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) (ant-design/ant-design-icons) | 61.6 | 0.00 |
-| [AccountBookFilled](repositories/ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md) (ant-design/ant-design-icons) | 66.8 | [AccountBookOutlined](repositories/ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md) (ant-design/ant-design-icons) | 66.8 | 0.00 |
-| [AccountBookFilled](repositories/ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md) (ant-design/ant-design-icons) | 66.8 | [AccountBookTwoTone](repositories/ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md) (ant-design/ant-design-icons) | 66.8 | 0.00 |
+### Components the organization installed
 
-**6307 of 8146 components** (77%) are within 0.10 of another component, the distance set by `catalog.neighbors.similarWithin` in the contract. Do not compare distances closely between reports: they are measured against all of the organization's components, so they shift when components are added, even when no existing component changed.
+#### Scores by dimension
 
-### One fix, many components
+| Dimension | Average score | Previous score | Components meeting expectations | Most common finding | Improvable components | Effort |
+| :--- | ---: | ---: | ---: | :--- | ---: | :--- |
+| Documentation | 1.6 | — | <1% | Component description | 17161 | Small |
+| Internationalization | 3.8 | — | 3% | Translatable text | 3049 | Medium |
+| Resilience & Error Handling | 5.7 | — | 2% | Missing optional inputs | 4196 | Medium |
+| Performance | 72.6 | — | 15% | Tree-shakability | 13440 | Medium |
+| Composition & Integration | 76.5 | — | 19% | Composed content | 13844 | Large |
+| Accessibility | 80.6 | — | 17% | Labels from the page | 3030 | Medium |
+| API Design | 90.9 | — | 73% | Input defaults | 4272 | Medium |
+| Code Quality | 98.7 | — | 92% | Import hygiene | 1145 | Small |
+| Design Token Compliance | 100.0 | — | >99% | Hardcoded values | 17 | Small |
+| Security | 100.0 | — | >99% | Markup written around the framework | 15 | Medium |
+| Dependencies | 100.0 | — | >99% | Known vulnerabilities | 4 | Medium |
+| Versioning & Stability | 100.0 | — | 100% | — | 0 | — |
 
-Some findings are fixed once for a whole package, and that one fix clears them from every component in it. For a package the organization installed rather than wrote, the fix may be choosing a different library, or asking its authors to make the change.
+#### Scores by package
 
-| Fix | Package | Components fixed |
-| :--- | :--- | ---: |
-| Changelog | `phosphor-svelte` (haruaki07/phosphor-svelte) | 3025 components |
-| Tree-shakability | `phosphor-svelte` (haruaki07/phosphor-svelte) | 3025 components |
-| Changelog | `@ant-design/icons` (ant-design/ant-design-icons) | 851 components |
-| Usage guidance | `@ant-design/icons` (ant-design/ant-design-icons) | 851 components |
-| Changelog | `@heroicons/react` (tailwindlabs/heroicons) | 460 components |
-| Usage guidance | `@heroicons/react` (tailwindlabs/heroicons) | 460 components |
-| Runtime dependencies | `@spark-ui/components` (leboncoin/spark-web) | 310 components |
-| Dependency tree size | `@spark-ui/components` (leboncoin/spark-web) | 310 components |
-| Tree-shakability | `@spark-ui/components` (leboncoin/spark-web) | 310 components |
-| Changelog | `naive-ui` (tusen-ai/naive-ui) | 283 components |
+<details>
+<summary>91 packages, lowest average score first</summary>
 
-## What to fix first
+| Package | Repository | Components | Average score | Previous score | Unused components can be left out |
+| :--- | :--- | ---: | ---: | ---: | :--- |
+| `react-draggable` | [react-grid-layout/react-draggable](repositories/react-grid-layout-react-draggable/README.md) | 1 | 54.9 | — | No |
+| `@rc-component/drawer` | [react-component/drawer](repositories/react-component-drawer/README.md) | 1 | 57.9 | — | No |
+| `@storybook/addon-docs` | [storybookjs/storybook](repositories/storybookjs-storybook/README.md) | 1 | 61.3 | — | No |
+| `@dnd-kit/core` | [clauderic/dnd-kit](repositories/clauderic-dnd-kit/README.md) | 2 | 61.6 | — | No |
+| `@vitejs/plugin-vue` | [vitejs/vite-plugin-vue](repositories/vitejs-vite-plugin-vue/README.md) | 1 | 62.5 | — | No |
+| `svelte` | [sveltejs/svelte](repositories/sveltejs-svelte/README.md) | 11 | 63.0 | — | No |
+| `@xyflow/react` | [xyflow/xyflow](repositories/xyflow-xyflow/README.md) | 8 | 63.2 | — | Yes |
+| `@rc-component/collapse` | [react-component/collapse](repositories/react-component-collapse/README.md) | 3 | 63.5 | — | No |
+| `@rc-component/trigger` | [react-component/trigger](repositories/react-component-trigger/README.md) | 2 | 63.5 | — | No |
+| `next` | [vercel/next.js](repositories/vercel-next-js/README.md) | 12 | 63.8 | — | No |
+| `filekit-dialogs-compose` | [vinceglb/FileKit](repositories/vinceglb-filekit/README.md) | 1 | 63.8 | — | Not checked |
+| `react-infinite-scroll-component` | [ankeetmaini/react-infinite-scroll-component](repositories/ankeetmaini-react-infinite-scroll-component/README.md) | 1 | 64.0 | — | Yes |
+| `@ant-design/compatible` | [ant-design/compatible](repositories/ant-design-compatible/README.md) | 1 | 64.7 | — | Yes |
+| `animation-graphics` | [compose/animation](repositories/compose-animation/README.md) | 1 | 64.8 | — | Not checked |
+| `svelte-check` | [sveltejs/language-tools](repositories/sveltejs-language-tools/README.md) | 1 | 65.4 | — | No |
+| `storybook` | [storybookjs/storybook](repositories/storybookjs-storybook/README.md) | 4 | 65.8 | — | No |
+| `@rc-component/tree` | [react-component/tree](repositories/react-component-tree/README.md) | 4 | 65.9 | — | No |
+| `@codesandbox/sandpack-react` | [codesandbox/sandpack](repositories/codesandbox-sandpack/README.md) | 12 | 66.3 | — | No |
+| `@rc-component/table` | [react-component/table](repositories/react-component-table/README.md) | 6 | 67.0 | — | No |
+| `phosphor-svelte` | [haruaki07/phosphor-svelte](repositories/haruaki07-phosphor-svelte/README.md) | 3025 | 67.1 | — | No |
+| `@angular/core` | [angular/angular](repositories/angular-angular/README.md) | 1 | 67.5 | — | Yes |
+| `vue-flatpickr-component` | [ankurk91/vue-flatpickr-component](repositories/ankurk91-vue-flatpickr-component/README.md) | 1 | 67.9 | — | No |
+| `@vue/test-utils` | [vuejs/test-utils](repositories/vuejs-test-utils/README.md) | 2 | 68.1 | — | No |
+| `@rc-component/listy` | [react-component/listy](repositories/react-component-listy/README.md) | 4 | 68.8 | — | No |
+| `@rc-component/dialog` | [react-component/dialog](repositories/react-component-dialog/README.md) | 3 | 68.8 | — | No |
+| `@rc-component/tabs` | [react-component/tabs](repositories/react-component-tabs/README.md) | 6 | 68.8 | — | No |
+| `activity-compose` | [androidx/activity](repositories/androidx-activity/README.md) | 5 | 69.0 | — | No |
+| `@rc-component/upload` | [react-component/upload](repositories/react-component-upload/README.md) | 2 | 69.0 | — | No |
+| `@rc-component/virtual-list` | [react-component/virtual-list](repositories/react-component-virtual-list/README.md) | 4 | 69.5 | — | No |
+| `antd-img-crop` | [nanxiaobei/antd-img-crop](repositories/nanxiaobei-antd-img-crop/README.md) | 1 | 70.1 | — | No |
+| `antd-style` | [ant-design/antd-style](repositories/ant-design-antd-style/README.md) | 2 | 70.1 | — | Yes |
+| `@rc-component/tree-select` | [react-component/tree-select](repositories/react-component-tree-select/README.md) | 2 | 70.6 | — | No |
+| `@ant-design/icons` | [ant-design/ant-design-icons](repositories/ant-design-ant-design-icons/README.md) | 851 | 70.8 | — | Yes |
+| `@rc-component/cascader` | [react-component/cascader](repositories/react-component-cascader/README.md) | 3 | 70.8 | — | No |
+| `@rc-component/dropdown` | [react-component/dropdown](repositories/react-component-dropdown/README.md) | 2 | 70.8 | — | No |
+| `react-flatpickr` | [coderhaoxin/react-flatpickr](repositories/coderhaoxin-react-flatpickr/README.md) | 1 | 71.0 | — | No |
+| `@rc-component/steps` | [react-component/steps](repositories/react-component-steps/README.md) | 1 | 71.3 | — | No |
+| `@rc-component/tour` | [react-component/tour](repositories/react-component-tour/README.md) | 1 | 71.4 | — | No |
+| `@rc-component/mentions` | [react-component/mentions](repositories/react-component-mentions/README.md) | 1 | 71.4 | — | No |
+| `react-hot-toast` | [timolins/react-hot-toast](repositories/timolins-react-hot-toast/README.md) | 3 | 71.6 | — | No |
+| `@ant-design/x` | [ant-design/x](repositories/ant-design-x/README.md) | 32 | 72.1 | — | Yes |
+| `@rc-component/util` | [react-component/util](repositories/react-component-util/README.md) | 2 | 72.3 | — | No |
+| `@rc-component/resize-observer` | [react-component/resize-observer](repositories/react-component-resize-observer/README.md) | 2 | 72.5 | — | No |
+| `@rc-component/rate` | [react-component/rate](repositories/react-component-rate/README.md) | 2 | 72.6 | — | No |
+| `@rc-component/select` | [react-component/select](repositories/react-component-select/README.md) | 9 | 72.6 | — | No |
+| `@rc-component/progress` | [react-component/progress](repositories/react-component-progress/README.md) | 1 | 72.8 | — | No |
+| `@rc-component/slider` | [react-component/slider](repositories/react-component-slider/README.md) | 3 | 72.9 | — | No |
+| `dumi` | [umijs/dumi](repositories/umijs-dumi/README.md) | 2 | 73.0 | — | No |
+| `@rc-component/form` | [react-component/field-form](repositories/react-component-field-form/README.md) | 1 | 73.3 | — | No |
+| `components-resources` | [JetBrains/compose-multiplatform](repositories/jetbrains-compose-multiplatform/README.md) | 2 | 73.3 | — | No |
+| `navigation-compose` | [androidx/navigation](repositories/androidx-navigation/README.md) | 2 | 73.6 | — | No |
+| `svelte-sonner` | [wobsoriano/svelte-sonner](repositories/wobsoriano-svelte-sonner/README.md) | 9 | 74.2 | — | Yes |
+| `@rc-component/qrcode` | [react-component/qrcode](repositories/react-component-qrcode/README.md) | 2 | 74.6 | — | No |
+| `@rc-component/input-number` | [react-component/input-number](repositories/react-component-input-number/README.md) | 1 | 74.6 | — | No |
+| `foundation` | [compose/foundation](repositories/compose-foundation/README.md) | 73 | 74.7 | — | No |
+| `antd-token-previewer` | [ant-design/antd-token-previewer](repositories/ant-design-antd-token-previewer/README.md) | 1 | 74.7 | — | Yes |
+| `mode-watcher` | [svecosystem/mode-watcher](repositories/svecosystem-mode-watcher/README.md) | 3 | 74.9 | — | No |
+| `vueuc` | [vueuc](repositories/vueuc/README.md) | 10 | 75.3 | — | Yes |
+| `material3` | [compose/material3](repositories/compose-material3/README.md) | 258 | 75.4 | — | No |
+| `@rc-component/menu` | [react-component/menu](repositories/react-component-menu/README.md) | 5 | 75.5 | — | No |
+| `@angular/router` | [angular/angular](repositories/angular-angular/README.md) | 1 | 75.9 | — | Yes |
+| `@rc-component/notification` | [react-component/notification](repositories/react-component-notification/README.md) | 3 | 75.9 | — | No |
+| `@vendor/chart-kit` | [vendor/chart-kit](repositories/vendor-chart-kit/README.md) | 2 | 75.9 | — | Yes |
+| `@rc-component/input` | [react-component/input](repositories/react-component-input/README.md) | 4 | 75.9 | — | No |
+| `react-remove-scroll` | [theKashey/react-remove-scroll](repositories/thekashey-react-remove-scroll/README.md) | 4 | 76.1 | — | Yes |
+| `@rc-component/tooltip` | [react-component/tooltip](repositories/react-component-tooltip/README.md) | 1 | 76.2 | — | No |
+| `@rc-component/segmented` | [react-component/segmented](repositories/react-component-segmented/README.md) | 1 | 76.9 | — | No |
+| `vue-router` | [vuejs/router](repositories/vuejs-router/README.md) | 2 | 77.5 | — | Yes |
+| `@angular/cdk` | [angular/components](repositories/angular-components/README.md) | 9 | 77.8 | — | Yes |
+| `ui` | [compose/ui](repositories/compose-ui/README.md) | 20 | 78.2 | — | No |
+| `@rc-component/checkbox` | [react-component/checkbox](repositories/react-component-checkbox/README.md) | 1 | 78.5 | — | No |
+| `@rc-component/switch` | [react-component/switch](repositories/react-component-switch/README.md) | 1 | 78.5 | — | No |
+| `@react-aria/interactions` | [adobe/react-spectrum](repositories/adobe-react-spectrum/README.md) | 5 | 79.8 | — | Yes |
+| — | [microsoft/fluentui-system-icons](repositories/microsoft-fluentui-system-icons/README.md) | 10070 | 80.3 | — | No |
+| `framer-motion` | [framer/motion](repositories/framer-motion/README.md) | 2 | 80.5 | — | Yes |
+| `@vendor/ui-kit` | [vendor/ui-kit](repositories/vendor-ui-kit/README.md) | 2 | 80.7 | — | Yes |
+| `react-fast-marquee` | [justin-chu/react-fast-marquee](repositories/justin-chu-react-fast-marquee/README.md) | 1 | 81.2 | — | No |
+| `@rc-component/color-picker` | [react-component/color-picker](repositories/react-component-color-picker/README.md) | 2 | 82.0 | — | No |
+| `@base-ui/react` | [mui/base-ui](repositories/mui-base-ui/README.md) | 213 | 82.4 | — | Yes |
+| `@vicons/ionicons4` | [07akioni/xicons](repositories/07akioni-xicons/README.md) | 696 | 82.9 | — | Yes |
+| `@vicons/ionicons5` | [07akioni/xicons](repositories/07akioni-xicons/README.md) | 1332 | 82.9 | — | Yes |
+| `coil-compose` | [coil-kt/coil](repositories/coil-kt-coil/README.md) | 2 | 83.0 | — | No |
+| `lifecycle-runtime-compose` | [androidx/lifecycle](repositories/androidx-lifecycle/README.md) | 5 | 83.1 | — | No |
+| `ui-tooling-preview` | [compose/ui](repositories/compose-ui/README.md) | 1 | 83.2 | — | No |
+| `@heroicons/react` | [tailwindlabs/heroicons](repositories/tailwindlabs-heroicons/README.md) | 460 | 83.7 | — | Not checked |
+| `@floating-ui/react` | [floating-ui/floating-ui](repositories/floating-ui-floating-ui/README.md) | 4 | 83.9 | — | Yes |
+| `material-motion-compose-core` | [fornewid/material-motion-compose](repositories/fornewid-material-motion-compose/README.md) | 6 | 84.0 | — | No |
+| — | [AcmeKit](repositories/acmekit/README.md) | 1 | 85.3 | — | No |
+| `colorpicker-compose` | [skydoves/colorpicker-compose](repositories/skydoves-colorpicker-compose/README.md) | 9 | 85.8 | — | No |
+| `@react-aria/focus` | [adobe/react-spectrum](repositories/adobe-react-spectrum/README.md) | 1 | 87.0 | — | Yes |
+| `composeunstyled-disclosure` | [composablehorizons/compose-unstyled](repositories/composablehorizons-compose-unstyled/README.md) | 3 | 87.9 | — | No |
 
-Components that other components are built on. Fixing one of these improves every component built on it, so they come before the lowest-scoring components.
+</details>
 
-| Component | Score | Components built on it | Findings |
-| :--- | ---: | ---: | ---: |
-| [Icon](repositories/leboncoin-spark-web/spark-ui-components-icon.md) | 77.6 | 32 | 10 |
-| [Popover.Trigger](repositories/leboncoin-spark-web/spark-ui-components-popover-trigger.md) | 76.6 | 30 | 10 |
-| [Popover.Content](repositories/leboncoin-spark-web/spark-ui-components-popover-content.md) | 79.0 | 29 | 10 |
-| [Dialog.Portal](repositories/leboncoin-spark-web/spark-ui-components-dialog-portal.md) | 67.6 | 24 | 12 |
-| [Select.Trigger](repositories/leboncoin-spark-web/spark-ui-components-select-trigger.md) | 76.7 | 24 | 10 |
-| [Dialog.Content](repositories/leboncoin-spark-web/spark-ui-components-dialog-content.md) | 82.3 | 24 | 10 |
-| [Popover.Portal](repositories/leboncoin-spark-web/spark-ui-components-popover-portal.md) | 72.5 | 23 | 10 |
-| [Select.Item](repositories/leboncoin-spark-web/spark-ui-components-select-item.md) | 80.0 | 22 | 9 |
-| [Dialog.Trigger](repositories/leboncoin-spark-web/spark-ui-components-dialog-trigger.md) | 81.1 | 22 | 10 |
-| [BaseSparkButton](repositories/leboncoin-spark-android/spark-basesparkbutton.md) | 81.3 | 19 | 9 |
+## Similarity
 
-> [!NOTE]
->
-> Only components in this audit are counted. If the components that use one are in repositories the audit does not cover, they are not counted, so a low number can mean the audit is narrow rather than that few components depend on it.
+### Very similar to a component that scores higher
 
-## What keeps going wrong
+| Component | Score | Very similar to | Score | In common |
+| :--- | ---: | :--- | ---: | :--- |
+| [RovingFocusToggle](repositories/rhodist-pilot-primitives/repo-ssr-testing-rovingfocustoggle.md) (rhodist-pilot/primitives) | 42.4 | [AlertDialog.Action](repositories/rhodist-pilot-spark-web/spark-ui-components-alertdialog-action.md) (rhodist-pilot/spark-web) | 80.5 | Both are buttons. Both have a button that can show content and be pressed. |
+| [AppIcon](repositories/rhodist-pilot-spark-android/spark-catalog-appicon.md) (rhodist-pilot/spark-android) | 48.8 | [ActiveIcon](repositories/compose-material3/material3-activeicon.md) (compose/material3) | 67.0 | Both are images. Both have an image that can show an image or media and carry a label. |
+| [IllustrationContent](repositories/rhodist-pilot-spark-android/spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-illustrationcontent.md) (rhodist-pilot/spark-android) | 50.1 | [ActiveIcon](repositories/compose-material3/material3-activeicon.md) (compose/material3) | 67.0 | Both are images. Both have an image that can show an image or media and carry a label. |
+| [IllustrationContent](repositories/rhodist-pilot-spark-android/spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-illustrationcontent.md) (rhodist-pilot/spark-android) | 50.1 | [ActiveIcon](repositories/compose-material3/material3-activeicon.md) (compose/material3) | 67.0 | Both are images. Both have an image that can show an image or media and carry a label. |
+| [ConfiguredBottomSheet](repositories/rhodist-pilot-spark-android/spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-configuredbottomsheet.md) (rhodist-pilot/spark-android) | 51.1 | [BottomSheet](repositories/rhodist-pilot-spark-android/spark-bottomsheet.md) (rhodist-pilot/spark-android) | 81.3 | Both are dialogs. Both can appear elsewhere on the page, have a dialog that can show content, and have room for content in a dialog. |
+| [MenuRadioGroup](repositories/rhodist-pilot-primitives/radix-ui-react-menu-menuradiogroup.md) (rhodist-pilot/primitives) | 51.9 | [ContextMenuGroup](repositories/rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenugroup.md) (rhodist-pilot/primitives) | 70.7 | Both are groups. Both have a group that can show content. |
+| [ShakeErrorExample](repositories/rhodist-pilot-spark-android/spark-catalog-shakeerrorexample.md) (rhodist-pilot/spark-android) | 52.3 | [ColorPreview](repositories/rhodist-pilot-naive-ui/naive-ui-colorpreview.md) (rhodist-pilot/naive-ui) | 65.5 | Both are text fields. Both have a text field that can change a value and hold a value, and have text. |
+| [ConfiguredBottomSheet](repositories/rhodist-pilot-spark-android/spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-configuredbottomsheet.md) (rhodist-pilot/spark-android) | 52.8 | [BottomSheet](repositories/rhodist-pilot-spark-android/spark-bottomsheet.md) (rhodist-pilot/spark-android) | 81.3 | Both are dialogs. Both can appear elsewhere on the page, have a dialog that can show content, and have room for content in a dialog. |
+| [ColorPickerDialog](repositories/rhodist-pilot-spark-android/spark-catalog-colorpickerdialog.md) (rhodist-pilot/spark-android) | 52.9 | [IconPickerDialog](repositories/rhodist-pilot-spark-android/spark-catalog-iconpickerdialog.md) (rhodist-pilot/spark-android) | 61.4 | Both are dialogs. Both can appear elsewhere on the page, have a navigation that can show content, have a region that can show content, and have a navigation in a dialog. |
+| [TabsInDialog](repositories/rhodist-pilot-headlessui/playground-vue-tabsindialog.md) (rhodist-pilot/headlessui) | 55.2 | [SimpleTabs](repositories/rhodist-pilot-headlessui/playground-vue-simpletabs.md) (rhodist-pilot/headlessui) | 58.9 | Both are buttons. Both have a tab list that can run in a set direction and show content, have a tab that can respond to keys, and have a tab panel that can take focus. |
+| [H1](repositories/rhodist-pilot-bits-ui/docs-h1.md) (rhodist-pilot/bits-ui) | 55.4 | [Accordion.ItemHeader](repositories/rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) (rhodist-pilot/spark-web) | 80.1 | Both are headings. Both have a heading that can show content, and have room for content in a heading. |
+| [H2](repositories/rhodist-pilot-bits-ui/docs-h2.md) (rhodist-pilot/bits-ui) | 55.4 | [Accordion.ItemHeader](repositories/rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) (rhodist-pilot/spark-web) | 80.1 | Both are headings. Both have a heading that can show content, and have room for content in a heading. |
+| [H3](repositories/rhodist-pilot-bits-ui/docs-h3.md) (rhodist-pilot/bits-ui) | 55.4 | [Accordion.ItemHeader](repositories/rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) (rhodist-pilot/spark-web) | 80.1 | Both are headings. Both have a heading that can show content, and have room for content in a heading. |
+| [H4](repositories/rhodist-pilot-bits-ui/docs-h4.md) (rhodist-pilot/bits-ui) | 55.4 | [Accordion.ItemHeader](repositories/rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) (rhodist-pilot/spark-web) | 80.1 | Both are headings. Both have a heading that can show content, and have room for content in a heading. |
+| [H5](repositories/rhodist-pilot-bits-ui/docs-h5.md) (rhodist-pilot/bits-ui) | 55.4 | [Accordion.ItemHeader](repositories/rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) (rhodist-pilot/spark-web) | 80.1 | Both are headings. Both have a heading that can show content, and have room for content in a heading. |
+| [H6](repositories/rhodist-pilot-bits-ui/docs-h6.md) (rhodist-pilot/bits-ui) | 55.4 | [Accordion.ItemHeader](repositories/rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) (rhodist-pilot/spark-web) | 80.1 | Both are headings. Both have a heading that can show content, and have room for content in a heading. |
+| [Li](repositories/rhodist-pilot-bits-ui/docs-li.md) (rhodist-pilot/bits-ui) | 55.4 | [Li](repositories/rhodist-pilot-naive-ui/naive-ui-li.md) (rhodist-pilot/naive-ui) | 72.4 | Both are list items. Both have a list item that can show content, and have room for content in a list item. |
+| [Ol](repositories/rhodist-pilot-bits-ui/docs-ol.md) (rhodist-pilot/bits-ui) | 55.4 | [Dropdown.Items](repositories/rhodist-pilot-spark-web/spark-ui-components-dropdown-items.md) (rhodist-pilot/spark-web) | 76.7 | Both are lists. Both have a list that can show content, and have room for content in a list. |
+| [PageHeader](repositories/rhodist-pilot-bits-ui/docs-pageheader.md) (rhodist-pilot/bits-ui) | 55.4 | [AlertDialog.Footer](repositories/rhodist-pilot-spark-web/spark-ui-components-alertdialog-footer.md) (rhodist-pilot/spark-web) | 77.4 | Both are regions. Both have a region that can show content, and have room for content in a region. |
+| [PageHeaderHeading](repositories/rhodist-pilot-bits-ui/docs-pageheaderheading.md) (rhodist-pilot/bits-ui) | 55.4 | [Accordion.ItemHeader](repositories/rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) (rhodist-pilot/spark-web) | 80.1 | Both are headings. Both have a heading that can show content, and have room for content in a heading. |
 
-The findings on the most components. A finding on one component is one fix. The same finding on most components usually means a missing standard or a default nobody changed, and it can be fixed once for all of them. Each count is out of the components the check applies to.
+419 more components are very similar to one that scores higher.
 
-| Finding | Dimension | Components |
-| :--- | :--- | ---: |
-| Component description | Documentation | 7885 of 8165 |
-| Edge-case tests | Testing | 7747 of 8165 |
-| Usage examples | Documentation | 7747 of 8165 |
-| Tests exist | Testing | 6355 of 8165 |
-| Changelog | Documentation | 6020 of 8165 |
-| Input documentation | Documentation | 5372 of 5830 |
-| Element access | API Design | 4833 of 8165 |
-| Usage guidance | Documentation | 4453 of 8165 |
-| Input defaults | API Design | 4193 of 5284 |
-| Typed inputs | API Design | 4109 of 5830 |
+## What could not be reviewed
 
-**Most widespread**: Add a description explaining what this component does, when to use it, and how it fits in the system. It is on 7885 of the 8165 components it applies to.
+### Components only partly reviewed
 
-## Where the organization is weak
+Rhodist could not work out from the source code what these components render. The checks that depend on it, most of them for accessibility, did not run, and each score covers only the checks that did.
 
-Each dimension's average score across the components it applies to. A component a dimension does not apply to is left out of that average, not counted as zero, so each row is based on a different number of components.
+<details>
+<summary>46 components the organization wrote</summary>
 
-| Dimension | Average | Below threshold | Components |
-| :--- | ---: | ---: | ---: |
-| Testing | 16% | 6792 | 8165 |
-| Documentation | 18% | 7900 | 8165 |
-| Resilience & Error Handling | 20% | 4473 | 5776 |
-| Internationalization | 41% | 949 | 1705 |
-| API Design | 55% | 5024 | 8165 |
-| Performance | 68% | 2100 | 8165 |
-| Accessibility | 71% | 3424 | 4600 |
-| Composition & Integration | 74% | 2588 | 8165 |
-| Code Quality | 95% | 262 | 8165 |
-| Dependencies | 98% | 317 | 8165 |
-| Design Token Compliance | 99% | 151 | 8165 |
-| Security | 99% | 327 | 8165 |
-| Versioning & Stability | 100% | 1 | 1656 |
+| Component | Repository | Score | Checks run | Checks that could not run |
+| :--- | :--- | ---: | ---: | ---: |
+| [QRcodeStatus](repositories/rhodist-pilot-ant-design/antd-qrcodestatus.md) | rhodist-pilot/ant-design | 73.9 | 40 | 15 |
+| [MyCustomElement](repositories/rhodist-pilot-headlessui/playground-react-mycustomelement.md) | rhodist-pilot/headlessui | 56.1 | 31 | 12 |
+| [AcmeElement](repositories/rhodist-pilot-known-components/fixture-feature-lit-base-class-acmeelement.md) | rhodist-pilot/known-components | 74.7 | 32 | 13 |
+| [AcmeFormElement](repositories/rhodist-pilot-known-components/fixture-feature-lit-base-class-acmeformelement.md) | rhodist-pilot/known-components | 77.2 | 32 | 13 |
+| [Button](repositories/rhodist-pilot-spark-android/spark-com-adevinta-spark-components-fileupload-fileupload-49784061-button.md) | rhodist-pilot/spark-android | 81.6 | 41 | 15 |
+| [ButtonSample](repositories/rhodist-pilot-spark-android/spark-catalog-buttonsample.md) | rhodist-pilot/spark-android | 58.1 | 31 | 13 |
+| [ButtonSingleSelect](repositories/rhodist-pilot-spark-android/spark-buttonsingleselect.md) | rhodist-pilot/spark-android | 86.0 | 40 | 15 |
+| [Component](repositories/rhodist-pilot-spark-android/spark-catalog-component.md) | rhodist-pilot/spark-android | 65.8 | 31 | 14 |
+| [ComponentConfiguratorItem](repositories/rhodist-pilot-spark-android/spark-catalog-componentconfiguratoritem.md) | rhodist-pilot/spark-android | 67.5 | 31 | 14 |
+| [ComponentsListScreen](repositories/rhodist-pilot-spark-android/spark-catalog-spark-catalog-configurator-componentsscreen-b250e923-componentslistscreen.md) | rhodist-pilot/spark-android | 55.2 | 33 | 14 |
+| [Content](repositories/rhodist-pilot-spark-android/spark-content.md) | rhodist-pilot/spark-android | 82.2 | 37 | 14 |
+| [Decoration](repositories/rhodist-pilot-spark-android/spark-decoration.md) | rhodist-pilot/spark-android | 70.2 | 35 | 13 |
+| [ExampleItem](repositories/rhodist-pilot-spark-android/spark-catalog-exampleitem.md) | rhodist-pilot/spark-android | 62.1 | 30 | 14 |
+| [FileUploadButton](repositories/rhodist-pilot-spark-android/spark-fileuploadbutton.md) | rhodist-pilot/spark-android | 76.1 | 37 | 15 |
+| [FileUploadPattern](repositories/rhodist-pilot-spark-android/spark-fileuploadpattern.md) | rhodist-pilot/spark-android | 81.4 | 40 | 13 |
+| [FileUploadSingleButton](repositories/rhodist-pilot-spark-android/spark-fileuploadsinglebutton.md) | rhodist-pilot/spark-android | 80.3 | 36 | 15 |
+| [FontScaleItem](repositories/rhodist-pilot-spark-android/spark-catalog-fontscaleitem.md) | rhodist-pilot/spark-android | 67.2 | 32 | 14 |
+| [Horizontal](repositories/rhodist-pilot-spark-android/spark-horizontal.md) | rhodist-pilot/spark-android | 80.8 | 39 | 13 |
+| [IconButtonSample](repositories/rhodist-pilot-spark-android/spark-catalog-iconbuttonsample.md) | rhodist-pilot/spark-android | 58.1 | 31 | 13 |
+| [IconsScreen](repositories/rhodist-pilot-spark-android/spark-catalog-iconsscreen.md) | rhodist-pilot/spark-android | 61.0 | 35 | 14 |
+| [IconToggleButtonSample](repositories/rhodist-pilot-spark-android/spark-catalog-icontogglebuttonsample.md) | rhodist-pilot/spark-android | 58.1 | 31 | 13 |
+| [ImageIconState](repositories/rhodist-pilot-spark-android/spark-imageiconstate.md) | rhodist-pilot/spark-android | 79.2 | 34 | 14 |
+| [MultiChoiceComboBox](repositories/rhodist-pilot-spark-android/spark-multichoicecombobox.md) | rhodist-pilot/spark-android | 88.1 | 43 | 15 |
+| [NavHostSpark](repositories/rhodist-pilot-spark-android/spark-catalog-navhostspark.md) | rhodist-pilot/spark-android | 65.0 | 30 | 14 |
+| [PopoverSample](repositories/rhodist-pilot-spark-android/spark-catalog-popoversample.md) | rhodist-pilot/spark-android | 54.5 | 33 | 13 |
+| [ProgressTracker](repositories/rhodist-pilot-spark-android/spark-progresstracker.md) | rhodist-pilot/spark-android | 78.3 | 34 | 14 |
+| [ProgressTrackerColumn](repositories/rhodist-pilot-spark-android/spark-progresstrackercolumn.md) | rhodist-pilot/spark-android | 83.7 | 37 | 14 |
+| [ProgressTrackerRow](repositories/rhodist-pilot-spark-android/spark-progresstrackerrow.md) | rhodist-pilot/spark-android | 83.7 | 37 | 14 |
+| [RebrandedButtonSample](repositories/rhodist-pilot-spark-android/spark-catalog-rebrandedbuttonsample.md) | rhodist-pilot/spark-android | 58.1 | 31 | 13 |
+| [RebrandedIconButtonSample](repositories/rhodist-pilot-spark-android/spark-catalog-rebrandediconbuttonsample.md) | rhodist-pilot/spark-android | 58.1 | 31 | 13 |
+| [SegmentedControlImpl](repositories/rhodist-pilot-spark-android/spark-segmentedcontrolimpl.md) | rhodist-pilot/spark-android | 71.2 | 36 | 13 |
+| [SingleChoiceComboBox](repositories/rhodist-pilot-spark-android/spark-singlechoicecombobox.md) | rhodist-pilot/spark-android | 88.1 | 43 | 15 |
+| [SparkTabGroup](repositories/rhodist-pilot-spark-android/spark-sparktabgroup.md) | rhodist-pilot/spark-android | 75.5 | 38 | 13 |
+| [StepLabel](repositories/rhodist-pilot-spark-android/spark-steplabel.md) | rhodist-pilot/spark-android | 73.3 | 32 | 14 |
+| [TagSample](repositories/rhodist-pilot-spark-android/spark-catalog-tagsample.md) | rhodist-pilot/spark-android | 58.1 | 31 | 13 |
+| [ThemePicker](repositories/rhodist-pilot-spark-android/spark-catalog-themepicker.md) | rhodist-pilot/spark-android | 65.5 | 31 | 14 |
+| [TrackDisposableJank](repositories/rhodist-pilot-spark-android/spark-catalog-trackdisposablejank.md) | rhodist-pilot/spark-android | 60.6 | 32 | 14 |
+| [TrackJank](repositories/rhodist-pilot-spark-android/spark-catalog-trackjank.md) | rhodist-pilot/spark-android | 60.6 | 32 | 14 |
+| [Transition](repositories/rhodist-pilot-spark-android/spark-transition.md) | rhodist-pilot/spark-android | 69.5 | 33 | 13 |
+| [Vertical](repositories/rhodist-pilot-spark-android/spark-vertical.md) | rhodist-pilot/spark-android | 80.8 | 39 | 13 |
+| [IconButtonUIView](repositories/rhodist-pilot-spark-ios/spark-iconbuttonuiview.md) | rhodist-pilot/spark-ios | 79.7 | 36 | 11 |
+| [ComponentAnatomy](repositories/rhodist-pilot-webawesome/awesome-me-webawesome-componentanatomy.md) | rhodist-pilot/webawesome | 57.3 | 34 | 12 |
+| [WaFormatBytes](repositories/rhodist-pilot-webawesome/awesome-me-webawesome-waformatbytes.md) | rhodist-pilot/webawesome | 69.9 | 39 | 12 |
+| [WaFormatNumber](repositories/rhodist-pilot-webawesome/awesome-me-webawesome-waformatnumber.md) | rhodist-pilot/webawesome | 74.0 | 39 | 12 |
+| [WebAwesomeElement](repositories/rhodist-pilot-webawesome/awesome-me-webawesome-webawesomeelement.md) | rhodist-pilot/webawesome | 73.8 | 40 | 12 |
+| [WebAwesomeFormAssociatedElement](repositories/rhodist-pilot-webawesome/awesome-me-webawesome-webawesomeformassociatedelement.md) | rhodist-pilot/webawesome | 74.1 | 40 | 12 |
 
-## What this audit could not see
+</details>
 
-Every number in this report depends on what the audit could read. If it missed components, the organization would look as if it had fewer problems than it does.
+<details>
+<summary>74 components the organization installed</summary>
 
-- One repository is not audited because the contract's `ignoreRepositories` lists it: `examples`.
-- 5 installed packages ship components in a format Rhodist cannot read yet, so none of their components are in this audit. They are listed below.
-- 3638 components are not audited because the package they are in does not ship them: usually demos, examples and tests. Where they are is listed below.
-- 19 components are in use at more than one version. Each has one page, which describes the source or the newest version and lists the 19 others with their scores. Versions of one component are not compared with each other.
+| Component | Repository | Score | Checks run | Checks that could not run |
+| :--- | :--- | ---: | ---: | ---: |
+| [PredictiveBackHandler](repositories/androidx-activity/activity-compose-predictivebackhandler.md) | androidx/activity | 81.0 | 28 | 23 |
+| [DirectiveTestHost](repositories/angular-angular/angular-core-directivetesthost.md) | angular/angular | 67.5 | 22 | 22 |
+| [BasicSecureTextField](repositories/compose-foundation/foundation-basicsecuretextfield.md) | compose/foundation | 78.6 | 31 | 22 |
+| [BasicTextField](repositories/compose-foundation/foundation-basictextfield.md) | compose/foundation | 77.5 | 31 | 22 |
+| [ContextMenuItem](repositories/compose-foundation/foundation-contextmenuitem.md) | compose/foundation | 76.0 | 27 | 21 |
+| [CoreTextField](repositories/compose-foundation/foundation-coretextfield.md) | compose/foundation | 75.1 | 33 | 24 |
+| [HorizontalPager](repositories/compose-foundation/foundation-horizontalpager.md) | compose/foundation | 78.3 | 31 | 22 |
+| [Item](repositories/compose-foundation/foundation-foundation-lazy-layout-lazylayoutitemprovider-15922085-item.md) | compose/foundation | 85.2 | 26 | 22 |
+| [LazyLayoutBeyondBoundsProviderModifierNode](repositories/compose-foundation/foundation-lazylayoutbeyondboundsprovidermodifiernode.md) | compose/foundation | 70.9 | 26 | 21 |
+| [MultiSelectionLayout](repositories/compose-foundation/foundation-multiselectionlayout.md) | compose/foundation | 70.7 | 27 | 21 |
+| [Pager](repositories/compose-foundation/foundation-pager.md) | compose/foundation | 65.5 | 31 | 22 |
+| [ProvideBasicTextContextMenu](repositories/compose-foundation/foundation-providebasictextcontextmenu.md) | compose/foundation | 70.0 | 29 | 21 |
+| [SingleSelectionLayout](repositories/compose-foundation/foundation-singleselectionlayout.md) | compose/foundation | 68.4 | 26 | 21 |
+| [VerticalPager](repositories/compose-foundation/foundation-verticalpager.md) | compose/foundation | 78.3 | 31 | 22 |
+| [AlertDialog](repositories/compose-material3/material3-commonmain-androidx-compose-material3-alertdialog-alertdialog.md) | compose/material3 | 78.4 | 32 | 24 |
+| [AppbarContent](repositories/compose-material3/material3-appbarcontent.md) | compose/material3 | 66.9 | 22 | 22 |
+| [Carousel](repositories/compose-material3/material3-carousel.md) | compose/material3 | 81.4 | 25 | 22 |
+| [DateInputContent](repositories/compose-material3/material3-dateinputcontent.md) | compose/material3 | 73.1 | 29 | 22 |
+| [DatePickerContent](repositories/compose-material3/material3-datepickercontent.md) | compose/material3 | 68.9 | 31 | 22 |
+| [DateRangeInputContent](repositories/compose-material3/material3-daterangeinputcontent.md) | compose/material3 | 76.6 | 27 | 22 |
+| [DateRangePickerContent](repositories/compose-material3/material3-daterangepickercontent.md) | compose/material3 | 70.3 | 31 | 22 |
+| [DialogLayout](repositories/compose-material3/material3-dialoglayout.md) | compose/material3 | 70.1 | 25 | 22 |
+| [HorizontalCenteredHeroCarousel](repositories/compose-material3/material3-horizontalcenteredherocarousel.md) | compose/material3 | 79.5 | 29 | 21 |
+| [HorizontalMonthsList](repositories/compose-material3/material3-horizontalmonthslist.md) | compose/material3 | 68.9 | 31 | 22 |
+| [HorizontalMultiBrowseCarousel](repositories/compose-material3/material3-horizontalmultibrowsecarousel.md) | compose/material3 | 79.5 | 29 | 21 |
+| [HorizontalUncontainedCarousel](repositories/compose-material3/material3-horizontaluncontainedcarousel.md) | compose/material3 | 79.5 | 29 | 21 |
+| [MenuContent](repositories/compose-material3/material3-menucontent.md) | compose/material3 | 79.9 | 24 | 22 |
+| [ModalWideNavigationRailContent](repositories/compose-material3/material3-modalwidenavigationrailcontent.md) | compose/material3 | 67.2 | 28 | 22 |
+| [Month](repositories/compose-material3/material3-month.md) | compose/material3 | 64.6 | 29 | 22 |
+| [OutlinedSecureTextField](repositories/compose-material3/material3-outlinedsecuretextfield.md) | compose/material3 | 86.0 | 31 | 21 |
+| [OutlinedTextField](repositories/compose-material3/material3-outlinedtextfield.md) | compose/material3 | 81.7 | 31 | 21 |
+| [PredictiveBackHandler](repositories/compose-material3/material3-predictivebackhandler.md) | compose/material3 | 70.3 | 27 | 22 |
+| [ScrollableTabRow](repositories/compose-material3/material3-scrollabletabrow.md) | compose/material3 | 72.9 | 31 | 21 |
+| [ScrollableTabRowWithSubcomposeImpl](repositories/compose-material3/material3-scrollabletabrowwithsubcomposeimpl.md) | compose/material3 | 59.4 | 29 | 21 |
+| [SecureTextField](repositories/compose-material3/material3-securetextfield.md) | compose/material3 | 86.0 | 31 | 21 |
+| [SwitchableDateEntryContent](repositories/compose-material3/material3-commonmain-androidx-compose-material3-datepicker-switchabledateentrycontent.md) | compose/material3 | 68.9 | 31 | 22 |
+| [SwitchableDateEntryContent](repositories/compose-material3/material3-commonmain-androidx-compose-material3-daterangepicker-switchabledateentrycontent.md) | compose/material3 | 70.3 | 31 | 22 |
+| [TabRow](repositories/compose-material3/material3-tabrow.md) | compose/material3 | 72.9 | 31 | 21 |
+| [TabRowWithSubcomposeImpl](repositories/compose-material3/material3-tabrowwithsubcomposeimpl.md) | compose/material3 | 67.5 | 28 | 21 |
+| [TextField](repositories/compose-material3/material3-textfield.md) | compose/material3 | 76.0 | 33 | 21 |
+| [TextFieldTransitionScope](repositories/compose-material3/material3-textfieldtransitionscope.md) | compose/material3 | 68.4 | 26 | 21 |
+| [TwoRowsTopAppBar](repositories/compose-material3/material3-tworowstopappbar.md) | compose/material3 | 69.5 | 28 | 21 |
+| [VerticalMonthsList](repositories/compose-material3/material3-verticalmonthslist.md) | compose/material3 | 76.3 | 31 | 22 |
+| [YearPicker](repositories/compose-material3/material3-yearpicker.md) | compose/material3 | 73.8 | 30 | 22 |
+| [AbstractComposeView](repositories/compose-ui/ui-abstractcomposeview.md) | compose/ui | 84.1 | 27 | 22 |
+| [AndroidComposeView](repositories/compose-ui/ui-androidcomposeview.md) | compose/ui | 56.0 | 30 | 25 |
+| [AndroidViewHolder](repositories/compose-ui/ui-androidviewholder.md) | compose/ui | 73.5 | 29 | 25 |
+| [AndroidViewsHandler](repositories/compose-ui/ui-androidviewshandler.md) | compose/ui | 71.3 | 25 | 22 |
+| [ComposeView](repositories/compose-ui/ui-composeview.md) | compose/ui | 94.2 | 22 | 23 |
+| [Content](repositories/compose-ui/ui-content.md) | compose/ui | 83.9 | 22 | 23 |
+| [DrawChildContainer](repositories/compose-ui/ui-drawchildcontainer.md) | compose/ui | 76.2 | 22 | 22 |
+| [Wrap](repositories/compose-ui/ui-tooling-preview-wrap.md) | compose/ui | 83.2 | 27 | 21 |
+| [MaterialMotion](repositories/fornewid-material-motion-compose/material-motion-compose-core-materialmotion.md) | fornewid/material-motion-compose | 85.0 | 25 | 22 |
+| [RefForm](repositories/react-component-field-form/rc-component-form-refform.md) | react-component/field-form | 73.3 | 25 | 23 |
+| [AlphaSlider](repositories/skydoves-colorpicker-compose/colorpicker-compose-alphaslider.md) | skydoves/colorpicker-compose | 82.5 | 30 | 22 |
+| [BrightnessSlider](repositories/skydoves-colorpicker-compose/colorpicker-compose-brightnessslider.md) | skydoves/colorpicker-compose | 83.0 | 30 | 22 |
+| [ColorPicker](repositories/skydoves-colorpicker-compose/colorpicker-compose-colorpicker.md) | skydoves/colorpicker-compose | 94.1 | 28 | 22 |
+| [HsvColorPicker](repositories/skydoves-colorpicker-compose/colorpicker-compose-hsvcolorpicker.md) | skydoves/colorpicker-compose | 89.5 | 29 | 22 |
+| [ImageColorPicker](repositories/skydoves-colorpicker-compose/colorpicker-compose-imagecolorpicker.md) | skydoves/colorpicker-compose | 85.0 | 31 | 22 |
+| [SaturationSlider](repositories/skydoves-colorpicker-compose/colorpicker-compose-saturationslider.md) | skydoves/colorpicker-compose | 83.6 | 30 | 22 |
+| [Slider](repositories/skydoves-colorpicker-compose/colorpicker-compose-slider.md) | skydoves/colorpicker-compose | 89.2 | 29 | 22 |
+| [Src](repositories/sveltejs-language-tools/svelte-check-src.md) | sveltejs/language-tools | 65.4 | 22 | 22 |
+| [Fragment](repositories/sveltejs-svelte/svelte-fragment.md) | sveltejs/svelte | 63.3 | 22 | 23 |
+| [Legacy](repositories/sveltejs-svelte/svelte-legacy.md) | sveltejs/svelte | 63.1 | 22 | 23 |
+| [LegacyClient](repositories/sveltejs-svelte/svelte-legacyclient.md) | sveltejs/svelte | 65.2 | 24 | 23 |
+| [LegacyServer](repositories/sveltejs-svelte/svelte-legacyserver.md) | sveltejs/svelte | 62.3 | 24 | 23 |
+| [Migrate](repositories/sveltejs-svelte/svelte-migrate.md) | sveltejs/svelte | 58.7 | 24 | 23 |
+| [Print](repositories/sveltejs-svelte/svelte-print.md) | sveltejs/svelte | 56.3 | 24 | 23 |
+| [Render](repositories/sveltejs-svelte/svelte-render.md) | sveltejs/svelte | 63.2 | 22 | 23 |
+| [Server](repositories/sveltejs-svelte/svelte-server.md) | sveltejs/svelte | 60.5 | 24 | 23 |
+| [SvelteComponent](repositories/sveltejs-svelte/svelte-phases-3-transform-client-visitors-sveltecomponent-d261208a-sveltecomponent.md) | sveltejs/svelte | 66.1 | 22 | 23 |
+| [SvelteComponent](repositories/sveltejs-svelte/svelte-phases-3-transform-server-visitors-sveltecomponent-379e7ce6-sveltecomponent.md) | sveltejs/svelte | 67.2 | 22 | 23 |
+| [SvelteComponent](repositories/sveltejs-svelte/svelte-src-compiler-phases-2-analyze-visitors-sveltecomponent-sveltecomponent.md) | sveltejs/svelte | 67.2 | 22 | 23 |
+| [Dist](repositories/vitejs-vite-plugin-vue/vitejs-plugin-vue-dist.md) | vitejs/vite-plugin-vue | 62.5 | 24 | 22 |
 
-### What was run, and what was not
-
-Besides reading each component's source code, the audit takes these steps. When a step did not happen, the checks that need it are left out of that component's score, neither passed nor failed, and the component's page lists them.
-
-| Step | Not done for | Why |
-| :--- | ---: | :--- |
-| Read what the component renders | 78 components | Rhodist could not work out from the source code what the component renders, usually because it is built in a way Rhodist cannot follow yet. The checks that look at what it renders are left out rather than passed. |
-| Find where attributes set on it go | 932 components | Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. |
-| Read the code its authors wrote | — | Done for every component that needed it. |
-| Lint against the contract's rules | — | Done for every component that needed it. |
-| Check imports against the contract's rules | — | Done for every component that needed it. |
-| Count dead code | — | Done for every component that needed it. |
-| Build the component | — | Done for every component that needed it. |
-| Read the installed dependencies | — | Done for every component that needed it. |
-| Read everything its dependencies bring in | 5854 components | Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. |
-| Check peer dependency versions | — | Done for every component that needed it. |
-| Look up security advisories | 5079 components | Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. |
+</details>
 
 ### Installed packages Rhodist cannot read yet
 
-Each depends on a framework Rhodist supports, so it probably contains components, but the version your projects load is in a format Rhodist cannot read yet. If one matters to you, tell the Rhodist team: this list is how we decide what to support next.
+These probably contain components, but the version installed is in a format Rhodist cannot read yet.
 
-| Package | Version | Format | Installed by |
-| :--- | :--- | :--- | :--- |
-| `@angular-devkit/build-angular` | 22.3.0 | CommonJS | rhodist-pilot/ng-zorro-antd |
-| `@testing-library/vue` | 8.0.0 | CommonJS | rhodist-pilot/headlessui |
-| `ng-packagr` | 22.3.0 | CommonJS | rhodist-pilot/ng-zorro-antd |
-| `react-countup` | 6.5.3 | CommonJS | rhodist-pilot/ant-design |
-| `react-test-renderer` | 19.3.0 | CommonJS | rhodist-pilot/primitives |
+| Package | Version | Installed by |
+| :--- | :--- | :--- |
+| `@angular-devkit/build-angular` | 22.3.0 | rhodist-pilot/ng-zorro-antd |
+| `@testing-library/vue` | 8.0.0 | rhodist-pilot/headlessui |
+| `ng-packagr` | 22.3.0 | rhodist-pilot/ng-zorro-antd |
+| `react-countup` | 6.5.3 | rhodist-pilot/ant-design |
+| `react-test-renderer` | 19.3.0 | rhodist-pilot/primitives |
 
-### Components their package does not ship
+### Components not checked for security advisories
 
-Nothing a package's users can import reaches these, so they are not audited. If a directory here holds components your users do use, tell the Rhodist team.
+4831 components have at least one dependency that could not be looked up in GitHub's advisory database, so their scores do not say whether that dependency has a known vulnerability.
+
+### Components left out of the report
+
+The contract leaves out one repository: `examples`. Another 3638 components are left out because their package does not ship them, usually demos, examples and tests.
+
+<details>
+<summary>Where the 3638 components are</summary>
 
 | Repository | Components | Where |
 | :--- | ---: | :--- |
@@ -252,114 +504,8 @@ Nothing a package's users can import reaches these, so they are not audited. If 
 | rhodist-pilot/ng-zorro-antd | 723 | `components/table/demo` (29), `components/cascader/demo` (25), `components/select/demo` (24), `components/date-picker/demo` (19), `components/form/demo` (19), and 73 more |
 | rhodist-pilot/spark-web | 5 | `packages/components/src/menu` (2), `packages/components/src/card` (1), `packages/components/src/table` (1), `packages/components/src/tabs` (1) |
 
-## About the contract
+</details>
 
-Who changed the contract, when, and why: [contract history](contract-history.md).
+---
 
-**Checks that may not fit this organization**: when 90% or more of the components a check applies to fail it, the check is more likely wrong for this organization than all of those components are. Compare these with how your teams work. If one does not fit, lower its weight, change its dimension's threshold, or turn it off in the contract.
-
-- Component description (`component-description`, Documentation): 7885 of 8165
-- Edge-case tests (`edge-case-coverage`, Testing): 7747 of 8165
-- Usage examples (`usage-examples`, Documentation): 7747 of 8165
-- Input documentation (`input-documentation`, Documentation): 5372 of 5830
-- Labels from the page (`labels-from-page`, Accessibility): 3113 of 3276
-- Error containment (`error-containment`, Resilience & Error Handling): 658 of 720
-- Pluralization (`pluralization`, Internationalization): 407 of 415
-- Empty state (`empty-state-handling`, Resilience & Error Handling): 381 of 421
-- Loading state (`loading-state-handling`, Resilience & Error Handling): 357 of 375
-- Focus management (`focus-management`, Accessibility): 42 of 45
-
-## Every component, by repository
-
-All 8165 components have a page, listed by repository.
-
-| Repository | Components | Average score | With findings |
-| :--- | ---: | ---: | ---: |
-| [acme/design-system](repositories/acme-design-system/README.md) | 54 | 79.8 | 54 |
-| [acme/gauges](repositories/acme-gauges/README.md) | 2 | 73.2 | 2 |
-| [acme/ios](repositories/acme-ios/README.md) | 2 | 70.6 | 2 |
-| [acme/storefront](repositories/acme-storefront/README.md) | 6 | 61.9 | 6 |
-| [acme/ui-components](repositories/acme-ui-components/README.md) | 3 | 93.0 | 2 |
-| [AcmeKit](repositories/acmekit/README.md) | 1 | 65.8 | 1 |
-| [adobe/react-spectrum](repositories/adobe-react-spectrum/README.md) | 6 | 68.2 | 6 |
-| [angular/angular](repositories/angular-angular/README.md) | 2 | 60.6 | 2 |
-| [angular/components](repositories/angular-components/README.md) | 9 | 58.7 | 9 |
-| [ankeetmaini/react-infinite-scroll-component](repositories/ankeetmaini-react-infinite-scroll-component/README.md) | 1 | 55.7 | 1 |
-| [ankurk91/vue-flatpickr-component](repositories/ankurk91-vue-flatpickr-component/README.md) | 1 | 64.7 | 1 |
-| [ant-design/ant-design](repositories/ant-design-ant-design/README.md) | 229 | 70.7 | 229 |
-| [ant-design/ant-design-icons](repositories/ant-design-ant-design-icons/README.md) | 851 | 66.8 | 851 |
-| [ant-design/antd-style](repositories/ant-design-antd-style/README.md) | 2 | 61.2 | 2 |
-| [ant-design/antd-token-previewer](repositories/ant-design-antd-token-previewer/README.md) | 1 | 61.7 | 1 |
-| [ant-design/compatible](repositories/ant-design-compatible/README.md) | 1 | 63.7 | 1 |
-| [ant-design/x](repositories/ant-design-x/README.md) | 32 | 61.5 | 32 |
-| [clauderic/dnd-kit](repositories/clauderic-dnd-kit/README.md) | 2 | 55.3 | 2 |
-| [coderhaoxin/react-flatpickr](repositories/coderhaoxin-react-flatpickr/README.md) | 1 | 64.9 | 1 |
-| [codesandbox/sandpack](repositories/codesandbox-sandpack/README.md) | 12 | 54.6 | 12 |
-| [floating-ui/floating-ui](repositories/floating-ui-floating-ui/README.md) | 6 | 58.5 | 6 |
-| [framer/motion](repositories/framer-motion/README.md) | 2 | 68.3 | 2 |
-| [haruaki07/phosphor-svelte](repositories/haruaki07-phosphor-svelte/README.md) | 3025 | 57.5 | 3025 |
-| [huntabyte/bits-ui](repositories/huntabyte-bits-ui/README.md) | 496 | 60.2 | 496 |
-| [justin-chu/react-fast-marquee](repositories/justin-chu-react-fast-marquee/README.md) | 1 | 66.1 | 1 |
-| [leboncoin/spark-android](repositories/leboncoin-spark-android/README.md) | 501 | 71.7 | 501 |
-| [leboncoin/spark-ios](repositories/leboncoin-spark-ios/README.md) | 223 | 76.8 | 223 |
-| [leboncoin/spark-web](repositories/leboncoin-spark-web/README.md) | 582 | 69.2 | 582 |
-| [mui/base-ui](repositories/mui-base-ui/README.md) | 213 | 64.3 | 213 |
-| [nanxiaobei/antd-img-crop](repositories/nanxiaobei-antd-img-crop/README.md) | 1 | 56.1 | 1 |
-| [NG-ZORRO/ng-zorro-antd](repositories/ng-zorro-ng-zorro-antd/README.md) | 260 | 70.2 | 260 |
-| [radix-ui/primitives](repositories/radix-ui-primitives/README.md) | 230 | 68.0 | 230 |
-| [react-component/cascader](repositories/react-component-cascader/README.md) | 3 | 66.3 | 3 |
-| [react-component/checkbox](repositories/react-component-checkbox/README.md) | 1 | 71.5 | 1 |
-| [react-component/collapse](repositories/react-component-collapse/README.md) | 3 | 59.7 | 3 |
-| [react-component/color-picker](repositories/react-component-color-picker/README.md) | 2 | 63.5 | 2 |
-| [react-component/dialog](repositories/react-component-dialog/README.md) | 3 | 57.1 | 3 |
-| [react-component/drawer](repositories/react-component-drawer/README.md) | 1 | 57.6 | 1 |
-| [react-component/dropdown](repositories/react-component-dropdown/README.md) | 2 | 64.5 | 2 |
-| [react-component/field-form](repositories/react-component-field-form/README.md) | 1 | 70.4 | 1 |
-| [react-component/input](repositories/react-component-input/README.md) | 4 | 65.8 | 4 |
-| [react-component/input-number](repositories/react-component-input-number/README.md) | 1 | 68.9 | 1 |
-| [react-component/listy](repositories/react-component-listy/README.md) | 4 | 60.6 | 4 |
-| [react-component/mentions](repositories/react-component-mentions/README.md) | 1 | 60.6 | 1 |
-| [react-component/menu](repositories/react-component-menu/README.md) | 5 | 65.2 | 5 |
-| [react-component/notification](repositories/react-component-notification/README.md) | 3 | 65.3 | 3 |
-| [react-component/progress](repositories/react-component-progress/README.md) | 1 | 61.8 | 1 |
-| [react-component/qrcode](repositories/react-component-qrcode/README.md) | 2 | 65.1 | 2 |
-| [react-component/rate](repositories/react-component-rate/README.md) | 2 | 64.7 | 2 |
-| [react-component/resize-observer](repositories/react-component-resize-observer/README.md) | 2 | 58.6 | 2 |
-| [react-component/segmented](repositories/react-component-segmented/README.md) | 1 | 68.3 | 1 |
-| [react-component/select](repositories/react-component-select/README.md) | 9 | 61.2 | 9 |
-| [react-component/slider](repositories/react-component-slider/README.md) | 3 | 59.6 | 3 |
-| [react-component/steps](repositories/react-component-steps/README.md) | 1 | 63.7 | 1 |
-| [react-component/switch](repositories/react-component-switch/README.md) | 1 | 73.7 | 1 |
-| [react-component/table](repositories/react-component-table/README.md) | 6 | 57.0 | 6 |
-| [react-component/tabs](repositories/react-component-tabs/README.md) | 6 | 63.0 | 6 |
-| [react-component/tooltip](repositories/react-component-tooltip/README.md) | 1 | 69.1 | 1 |
-| [react-component/tour](repositories/react-component-tour/README.md) | 1 | 60.5 | 1 |
-| [react-component/tree](repositories/react-component-tree/README.md) | 4 | 59.5 | 4 |
-| [react-component/tree-select](repositories/react-component-tree-select/README.md) | 2 | 65.9 | 2 |
-| [react-component/trigger](repositories/react-component-trigger/README.md) | 2 | 57.6 | 2 |
-| [react-component/upload](repositories/react-component-upload/README.md) | 2 | 63.6 | 2 |
-| [react-component/util](repositories/react-component-util/README.md) | 2 | 63.1 | 2 |
-| [react-component/virtual-list](repositories/react-component-virtual-list/README.md) | 4 | 62.7 | 4 |
-| [react-grid-layout/react-draggable](repositories/react-grid-layout-react-draggable/README.md) | 1 | 50.5 | 1 |
-| [rhodist-pilot/known-components](repositories/rhodist-pilot-known-components/README.md) | 1 | 33.4 | 1 |
-| [rhodist-pilot/primitives](repositories/rhodist-pilot-primitives/README.md) | 59 | 49.7 | 59 |
-| [shoelace-style/webawesome](repositories/shoelace-style-webawesome/README.md) | 83 | 72.5 | 83 |
-| [storybookjs/storybook](repositories/storybookjs-storybook/README.md) | 5 | 55.1 | 5 |
-| [svecosystem/mode-watcher](repositories/svecosystem-mode-watcher/README.md) | 3 | 65.5 | 3 |
-| [sveltejs/kit](repositories/sveltejs-kit/README.md) | 165 | 70.6 | 165 |
-| [sveltejs/language-tools](repositories/sveltejs-language-tools/README.md) | 1 | 56.6 | 1 |
-| [sveltejs/svelte](repositories/sveltejs-svelte/README.md) | 11 | 53.2 | 11 |
-| [tailwindlabs/headlessui](repositories/tailwindlabs-headlessui/README.md) | 185 | 63.0 | 185 |
-| [tailwindlabs/heroicons](repositories/tailwindlabs-heroicons/README.md) | 460 | 71.9 | 460 |
-| [theKashey/react-remove-scroll](repositories/thekashey-react-remove-scroll/README.md) | 4 | 74.6 | 4 |
-| [timolins/react-hot-toast](repositories/timolins-react-hot-toast/README.md) | 3 | 57.5 | 3 |
-| [tusen-ai/naive-ui](repositories/tusen-ai-naive-ui/README.md) | 284 | 65.1 | 284 |
-| [umijs/dumi](repositories/umijs-dumi/README.md) | 2 | 60.4 | 2 |
-| [vendor/chart-kit](repositories/vendor-chart-kit/README.md) | 2 | 67.4 | 2 |
-| [vendor/ui-kit](repositories/vendor-ui-kit/README.md) | 2 | 66.9 | 2 |
-| [vercel/next.js](repositories/vercel-next-js/README.md) | 24 | 50.8 | 24 |
-| [vitejs/vite-plugin-vue](repositories/vitejs-vite-plugin-vue/README.md) | 2 | 55.6 | 2 |
-| [vuejs/router](repositories/vuejs-router/README.md) | 4 | 64.3 | 4 |
-| [vuejs/test-utils](repositories/vuejs-test-utils/README.md) | 3 | 57.5 | 3 |
-| [wobsoriano/svelte-sonner](repositories/wobsoriano-svelte-sonner/README.md) | 9 | 66.2 | 9 |
-| [xyflow/xyflow](repositories/xyflow-xyflow/README.md) | 8 | 55.1 | 8 |
+[Contract history](contract-history.md)

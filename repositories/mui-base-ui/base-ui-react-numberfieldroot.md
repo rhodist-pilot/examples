@@ -1,221 +1,125 @@
 ---
-component: mui/base-ui#number-field/root/NumberFieldRoot.mjs:NumberFieldRoot
 name: NumberFieldRoot
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 68.43
-dimensions:
-  accessibility: 1
-  api-design: 0.5714
-  code-quality: 0.6631
-  composition: 0.6
-  dependencies: 1
-  documentation: 0.2143
-  i18n: 1
-  performance: 0.8572
-  resilience: 0.7857
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 13
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - few-inputs
-  - form-integration
-  - import-hygiene
-  - input-documentation
-  - required-input-defaults
-  - simple-functions
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - mui/base-ui#slider/root/SliderRoot.mjs:SliderRoot
-  - mui/base-ui#otp-field/root/OTPFieldRoot.mjs:OTPFieldRoot
-  - mui/base-ui#radio-group/RadioGroup.mjs:RadioGroup
-  - mui/base-ui#checkbox/root/CheckboxRoot.mjs:CheckboxRoot
-  - mui/base-ui#accordion/root/AccordionRoot.mjs:AccordionRoot
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: f2349a8a7681
+source: number-field/root/NumberFieldRoot.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 88.62
+findings:
+  - composed content
+  - few inputs
+  - few runtime dependencies
+  - form integration
+  - import hygiene
+  - input defaults
+  - null tolerance
+  - simple functions
+  - small files
+very similar components:
+  - Stepper
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # NumberFieldRoot
 
-[← all components](../../README.md) · 68.4 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title NumberFieldRoot
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["NumberFieldRoot"]{1.000, 1.000, 0.571, 0.214, 0.000, 0.857, 0.663, 1.000, 1.000, 0.786, 0.600, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["NumberFieldRoot"]{1.0000, 1.0000, 0.8068, 1.0000, 0.8572, 0.6633, 1.0000, 0.6250, 0.6000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 4 · 1 could not be checked | 100% |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 4 of 6 | 57%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 4 of 6 | 66%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 79% |
-| Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Composition & Integration
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 24 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
-| Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id, min, max, smallStep, step, largeStep, required, disabled, readOnly, form, name, defaultValue, value, onValueChange, onValueCommitted, allowWheelScrub, snapOnStep, allowOutOfRange, format, locale, render, className, inputRef, style. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 60 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: id, min, max, smallStep, step, largeStep, required, disabled, readOnly, form, name, defaultValue, value, onValueChange, onValueCommitted, allowWheelScrub, snapOnStep, allowOutOfRange, format, locale, render, className, inputRef, style. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 36% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'id', 'form', 'onValueChange', 'onValueCommitted', 'locale', 'render', 'className', 'inputRef', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 12 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
-### Not counted in the score
+#### Resilience & Error Handling
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Missing optional inputs.** Add defensive access for the 9 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+#### Code Quality
 
-## What the linter found
+- **Complexity.** The most complex function has a cyclomatic complexity of 60. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Import hygiene.** Replace the 12 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **File size.** The component is 312 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `NumberFieldRoot.mjs:56`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
+  - `NumberFieldRoot.mjs:57`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
+  - `NumberFieldRoot.mjs:59`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### API Design
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `number-field/root/NumberFieldRoot.mjs:56` | `no-unused-vars` | error | Variable 'render' is declared but never used. Unused variables should start with a '_'. |
-| `number-field/root/NumberFieldRoot.mjs:57` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
-| `number-field/root/NumberFieldRoot.mjs:59` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
+- **Input count.** The component takes 24 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-## Could not be checked
+#### Performance
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 37834 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+### Impact
 
-## What it renders
-
-2 elements, nested 2 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
-
-```text
-NumberFieldRootContext.Provider  text from prop
-└─ input                         aria-hidden="true"
+```mermaid
+flowchart LR
+  p0["NumberFieldRootContext.Provider"] --> c["NumberFieldRoot"]
+  c --> u0["Stepper"]
 ```
 
-## What it is built on
+**Components built on NumberFieldRoot**
 
-| Component | From | Score |
-| :--- | :--- | ---: |
-| NumberFieldRootContext.Provider | `./NumberFieldRootContext.mjs` | _not audited_ |
+- [Stepper](../rhodist-pilot-spark-web/spark-ui-components-stepper.md)
 
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title NumberFieldRoot
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     NumberFieldRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    SliderRoot: [0.82, 0.32]
-    OTPFieldRoot: [0.77, 0.50]
-    RadioGroup: [0.36, 0.10]
-    CheckboxRoot: [0.36, 0.43]
-    AccordionRoot: [0.30, 0.43]
-    SwitchRoot: [0.29, 0.48]
-    ToggleGroup: [0.23, 0.25]
-    CheckboxGroup: [0.08, 0.44]
+    Stepper: [0.92, 0.40]
+    InputNumber: [0.49, 0.27]
+    WaNumberInput: [0.48, 0.30]
+    StepperConfigurationItemView: [0.45, 0.30]
+    NzInputNumber: [0.44, 0.23]
+    A11yStepper: [0.42, 0.07]
+    PopoverDemo: [0.32, 0.03]
+    PopoverDemoOverlay: [0.32, 0.03]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is Stepper. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Stepper](../rhodist-pilot-spark-web/spark-ui-components-stepper.md) | @spark-ui/components | React | 82.7 | Both are number fields. Both have a number field that can be hidden, react to focus, take focus and work in a form. | Not found in this one: what it is made of. |
+| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can be hidden, take focus and work in a form. Only InputNumber has a number field that can suggest entries, and has a button that can respond to keys and take focus. Not found in this one: what it is made of. |
+| [WaNumberInput](../rhodist-pilot-webawesome/awesome-me-webawesome-wanumberinput.md) | @awesome.me/webawesome | Lit | 76.5 | Both are number fields. Both have a number field that can work in a form, be required, be disabled and be read-only. | Only this one has a number field that can be hidden, react to focus and take focus. Only WaNumberInput has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Not found in this one: what it is made of. |
+| [StepperConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-stepperconfigurationitemview.md) | SparkDemo | SwiftUI | 76.7 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only this one has a number field that can be hidden, react to focus and take focus. Only StepperConfigurationItemView can appear only sometimes. Not found in this one: what it is made of. |
+| [NzInputNumber](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can be hidden, react to focus and take focus. Only NzInputNumber has a number field that can scroll, show a hint and suggest entries. Not found in this one: what it is made of. |
+| [A11yStepper](../rhodist-pilot-spark-web/spark-a11ystepper.md) | spark | React | 62.5 | Both have a number field that can be hidden, react to focus, take focus and work in a form. | This one is a number field and A11yStepper is a region. Only A11yStepper has a text field that can react to pasting, carry a label and be required. Not found in this one: what it is made of. |
+| [PopoverDemo](../rhodist-pilot-bits-ui/docs-popoverdemo.md) | docs | Svelte | 58.3 | Both are number fields. Both can be hidden, and have a number field that can change a value and hold a value. | Only this one has a number field that can be hidden, react to focus and take focus. Only PopoverDemo has text that can be hidden. Not found in this one: what it is made of. |
+| [PopoverDemoOverlay](../rhodist-pilot-bits-ui/docs-popoverdemooverlay.md) | docs | Svelte | 58.3 | Both are number fields. Both can be hidden, and have a number field that can change a value and hold a value. | Only this one has a number field that can be hidden, react to focus and take focus. Only PopoverDemoOverlay has text that can be hidden. Not found in this one: what it is made of. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.29 | 1 | [SliderRoot](base-ui-react-sliderroot.md) |
-| 0.29 | 1 | [OTPFieldRoot](base-ui-react-otpfieldroot.md) |
-| 0.34 | 1 | [RadioGroup](base-ui-react-radiogroup.md) |
-| 0.34 | 1 | [CheckboxRoot](base-ui-react-checkboxroot.md) |
-| 0.34 | 1 | [AccordionRoot](base-ui-react-accordionroot.md) |
-| 0.34 | 1 | [SwitchRoot](base-ui-react-switchroot.md) |
-| 0.35 | 1 | [ToggleGroup](base-ui-react-togglegroup.md) |
-| 0.36 | 1 | [CheckboxGroup](base-ui-react-checkboxgroup.md) |
-| 0.37 | 1 | [MenuRadioGroupPlain](base-ui-react-menuradiogroupplain.md) |
-| 0.37 | 1 | [TabsRoot](base-ui-react-tabsroot.md) |
-| 0.38 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
-| 0.39 | 1 | [NavigationMenuRoot](base-ui-react-navigationmenuroot.md) |
-| 0.40 | 1 | [FieldControl](base-ui-react-fieldcontrol.md) |
-| 0.41 | 1 | [ResizableTextArea](../react-component-input/rc-component-input-resizabletextarea.md) |
-| 0.41 | 1 | [CollapsibleRoot](base-ui-react-collapsibleroot.md) |
-| 0.41 | 1 | [RadioRoot](base-ui-react-radioroot.md) |
-| 0.42 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
-| 0.42 | 1 | [ComboboxProvider](../leboncoin-spark-web/spark-ui-components-comboboxprovider.md) |
-| 0.42 | 1 | [Toggle](base-ui-react-toggle.md) |
-| 0.43 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
-| 0.43 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
-| 0.43 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
-| 0.43 | 1 | [AccordionItem](base-ui-react-accordionitem.md) |
-| 0.43 | 1 | [ColorPicker · antd](../ant-design-ant-design/antd-colorpicker.md) |
-| 0.43 | 1 | [DropdownProvider](../leboncoin-spark-web/spark-ui-components-dropdownprovider.md) |
-| 0.44 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
-| 0.44 | 1 | [MenuPositioner](base-ui-react-menupositioner.md) |
-| 0.44 | 1 | [NavigationMenuPositioner](base-ui-react-navigationmenupositioner.md) |
-| 0.44 | 1 | [PreviewCardPositioner](base-ui-react-previewcardpositioner.md) |
-| 0.44 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
-| 0.44 | 1 | [TooltipPositioner](base-ui-react-tooltippositioner.md) |
-| 0.44 | 1 | [ComboboxPositioner](base-ui-react-comboboxpositioner.md) |
-| 0.44 | 1 | [PopoverPositioner](base-ui-react-popoverpositioner.md) |
-| 0.44 | 1 | [SelectPositioner](base-ui-react-selectpositioner.md) |
-| 0.44 | 1 | [Checkbox](../react-component-checkbox/rc-component-checkbox-checkbox.md) |
-| 0.44 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
-| 0.44 | 1 | [Form](base-ui-react-form.md) |
-| 0.45 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
-| 0.45 | 1 | [ColorPicker · @rc-component/color-picker](../react-component-color-picker/rc-component-color-picker-colorpicker.md) |
-| 0.45 | 1 | [SelectItem](base-ui-react-selectitem.md) |
-
-## Where these numbers came from
-
-- Source: `number-field/root/NumberFieldRoot.mjs`
-- Read on 2026-12-04
-- Fingerprint `f2349a8a7681`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

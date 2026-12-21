@@ -1,0 +1,115 @@
+---
+name: TabView
+repository: rhodist-pilot/spark-ios
+source: Modules/Components/Tab/Sources/Core/View/Deprecated/SwiftUI/TabView.swift
+framework: SwiftUI
+written or installed: written
+owner: none
+score: 78.44
+findings:
+  - component description
+  - composed content
+  - edge case coverage
+  - empty state handling
+  - error containment
+  - input defaults
+  - input documentation
+  - null tolerance
+  - pluralization
+  - style overrides
+  - usage examples
+very similar components: none
+component version: 2.5.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+---
+
+# TabView
+
+[← all components](../../README.md)
+
+## Quality
+
+### Scores by dimension
+
+```mermaid
+radar-beta
+  title TabView
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["TabView"]{1.0000, 0.9200, 0.2857, 0.8800, 1.0000, 1.0000, 1.0000, 0.0000, 0.3000, 0.3750, 1.0000, 1.0000}
+  max 1
+  min 0
+  showLegend false
+```
+
+Does not apply to this component: Accessibility.
+
+### Findings
+
+#### Internationalization
+
+- **Pluralization.** Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. _Effort: medium._
+
+#### Documentation
+
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: content, icons, intent, selectedIndex, tabSize, theme, titles. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+
+#### Resilience & Error Handling
+
+- **Empty state.** Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. _Effort: medium._
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 2 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+
+#### Testing
+
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. _Effort: medium._
+
+#### API Design
+
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["TabApportionsSizeViewDeprecated"] --> c["TabView"]
+  p1["TabEqualSizeViewDeprecated"] --> c
+```
+
+## Similarity
+
+```mermaid
+quadrantChart
+    title TabView
+    x-axis Less similar --> More similar
+    y-axis Scores lower --> Scores higher
+    TabView: [0.93, 0.50] radius: 8, color: #1a7f37
+    TabApportionsSizeViewDeprecated: [0.57, 0.27]
+    TabEqualSizeViewDeprecated: [0.57, 0.27]
+    TabItemViewDeprecated: [0.46, 0.54]
+    TabSingleItemDeprecated: [0.46, 0.63]
+    NzDrawer: [0.45, 0.37]
+    ChipView: [0.41, 0.40]
+    SparkCard: [0.40, 0.55]
+    CopyCodeButton: [0.35, 0.31]
+```
+
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
+
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [TabApportionsSizeViewDeprecated](sparkcomponenttab-tabapportionssizeviewdeprecated.md) | SparkComponentTab | SwiftUI | 64.4 | Both can appear elsewhere on the page and carry a label, and have a button that can be pressed. | Not found in either: what it is for. |
+| [TabEqualSizeViewDeprecated](sparkcomponenttab-tabequalsizeviewdeprecated.md) | SparkComponentTab | SwiftUI | 64.4 | Both can appear elsewhere on the page and carry a label, and have a button that can be pressed. | Not found in either: what it is for. |
+| [TabItemViewDeprecated](sparkcomponenttab-tabitemviewdeprecated.md) | SparkComponentTab | SwiftUI | 80.8 | Both can appear elsewhere on the page, carry a label and appear only sometimes, and have a button that can be pressed. | Only this one has a scrolling area and a button in a list. Only TabItemViewDeprecated has a button. Not found in this one: what it is for. |
+| [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) | SparkComponentTab | SwiftUI | 86.1 | Both can appear elsewhere on the page, carry a label and appear only sometimes, and have a button that can be pressed. | Only this one has a scrolling area and a button in a list. Only TabSingleItemDeprecated has a button. Not found in this one: what it is for. |
+| [NzDrawer](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzdrawer.md) | ng-zorro-antd | Angular | 70.5 | Both can appear elsewhere on the page, carry a label and appear only sometimes, and have a button that can be pressed. | Only this one has a button in a list and a list in a scrolling area. Only NzDrawer can show content, and has a button. Not found in either: what it is for. |
+| [ChipView](sparkcomponentchip-chipview.md) | SparkComponentChip | SwiftUI | 72.3 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can carry a label, and has a scrolling area. Only ChipView has a button. Not found in this one: what it is for. |
+| [SparkCard](sparkcomponentcard-sparkcard.md) | SparkComponentCard | SwiftUI | 81.2 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can carry a label, and has a scrolling area. Only SparkCard has a button. Not found in either: what it is for. |
+| [CopyCodeButton](../rhodist-pilot-bits-ui/docs-copycodebutton.md) | docs | Svelte | 67.1 | Both can carry a label and appear only sometimes, and have a button that can be pressed. | Only this one can appear elsewhere on the page, and has a scrolling area. Only CopyCodeButton has a button. Not found in this one: what it is for. |

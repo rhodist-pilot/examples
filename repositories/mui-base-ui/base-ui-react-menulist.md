@@ -1,173 +1,110 @@
 ---
-component: mui/base-ui#menu/list/MenuList.mjs:MenuList
 name: MenuList
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 70.33
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 0.9167
-  composition: 0.375
-  dependencies: 1
-  documentation: 0.3
-  i18n: null
-  performance: 0.8572
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 8
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - style-overrides
-  - test-existence
-  - usage-examples
-  - usage-guidance
-similar:
-  - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
-  - ant-design/ant-design-icons#es/icons/AccountBookOutlined.js:AccountBookOutlined
-  - ant-design/ant-design-icons#es/icons/AccountBookTwoTone.js:AccountBookTwoTone
-  - ant-design/ant-design-icons#es/icons/AimOutlined.js:AimOutlined
-  - ant-design/ant-design-icons#es/icons/AlertFilled.js:AlertFilled
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: a966679aa885
+source: menu/list/MenuList.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 88.29
+findings:
+  - composed content
+  - few runtime dependencies
+  - import hygiene
+  - input defaults
+  - null tolerance
+very similar components: none
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # MenuList
 
-[← all components](../../README.md) · 70.3 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title MenuList
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["MenuList"]{1.000, 1.000, 0.300, 0.000, 0.857, 0.917, 1.000, 0.375, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["MenuList"]{1.0000, 1.0000, 0.8000, 1.0000, 0.8572, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 2 of 5 | 30%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 92% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Resilience & Error Handling
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-### Not counted in the score
+#### Composition & Integration
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+#### API Design
 
-## What the linter found
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Performance
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `menu/list/MenuList.mjs:13` | `no-unused-vars` | error | Variable 'render' is declared but never used. Unused variables should start with a '_'. |
-| `menu/list/MenuList.mjs:14` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
-| `menu/list/MenuList.mjs:15` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
 
-## Could not be checked
+#### Code Quality
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Import hygiene.** Replace the 2 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `MenuList.mjs:13`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
+  - `MenuList.mjs:14`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
+  - `MenuList.mjs:15`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+### Impact
 
-## What it renders
-
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
-
-```text
-List
+```mermaid
+flowchart LR
+  p0["List"] --> c["MenuList"]
 ```
 
-## What it is built on
-
-This component renders no other component.
-
-## Measures the same as
-
-Rhodist measured this component as identical to at least 6 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md) | identical |
-| [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md) | identical |
-| [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md) | identical |
-| [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md) | identical |
-| [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md) | identical |
-| [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title MenuList
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    MenuList +40 identical: [0.93, 0.50] radius: 8, color: #1a7f37
+    y-axis Scores lower --> Scores higher
+    MenuList: [0.93, 0.50] radius: 8, color: #1a7f37
+    WaDropdown: [0.59, 0.25]
+    MenuItems: [0.53, 0.43]
+    Menu · fixture/feature-barrel-compound: [0.48, 0.38]
+    Menu · rc-component/menu: [0.40, 0.25]
+    SubMenuList: [0.34, 0.31]
+    DropdownMenu: [0.29, 0.15]
+    MenuFilterList: [0.26, 0.36]
+    ContextMenuSubContent: [0.26, 0.21]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [WaDropdown](../rhodist-pilot-webawesome/awesome-me-webawesome-wadropdown.md) | @awesome.me/webawesome | Lit | 73.3 | Both are menus. Both have a menu that can run in a set direction, take focus and show content. | Only this one has a menu that can carry a label. Only WaDropdown has a menu that can be pressed, and has room for content in a menu and room for content. |
+| [MenuItems](../rhodist-pilot-headlessui/headlessui-vue-menuitems.md) | @headlessui/vue | Vue | 84.4 | Both are menus. Both have a menu that can carry a label, take focus and show content. | Only this one has a menu that can run in a set direction. Only MenuItems has a menu that can track an active item and respond to keys. |
+| [Menu · @fixture/feature-barrel-compound](../rhodist-pilot-known-components/fixture-feature-barrel-compound-menu.md) | @fixture/feature-barrel-compound | React | 80.9 | Both are menus. Both have a menu that can carry a label and show content. | Only this one has a menu that can run in a set direction and take focus. Only Menu · @fixture/feature-barrel-compound can appear only sometimes, and has room for content in a menu. |
+| [Menu · @rc-component/menu](../react-component-menu/rc-component-menu-menu.md) | @rc-component/menu | React | 73.2 | Both are menus. Both can show content, and have a menu that can take focus. | Only this one has a menu that can run in a set direction, carry a label and show content. Only Menu · @rc-component/menu can be hidden, and has a menu that can respond to keys. |
+| [SubMenuList](../react-component-menu/rc-component-menu-submenulist.md) | @rc-component/menu | React | 76.8 | Both are menus. Both have a menu that can show content. | Only this one has a menu that can run in a set direction, carry a label and take focus. Only SubMenuList has room for content in a menu. |
+| [DropdownMenu](../rhodist-pilot-spark-android/spark-dropdownmenu.md) | spark | Jetpack Compose | 67.4 | Both are menus. Both have a menu. | Only this one has a menu that can run in a set direction, carry a label and take focus. Only DropdownMenu has a menu that can open and close. |
+| [MenuFilterList](base-ui-react-menufilterlist.md) | @base-ui/react | React | 80.1 | Both are menus. Both can take focus, and have a menu that can show content. | Only this one has a menu that can run in a set direction and carry a label. Only MenuFilterList can react to focus, react to hover and be pressed. |
+| [ContextMenuSubContent](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenusubcontent.md) | @radix-ui/react-context-menu | React | 70.7 | Both are menus. Both can take focus, and have a menu that can show content. | Only this one has a menu that can run in a set direction and carry a label. Only ContextMenuSubContent can react to focus, respond to keys and be pressed. |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 40 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 34 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 40. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `menu/list/MenuList.mjs`
-- Read on 2026-12-04
-- Fingerprint `a966679aa885`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

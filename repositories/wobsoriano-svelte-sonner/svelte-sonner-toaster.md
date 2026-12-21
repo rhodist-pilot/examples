@@ -1,225 +1,157 @@
 ---
-component: wobsoriano/svelte-sonner#dist/Toaster.svelte:Toaster
 name: Toaster
 repository: wobsoriano/svelte-sonner
-origin: installed
-owner: sorianorobertc@gmail.com
-ownerSource: manifest
-version: 1.2.3
-score: 53.66
-dimensions:
-  accessibility: 1
-  api-design: 0.1026
-  code-quality: 0.8781
-  composition: 0.375
-  dependencies: 1
-  documentation: 0.4375
-  i18n: 0
-  performance: 1
-  resilience: 0.353
-  security: 1
-  testing: 0
-  token-compliance: 0.415
-  versioning: null
-findings: 24
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - element-access
-  - empty-state-handling
-  - error-containment
-  - few-hardcoded-values
-  - few-inputs
-  - import-hygiene
-  - input-defaults
-  - input-documentation
-  - input-naming
+source: dist/Toaster.svelte
+framework: Svelte
+written or installed: installed
+author: sorianorobertc@gmail.com
+score: 67.37
+findings:
+  - border tokens
+  - color tokens
+  - component description
+  - element access
+  - empty state handling
+  - error containment
+  - few hardcoded values
+  - few inputs
+  - import hygiene
+  - input defaults
+  - input documentation
+  - input naming
+  - null tolerance
   - pluralization
-  - rtl-layout-awareness
-  - shadow-tokens
-  - spacing-tokens
-  - ssr-compatibility
-  - test-existence
-  - text-overflow-handling
-  - token-resolution-safety
-  - typed-inputs
-  - typography-tokens
-  - usage-guidance
-similar:
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/popper-layer/popper-layer-force-mount.svelte:PopperLayerForceMount
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/floating-layer/components/floating-layer-content.svelte:FloatingLayerContent
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/popper-layer/popper-layer-inner.svelte:PopperLayerInner
-  - sveltejs/kit#tests/src/tests/slider/slider-test-with-labels.svelte:SliderTestWithLabels
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/utilities/popper-layer/popper-layer.svelte:PopperLayer
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: b241bd82fb9c
+  - rtl layout awareness
+  - shadow tokens
+  - small files
+  - spacing tokens
+  - ssr compatibility
+  - text overflow handling
+  - theme compatibility
+  - token resolution safety
+  - typography tokens
+very similar components: none
+component version: 1.2.3
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Toaster
 
-[← all components](../../README.md) · 53.7 · svelte · wobsoriano/svelte-sonner
+[← all components](../../README.md)
 
-**Author:** <sorianorobertc@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Toaster
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Toaster"]{1.000, 0.415, 0.103, 0.438, 0.000, 1.000, 0.878, 1.000, 0.000, 0.353, 0.375, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["Toaster"]{1.0000, 0.4150, 0.5165, 0.4202, 1.0000, 0.8781, 1.0000, 0.0000, 0.3530, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 2 of 2 | 100% |
-| Design Token Compliance | 0.12 | 60% | 3 of 8 | 42%, below threshold |
-| API Design | 0.10 | 70% | 0 of 5 | 10%, below threshold |
-| Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 88% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 0 of 3 | 0%, below threshold |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 3 | 35%, below threshold |
-| Composition & Integration | 0.05 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Internationalization
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Empty state | Resilience & Error Handling | 0% | The component shows something meaningful when it has no data. | Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. |
-| Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
-| Hardcoded values | Design Token Compliance | 0% | The component's styles carry few values that a token change cannot reach. | Reduce the total hardcoded style values (28 found). Each one is a value that cannot respond to a token change. |
-| Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 34 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id, invert, position, hotkey, expand, closeButton, offset, mobileOffset, theme, richColors, duration, visibleToasts, toastOptions, dir, gap, swipeDirections, pauseWhenPageIsHidden, loadingIcon, successIcon, errorIcon, warningIcon, closeIcon, infoIcon, containerAriaLabel, class, closeButtonAriaLabel, onblur, onfocus, onmouseenter, onmousemove, onmouseleave, ondragend, onpointerdown, onpointerup. |
-| Input naming | API Design | 0% | Every input's name follows the organization's convention for its kind of input. | Rename inputs to follow the org's conventions: onblur (event), onfocus (event), onmouseenter (event), onmousemove (event), onmouseleave (event), ondragend (event), onpointerdown (event), onpointerup (event). |
-| Pluralization | Internationalization | 0% | Text about a count uses the plural rules of the reader's language. | Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. |
-| Right-to-left layout | Internationalization | 0% | Every directional style follows the direction of the text. | Replace the 31 physical directional propert(ies) with logical equivalents (inline-start, inline-end), which follow text direction automatically. |
-| Shadow tokens | Design Token Compliance | 0% | Every shadow value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Text overflow | Internationalization | 0% | Every text element copes with text longer than it was designed for. | Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: id, invert, position, hotkey, expand, closeButton, offset, mobileOffset, theme, richColors, duration, visibleToasts, toastOptions, dir, gap, swipeDirections, pauseWhenPageIsHidden, loadingIcon, successIcon, errorIcon, warningIcon, closeIcon, infoIcon, containerAriaLabel, class, closeButtonAriaLabel, onblur, onfocus, onmouseenter, onmousemove, onmouseleave, ondragend, onpointerdown, onpointerup. |
-| Typography tokens | Design Token Compliance | 0% | Every typography value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Token resolution safety | Design Token Compliance | 2% | Every token the component references renders something sensible if the token is missing. | 116 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Spacing tokens | Design Token Compliance | 50% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
-| Input defaults | API Design | 62% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
+- **Pluralization.** Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. _Effort: medium._
+- **Right-to-left layout.** Replace the 31 physical directional properties with logical equivalents (inline-start, inline-end), which follow text direction automatically. _Effort: small._
+- **Text overflow.** Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. _Effort: medium._
 
-### Not counted in the score
+#### Resilience & Error Handling
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Empty state.** Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. _Effort: medium._
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 10 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Style footprint | Performance | 35% | Styles weigh 18785 bytes against a 8192 byte budget. Remove unused styles, consolidate duplicates, and use token references instead of repeated literals. |
+#### Design Token Compliance
 
-## Could not be checked
+- **Hardcoded values.** Reduce the total hardcoded style values (28 found). Each one is a value that cannot respond to a token change. _Effort: small._
+- **Shadow tokens.** Replace hardcoded shadow values with elevation tokens so depth reads coherently across the system. _Effort: small._
+- **Typography tokens.** Replace hardcoded font properties with typography tokens so type hierarchy stays consistent across components. _Effort: small._
+- **Token resolution safety.** 116 token references are resolved by name while the component runs and have nothing to fall back on. Give them a fallback value, or reference the token through something the build resolves, so a renamed token cannot silently render the wrong thing. _Effort: small._
+- **Spacing tokens.** Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. _Effort: small._
+- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
+- **Border tokens.** Replace hardcoded border properties with border tokens. _Effort: small._
+- **Color tokens.** Replace hardcoded color values with references to the organization's design tokens. This is what makes theme switching possible. _Effort: small._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Documentation
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: class, onblur, onfocus, onmouseenter, onmousemove, onmouseleave, ondragend, onpointerdown, onpointerup. _Effort: small._
 
-## What it renders
+#### API Design
 
-3 elements, nested 3 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **Input count.** The component takes 34 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Input naming.** Rename inputs to follow the org's conventions: onblur (event), onfocus (event), onmouseenter (event), onmousemove (event), onmouseleave (event), ondragend (event), onpointerdown (event), onpointerup (event). _Effort: large._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-```text
-section      aria-label="(dynamic)"  ·  aria-live="polite"  ·  aria-relevant="additions text"  ·  aria-atomic="false"
-└─ ol        when filteredToasts has items  ·  onblur onfocus
-   └─ Toast  when filteredToasts.filter(…) is true
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+
+#### Code Quality
+
+- **Import hygiene.** Replace the 2 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **File size.** The component is 439 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+
+#### Performance
+
+- **Style footprint.** The styles weigh 18785 bytes. Remove unused styles, consolidate duplicates, and use token references instead of repeated literals. This does not affect the score. _Effort: medium._
+- **Bundle size.** The raw bundle is 67376 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["CloseIcon"] --> c["Toaster"]
+  p1["ErrorIcon"] --> c
+  p2["InfoIcon"] --> c
+  p3["SuccessIcon"] --> c
+  p4["Toast"] --> c
+  p5["WarningIcon"] --> c
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [Toast](svelte-sonner-toast.md) | `./Toast.svelte` | 59.7 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Toaster
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Toaster: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopperLayerForceMount: [0.82, 0.55]
-    FloatingLayerContent: [0.43, 0.71]
-    PopperLayerInner: [0.28, 0.59]
-    SliderTestWithLabels: [0.23, 0.90]
-    PopperLayer: [0.23, 0.61]
-    AlertDialogContent: [0.15, 0.78]
-    DialogContent: [0.14, 0.78]
-    PreviewCardPositioner: [0.08, 0.87]
+    Toast: [0.37, 0.54]
+    ToastProvider: [0.36, 0.69]
+    A11yToast: [0.35, 0.34]
+    ToastViewport: [0.32, 0.67]
+    A11yCombobox: [0.28, 0.37]
+    WaCarousel: [0.28, 0.56]
+    A11yProgressTracker: [0.28, 0.37]
+    OneSlidePerMove: [0.27, 0.44]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Toast](svelte-sonner-toast.md) | svelte-sonner | Svelte | 69.7 | Both have a list item that can announce changes, take drag and drop, take focus and react to hover. | This one is a region and Toast is a list item. Only this one has a list that can take drag and drop, be pressed and react to hover. |
+| [ToastProvider](../rhodist-pilot-spark-web/spark-ui-components-toastprovider.md) | @spark-ui/components | React | 78.6 | Both are regions. Both can react to focus, and have a region that can announce changes, take focus and carry a label. | Only this one has a list that can take drag and drop, and has a list item that can announce changes and take drag and drop. Only ToastProvider has a region that can react to focus, react to hover and be pressed. |
+| [A11yToast](../rhodist-pilot-spark-web/spark-a11ytoast.md) | spark | React | 57.5 | Both are regions. Both can react to focus, and have a region that can announce changes, take focus and carry a label. | Only this one has a list that can take drag and drop, and has a list item that can announce changes and take drag and drop. Only A11yToast has a region that can react to focus, react to hover and be pressed. |
+| [ToastViewport](../mui-base-ui/base-ui-react-toastviewport.md) | @base-ui/react | React | 77.4 | Both are regions. Both can react to focus, and have a region that can announce changes, take focus and carry a label. | Only this one has a list that can take drag and drop, and has a list item that can announce changes and take drag and drop. Only ToastViewport has a region that can react to focus, react to hover and be pressed. |
+| [A11yCombobox](../rhodist-pilot-spark-web/spark-a11ycombobox.md) | spark | React | 59.7 | Both are regions. Both can announce changes and react to focus, and have a button that can show content and be pressed. | Only this one has a list that can take drag and drop, and has a list item that can announce changes and take drag and drop. Only A11yCombobox has a list that can show that it is busy, has a text field that can be pressed, and has a list item that can be selected. |
+| [WaCarousel](../rhodist-pilot-webawesome/awesome-me-webawesome-wacarousel.md) | @awesome.me/webawesome | Lit | 71.1 | Both are regions. Both have a region that can carry a label, and have a button that can carry a label, show content and be pressed. | Only this one has a list that can take drag and drop, and has a list item that can announce changes and take drag and drop. Only WaCarousel has a tab list that can control another part, and has a tab that can carry a label and respond to keys. |
+| [A11yProgressTracker](../rhodist-pilot-spark-web/spark-a11yprogresstracker.md) | spark | React | 59.7 | Both are regions. Both can be hidden, have a button that can carry a label and be pressed, and have a button in a list item. | Only this one has a list that can take drag and drop, and has a list item that can announce changes and take drag and drop. Only A11yProgressTracker has a list item that can mark the current item, has a list that can show content, and has text that can be hidden. |
+| [OneSlidePerMove](../rhodist-pilot-spark-web/spark-oneslidepermove.md) | spark | React | 64.0 | Both are regions. Both can announce changes, and have a button that can carry a label, show content and be pressed. | Only this one has a list that can take drag and drop, and has a list item that can announce changes and take drag and drop. Only OneSlidePerMove has a region that can show content, and has a button that can announce changes and show that it is busy. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.55 | 1 | [PopperLayerForceMount](../huntabyte-bits-ui/bits-ui-popperlayerforcemount.md) |
-| 0.56 | 1 | [FloatingLayerContent](../huntabyte-bits-ui/bits-ui-floatinglayercontent.md) |
-| 0.56 | 1 | [PopperLayerInner](../huntabyte-bits-ui/bits-ui-popperlayerinner.md) |
-| 0.56 | 1 | [SliderTestWithLabels](../sveltejs-kit/tests-slidertestwithlabels.md) |
-| 0.56 | 1 | [PopperLayer](../huntabyte-bits-ui/bits-ui-popperlayer.md) |
-| 0.57 | 1 | [AlertDialogContent](../huntabyte-bits-ui/bits-ui-alertdialogcontent.md) |
-| 0.57 | 1 | [DialogContent](../huntabyte-bits-ui/bits-ui-dialogcontent.md) |
-| 0.57 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
-| 0.57 | 1 | [ToastViewport](../radix-ui-primitives/radix-ui-react-toast-toastviewport.md) |
-| 0.57 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
-| 0.57 | 1 | [NavigationMenuContentImpl](../huntabyte-bits-ui/bits-ui-navigationmenucontentimpl.md) |
-| 0.57 | 1 | [WaCodeHighlighter](../shoelace-style-webawesome/awesome-me-webawesome-wacodehighlighter.md) |
-| 0.57 | 1 | [TooltipContent](../huntabyte-bits-ui/bits-ui-tooltipcontent.md) |
-| 0.57 | 3 | [ContextMenuContent](../huntabyte-bits-ui/bits-ui-contextmenucontent.md), [LinkPreviewContent](../huntabyte-bits-ui/bits-ui-linkpreviewcontent.md), [MenuSubContent](../huntabyte-bits-ui/bits-ui-menusubcontent.md) |
-| 0.57 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
-| 0.57 | 1 | [MenuSubContentStatic](../huntabyte-bits-ui/bits-ui-menusubcontentstatic.md) |
-| 0.57 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
-| 0.57 | 2 | [AccordionMultiTest](../sveltejs-kit/tests-accordionmultitest.md), [AccordionSingleTest](../sveltejs-kit/tests-accordionsingletest.md) |
-| 0.57 | 1 | [PopoverContent](../huntabyte-bits-ui/bits-ui-popovercontent.md) |
-| 0.57 | 1 | [SliderTestMulti](../sveltejs-kit/tests-slidertestmulti.md) |
-| 0.57 | 3 | [ContextMenuContentStatic](../huntabyte-bits-ui/bits-ui-contextmenucontentstatic.md), [DropdownMenuContent](../huntabyte-bits-ui/bits-ui-dropdownmenucontent.md), [PopoverContentStatic](../huntabyte-bits-ui/bits-ui-popovercontentstatic.md) |
-| 0.57 | 1 | [AccordionSingleForceMountTest](../sveltejs-kit/tests-accordionsingleforcemounttest.md) |
-| 0.57 | 1 | [DropShadowView](../leboncoin-spark-ios/sparkdemo-dropshadowview.md) |
-| 0.58 | 1 | [SelectViewportTest](../sveltejs-kit/tests-selectviewporttest.md) |
-| 0.58 | 1 | [PageHeader](../huntabyte-bits-ui/docs-pageheader.md) |
-| 0.58 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
-| 0.58 | 1 | [ComboboxOptions](../tailwindlabs-headlessui/headlessui-react-comboboxoptions.md) |
-| 0.58 | 4 | [DropdownMenuContentStatic](../huntabyte-bits-ui/bits-ui-dropdownmenucontentstatic.md), [MenuContent](../huntabyte-bits-ui/bits-ui-menucontent.md), [MenuContentStatic](../huntabyte-bits-ui/bits-ui-menucontentstatic.md), [SelectContent](../huntabyte-bits-ui/bits-ui-selectcontent.md) |
-| 0.58 | 1 | [Conversations](../ant-design-x/ant-design-x-conversations.md) |
-| 0.58 | 1 | [Tooltip](../react-component-tooltip/rc-component-tooltip-tooltip.md) |
-| 0.58 | 2 | [MenubarContent](../huntabyte-bits-ui/bits-ui-menubarcontent.md), [MenubarContentStatic](../huntabyte-bits-ui/bits-ui-menubarcontentstatic.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/Toaster.svelte`
-- Read on 2026-12-04
-- Fingerprint `b241bd82fb9c`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

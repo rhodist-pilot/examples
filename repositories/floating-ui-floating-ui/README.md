@@ -1,12 +1,10 @@
 # floating-ui/floating-ui
 
-[← all repositories](../../README.md) · 6 components · average score 58.5 · 6 with at least one finding
+[← all components](../../README.md) · 4 components the organization installed, average score 83.9
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [CompositeItem](floating-ui-react-compositeitem.md) | `@floating-ui/react` | 56.7 | 15 |
-| [FloatingOverlay](floating-ui-react-floatingoverlay.md) | `@floating-ui/react` | 57.7 | 15 |
-| [FloatingOverlay](floating-ui-react-floatingoverlay.md) | `@floating-ui/react` | 58.4 | 15 |
-| [Composite](floating-ui-react-composite.md) | `@floating-ui/react` | 58.5 | 15 |
-| [FloatingArrow](floating-ui-react-floatingarrow.md) | `@floating-ui/react` | 59.7 | 16 |
-| [FloatingArrow](floating-ui-react-floatingarrow.md) | `@floating-ui/react` | 60.1 | 16 |
+| [CompositeItem](floating-ui-react-compositeitem.md) | `@floating-ui/react` | 80.1 | 9 |
+| [FloatingArrow](floating-ui-react-floatingarrow.md) | `@floating-ui/react` | 82.1 | 12 |
+| [Composite](floating-ui-react-composite.md) | `@floating-ui/react` | 84.0 | 11 |
+| [FloatingOverlay](floating-ui-react-floatingoverlay.md) | `@floating-ui/react` | 89.3 | 7 |

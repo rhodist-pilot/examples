@@ -1,0 +1,106 @@
+---
+name: SeparatorTest
+repository: rhodist-pilot/bits-ui
+source: tests/src/tests/separator/separator-test.svelte
+framework: Svelte
+written or installed: written
+owner: none
+score: 69.4
+findings:
+  - accessibility tests
+  - changelog
+  - component description
+  - composed content
+  - edge case coverage
+  - element access
+  - state coverage
+  - usage examples
+  - usage guidance
+  - visual regression baseline
+very similar components: none
+component version: 0.0.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+---
+
+# SeparatorTest
+
+[← all components](../../README.md)
+
+## Quality
+
+### Scores by dimension
+
+```mermaid
+radar-beta
+  title SeparatorTest
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
+  curve c["SeparatorTest"]{1.0000, 0.5000, 0.0000, 0.4000, 1.0000, 1.0000, 1.0000, 0.7500, 1.0000}
+  max 1
+  min 0
+  showLegend false
+```
+
+Does not apply to this component: Accessibility, Internationalization, Resilience & Error Handling, Versioning & Stability.
+
+### Findings
+
+#### Documentation
+
+- **Changelog.** Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
+
+#### Testing
+
+- **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+- **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
+
+#### API Design
+
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Separator.Root"] --> c["SeparatorTest"]
+```
+
+## Similarity
+
+```mermaid
+quadrantChart
+    title SeparatorTest
+    x-axis Less similar --> More similar
+    y-axis Scores lower --> Scores higher
+    SeparatorTest: [0.93, 0.50] radius: 8, color: #1a7f37
+    CalendarMultiTest: [0.29, 0.46]
+    DateRangeFieldTest: [0.29, 0.41]
+    DialogAlertDialogNestedTest: [0.29, 0.51]
+    DialogIntegrationTest: [0.29, 0.51]
+    DialogNestedTest: [0.29, 0.51]
+    DialogScrollbarGutterTest: [0.29, 0.51]
+    DialogSingleFocusableTest: [0.29, 0.51]
+    PopoverScrollJitterTest: [0.29, 0.51]
+```
+
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
+
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [CalendarMultiTest](tests-calendarmultitest.md) | tests | Svelte | 67.1 | Both are mains. Both have a main. | Only CalendarMultiTest can appear only sometimes and show content. |
+| [DateRangeFieldTest](tests-daterangefieldtest.md) | tests | Svelte | 64.2 | Both are mains. Both have a main. | Only DateRangeFieldTest can appear only sometimes and show content. |
+| [DialogAlertDialogNestedTest](tests-dialogalertdialognestedtest.md) | tests | Svelte | 70.2 | Both are mains. Both have a main. | — |
+| [DialogIntegrationTest](tests-dialogintegrationtest.md) | tests | Svelte | 70.2 | Both are mains. Both have a main. | — |
+| [DialogNestedTest](tests-dialognestedtest.md) | tests | Svelte | 70.2 | Both are mains. Both have a main. | — |
+| [DialogScrollbarGutterTest](tests-dialogscrollbarguttertest.md) | tests | Svelte | 70.2 | Both are mains. Both have a main. | — |
+| [DialogSingleFocusableTest](tests-dialogsinglefocusabletest.md) | tests | Svelte | 70.2 | Both are mains. Both have a main. | — |
+| [PopoverScrollJitterTest](tests-popoverscrolljittertest.md) | tests | Svelte | 70.2 | Both are mains. Both have a main. | Only PopoverScrollJitterTest can show content. |

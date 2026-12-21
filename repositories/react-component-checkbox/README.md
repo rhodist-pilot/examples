@@ -1,7 +1,7 @@
 # react-component/checkbox
 
-[← all repositories](../../README.md) · 1 component · average score 71.5 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 78.5
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [Checkbox](rc-component-checkbox-checkbox.md) | `@rc-component/checkbox` | 71.5 | 12 |
+| [Checkbox](rc-component-checkbox-checkbox.md) | `@rc-component/checkbox` | 78.5 | 8 |

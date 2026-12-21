@@ -1,7 +1,7 @@
 # react-grid-layout/react-draggable
 
-[← all repositories](../../README.md) · 1 component · average score 50.5 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 54.9
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [DraggableCore](react-draggable-draggablecore.md) | `react-draggable` | 50.5 | 17 |
+| [DraggableCore](react-draggable-draggablecore.md) | `react-draggable` | 54.9 | 12 |

@@ -1,197 +1,107 @@
 ---
-component: react-component/notification#es/NotificationList/Content.js:Content
 name: Content
 repository: react-component/notification
-origin: installed
-owner: yiminghe@gmail.com, skyking_H@hotmail.com, hust2012jiangkai@gmail.com
-ownerSource: manifest
-version: 2.1.1
-score: 65.08
-dimensions:
-  accessibility: null
-  api-design: 0.6
-  code-quality: 1
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: null
-  performance: 0.6667
-  resilience: 0.6667
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 10
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - input-documentation
-  - required-input-defaults
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - mui/base-ui#combobox/input/ComboboxInput.mjs:ComboboxInput
-  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
-  - mui/base-ui#tabs/indicator/TabsIndicator.mjs:TabsIndicator
-  - tusen-ai/naive-ui#src/legacy-grid/src/Col.tsx:Col
-  - ant-design/ant-design#components/splitter/Panel.tsx:InternalPanel
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 3108a4d5326e
+source: es/NotificationList/Content.js
+framework: React
+written or installed: installed
+author: yiminghe@gmail.com, skyking_H@hotmail.com, hust2012jiangkai@gmail.com
+score: 76.59
+findings:
+  - component description
+  - composed content
+  - input defaults
+  - input documentation
+  - null tolerance
+  - tree shakability
+very similar components: none
+component version: 2.1.1
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Content
 
-[← all components](../../README.md) · 65.1 · react · react-component/notification
+[← all components](../../README.md)
 
-**Authors:** <yiminghe@gmail.com>, <skyking_H@hotmail.com>, <hust2012jiangkai@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Content
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Content"]{1.000, 0.600, 0.214, 0.000, 0.667, 1.000, 1.000, 0.667, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["Content"]{1.0000, 0.9000, 0.0000, 0.6667, 1.0000, 1.0000, 0.5000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 67% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: listPrefixCls, height, topNoticeHeight, topNoticeWidth, className, style. |
-| Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'listPrefixCls', 'height', 'className', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: listPrefixCls, height, topNoticeHeight, topNoticeWidth, className, style. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: listPrefixCls, height, topNoticeHeight, topNoticeWidth, className, style. _Effort: small._
 
-## What the linter found
+#### Resilience & Error Handling
 
-1 error from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Missing optional inputs.** Add defensive access for the 2 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/NotificationList/Content.js:1` | `no-func-assign` | error | '_extends' is a function. |
+#### Performance
 
-## Could not be checked
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Dependency weight.** The component delivers 0.4 KB of code from outside its repository, most of it from clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Composition & Integration
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-## What it renders
+#### API Design
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-```text
-div
-```
+#### Code Quality
 
-## What it is built on
+- **Lint violations.** Fix this error. This does not affect the score. _Effort: medium._
+  - `Content.js:1`: '\_extends' is a function.
 
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Content
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Content: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxInput: [0.82, 0.43]
-    GroupHeaderWithRef: [0.79, 0.34]
-    TabsIndicator: [0.47, 0.61]
-    Col: [0.24, 0.55]
-    InternalPanel: [0.19, 0.76]
-    Card.Grid: [0.16, 0.90]
-    DropdownRenderOption: [0.15, 0.31]
-    StepIcon: [0.08, 0.45]
+    A: [0.06, 0.43]
+    Accordion: [0.06, 0.60]
+    Accordion.Item: [0.06, 0.55]
+    AccordionDemoCustomItem: [0.06, 0.17]
+    AccordionItem · base-ui/react: [0.06, 0.56]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.51]
+    AccordionRoot: [0.06, 0.57]
+    Affix: [0.06, 0.32]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in A: what it is for. |
+| [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
+| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.11 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.11 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.13 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
-| 0.15 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.15 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.15 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
-| 0.15 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.16 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.17 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.17 | 1 | [SelectPopup](../mui-base-ui/base-ui-react-selectpopup.md) |
-| 0.17 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
-| 0.17 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
-| 0.17 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
-| 0.17 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.17 | 2 | [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabgroupdefaults-8039e8f2-indicator.md), [Indicator · spark](../leboncoin-spark-android/spark-com-adevinta-spark-components-tab-tabrowdefaults-01ba78c1-indicator.md) |
-| 0.17 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.18 | 1 | [FloatingPortalLite](../mui-base-ui/base-ui-react-floatingportallite.md) |
-| 0.18 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
-| 0.18 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.18 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
-| 0.18 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.19 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
-| 0.19 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
-| 0.19 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
-| 0.19 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
-| 0.19 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
-| 0.19 | 1 | [ColorPickerSwatches](../tusen-ai-naive-ui/naive-ui-colorpickerswatches.md) |
-| 0.19 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
-| 0.19 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
-| 0.20 | 1 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) |
-| 0.20 | 1 | [Timeline](../tusen-ai-naive-ui/naive-ui-timeline.md) |
-| 0.20 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.20 | 2 | [ComboboxTrigger](../mui-base-ui/base-ui-react-comboboxtrigger.md), [SelectTrigger](../mui-base-ui/base-ui-react-selecttrigger.md) |
-| 0.20 | 2 | [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md), [Button](../mui-base-ui/base-ui-react-button.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/NotificationList/Content.js`
-- Read on 2026-12-04
-- Fingerprint `3108a4d5326e`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

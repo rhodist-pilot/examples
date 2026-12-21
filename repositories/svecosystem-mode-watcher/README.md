@@ -1,9 +1,9 @@
 # svecosystem/mode-watcher
 
-[← all repositories](../../README.md) · 3 components · average score 65.5 · 3 with at least one finding
+[← all components](../../README.md) · 3 components the organization installed, average score 74.9
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [ModeWatcher](mode-watcher-modewatcher.md) | `mode-watcher` | 64.9 | 10 |
-| [ModeWatcherLite](mode-watcher-modewatcherlite.md) | `mode-watcher` | 65.5 | 10 |
-| [ModeWatcherFull](mode-watcher-modewatcherfull.md) | `mode-watcher` | 66.2 | 11 |
+| [ModeWatcherLite](mode-watcher-modewatcherlite.md) | `mode-watcher` | 74.5 | 6 |
+| [ModeWatcherFull](mode-watcher-modewatcherfull.md) | `mode-watcher` | 74.7 | 7 |
+| [ModeWatcher](mode-watcher-modewatcher.md) | `mode-watcher` | 75.6 | 12 |

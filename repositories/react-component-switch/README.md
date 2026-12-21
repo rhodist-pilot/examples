@@ -1,7 +1,7 @@
 # react-component/switch
 
-[← all repositories](../../README.md) · 1 component · average score 73.7 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 78.5
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [Switch](rc-component-switch-switch.md) | `@rc-component/switch` | 73.7 | 11 |
+| [Switch](rc-component-switch-switch.md) | `@rc-component/switch` | 78.5 | 8 |

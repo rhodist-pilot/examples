@@ -1,185 +1,143 @@
 ---
-component: ant-design/compatible#es/form/Form.js:Form
 name: Form
 repository: ant-design/compatible
-origin: installed
-owner: null
-ownerSource: null
-version: 5.1.5
-score: 63.72
-dimensions:
-  accessibility: null
-  api-design: 1
-  code-quality: 0.8667
-  composition: 0
-  dependencies: 1
-  documentation: 0.1
-  i18n: null
-  performance: 0.5715
-  resilience: null
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 11
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - few-runtime-dependencies
-  - import-hygiene
-  - ssr-compatibility
-  - state-coverage
-  - style-overrides
-  - test-existence
-  - usage-examples
-similar:
-  - leboncoin/spark-web#packages/components/src/textarea/TextareaGroup.tsx:TextareaGroup
-  - ant-design/ant-design-icons#es/icons/AccountBookFilled.js:AccountBookFilled
-  - ant-design/ant-design-icons#es/icons/AccountBookOutlined.js:AccountBookOutlined
-  - ant-design/ant-design-icons#es/icons/AccountBookTwoTone.js:AccountBookTwoTone
-  - ant-design/ant-design-icons#es/icons/AimOutlined.js:AimOutlined
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 026db5096c7e
+source: es/form/Form.js
+framework: React
+written or installed: installed
+owner: none
+score: 64.65
+findings:
+  - component description
+  - composed content
+  - few inputs
+  - few runtime dependencies
+  - import hygiene
+  - input defaults
+  - input documentation
+  - null tolerance
+  - required input defaults
+  - simple functions
+  - ssr compatibility
+very similar components: none
+component version: 5.1.5
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Form
 
-[← all components](../../README.md) · 63.7 · react · ant-design/compatible
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Form
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
-  curve c["Form"]{1.000, 1.000, 0.100, 0.000, 0.572, 0.867, 1.000, 0.000, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["Form"]{1.0000, 0.8000, 0.0000, 0.5715, 0.8667, 1.0000, 0.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 2 | 100% |
-| Documentation | 0.10 | 70% | 1 of 5 | 10%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 57%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 87% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | — | _did not apply_ |
-| Composition & Integration | 0.03 | 50% | 0 of 3 | 0%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-4 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Runtime dependencies | Performance | 14% | The component depends on few packages at run time. | The component declares 9 runtime dependencies against a threshold of 3. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: layout, form, onSubmit, style, className, prefixCls, hideRequiredMark, wrapperCol, labelCol, colon, labelAlign, Item, createFormField, create. _Effort: small._
 
-### Not counted in the score
+#### Resilience & Error Handling
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Missing optional inputs.** Add defensive access for the 11 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'Item', 'create', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 12 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Bundle size | Performance | 0% | Raw bundle is 66732 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Dependency weight | Performance | 19% | The component delivers 420.4 KB of code from outside its repository, most of it from @ant-design/cssinjs, async-validator, rc-form. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-| Compressed bundle size | Performance | 47% | Gzipped bundle is 10552 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+#### Composition & Integration
 
-## What the linter found
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
-12 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Performance
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/form/Form.js:1` | `no-func-assign` | error | '_typeof' is a function. |
-| `es/form/Form.js:2` | `no-unused-expressions` | error | Expected expression to be used |
-| `es/form/Form.js:3` | `no-unused-expressions` | error | Expected expression to be used |
-| `es/form/Form.js:7` | `unicorn/no-new-array` | error | Do not use `new Array(singleArgument)`. |
-| `es/form/Form.js:8` | `no-unsafe-finally` | error | Unsafe `finally` block. |
-| `es/form/Form.js:8` | `no-unsafe-finally` | error | Unsafe `finally` block. |
-| `es/form/Form.js:8` | `no-unused-expressions` | error | Expected expression to be used |
-| `es/form/Form.js:10` | `no-func-assign` | error | '_extends' is a function. |
-| `es/form/Form.js:15` | `no-func-assign` | error | '_setPrototypeOf' is a function. |
-| `es/form/Form.js:19` | `no-unused-vars` | error | Catch parameter 'e' is caught but never used. |
-| `es/form/Form.js:20` | `no-func-assign` | error | '_getPrototypeOf' is a function. |
-| `es/form/Form.js:39` | `no-unused-vars` | error | Variable 'FormLayouts' is declared but never used. Unused variables should start with a '_'. |
+- **Runtime dependencies.** The component declares 9 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 420.6 KB of code from outside its repository, most of it from @ant-design/cssinjs, async-validator, rc-form. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Bundle size.** The raw bundle is 66732 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 10552 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
 
-## Could not be checked
+#### API Design
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input count.** The component takes 14 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Code Quality
 
-## What it renders
+- **Import hygiene.** Replace the 4 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Complexity.** The most complex function has a cyclomatic complexity of 14. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Lint violations.** Fix these 12 errors. This does not affect the score. _Effort: medium._
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+  <details>
+  <summary>All 12</summary>
 
-```text
-Form
+  - `Form.js:1`: '\_typeof' is a function.
+  - `Form.js:2`: Expected expression to be used
+  - `Form.js:3`: Expected expression to be used
+  - `Form.js:7`: Do not use `new Array(singleArgument)`.
+  - `Form.js:8`: Unsafe `finally` block.
+  - `Form.js:8`: Unsafe `finally` block.
+  - `Form.js:8`: Expected expression to be used
+  - `Form.js:10`: '\_extends' is a function.
+  - `Form.js:15`: '\_setPrototypeOf' is a function.
+  - `Form.js:19`: Catch parameter 'e' is caught but never used.
+  - `Form.js:20`: '\_getPrototypeOf' is a function.
+  - `Form.js:39`: Variable 'FormLayouts' is declared but never used. Unused variables should start with a '\_'.
+
+  </details>
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Form · not audited"] --> c["Form · @ant-design/compatible"]
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| Form | — | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Form
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Form: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextareaGroup: [0.82, 0.90]
-    AccountBookFilled +38 tied: [0.08, 0.59]
+    A: [0.06, 0.63]
+    Accordion: [0.06, 0.80]
+    Accordion.Item: [0.06, 0.74]
+    AccordionDemoCustomItem: [0.06, 0.37]
+    AccordionItem · base-ui/react: [0.06, 0.76]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.71]
+    AccordionRoot: [0.06, 0.77]
+    Affix: [0.06, 0.52]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in A: what it is for. |
+| [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
+| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.12 | 1 | [TextareaGroup](../leboncoin-spark-web/spark-ui-components-textareagroup.md) |
-| 0.13 | 39 | [AccountBookFilled](../ant-design-ant-design-icons/ant-design-icons-accountbookfilled.md), [AccountBookOutlined](../ant-design-ant-design-icons/ant-design-icons-accountbookoutlined.md), [AccountBookTwoTone](../ant-design-ant-design-icons/ant-design-icons-accountbooktwotone.md), [AimOutlined](../ant-design-ant-design-icons/ant-design-icons-aimoutlined.md), [AlertFilled](../ant-design-ant-design-icons/ant-design-icons-alertfilled.md), [AlertOutlined](../ant-design-ant-design-icons/ant-design-icons-alertoutlined.md) and 33 more |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 39. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/form/Form.js`
-- Read on 2026-12-04
-- Fingerprint `026db5096c7e`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

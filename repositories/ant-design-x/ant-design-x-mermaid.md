@@ -1,224 +1,138 @@
 ---
-component: ant-design/x#es/mermaid/Mermaid.js:Mermaid
 name: Mermaid
 repository: ant-design/x
-origin: installed
-owner: null
-ownerSource: null
-version: 2.10.0
-score: 58.23
-dimensions:
-  accessibility: null
-  api-design: 0.4833
-  code-quality: 0.7353
-  composition: 0.625
-  dependencies: 1
-  documentation: 0.1429
-  i18n: 1
-  performance: 0.5
-  resilience: 0.7
-  security: 0.8696
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 14
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - element-access
-  - few-runtime-dependencies
-  - input-documentation
-  - loading-state-handling
-  - no-direct-markup
-  - simple-functions
-  - ssr-compatibility
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - ant-design/ant-design#components/splitter/Panel.tsx:InternalPanel
-  - react-component/collapse#es/PanelContent.js:PanelContent
-  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
-  - mui/base-ui#tabs/indicator/TabsIndicator.mjs:TabsIndicator
-  - react-component/listy#es/RawList/index.js:RawListWithRef
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: f185fc452dc4
+source: es/mermaid/Mermaid.js
+framework: React
+written or installed: installed
+owner: none
+score: 73.3
+findings:
+  - component description
+  - element access
+  - few inputs
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - input naming
+  - loading state handling
+  - no direct markup
+  - null tolerance
+  - simple functions
+  - small files
+  - ssr compatibility
+very similar components: none
+component version: 2.10.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Mermaid
 
-[← all components](../../README.md) · 58.2 · react · ant-design/x
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Mermaid
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Mermaid"]{1.000, 0.483, 0.143, 0.000, 0.500, 0.735, 1.000, 1.000, 0.700, 0.625, 0.870}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["Mermaid"]{1.0000, 1.0000, 0.6570, 0.0000, 0.5000, 0.7353, 1.0000, 1.0000, 0.5500, 0.6250, 0.8696}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 5 | 48%, below threshold |
-| Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 74% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 3 of 4 | 70% |
-| Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 6 of 7 | 87%, below threshold |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Documentation
 
-## What to do
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, header, prefixCls, style, className, highlightProps, config, actions, classNames, styles, onRenderTypeChange. _Effort: small._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 13 runtime dependencies against a threshold of 3. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, style, classNames, styles, header, children, highlightProps, config, actions, onRenderTypeChange. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Markup written around the framework | Security | 0% | The component writes content through its framework, never straight into the render tree. | Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 44 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: prefixCls, className, style, classNames, styles, header, children, highlightProps, config, actions, onRenderTypeChange. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+#### Performance
 
-### Not counted in the score
+- **Runtime dependencies.** The component declares 13 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 10.7 MB of code from outside its repository, most of it from mermaid, highlight.js, @mermaid-js/parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Bundle size.** The raw bundle is 66704 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 10738 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+#### Resilience & Error Handling
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 1% | The component delivers 10.7 MB of code from outside its repository, most of it from mermaid, highlight.js, @mermaid-js/parser. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-| Bundle size | Performance | 41% | Raw bundle is 66704 bytes against a 30720 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 4 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-## What the linter found
+#### Composition & Integration
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/mermaid/Mermaid.js:81` | `unicorn/no-useless-fallback-in-spread` | error | Empty fallbacks in spreads are unnecessary |
-| `es/mermaid/Mermaid.js:223` | `no-unused-expressions` | error | Expected expression to be used |
-| `es/mermaid/Mermaid.js:224` | `no-unused-expressions` | error | Expected expression to be used |
+#### API Design
 
-## Could not be checked
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input naming.** Rename inputs to follow the org's conventions: header (slot). _Effort: large._
+- **Input count.** The component takes 11 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Code Quality
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Complexity.** The most complex function has a cyclomatic complexity of 44. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 353 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `Mermaid.js:81`: Empty fallbacks in spreads are unnecessary
+  - `Mermaid.js:223`: Expected expression to be used
+  - `Mermaid.js:224`: Expected expression to be used
 
-## What it renders
+#### Security
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Markup written around the framework.** Write content through the framework rather than around it. Markup assigned straight into the render tree — an innerHTML write, a web view handed an HTML string — bypasses the framework's own injection safeguards. _Effort: medium._
 
-```text
-div  text from i18n
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Actions"] --> c["Mermaid"]
+  p1["CodeHighlighter"] --> c
+  p2["Segmented"] --> c
 ```
 
-## What it is built on
-
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Mermaid
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Mermaid: [0.93, 0.50] radius: 8, color: #1a7f37
-    InternalPanel: [0.82, 0.88]
-    PanelContent: [0.58, 0.50]
-    GroupHeaderWithRef: [0.34, 0.55]
-    TabsIndicator: [0.20, 0.76]
-    RawListWithRef: [0.19, 0.58]
-    Panel: [0.17, 0.56]
-    Flex: [0.09, 0.90]
-    Collapse: [0.08, 0.51]
+    Popup: [0.32, 0.33]
+    App: [0.31, 0.19]
+    RatingGroupItem: [0.30, 0.45]
+    ContextMenuTrigger: [0.30, 0.53]
+    Group: [0.29, 0.53]
+    Transfer.List: [0.29, 0.53]
+    Checkbox: [0.27, 0.61]
+    Cell: [0.26, 0.35]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
+| [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only App has text that can show content. Not found in either: what it is for. |
+| [RatingGroupItem](../rhodist-pilot-bits-ui/bits-ui-ratinggroupitem.md) | bits-ui | Svelte | 70.2 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one has room for content. Only ContextMenuTrigger has text that can show content. Not found in either: what it is for. |
+| [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only Group has text that can show content, and has room for content in text. Not found in either: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only Transfer.List has text that can show content, and has room for content in text. Not found in either: what it is for. |
+| [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one has room for content. Only Checkbox has text that can show content, and has room for content in text. Not found in either: what it is for. |
+| [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only Cell can appear elsewhere on the page, and has text that can show content. Not found in this one: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.23 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.24 | 1 | [PanelContent](../react-component-collapse/rc-component-collapse-panelcontent.md) |
-| 0.26 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.27 | 1 | [TabsIndicator](../mui-base-ui/base-ui-react-tabsindicator.md) |
-| 0.27 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
-| 0.27 | 1 | [Panel](../xyflow-xyflow/xyflow-react-panel.md) |
-| 0.27 | 1 | [Flex](../ant-design-ant-design/antd-flex.md) |
-| 0.27 | 1 | [Collapse](../react-component-collapse/rc-component-collapse-collapse.md) |
-| 0.28 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
-| 0.28 | 2 | [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md), [ErrorBoundaryHandler · next](../vercel-next-js/next-errorboundaryhandler.md) |
-| 0.28 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.28 | 1 | [FloatingPortalLite](../mui-base-ui/base-ui-react-floatingportallite.md) |
-| 0.29 | 1 | [CircularMeter.Content](../leboncoin-spark-web/spark-ui-components-circularmeter-content.md) |
-| 0.29 | 1 | [FixedHolder](../react-component-table/rc-component-table-fixedholder.md) |
-| 0.29 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
-| 0.29 | 1 | [ComputedValue](../leboncoin-spark-web/spark-computedvalue.md) |
-| 0.29 | 1 | [BackdropStack](../leboncoin-spark-android/spark-catalog-backdropstack.md) |
-| 0.30 | 1 | [Carousel.PagePicker](../leboncoin-spark-web/spark-ui-components-carousel-pagepicker.md) |
-| 0.30 | 1 | [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) |
-| 0.30 | 1 | [Switch](../leboncoin-spark-web/spark-ui-components-switch.md) |
-| 0.30 | 1 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) |
-| 0.30 | 1 | [Carousel.Slides](../leboncoin-spark-web/spark-ui-components-carousel-slides.md) |
-| 0.30 | 1 | [RelativeLineHeight](../leboncoin-spark-web/spark-relativelineheight.md) |
-| 0.30 | 1 | [EdgeText](../xyflow-xyflow/xyflow-react-edgetext.md) |
-| 0.30 | 1 | [TabPane](../tusen-ai-naive-ui/naive-ui-tabpane.md) |
-| 0.30 | 1 | [FadeInFadeOutWithScale](../leboncoin-spark-android/spark-fadeinfadeoutwithscale.md) |
-| 0.31 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.31 | 1 | [Transform](../react-component-color-picker/rc-component-color-picker-transform.md) |
-| 0.31 | 1 | [SlotArea](../leboncoin-spark-android/spark-core-slotarea.md) |
-| 0.31 | 1 | [RemoveScroll](../thekashey-react-remove-scroll/react-remove-scroll-dist-es2019-ui-removescroll.md) |
-| 0.31 | 1 | [LabelledDivider](../leboncoin-spark-android/spark-labelleddivider.md) |
-| 0.31 | 1 | [Frozen](../tailwindlabs-headlessui/headlessui-react-frozen.md) |
-| 0.31 | 2 | [Slider.MaxValue](../leboncoin-spark-web/spark-ui-components-slider-maxvalue.md), [Slider.MinValue](../leboncoin-spark-web/spark-ui-components-slider-minvalue.md) |
-| 0.31 | 1 | [SilentUploader](ant-design-x-silentuploader.md) |
-| 0.31 | 1 | [NodeResizeControl](../xyflow-xyflow/xyflow-react-noderesizecontrol.md) |
-| 0.31 | 1 | [Circle](../ant-design-ant-design/antd-circle.md) |
-| 0.32 | 1 | [Providers](../rhodist-pilot-primitives/repo-ssr-testing-providers.md) |
-| 0.32 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/mermaid/Mermaid.js`
-- Read on 2026-12-04
-- Fingerprint `f185fc452dc4`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

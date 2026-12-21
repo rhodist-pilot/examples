@@ -1,7 +1,7 @@
 # react-component/tour
 
-[← all repositories](../../README.md) · 1 component · average score 60.5 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 71.4
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [Placeholder](rc-component-tour-placeholder.md) | `@rc-component/tour` | 60.5 | 10 |
+| [Placeholder](rc-component-tour-placeholder.md) | `@rc-component/tour` | 71.4 | 7 |

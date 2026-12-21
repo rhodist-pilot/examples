@@ -1,192 +1,137 @@
 ---
-component: rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:IconButtonNestedSlottable
 name: IconButtonNestedSlottable
 repository: rhodist-pilot/primitives
-origin: written
-owner: null
-ownerSource: null
-version: 0.0.0
-score: 42.44
-dimensions:
-  accessibility: 0.5
-  api-design: 0.6
-  code-quality: 1
-  composition: 1
-  dependencies: 0.5
-  documentation: 0
-  i18n: 0
-  performance: 0.8571
-  resilience: 0
-  security: 1
-  testing: 0
-  token-compliance: 0.24
-  versioning: null
-findings: 15
-failing:
+source: apps/ssr-testing/app/slot/client.tsx
+framework: React
+written or installed: written
+owner: none
+score: 50.17
+findings:
   - changelog
-  - component-description
-  - edge-case-coverage
-  - input-documentation
-  - keyboard-operability
-  - no-known-vulnerabilities
-  - required-input-defaults
-  - spacing-tokens
-  - state-coverage
-  - test-existence
-  - theme-compatibility
-  - translatable-text
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:IconButtonNestedSlottable
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:LinkButton
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:LinkButton
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:ButtonNestedSlottable
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:ButtonNestedSlottable
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 886ace08058f
+  - component description
+  - edge case coverage
+  - few hardcoded values
+  - few runtime dependencies
+  - input documentation
+  - no known vulnerabilities
+  - required input defaults
+  - spacing tokens
+  - state coverage
+  - test existence
+  - theme compatibility
+  - translatable text
+  - typed inputs
+  - usage examples
+  - usage guidance
+very similar components: none
+component version: 0.0.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # IconButtonNestedSlottable
 
-[← all components](../../README.md) · 42.4 · react · rhodist-pilot/primitives
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title IconButtonNestedSlottable
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["IconButtonNestedSlottable"]{0.500, 0.240, 0.600, 0.000, 0.000, 0.857, 1.000, 0.500, 0.000, 0.000, 1.000, 1.000}
+  curve c["IconButtonNestedSlottable"]{1.0000, 0.2400, 0.6000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 0.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 1 of 2 | 50%, below threshold |
-| Design Token Compliance | 0.12 | 60% | 1 of 3 | 24%, below threshold |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 1 | 86% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
-| Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 0%, below threshold |
-| Composition & Integration | 0.05 | 50% | 3 of 3 | 100% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. |
-| Keyboard operability | Accessibility | 0% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
-| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
-| Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: children. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
+- **Changelog.** Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children. _Effort: small._
+- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-## What it renders
+#### Internationalization
 
-3 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Translatable text.** Wrap the 2 hardcoded strings in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. _Effort: medium._
 
-```text
-Button                2 styles, 2 hardcoded
-└─ Slot.Root
-   └─ Slot.Slottable  text from computed
+#### Resilience & Error Handling
+
+- **Missing required inputs.** Add fallback behavior for the untyped required input 'children', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
+
+#### Testing
+
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
+
+#### Design Token Compliance
+
+- **Spacing tokens.** Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. _Effort: small._
+- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
+- **Hardcoded values.** Reduce the total hardcoded style values (4 found). Each one is a value that cannot respond to a token change. _Effort: small._
+
+#### Dependencies
+
+- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. _Effort: medium._
+
+#### API Design
+
+- **Typed inputs.** Add types to every public input. Untyped: children. _Effort: medium._
+
+#### Performance
+
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Button"] --> c["IconButtonNestedSlottable"]
+  p1["Slot.Root"] --> c
+  p2["Slot.Slottable"] --> c
+  c --> u0["Page"]
 ```
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+**Components built on IconButtonNestedSlottable**
 
-- (~) **Button** — 2 hardcoded style values that could come from design tokens.
+- [Page](repo-ssr-testing-apps-ssr-testing-app-slot-page-page.md)
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| Button | — | _not audited_ |
-| Slot.Root | `radix-ui` | _not audited_ |
-| Slot.Slottable | `radix-ui` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title IconButtonNestedSlottable
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    IconButtonNestedSlottable · repo/ssr-testing: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButtonNestedSlottable · repo/ssr-testing: [0.82, 0.46]
-    LinkButton · repo/ssr-testing +1 tied: [0.77, 0.59]
-    ButtonNestedSlottable · repo/ssr-testing +1 tied: [0.51, 0.51]
-    ScrollingList.SkipButton: [0.17, 0.87]
-    NavProgressBar: [0.12, 0.67]
-    NormalCancelBtn +1 tied: [0.11, 0.69]
-    Page: [0.08, 0.48]
-    Slider.Value: [0.08, 0.90]
+    y-axis Scores lower --> Scores higher
+    IconButtonNestedSlottable: [0.93, 0.50] radius: 8, color: #1a7f37
+    A11yKbd: [0.45, 0.57]
+    A11yTag: [0.45, 0.57]
+    AccessibleIcon: [0.45, 0.94]
+    AlertDialog.Description: [0.45, 0.89]
+    AlertDialogDescription: [0.45, 0.89]
+    Avatar: [0.45, 0.86]
+    AvatarFallback: [0.45, 0.97]
+    AvatarRoot: [0.45, 0.97]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
-
-### Closest matches
-
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.17 | 1 | [IconButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-iconbuttonnestedslottable.md) |
-| 0.17 | 2 | [LinkButton · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-linkbutton.md), [LinkButton · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkbutton.md) |
-| 0.21 | 2 | [ButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonnestedslottable.md), [ButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonnestedslottable.md) |
-| 0.26 | 1 | [ScrollingList.SkipButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-skipbutton.md) |
-| 0.26 | 1 | [NavProgressBar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navprogressbar.md) |
-| 0.27 | 2 | [NormalCancelBtn](../ant-design-ant-design/antd-normalcancelbtn.md), [NormalOkBtn](../ant-design-ant-design/antd-normalokbtn.md) |
-| 0.27 | 1 | [Page](repo-ssr-testing-apps-ssr-testing-app-scroll-area-page-page.md) |
-| 0.27 | 1 | [Slider.Value](../leboncoin-spark-web/spark-ui-components-slider-value.md) |
-| 0.27 | 1 | [Steps](../ant-design-ant-design/antd-components-steps-index-steps.md) |
-| 0.28 | 1 | [OneTimePasswordFieldHiddenInput](../radix-ui-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldhiddeninput.md) |
-| 0.28 | 1 | [Meter.Track](../leboncoin-spark-web/spark-ui-components-meter-track.md) |
-| 0.28 | 2 | [FileUpload.ItemDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-itemdeletetrigger.md), [FileUpload.RejectedFileDeleteTrigger](../leboncoin-spark-web/spark-ui-components-fileupload-rejectedfiledeletetrigger.md) |
-| 0.28 | 2 | [LinkSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-linkslottable.md), [LinkSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) |
-| 0.28 | 1 | [PickerButton](../ant-design-ant-design/antd-pickerbutton.md) |
-| 0.28 | 11 | [NzAvatarGroup](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzavatargroup.md), [NzBreadCrumbSeparator](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzbreadcrumbseparator.md), [NzCheckListButton](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzchecklistbutton.md), [NzContent](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzcontent.md), [NzFooter](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzfooter.md), [NzFormSplit](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformsplit.md) and 5 more |
-| 0.28 | 3 | [CheckboxBubbleInput](../radix-ui-primitives/radix-ui-react-checkbox-checkboxbubbleinput.md), [RadioBubbleInput](../radix-ui-primitives/radix-ui-react-radio-group-radiobubbleinput.md), [SwitchBubbleInput](../radix-ui-primitives/radix-ui-react-switch-switchbubbleinput.md) |
-| 0.28 | 1 | [PanelPresets](../ant-design-ant-design/antd-panelpresets.md) |
-| 0.28 | 1 | [NzFormItem](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzformitem.md) |
-| 0.29 | 1 | [ScrollAreaThumb](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareathumb.md) |
-| 0.29 | 1 | [InternalMenu](../ant-design-ant-design/antd-internalmenu.md) |
-| 0.29 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.29 | 2 | [CheckboxIndicator](../radix-ui-primitives/radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](../radix-ui-primitives/radix-ui-react-radio-group-radioindicator.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 11. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `apps/ssr-testing/app/slot/client.tsx`
-- Read on 2026-12-04
-- Fingerprint `886ace08058f`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A11yKbd](../rhodist-pilot-spark-web/spark-a11ykbd.md) | spark | React | 54.6 | Both have text that can show content. | Not found in this one: what it is for. |
+| [A11yTag](../rhodist-pilot-spark-web/spark-a11ytag.md) | spark | React | 54.6 | Both have text that can show content. | Not found in this one: what it is for. |
+| [AccessibleIcon](radix-ui-react-accessible-icon-accessibleicon.md) | @radix-ui/react-accessible-icon | React | 76.7 | Both have text that can show content. | Not found in either: what it is for. |
+| [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
+| [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
+| [Avatar](radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 71.5 | Both have text that can show content. | Not found in either: what it is for. |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both have text that can show content. | Not found in this one: what it is for. |
+| [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 80.3 | Both have text that can show content. | Not found in either: what it is for. |

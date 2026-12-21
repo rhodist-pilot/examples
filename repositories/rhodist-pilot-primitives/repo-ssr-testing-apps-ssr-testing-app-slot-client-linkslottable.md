@@ -1,202 +1,131 @@
 ---
-component: rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:LinkSlottable
 name: LinkSlottable
 repository: rhodist-pilot/primitives
-origin: written
-owner: null
-ownerSource: null
-version: 0.0.0
-score: 45.49
-dimensions:
-  accessibility: null
-  api-design: 0.6
-  code-quality: 1
-  composition: 0.75
-  dependencies: 0.5
-  documentation: 0
-  i18n: 0.3333
-  performance: 0.8571
-  resilience: 1
-  security: 1
-  testing: 0
-  token-compliance: 0.24
-  versioning: null
-findings: 14
-failing:
+source: apps/ssr-testing/app/slot/client.tsx
+framework: React
+written or installed: written
+owner: none
+score: 55.54
+findings:
   - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - input-documentation
-  - no-known-vulnerabilities
-  - spacing-tokens
-  - state-coverage
-  - test-existence
-  - theme-compatibility
-  - translatable-text
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:LinkSlottable
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:ButtonSlottable
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:ButtonSlottable
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/client.tsx:ButtonNestedSlottable
-  - rhodist-pilot/primitives#apps/ssr-testing/app/slot/server.tsx:ButtonNestedSlottable
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 940c331b486d
+  - component description
+  - composed content
+  - edge case coverage
+  - few hardcoded values
+  - few runtime dependencies
+  - input documentation
+  - no known vulnerabilities
+  - spacing tokens
+  - state coverage
+  - test existence
+  - theme compatibility
+  - translatable text
+  - usage examples
+  - usage guidance
+very similar components:
+  - LinkSlottable · @repo/ssr-testing
+component version: 0.0.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # LinkSlottable
 
-[← all components](../../README.md) · 45.5 · react · rhodist-pilot/primitives
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title LinkSlottable
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["LinkSlottable"]{0.240, 0.600, 0.000, 0.000, 0.857, 1.000, 0.500, 0.333, 1.000, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
+  curve c["LinkSlottable"]{1.0000, 0.2400, 1.0000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 0.3333, 1.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 3 | 24%, below threshold |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 1 | 86% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 2 of 3 | 50%, below threshold |
-| Internationalization | 0.04 | 50% | 0 of 1 | 33%, below threshold |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 100% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: asChild. |
-| Known vulnerabilities | Dependencies | 0% | The component's dependencies carry no known vulnerabilities. | Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. |
-| Spacing tokens | Design Token Compliance | 0% | Every spacing value that a design token could carry comes from a token or a variable, never a literal. | Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Theme compatibility | Design Token Compliance | 0% | Every visual property changes with the active theme. | Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: asChild. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Translatable text | Internationalization | 33% | Every piece of text the component shows can be translated. | Wrap the 2 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
+- **Changelog.** Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: asChild. _Effort: small._
+- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-## What it renders
+#### Testing
 
-4 elements, nested 2 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
 
-```text
-Comp
-├─ span            name "left"
-├─ Slot.Slottable  text from prop
-└─ span            name "right"
+#### Design Token Compliance
+
+- **Spacing tokens.** Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. _Effort: small._
+- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
+- **Hardcoded values.** Reduce the total hardcoded style values (4 found). Each one is a value that cannot respond to a token change. _Effort: small._
+
+#### Internationalization
+
+- **Translatable text.** Wrap the 2 hardcoded strings in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. _Effort: medium._
+
+#### Dependencies
+
+- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. _Effort: medium._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+
+#### Performance
+
+- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Slot.Slottable"] --> c["LinkSlottable"]
+  c --> u0["Page"]
 ```
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+**Components built on LinkSlottable**
 
-- (i) **span** — Text written directly into the component, not through translation.
-- (i) **span** — Text written directly into the component, not through translation.
+- [Page](repo-ssr-testing-apps-ssr-testing-app-slot-page-page.md)
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| Slot.Slottable | `radix-ui` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## Measures the same as
-
-Rhodist measured this component as identical to 1 other component, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [LinkSlottable](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) | identical |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title LinkSlottable
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    LinkSlottable · repo/ssr-testing +1 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    ButtonSlottable · repo/ssr-testing +1 tied: [0.82, 0.51]
-    ButtonNestedSlottable · repo/ssr-testing +1 tied: [0.68, 0.48]
-    CheckboxIndicator +1 tied: [0.56, 0.65]
-    Button · repo/ssr-testing +3 tied: [0.41, 0.51]
-    IconButtonNestedSlottable: [0.35, 0.42]
-    NzStatisticContentValue: [0.11, 0.79]
-    NavProgressBar: [0.11, 0.64]
-    Avatar.Action: [0.08, 0.90]
+    y-axis Scores lower --> Scores higher
+    LinkSlottable · repo/ssr-testing: [0.93, 0.50] radius: 8, color: #1a7f37
+    LinkSlottable · repo/ssr-testing: [0.81, 0.50]
+    SidebarSponsor: [0.70, 0.57]
+    SidebarSponsorMobile: [0.70, 0.57]
+    Link · repo/ssr-testing: [0.59, 0.52]
+    Link · repo/ssr-testing: [0.59, 0.52]
+    LinkBox.Link: [0.59, 0.89]
+    TextLink: [0.58, 0.97]
+    MenuLinkItem: [0.57, 0.97]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is LinkSlottable · @repo/ssr-testing. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
-
-### Closest matches
-
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 1 | [LinkSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) |
-| 0.18 | 2 | [ButtonSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonslottable.md), [ButtonSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonslottable.md) |
-| 0.19 | 2 | [ButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonnestedslottable.md), [ButtonNestedSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonnestedslottable.md) |
-| 0.20 | 2 | [CheckboxIndicator](../radix-ui-primitives/radix-ui-react-checkbox-checkboxindicator.md), [RadioIndicator](../radix-ui-primitives/radix-ui-react-radio-group-radioindicator.md) |
-| 0.22 | 4 | [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md), [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md), [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md), [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) |
-| 0.23 | 1 | [IconButtonNestedSlottable](repo-ssr-testing-apps-ssr-testing-app-slot-server-iconbuttonnestedslottable.md) |
-| 0.25 | 1 | [NzStatisticContentValue](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzstatisticcontentvalue.md) |
-| 0.25 | 1 | [NavProgressBar](../ng-zorro-ng-zorro-antd/ng-zorro-antd-navprogressbar.md) |
-| 0.25 | 1 | [Avatar.Action](../leboncoin-spark-web/spark-ui-components-avatar-action.md) |
-| 0.26 | 1 | [VisuallyHidden](../leboncoin-spark-web/spark-ui-components-visuallyhidden.md) |
-| 0.26 | 1 | [Page](repo-ssr-testing-apps-ssr-testing-app-scroll-area-page-page.md) |
-| 0.26 | 2 | [Collapsible.Content](../leboncoin-spark-web/spark-ui-components-collapsible-content.md), [Collapsible.Trigger](../leboncoin-spark-web/spark-ui-components-collapsible-trigger.md) |
-| 0.27 | 1 | [Meter.Track](../leboncoin-spark-web/spark-ui-components-meter-track.md) |
-| 0.27 | 1 | [LinkBox.Link](../leboncoin-spark-web/spark-ui-components-linkbox-link.md) |
-| 0.27 | 1 | [Menu.SubmenuTrigger](../leboncoin-spark-web/spark-ui-components-menu-submenutrigger.md) |
-| 0.27 | 1 | [SwitchThumb](../radix-ui-primitives/radix-ui-react-switch-switchthumb.md) |
-| 0.27 | 1 | [DialogPortal](../mui-base-ui/base-ui-react-dialogportal.md) |
-| 0.27 | 1 | [SliderBubbleInput](../radix-ui-primitives/radix-ui-react-slider-sliderbubbleinput.md) |
-| 0.27 | 1 | [ScrollAreaThumb](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareathumb.md) |
-| 0.28 | 1 | [TabsContent](../radix-ui-primitives/radix-ui-react-tabs-tabscontent.md) |
-| 0.28 | 1 | [MenuItemIndicator](../radix-ui-primitives/radix-ui-react-menu-menuitemindicator.md) |
-| 0.28 | 3 | [CheckboxProvider](../radix-ui-primitives/radix-ui-react-checkbox-checkboxprovider.md), [RadioProvider](../radix-ui-primitives/radix-ui-react-radio-group-radioprovider.md), [SwitchProvider](../radix-ui-primitives/radix-ui-react-switch-switchprovider.md) |
-| 0.28 | 1 | [ToastPositioner](../mui-base-ui/base-ui-react-toastpositioner.md) |
-| 0.28 | 1 | [ScrollAreaScrollbar](../radix-ui-primitives/radix-ui-react-scroll-area-scrollareascrollbar.md) |
-| 0.28 | 1 | [Tag](../leboncoin-spark-web/spark-ui-components-tag.md) |
-| 0.28 | 6 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md), [MenuPortal](../mui-base-ui/base-ui-react-menuportal.md), [NavigationMenuPortal](../mui-base-ui/base-ui-react-navigationmenuportal.md), [PopoverPortal](../mui-base-ui/base-ui-react-popoverportal.md), [PreviewCardPortal](../mui-base-ui/base-ui-react-previewcardportal.md), [TooltipPortal](../mui-base-ui/base-ui-react-tooltipportal.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 6. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `apps/ssr-testing/app/slot/client.tsx`
-- Read on 2026-12-04
-- Fingerprint `940c331b486d`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [LinkSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) | @repo/ssr-testing | React | 55.5 | Both are links. Both can show content, have a link that can go somewhere, and have text in a link. | — |
+| [SidebarSponsor](../rhodist-pilot-bits-ui/docs-sidebarsponsor.md) | docs | Svelte | 59.9 | Both are links. Both have a link that can go somewhere, and have text in a link. | Only this one can show content. Only SidebarSponsor has an icon that can draw a picture, and has a heading in a link and an icon in a link. |
+| [SidebarSponsorMobile](../rhodist-pilot-bits-ui/docs-sidebarsponsormobile.md) | docs | Svelte | 59.9 | Both are links. Both have a link that can go somewhere, and have text in a link. | Only this one can show content. Only SidebarSponsorMobile has an icon that can draw a picture, and has a heading in a link and an icon in a link. |
+| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
+| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only LinkBox.Link has a link that can show content. |
+| [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only TextLink has a link that can show content, and has room for content in a link. |
+| [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only MenuLinkItem can appear only sometimes, and has a link that can show content. |

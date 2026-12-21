@@ -1,218 +1,120 @@
 ---
-component: ant-design/x#es/welcome/index.js:Welcome
 name: Welcome
 repository: ant-design/x
-origin: installed
-owner: null
-ownerSource: null
-version: 2.10.0
-score: 64.21
-dimensions:
-  accessibility: null
-  api-design: 0.58
-  code-quality: 1
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.1429
-  i18n: 0.75
-  performance: 0.5
-  resilience: 0.7917
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 11
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - few-runtime-dependencies
-  - input-documentation
-  - required-input-defaults
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - mui/base-ui#popover/positioner/PopoverPositioner.mjs:PopoverPositioner
-  - mui/base-ui#select/positioner/SelectPositioner.mjs:SelectPositioner
-  - mui/base-ui#combobox/positioner/ComboboxPositioner.mjs:ComboboxPositioner
-  - mui/base-ui#menu/positioner/MenuPositioner.mjs:MenuPositioner
-  - ant-design/x#es/bubble/System.js:ForwardSystemBubble
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: e2d9944e7690
+source: es/welcome/index.js
+framework: React
+written or installed: installed
+owner: none
+score: 75.61
+findings:
+  - component description
+  - few inputs
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - input naming
+  - null tolerance
+very similar components: none
+component version: 2.10.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Welcome
 
-[← all components](../../README.md) · 64.2 · react · ant-design/x
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Welcome
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Welcome"]{1.000, 0.580, 0.143, 0.000, 0.500, 1.000, 1.000, 0.750, 0.792, 0.750, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["Welcome"]{1.0000, 0.7214, 0.0000, 0.5000, 1.0000, 1.0000, 1.0000, 0.5455, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 58%, below threshold |
-| Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 50%, below threshold |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 75% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 79% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Accessibility, Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Documentation
 
-## What to do
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, rootClassName, className, style, variant, classNames, styles, icon, title, description, extra. _Effort: small._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Runtime dependencies | Performance | 0% | The component depends on few packages at run time. | The component declares 13 runtime dependencies against a threshold of 3. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, rootClassName, className, style, variant, classNames, styles, icon, title, description, extra. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: prefixCls, rootClassName, className, style, variant, classNames, styles, icon, title, description, extra. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 38% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'prefixCls', 'rootClassName', 'className', 'style', 'description', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
+#### Performance
 
-### Not counted in the score
+- **Runtime dependencies.** The component declares 13 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 167.8 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Bundle size.** The raw bundle is 23108 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+#### Resilience & Error Handling
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Dependency weight | Performance | 37% | The component delivers 167.6 KB of code from outside its repository, most of it from @ant-design/cssinjs, @rc-component/util, @ant-design/cssinjs-utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+- **Missing optional inputs.** Add defensive access for the 5 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-## What the linter found
+#### API Design
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Input naming.** Rename inputs to follow the org's conventions: icon (slot), title (slot), description (slot), extra (slot). _Effort: large._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input count.** The component takes 11 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `es/welcome/index.js:50` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'classNames.icon', 'styles.icon', 'contextConfig.classNames.icon', and 'prefixCls' |
-| `es/welcome/index.js:60` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'contextConfig.classNames.title', 'styles.title', 'prefixCls', and 'classNames.title' |
-| `es/welcome/index.js:70` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'styles.extra', 'contextConfig.classNames.extra', 'prefixCls', and 'classNames.extra' |
+#### Code Quality
 
-## Could not be checked
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `index.js:50`: React Hook useMemo has missing dependencies: 'classNames.icon', 'styles.icon', 'contextConfig.classNames.icon', and 'prefixCls'
+  - `index.js:60`: React Hook useMemo has missing dependencies: 'contextConfig.classNames.title', 'styles.title', 'prefixCls', and 'classNames.title'
+  - `index.js:70`: React Hook useMemo has missing dependencies: 'styles.extra', 'contextConfig.classNames.extra', 'prefixCls', and 'classNames.extra'
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+### Impact
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
-
-## What it renders
-
-4 elements, nested 3 deep: 0 interactive, 2 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
-
-```text
-Flex                   text from prop
-└─ Flex                text from computed
-   ├─ Flex             text from prop  ·  when extra is true
-   └─ Typography.Text  text from prop  ·  when description is true
+```mermaid
+flowchart LR
+  p0["Flex"] --> c["Welcome"]
+  p1["Typography.Text"] --> c
+  p2["Typography.Title"] --> c
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [Flex](../ant-design-ant-design/antd-flex.md) | `antd` | 73.5 |
-| [Typography.Text](../ant-design-ant-design/antd-typography-text.md) | `antd` | 74.8 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Welcome
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Welcome: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverPositioner: [0.82, 0.47]
-    SelectPositioner: [0.61, 0.30]
-    ComboboxPositioner: [0.54, 0.39]
-    MenuPositioner: [0.41, 0.39]
-    ForwardSystemBubble: [0.24, 0.43]
-    Menubar: [0.13, 0.55]
-    ForwardDividerBubble: [0.09, 0.43]
-    Tour: [0.08, 0.90]
+    Base: [0.71, 0.36]
+    Prompts: [0.71, 0.49]
+    Typography.Paragraph: [0.71, 0.50]
+    Typography.Text: [0.71, 0.50]
+    Typography.Title: [0.71, 0.50]
+    Typography.Link: [0.66, 0.54]
+    Mentions: [0.54, 0.43]
+    Editable: [0.53, 0.47]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Base](../rhodist-pilot-ant-design/antd-base.md) | antd | React | 67.3 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in this one: what it is for. |
+| [Prompts](ant-design-x-prompts.md) | @ant-design/x | React | 74.8 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in either: what it is for. |
+| [Typography.Paragraph](../rhodist-pilot-ant-design/antd-typography-paragraph.md) | antd | React | 75.5 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in this one: what it is for. |
+| [Typography.Text](../rhodist-pilot-ant-design/antd-typography-text.md) | antd | React | 75.5 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in this one: what it is for. |
+| [Typography.Title](../rhodist-pilot-ant-design/antd-typography-title.md) | antd | React | 75.8 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in this one: what it is for. |
+| [Typography.Link](../rhodist-pilot-ant-design/antd-typography-link.md) | antd | React | 78.0 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only Typography.Link has a link that can go somewhere. Not found in this one: what it is for. |
+| [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) | @rc-component/mentions | React | 71.4 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only this one has text that can react to hover and be hidden. Not found in either: what it is for. |
+| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 73.9 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only this one has text that can react to hover and be hidden, and has room for content in text. Not found in this one: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.12 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
-| 0.13 | 1 | [SelectPositioner](../mui-base-ui/base-ui-react-selectpositioner.md) |
-| 0.14 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
-| 0.14 | 1 | [MenuPositioner](../mui-base-ui/base-ui-react-menupositioner.md) |
-| 0.15 | 1 | [ForwardSystemBubble](ant-design-x-forwardsystembubble.md) |
-| 0.16 | 1 | [Menubar](../mui-base-ui/base-ui-react-menubar.md) |
-| 0.16 | 1 | [ForwardDividerBubble](ant-design-x-forwarddividerbubble.md) |
-| 0.16 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
-| 0.17 | 1 | [PreviewCardPositioner](../mui-base-ui/base-ui-react-previewcardpositioner.md) |
-| 0.17 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
-| 0.17 | 1 | [NavigationMenuPositioner](../mui-base-ui/base-ui-react-navigationmenupositioner.md) |
-| 0.18 | 1 | [FieldItem](../mui-base-ui/base-ui-react-fielditem.md) |
-| 0.18 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
-| 0.18 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
-| 0.18 | 1 | [TooltipPositioner](../mui-base-ui/base-ui-react-tooltippositioner.md) |
-| 0.18 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
-| 0.18 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
-| 0.18 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
-| 0.19 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
-| 0.19 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
-| 0.19 | 1 | [ComboboxChips](../mui-base-ui/base-ui-react-comboboxchips.md) |
-| 0.19 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
-| 0.19 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
-| 0.20 | 1 | [SelectItem](../mui-base-ui/base-ui-react-selectitem.md) |
-| 0.20 | 5 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md), [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md), [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md), [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md), [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) |
-| 0.20 | 1 | [Prompts](ant-design-x-prompts.md) |
-| 0.20 | 1 | [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) |
-| 0.20 | 1 | [MenuPopupPlain](../mui-base-ui/base-ui-react-menupopupplain.md) |
-| 0.20 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
-| 0.20 | 1 | [NumberFieldScrubArea](../mui-base-ui/base-ui-react-numberfieldscrubarea.md) |
-| 0.20 | 1 | [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) |
-| 0.21 | 2 | [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md), [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) |
-| 0.21 | 1 | [ToastRoot](../mui-base-ui/base-ui-react-toastroot.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 5. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/welcome/index.js`
-- Read on 2026-12-04
-- Fingerprint `e2d9944e7690`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

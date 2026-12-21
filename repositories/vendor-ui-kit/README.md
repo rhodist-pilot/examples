@@ -1,8 +1,8 @@
 # vendor/ui-kit
 
-[← all repositories](../../README.md) · 2 components · average score 66.9 · 2 with at least one finding
+[← all components](../../README.md) · 2 components the organization installed, average score 80.7
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [Banner](vendor-ui-kit-banner.md) | `@vendor/ui-kit` | 63.1 | 13 |
-| [Spinner](vendor-ui-kit-spinner.md) | `@vendor/ui-kit` | 70.7 | 12 |
+| [Banner](vendor-ui-kit-banner.md) | `@vendor/ui-kit` | 76.1 | 9 |
+| [Spinner](vendor-ui-kit-spinner.md) | `@vendor/ui-kit` | 85.3 | 6 |

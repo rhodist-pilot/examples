@@ -1,197 +1,123 @@
 ---
-component: mui/base-ui#utils/ItemIndicator.mjs:ItemIndicator
 name: ItemIndicator
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 62.1
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 1
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: null
-  performance: 0.8572
-  resilience: 0.2
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 9
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - input-documentation
-  - required-input-defaults
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - mui/base-ui#field/error/FieldError.mjs:FieldError
-  - mui/base-ui#otp-field/input/OTPFieldInput.mjs:OTPFieldInput
-  - mui/base-ui#select/scroll-arrow/SelectScrollArrow.mjs:SelectScrollArrow
-  - mui/base-ui#drawer/swipe-area/DrawerSwipeArea.mjs:DrawerSwipeArea
-  - mui/base-ui#field/label/FieldLabel.mjs:FieldLabel
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: de93c1c81a0a
+source: utils/ItemIndicator.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 81.15
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - null tolerance
+very similar components: none
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # ItemIndicator
 
-[← all components](../../README.md) · 62.1 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title ItemIndicator
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ItemIndicator"]{1.000, 0.500, 0.214, 0.000, 0.857, 1.000, 1.000, 0.200, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["ItemIndicator"]{1.0000, 1.0000, 0.8333, 0.3429, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 2 of 3 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 6 of 6 | 100% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 20%, below threshold |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Resilience & Error Handling
 
-## What to do
+- **Missing optional inputs.** Add defensive access for the 4 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: render, className, style, keepMounted, selected. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: render, className, style, keepMounted, selected. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 20% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'render', 'className', 'style', 'keepMounted', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
+#### Documentation
 
-### Not counted in the score
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: keepMounted, selected. _Effort: small._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+#### Composition & Integration
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 40% | Fix the 4 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
-## What the linter found
+#### API Design
 
-4 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `utils/ItemIndicator.mjs:13` | `no-unused-vars` | error | Variable 'render' is declared but never used. Unused variables should start with a '_'. |
-| `utils/ItemIndicator.mjs:14` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
-| `utils/ItemIndicator.mjs:15` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
-| `utils/ItemIndicator.mjs:16` | `no-unused-vars` | error | Variable 'keepMounted' is declared but never used. Unused variables should start with a '_'. |
+#### Performance
 
-## Could not be checked
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 17107 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Code Quality
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Lint violations.** Fix these 4 errors. This does not affect the score. _Effort: medium._
+  - `ItemIndicator.mjs:13`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
+  - `ItemIndicator.mjs:14`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
+  - `ItemIndicator.mjs:15`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+  - `ItemIndicator.mjs:16`: Variable 'keepMounted' is declared but never used. Unused variables should start with a '\_'.
 
-## What it renders
+### Impact
 
-No elements. Rhodist read the component, and it renders nothing itself, like a provider or a component that only adds behavior.
+```mermaid
+flowchart LR
+  c["ItemIndicator"] --> u0["ComboboxItemIndicator"]
+  c --> u1["SelectItemIndicator"]
+```
 
-## What it is built on
+**Components built on ItemIndicator**
 
-This component renders no other component.
+- [ComboboxItemIndicator](base-ui-react-comboboxitemindicator.md)
+- [SelectItemIndicator](base-ui-react-selectitemindicator.md)
 
-## What is built on it
-
-Fixing this component improves these too. They do not affect this component's own score.
-
-| Component | Score |
-| :--- | ---: |
-| [ComboboxItemIndicator](base-ui-react-comboboxitemindicator.md) | 70.3 |
-| [SelectItemIndicator](base-ui-react-selectitemindicator.md) | 70.3 |
-
-## Measures the same as
-
-Rhodist measured this component as identical to 3 other components, on everything it could read. That says they are built the same way, not that they do the same job, but it is usually worth a conversation.
-
-| Component | Distance |
-| :--- | ---: |
-| [FieldError](base-ui-react-fielderror.md) | identical |
-| [OTPFieldInput](base-ui-react-otpfieldinput.md) | identical |
-| [SelectScrollArrow](base-ui-react-selectscrollarrow.md) | identical |
-
-Where Rhodist could not read what a component renders, the match is based on the rest — its inputs, styles and package — so it means less.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title ItemIndicator
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    ItemIndicator +3 identical: [0.93, 0.50] radius: 8, color: #1a7f37
-    DrawerSwipeArea +3 tied: [0.82, 0.84]
-    AccordionPanel +12 tied: [0.80, 0.35]
-    AccordionTrigger: [0.77, 0.80]
-    AvatarFallback +8 tied: [0.32, 0.90]
-    ComboboxTrigger +1 tied: [0.26, 0.63]
-    CollapsibleTrigger +4 tied: [0.13, 0.88]
-    AccordionHeader +2 tied: [0.08, 0.39]
+    y-axis Scores lower --> Scores higher
+    ItemIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
+    CircularMeter.Value: [0.63, 0.34]
+    ComboboxIcon: [0.63, 0.54]
+    MenuCheckboxItemIndicator: [0.63, 0.58]
+    MenuRadioItemIndicator: [0.63, 0.58]
+    Meter.Value: [0.63, 0.39]
+    MeterValue: [0.63, 0.53]
+    NavigationMenuIcon: [0.63, 0.54]
+    Progress.Value: [0.63, 0.34]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-### Closest matches
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [CircularMeter.Value](../rhodist-pilot-spark-web/spark-ui-components-circularmeter-value.md) | @spark-ui/components | React | 71.7 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in CircularMeter.Value: what it is for. |
+| [ComboboxIcon](base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [MenuRadioItemIndicator](base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [Meter.Value](../rhodist-pilot-spark-web/spark-ui-components-meter-value.md) | @spark-ui/components | React | 74.8 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in Meter.Value: what it is for. |
+| [MeterValue](base-ui-react-metervalue.md) | @base-ui/react | React | 83.2 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [NavigationMenuIcon](base-ui-react-navigationmenuicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [Progress.Value](../rhodist-pilot-spark-web/spark-ui-components-progress-value.md) | @spark-ui/components | React | 71.7 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in Progress.Value: what it is for. |
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.00 | 3 | [FieldError](base-ui-react-fielderror.md), [OTPFieldInput](base-ui-react-otpfieldinput.md), [SelectScrollArrow](base-ui-react-selectscrollarrow.md) |
-| 0.02 | 4 | [DrawerSwipeArea](base-ui-react-drawerswipearea.md), [FieldLabel](base-ui-react-fieldlabel.md), [ToastAction](base-ui-react-toastaction.md), [ToastClose](base-ui-react-toastclose.md) |
-| 0.02 | 13 | [AccordionPanel](base-ui-react-accordionpanel.md), [CollapsiblePanel](base-ui-react-collapsiblepanel.md), [ComboboxGroupLabel](base-ui-react-comboboxgrouplabel.md), [DialogDescription](base-ui-react-dialogdescription.md), [DialogTitle](base-ui-react-dialogtitle.md), [FieldDescription](base-ui-react-fielddescription.md) and 7 more |
-| 0.02 | 1 | [AccordionTrigger](base-ui-react-accordiontrigger.md) |
-| 0.04 | 9 | [AvatarFallback](base-ui-react-avatarfallback.md), [CheckboxIndicator](base-ui-react-checkboxindicator.md), [DialogBackdrop](base-ui-react-dialogbackdrop.md), [DrawerBackdrop](base-ui-react-drawerbackdrop.md), [ListboxSeparator](base-ui-react-listboxseparator.md), [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) and 3 more |
-| 0.04 | 2 | [ComboboxTrigger](base-ui-react-comboboxtrigger.md), [SelectTrigger](base-ui-react-selecttrigger.md) |
-| 0.04 | 5 | [CollapsibleTrigger](base-ui-react-collapsibletrigger.md), [ComboboxChipRemove](base-ui-react-comboboxchipremove.md), [DialogClose](base-ui-react-dialogclose.md), [FilterDropdownClear](base-ui-react-filterdropdownclear.md), [PopoverClose](base-ui-react-popoverclose.md) |
-| 0.04 | 3 | [AccordionHeader](base-ui-react-accordionheader.md), [ComboboxArrow](base-ui-react-comboboxarrow.md), [ComboboxBackdrop](base-ui-react-comboboxbackdrop.md) |
+## What could not be checked
 
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 13. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `utils/ItemIndicator.mjs`
-- Read on 2026-12-04
-- Fingerprint `de93c1c81a0a`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

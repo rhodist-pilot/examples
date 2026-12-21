@@ -1,231 +1,136 @@
 ---
-component: mui/base-ui#switch/root/SwitchRoot.mjs:SwitchRoot
 name: SwitchRoot
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 68.03
-dimensions:
-  accessibility: 0.9063
-  api-design: 0.6143
-  code-quality: 0.7792
-  composition: 0.6
-  dependencies: 1
-  documentation: 0.2143
-  i18n: 1
-  performance: 0.8572
-  resilience: 0.7179
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 14
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - few-inputs
-  - form-integration
-  - import-hygiene
-  - input-documentation
-  - keyboard-operability
-  - required-input-defaults
-  - simple-functions
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - mui/base-ui#checkbox/root/CheckboxRoot.mjs:CheckboxRoot
-  - mui/base-ui#radio/root/RadioRoot.mjs:RadioRoot
-  - react-component/input#es/ResizableTextArea.js:ResizableTextArea
-  - mui/base-ui#radio-group/RadioGroup.mjs:RadioGroup
-  - react-component/mentions#es/Mentions.js:Mentions
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: ff0517460552
+source: switch/root/SwitchRoot.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 81.21
+findings:
+  - component description
+  - composed content
+  - few inputs
+  - few runtime dependencies
+  - form integration
+  - import hygiene
+  - input defaults
+  - input documentation
+  - keyboard operability
+  - null tolerance
+  - simple functions
+very similar components:
+  - SwitchInput
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # SwitchRoot
 
-[← all components](../../README.md) · 68.0 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title SwitchRoot
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["SwitchRoot"]{0.906, 1.000, 0.614, 0.214, 0.000, 0.857, 0.779, 1.000, 1.000, 0.718, 0.600, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["SwitchRoot"]{0.9286, 1.0000, 0.8188, 0.5378, 0.8572, 0.7792, 1.0000, 0.3529, 0.6000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 4 of 5 | 91% |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 4 of 6 | 61%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 4 of 6 | 78% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 72% |
-| Composition & Integration | 0.05 | 50% | 2 of 4 | 60% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Resilience & Error Handling
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: checked, className, defaultChecked, aria-labelledby, form, id, inputRef, name, nativeButton, onCheckedChange, readOnly, required, disabled, render, uncheckedValue, value, style. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: checked, className, defaultChecked, aria-labelledby, form, id, inputRef, name, nativeButton, onCheckedChange, readOnly, required, disabled, render, uncheckedValue, value, style. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 15% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'checked', 'className', 'defaultChecked', 'aria-labelledby', 'form', 'id', 'inputRef', 'render', 'uncheckedValue', 'value', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Input count | API Design | 30% | The component takes few enough inputs to be understood at a glance. | The component takes 17 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
-| Complexity | Code Quality | 45% | No function in the component is too complex to follow. | The most complex function scores 21 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 6 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| Keyboard operability | Accessibility | 50% | Every interactive element can be operated from the keyboard. | Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. |
+- **Missing optional inputs.** Add defensive access for the 11 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-### Not counted in the score
+#### Documentation
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: aria-labelledby. _Effort: small._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+#### Composition & Integration
 
-## What the linter found
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+#### Code Quality
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `switch/root/SwitchRoot.mjs:36` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
-| `switch/root/SwitchRoot.mjs:48` | `no-unused-vars` | error | Variable 'render' is declared but never used. Unused variables should start with a '_'. |
-| `switch/root/SwitchRoot.mjs:51` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
+- **Complexity.** The most complex function has a cyclomatic complexity of 21. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Import hygiene.** Replace the 6 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `SwitchRoot.mjs:36`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
+  - `SwitchRoot.mjs:48`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
+  - `SwitchRoot.mjs:51`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-## Could not be checked
+#### API Design
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input count.** The component takes 17 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Performance
 
-## What it renders
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 37619 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 5.8 KB of code from outside its repository, most of it from @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-3 elements, nested 2 deep: 2 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+#### Accessibility
 
-```text
-SwitchRootContext.Provider  text from prop
-├─ input                    when checked is false and name is true and uncheckedValue is provided
-└─ input
+- **Keyboard operability.** Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["SwitchRootContext.Provider"] --> c["SwitchRoot"]
+  c --> u0["SwitchInput"]
 ```
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
+**Components built on SwitchRoot**
 
-- (!) **input** — Interactive, with no accessible name.
-- (~) **input** — Rhodist could not tell what kind of element \<input> is.
+- [SwitchInput](../rhodist-pilot-spark-web/spark-ui-components-switchinput.md)
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| SwitchRootContext.Provider | `./SwitchRootContext.mjs` | _not audited_ |
-
-A component with no score is one this audit has not seen: from a package the organization did not install, or from a repository the audit does not cover.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title SwitchRoot
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     SwitchRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    CheckboxRoot: [0.82, 0.45]
-    RadioRoot: [0.25, 0.31]
-    ResizableTextArea: [0.14, 0.47]
-    RadioGroup: [0.13, 0.10]
-    Mentions: [0.11, 0.18]
-    AccordionRoot: [0.09, 0.45]
-    NumberFieldRoot: [0.09, 0.52]
-    Checkbox: [0.08, 0.65]
+    SwitchInput: [0.80, 0.55]
+    Switch · spark-ui/components: [0.64, 0.53]
+    A11ySwitch: [0.58, 0.14]
+    Switch · headlessui/vue: [0.54, 0.53]
+    Switch · bits-ui: [0.52, 0.36]
+    SwitchTrigger: [0.48, 0.25]
+    Switch · naive-ui: [0.43, 0.26]
+    Toggle: [0.41, 0.75]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+The most similar is SwitchInput. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [SwitchInput](../rhodist-pilot-spark-web/spark-ui-components-switchinput.md) | @spark-ui/components | React | 84.3 | Both are switches. Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only SwitchInput has text that can show content. |
+| [Switch · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-switch.md) | @spark-ui/components | React | 82.9 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only Switch · @spark-ui/components has text that can show content. Not found in Switch · @spark-ui/components: what it is for. |
+| [A11ySwitch](../rhodist-pilot-spark-web/spark-a11yswitch.md) | spark | React | 59.7 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | This one is a switch and A11ySwitch is a region. Only A11ySwitch has text that can show content, and has a switch in a region and room for content in a region. |
+| [Switch · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-switch.md) | @headlessui/vue | Vue | 83.1 | Both are switches. Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Only Switch · @headlessui/vue has a switch that can carry a description and take focus, and has a checkbox that can be read-only. |
+| [Switch · bits-ui](../rhodist-pilot-bits-ui/bits-ui-switch.md) | bits-ui | Svelte | 72.7 | Both are switches. Both have a switch that can be required, show content and be pressed, and have a checkbox that can be hidden. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Only Switch · bits-ui has a switch that can respond to keys, and has a text field that can be hidden and take focus. |
+| [SwitchTrigger](../rhodist-pilot-primitives/radix-ui-react-switch-switchtrigger.md) | @radix-ui/react-switch | React | 66.1 | Both are switches. Both have a switch that can be required, show content, be pressed and change a value. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
+| [Switch · naive-ui](../rhodist-pilot-naive-ui/naive-ui-switch.md) | naive-ui | Vue | 66.8 | Both are switches. Both have a switch that can react to focus, be pressed, change a value and be on or off. | Only this one has a switch that can be read-only and be required, and has a checkbox that can react to focus. Only Switch · naive-ui has a switch that can take focus and respond to keys, and has an image that can carry a label. |
+| [Toggle](../rhodist-pilot-known-components/fixture-feature-angular-host-toggle.md) | @fixture/feature-angular-host | Angular | 96.2 | Both are switches. Both have a switch that can carry a label, show content, be pressed and change a value. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Only Toggle has a switch that can take focus and respond to keys, and has text that can be hidden. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.05 | 1 | [CheckboxRoot](base-ui-react-checkboxroot.md) |
-| 0.28 | 1 | [RadioRoot](base-ui-react-radioroot.md) |
-| 0.32 | 1 | [ResizableTextArea](../react-component-input/rc-component-input-resizabletextarea.md) |
-| 0.33 | 1 | [RadioGroup](base-ui-react-radiogroup.md) |
-| 0.33 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
-| 0.34 | 1 | [AccordionRoot](base-ui-react-accordionroot.md) |
-| 0.34 | 1 | [NumberFieldRoot](base-ui-react-numberfieldroot.md) |
-| 0.35 | 1 | [Checkbox](../react-component-checkbox/rc-component-checkbox-checkbox.md) |
-| 0.35 | 1 | [ToggleGroup](base-ui-react-togglegroup.md) |
-| 0.35 | 1 | [CheckboxGroup](base-ui-react-checkboxgroup.md) |
-| 0.36 | 1 | [OTPFieldRoot](base-ui-react-otpfieldroot.md) |
-| 0.36 | 1 | [MenuRadioGroupPlain](base-ui-react-menuradiogroupplain.md) |
-| 0.36 | 1 | [TabsRoot](base-ui-react-tabsroot.md) |
-| 0.37 | 1 | [CollapsibleRoot](base-ui-react-collapsibleroot.md) |
-| 0.37 | 1 | [SenderSwitch](../ant-design-x/ant-design-x-senderswitch.md) |
-| 0.37 | 1 | [SliderRoot](base-ui-react-sliderroot.md) |
-| 0.39 | 1 | [Toggle](base-ui-react-toggle.md) |
-| 0.39 | 1 | [AccordionItem](base-ui-react-accordionitem.md) |
-| 0.39 | 1 | [ComboboxInput](../huntabyte-bits-ui/bits-ui-comboboxinput.md) |
-| 0.39 | 1 | [ComboboxPositioner](base-ui-react-comboboxpositioner.md) |
-| 0.39 | 1 | [PopoverPositioner](base-ui-react-popoverpositioner.md) |
-| 0.39 | 1 | [SelectPositioner](base-ui-react-selectpositioner.md) |
-| 0.39 | 1 | [Placeholder](../react-component-tour/rc-component-tour-placeholder.md) |
-| 0.40 | 1 | [SelectItem](base-ui-react-selectitem.md) |
-| 0.40 | 1 | [FieldControl](base-ui-react-fieldcontrol.md) |
-| 0.40 | 1 | [MenuCheckboxItem](base-ui-react-menucheckboxitem.md) |
-| 0.40 | 1 | [MenuPopupPlain](base-ui-react-menupopupplain.md) |
-| 0.40 | 2 | [MeterRoot](base-ui-react-meterroot.md), [ProgressRoot](base-ui-react-progressroot.md) |
-| 0.40 | 1 | [MenuPositioner](base-ui-react-menupositioner.md) |
-| 0.40 | 1 | [PinInput](../huntabyte-bits-ui/bits-ui-pininput.md) |
-| 0.40 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
-| 0.40 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
-| 0.40 | 1 | [NavigationMenuPositioner](base-ui-react-navigationmenupositioner.md) |
-| 0.40 | 1 | [PreviewCardPositioner](base-ui-react-previewcardpositioner.md) |
-| 0.40 | 1 | [CommandInput](../huntabyte-bits-ui/bits-ui-commandinput.md) |
-| 0.40 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
-| 0.40 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
-| 0.40 | 1 | [PopoverPopup](base-ui-react-popoverpopup.md) |
-| 0.40 | 1 | [TooltipPositioner](base-ui-react-tooltippositioner.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `switch/root/SwitchRoot.mjs`
-- Read on 2026-12-04
-- Fingerprint `ff0517460552`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

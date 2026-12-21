@@ -1,205 +1,134 @@
 ---
-component: react-component/rate#es/Star.js:Star
 name: Star
 repository: react-component/rate
-origin: installed
-owner: null
-ownerSource: null
-version: 1.0.2
-score: 61.95
-dimensions:
-  accessibility: 0.8636
-  api-design: 0.4833
-  code-quality: 0.8708
-  composition: 0.3
-  dependencies: 1
-  documentation: 0.2143
-  i18n: 1
-  performance: 0.6667
-  resilience: 0.2727
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 15
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - controlled-uncontrolled-support
-  - edge-case-coverage
-  - form-integration
-  - input-documentation
-  - required-input-defaults
-  - semantic-elements
-  - simple-functions
-  - style-overrides
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - ant-design/ant-design-icons#es/components/AntdIcon.js:Icon
-  - ant-design/ant-design-icons#es/components/AntdIconLight.js:Icon
-  - react-component/cascader#es/OptionList/List.js:RawOptionList
-  - ant-design/x#es/thought-chain/Item.js:ThoughtChain.Item
-  - react-component/qrcode#es/QRCodeCanvas.js:QRCodeCanvas
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 3a4413d977a3
+source: es/Star.js
+framework: React
+written or installed: installed
+owner: none
+score: 71.85
+findings:
+  - component description
+  - controlled uncontrolled support
+  - few inputs
+  - few todos
+  - form integration
+  - input defaults
+  - input documentation
+  - input naming
+  - null tolerance
+  - semantic elements
+  - simple functions
+  - style overrides
+  - tree shakability
+very similar components: none
+component version: 1.0.2
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Star
 
-[← all components](../../README.md) · 62.0 · react · react-component/rate
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Star
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Star"]{0.864, 1.000, 0.483, 0.214, 0.000, 0.667, 0.871, 1.000, 1.000, 0.273, 0.300, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["Star"]{0.8636, 1.0000, 0.6958, 0.0000, 0.6667, 0.8708, 1.0000, 1.0000, 0.2727, 0.5000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 6 of 7 · 1 could not be checked | 86% |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 5 | 48%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 67% |
-| Code Quality | 0.08 | 70% | 5 of 6 | 87% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 100% |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 27%, below threshold |
-| Composition & Integration | 0.05 | 50% | 1 of 4 | 30%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Controlled and uncontrolled state | API Design | 0% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Form integration | Composition & Integration | 0% | A form control takes part in a form the way the platform's own controls do. | Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: disabled, prefixCls, character, characterRender, index, count, value, allowHalf, focused, onHover, onClick. |
-| Semantic elements | Accessibility | 0% | Each structural element is the element the platform provides for its purpose, not a generic container annotated to act like one. | Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. |
-| Style overrides | Composition & Integration | 0% | A consumer can adjust the component's appearance without changing its source. | Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: disabled, prefixCls, character, characterRender, index, count, value, allowHalf, focused, onHover, onClick. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Missing required inputs | Resilience & Error Handling | 27% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'prefixCls', 'character', 'index', 'count', 'value', 'allowHalf', 'onHover', 'onClick', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Complexity | Code Quality | 55% | No function in the component is too complex to follow. | The most complex function scores 19 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: value, index, prefixCls, allowHalf, disabled, onHover, onClick, character, characterRender, focused, count. _Effort: small._
 
-## Could not be checked
+#### Resilience & Error Handling
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Missing optional inputs.** Add defensive access for the 8 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Composition & Integration
 
-## What it renders
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
 
-4 elements, nested 3 deep: 1 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+#### Performance
 
-```text
-li
-└─ div     onKeyDown  ·  role="radio"  ·  aria-checked="(dynamic)"  ·  aria-posinset="(dynamic)"  ·  aria-setsize="(dynamic)"
-   ├─ div  text from prop
-   └─ div  text from prop
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Dependency weight.** The component delivers 35.0 KB of code from outside its repository, most of it from @rc-component/util, is-mobile, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+
+#### API Design
+
+- **Controlled and uncontrolled state.** Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. _Effort: large._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input naming.** Rename inputs to follow the org's conventions: characterRender (slot). _Effort: large._
+- **Input count.** The component takes 11 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+
+#### Accessibility
+
+- **Semantic elements.** Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. _Effort: medium._
+
+#### Code Quality
+
+- **Complexity.** The most complex function has a cyclomatic complexity of 19. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Deferred work.** Resolve or file issues for the TODO/FIXME/HACK comment. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+
+### Impact
+
+```mermaid
+flowchart LR
+  c["Star"] --> u0["Rate"]
 ```
 
-## What it is built on
+**Components built on Star**
 
-This component renders no other component.
+- [Rate](rc-component-rate-rate.md)
 
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Star
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Star: [0.93, 0.50] radius: 8, color: #1a7f37
-    Icon · ant-design/icons +1 tied: [0.82, 0.48]
-    RawOptionList: [0.65, 0.56]
-    ThoughtChain.Item: [0.39, 0.23]
-    QRCodeCanvas: [0.23, 0.65]
-    QRCodeSVG: [0.22, 0.66]
-    Filler: [0.19, 0.44]
-    ConfiguredRadioButton: [0.10, 0.77]
-    ListItem: [0.08, 0.90]
+    Rate: [0.44, 0.52]
+    RatingStar: [0.40, 0.58]
+    BreadcrumbItem: [0.30, 0.57]
+    RadioGroupItem: [0.30, 0.47]
+    MenuItem: [0.28, 0.60]
+    Toast: [0.28, 0.49]
+    Menu.Item: [0.26, 0.55]
+    DateRangePopup: [0.25, 0.54]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Rate](rc-component-rate-rate.md) | @rc-component/rate | React | 73.3 | Both have a radio button that can react to hover, respond to keys, take focus and be pressed. | This one is a list item and Rate is a list. Only Rate has a list that can react to hover, react to focus and take focus. |
+| [RatingStar](../rhodist-pilot-spark-web/spark-ui-components-ratingstar.md) | @spark-ui/components | React | 76.8 | Both have a radio button that can react to hover, respond to keys, take focus and be pressed. | This one is a list item and RatingStar is a radio button. Only this one has a radio button in a list item. Only RatingStar has a radio button that can carry a label, show content and change a value. |
+| [BreadcrumbItem](../rhodist-pilot-naive-ui/naive-ui-breadcrumbitem.md) | naive-ui | Vue | 76.1 | Both are list items. Both can be pressed, appear only sometimes and show content, and have a list item. | Only this one has a radio button that can react to hover, respond to keys and take focus. Only BreadcrumbItem can mark the current item and go somewhere, and has text that can be hidden. |
+| [RadioGroupItem](../rhodist-pilot-bits-ui/bits-ui-radiogroupitem.md) | bits-ui | Svelte | 70.1 | Both have a radio button that can respond to keys, take focus, be pressed and be on or off. | This one is a list item and RadioGroupItem is a radio button. Only this one has a radio button that can react to hover, and has a radio button in a list item. Only RadioGroupItem has a radio button that can react to focus, show content and be disabled. |
+| [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) | @rc-component/menu | React | 78.0 | Both are list items. Both can respond to keys, take focus and be pressed, and have a list item. | Only this one has a radio button that can react to hover, respond to keys and take focus. Only MenuItem has a list item that can react to focus, respond to keys and take focus. |
+| [Toast](../rhodist-pilot-primitives/radix-ui-react-toast-toast.md) | @radix-ui/react-toast | React | 71.5 | Both are list items. Both can react to hover, respond to keys, take focus and be pressed. | Only this one has a radio button that can react to hover, respond to keys and take focus. Only Toast has a list item that can respond to keys, take focus and react to hover. |
+| [Menu.Item](../rhodist-pilot-ant-design/antd-menu-item.md) | antd | React | 74.8 | Both are list items. Both can respond to keys, take focus and be pressed, and have a list item. | Only this one has a radio button that can react to hover, respond to keys and take focus. Only Menu.Item has a list item that can react to focus, respond to keys and take focus. |
+| [DateRangePopup](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-daterangepopup.md) | ng-zorro-antd | Angular | 74.3 | Both are list items. Both can react to hover, take focus and be pressed, and have a list item. | Only this one has a radio button that can respond to keys and be on or off. Only DateRangePopup has a list item that can react to hover and be pressed, and has a list that can show content. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.43 | 2 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdicon-icon.md), [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-antdiconlight-icon.md) |
-| 0.43 | 1 | [RawOptionList](../react-component-cascader/rc-component-cascader-rawoptionlist.md) |
-| 0.44 | 1 | [ThoughtChain.Item](../ant-design-x/ant-design-x-thoughtchain-item.md) |
-| 0.45 | 1 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) |
-| 0.45 | 1 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) |
-| 0.45 | 1 | [Filler](../react-component-virtual-list/rc-component-virtual-list-filler.md) |
-| 0.46 | 1 | [ConfiguredRadioButton](../leboncoin-spark-android/spark-catalog-configuredradiobutton.md) |
-| 0.46 | 1 | [ListItem](../tusen-ai-naive-ui/naive-ui-listitem.md) |
-| 0.46 | 1 | [ColorPickerTrigger](../tusen-ai-naive-ui/naive-ui-colorpickertrigger.md) |
-| 0.46 | 1 | [RawListWithRef](../react-component-listy/rc-component-listy-rawlistwithref.md) |
-| 0.46 | 1 | [Icon · @ant-design/icons](../ant-design-ant-design-icons/ant-design-icons-es-components-icon-icon.md) |
-| 0.46 | 1 | [ConfiguredSwitch](../leboncoin-spark-android/spark-catalog-configuredswitch.md) |
-| 0.47 | 1 | [StickyScrollBar](../react-component-table/rc-component-table-stickyscrollbar.md) |
-| 0.47 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
-| 0.47 | 1 | [Sparkline](../vendor-chart-kit/vendor-chart-kit-sparkline.md) |
-| 0.47 | 1 | [Breadcrumb.Separator](../ant-design-ant-design/antd-breadcrumb-separator.md) |
-| 0.47 | 1 | [QRCode](../ant-design-ant-design/antd-qrcode.md) |
-| 0.47 | 2 | [ScrollingList.NextButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-nextbutton.md), [ScrollingList.PrevButton](../leboncoin-spark-web/spark-ui-components-scrollinglist-prevbutton.md) |
-| 0.47 | 1 | [ScrollBar](../react-component-virtual-list/rc-component-virtual-list-scrollbar.md) |
-| 0.47 | 2 | [MeterDemoCustom](../huntabyte-bits-ui/docs-meterdemocustom.md), [ProgressDemoCustom](../huntabyte-bits-ui/docs-progressdemocustom.md) |
-| 0.47 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
-| 0.47 | 1 | [SelectProvider](../leboncoin-spark-web/spark-ui-components-selectprovider.md) |
-| 0.47 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
-| 0.47 | 1 | [RatingStar](../leboncoin-spark-web/spark-ui-components-ratingstar.md) |
-| 0.47 | 1 | [Home](../tailwindlabs-headlessui/playground-react-page-examples-switch-switch-with-pure-tailwind-50fa8f3c-home.md) |
-| 0.47 | 1 | [ExpandTrigger](../tusen-ai-naive-ui/naive-ui-expandtrigger.md) |
-| 0.47 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
-| 0.47 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
-| 0.47 | 1 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) |
-| 0.47 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
-| 0.47 | 1 | [ResponseGrid](../react-component-table/rc-component-table-responsegrid.md) |
-| 0.47 | 1 | [Placeholder](../react-component-tour/rc-component-tour-placeholder.md) |
-| 0.48 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.48 | 2 | [ComboboxItemProvider](../leboncoin-spark-web/spark-ui-components-comboboxitemprovider.md), [DropdownItemProvider](../leboncoin-spark-web/spark-ui-components-dropdownitemprovider.md) |
-| 0.48 | 1 | [DropdownProvider](../leboncoin-spark-web/spark-ui-components-dropdownprovider.md) |
-| 0.48 | 1 | [SingleContent](../react-component-select/rc-component-select-singlecontent.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/Star.js`
-- Read on 2026-12-04
-- Fingerprint `3a4413d977a3`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

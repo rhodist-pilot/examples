@@ -1,8 +1,8 @@
 # umijs/dumi
 
-[← all repositories](../../README.md) · 2 components · average score 60.4 · 2 with at least one finding
+[← all components](../../README.md) · 2 components the organization installed, average score 73.0
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [DumiDemo](dumi-dumidemo.md) | `dumi` | 53.4 | 13 |
-| [Input](dumi-input.md) | `dumi` | 67.4 | 11 |
+| [DumiDemo](dumi-dumidemo.md) | `dumi` | 69.3 | 9 |
+| [Input](dumi-input.md) | `dumi` | 76.8 | 7 |

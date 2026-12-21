@@ -1,202 +1,124 @@
 ---
-component: react-component/select#es/SelectInput/Input.js:Input
 name: Input
 repository: react-component/select
-origin: installed
-owner: null
-ownerSource: null
-version: 1.12.1
-score: 59.96
-dimensions:
-  accessibility: null
-  api-design: 0.5833
-  code-quality: 0.7875
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: null
-  performance: 0.5238
-  resilience: 0.625
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 11
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - controlled-uncontrolled-support
-  - edge-case-coverage
-  - input-documentation
-  - simple-functions
-  - test-existence
-  - tree-shakability
-  - typed-inputs
-  - usage-examples
-similar:
-  - mui/base-ui#accordion/item/AccordionItem.mjs:AccordionItem
-  - mui/base-ui#checkbox-group/CheckboxGroup.mjs:CheckboxGroup
-  - mui/base-ui#menu/radio-group/MenuRadioGroup.mjs:MenuRadioGroupPlain
-  - mui/base-ui#collapsible/root/CollapsibleRoot.mjs:CollapsibleRoot
-  - mui/base-ui#tabs/root/TabsRoot.mjs:TabsRoot
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 343d45a9b8bb
+source: es/SelectInput/Input.js
+framework: React
+written or installed: installed
+owner: none
+score: 75.58
+findings:
+  - component description
+  - composed content
+  - controlled uncontrolled support
+  - few inputs
+  - few runtime dependencies
+  - input defaults
+  - input documentation
+  - null tolerance
+  - simple functions
+  - tree shakability
+very similar components: none
+component version: 1.12.1
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Input
 
-[← all components](../../README.md) · 60.0 · react · react-component/select
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Input
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Input"]{1.000, 0.583, 0.214, 0.000, 0.524, 0.787, 1.000, 0.625, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["Input"]{1.0000, 1.0000, 0.7750, 0.0879, 0.5238, 0.7875, 1.0000, 0.3846, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 5 | 58%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 1 of 2 | 52%, below threshold |
-| Code Quality | 0.08 | 70% | 5 of 6 | 79% |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 1 | 63% |
-| Composition & Integration | 0.05 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: onChange, onKeyDown, onBlur, style, syncWidth, value, className, autoComplete. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: onChange, onKeyDown, onBlur, style, syncWidth, value, className, autoComplete. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Complexity | Code Quality | 15% | No function in the component is too complex to follow. | The most complex function scores 27 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Tree-shakability | Performance | 33% | A consumer pays only for the parts of the component's package it uses. | A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. |
-| Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id, readOnly, value, onChange, onKeyDown, onFocus, onBlur, placeholder, className, style, maxLength. _Effort: small._
 
-## Could not be checked
+#### Resilience & Error Handling
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Missing optional inputs.** Add defensive access for the 8 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Performance
 
-## What it renders
+- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Dependency weight.** The component delivers 27.7 KB of code from outside its repository, most of it from @rc-component/util, is-mobile, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+#### Composition & Integration
 
-```text
-Component
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+
+#### API Design
+
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Controlled and uncontrolled state.** Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. _Effort: large._
+- **Input count.** The component takes 13 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+
+#### Code Quality
+
+- **Complexity.** The most complex function has a cyclomatic complexity of 27. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  c["Input"] --> u0["SingleContent"]
 ```
 
-## What it is built on
+**Components built on Input**
 
-This component renders no other component.
+- [SingleContent](rc-component-select-singlecontent.md)
 
-## What is built on it
-
-Fixing this component improves these too. They do not affect this component's own score.
-
-| Component | Score |
-| :--- | ---: |
-| [SingleContent](rc-component-select-singlecontent.md) | 54.2 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Input
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     Input: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionItem: [0.82, 0.85]
-    CheckboxGroup: [0.37, 0.90]
-    MenuRadioGroupPlain: [0.33, 0.90]
-    CollapsibleRoot: [0.30, 0.90]
-    TabsRoot: [0.24, 0.76]
-    Toggle: [0.20, 0.69]
-    ToggleGroup: [0.12, 0.63]
-    AccordionRoot: [0.08, 0.89]
+    AccordionMountAnimationTest: [0.21, 0.44]
+    AccordionMultiTest: [0.21, 0.46]
+    AccordionSingleForceMountTest: [0.21, 0.44]
+    AccordionSingleTest: [0.21, 0.46]
+    AlertDialog: [0.21, 0.24]
+    AppDevOverlayErrorBoundary: [0.21, 0.29]
+    Bubble: [0.21, 0.39]
+    CalendarDemo: [0.21, 0.14]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [AccordionMountAnimationTest](../rhodist-pilot-bits-ui/tests-accordionmountanimationtest.md) | tests | Svelte | 72.0 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AccordionMountAnimationTest: what it is for and what it is made of. |
+| [AccordionMultiTest](../rhodist-pilot-bits-ui/tests-accordionmultitest.md) | tests | Svelte | 73.4 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AccordionMultiTest: what it is for and what it is made of. |
+| [AccordionSingleForceMountTest](../rhodist-pilot-bits-ui/tests-accordionsingleforcemounttest.md) | tests | Svelte | 72.0 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AccordionSingleForceMountTest: what it is for and what it is made of. |
+| [AccordionSingleTest](../rhodist-pilot-bits-ui/tests-accordionsingletest.md) | tests | Svelte | 73.4 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AccordionSingleTest: what it is for and what it is made of. |
+| [AlertDialog](../rhodist-pilot-bits-ui/docs-alertdialog.md) | docs | Svelte | 59.9 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AlertDialog: what it is for and what it is made of. |
+| [AppDevOverlayErrorBoundary](../vercel-next-js/next-appdevoverlayerrorboundary.md) | next | React | 63.1 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AppDevOverlayErrorBoundary: what it is for and what it is made of. |
+| [Bubble](../ant-design-x/ant-design-x-bubble.md) | @ant-design/x | React | 68.9 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in Bubble: what it is for and what it is made of. |
+| [CalendarDemo](../rhodist-pilot-bits-ui/docs-calendardemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in CalendarDemo: what it is for and what it is made of. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.27 | 1 | [AccordionItem](../mui-base-ui/base-ui-react-accordionitem.md) |
-| 0.29 | 1 | [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) |
-| 0.29 | 1 | [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) |
-| 0.30 | 1 | [CollapsibleRoot](../mui-base-ui/base-ui-react-collapsibleroot.md) |
-| 0.30 | 1 | [TabsRoot](../mui-base-ui/base-ui-react-tabsroot.md) |
-| 0.30 | 1 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) |
-| 0.30 | 1 | [ToggleGroup](../mui-base-ui/base-ui-react-togglegroup.md) |
-| 0.31 | 1 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) |
-| 0.32 | 1 | [MotionTreeNode](../react-component-tree/rc-component-tree-motiontreenode.md) |
-| 0.33 | 1 | [RadioGroup](../mui-base-ui/base-ui-react-radiogroup.md) |
-| 0.33 | 1 | [SelectItem](../mui-base-ui/base-ui-react-selectitem.md) |
-| 0.33 | 1 | [Prompts](../ant-design-x/ant-design-x-prompts.md) |
-| 0.33 | 1 | [NavigationMenuItem](../mui-base-ui/base-ui-react-navigationmenuitem.md) |
-| 0.33 | 1 | [ColorPicker](../react-component-color-picker/rc-component-color-picker-colorpicker.md) |
-| 0.33 | 1 | [Content](../react-component-dialog/rc-component-dialog-content.md) |
-| 0.34 | 1 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) |
-| 0.34 | 1 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) |
-| 0.34 | 1 | [Form](../mui-base-ui/base-ui-react-form.md) |
-| 0.34 | 1 | [VirtualListWithRef](../react-component-listy/rc-component-listy-virtuallistwithref.md) |
-| 0.34 | 1 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) |
-| 0.35 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
-| 0.35 | 1 | [ForwardSystemBubble](../ant-design-x/ant-design-x-forwardsystembubble.md) |
-| 0.35 | 1 | [ForwardDividerBubble](../ant-design-x/ant-design-x-forwarddividerbubble.md) |
-| 0.35 | 1 | [ProgressIndicator](../leboncoin-spark-web/spark-ui-components-progressindicator.md) |
-| 0.35 | 1 | [ToolbarButton](../mui-base-ui/base-ui-react-toolbarbutton.md) |
-| 0.35 | 1 | [SliderRoot](../mui-base-ui/base-ui-react-sliderroot.md) |
-| 0.35 | 1 | [ToolbarRoot](../mui-base-ui/base-ui-react-toolbarroot.md) |
-| 0.35 | 1 | [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) |
-| 0.35 | 1 | [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) |
-| 0.35 | 1 | [ResizableTextArea](../react-component-input/rc-component-input-resizabletextarea.md) |
-| 0.35 | 1 | [MenuCheckboxItem](../mui-base-ui/base-ui-react-menucheckboxitem.md) |
-| 0.35 | 2 | [NavigationMenuLink](../mui-base-ui/base-ui-react-navigationmenulink.md), [ToolbarInput](../mui-base-ui/base-ui-react-toolbarinput.md) |
-| 0.35 | 1 | [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) |
-| 0.35 | 1 | [Dropdown](../react-component-dropdown/rc-component-dropdown-dropdown.md) |
-| 0.35 | 2 | [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md), [ToolbarGroup](../mui-base-ui/base-ui-react-toolbargroup.md) |
-| 0.35 | 1 | [TabsList](../mui-base-ui/base-ui-react-tabslist.md) |
-| 0.35 | 1 | [ToolbarLink](../mui-base-ui/base-ui-react-toolbarlink.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `es/SelectInput/Input.js`
-- Read on 2026-12-04
-- Fingerprint `343d45a9b8bb`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

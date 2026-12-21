@@ -1,254 +1,171 @@
 ---
-component: xyflow/xyflow#dist/esm/index.js:EdgeText
 name: EdgeText
 repository: xyflow/xyflow
-origin: installed
-owner: null
-ownerSource: null
-version: 12.11.2
-score: 57.01
-dimensions:
-  accessibility: null
-  api-design: 0.5
-  code-quality: 0.3333
-  composition: 0.625
-  dependencies: 1
-  documentation: 0.1429
-  i18n: 0.6667
-  performance: 1
-  resilience: 0.45
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 17
-failing:
-  - changelog
-  - component-description
-  - edge-case-coverage
-  - element-access
-  - error-containment
-  - import-hygiene
-  - input-documentation
-  - loading-state-handling
-  - no-debug-output
-  - required-input-defaults
-  - simple-functions
-  - small-files
-  - ssr-compatibility
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - clauderic/dnd-kit#dist/core.esm.js:DragOverlay
-  - clauderic/dnd-kit#dist/core.esm.js:DndContext
-  - storybookjs/storybook#dist/_browser-chunks/WithTooltip-7X4HQR7L.js:Tooltip
-  - xyflow/xyflow#dist/esm/index.js:Panel
-  - leboncoin/spark-web#packages/components/src/input/InputIcon.tsx:InputIcon
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: a5837b84e942
+source: dist/esm/index.js
+framework: React
+written or installed: installed
+owner: none
+score: 66.38
+findings:
+  - component description
+  - element access
+  - error containment
+  - import hygiene
+  - input documentation
+  - loading state handling
+  - no debug output
+  - required input defaults
+  - simple functions
+  - small files
+  - ssr compatibility
+  - typed inputs
+very similar components: none
+component version: 12.11.2
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # EdgeText
 
-[← all components](../../README.md) · 57.0 · react · xyflow/xyflow
+[← all components](../../README.md)
 
-**Owner:** none declared. Name one in CODEOWNERS, or in `owners` in the contract.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title EdgeText
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["EdgeText"]{1.000, 0.500, 0.143, 0.000, 1.000, 0.333, 1.000, 0.667, 0.450, 0.625, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["EdgeText"]{1.0000, 0.5000, 0.0000, 1.0000, 0.3333, 1.0000, 1.0000, 0.4500, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 5 | 50%, below threshold |
-| Documentation | 0.10 | 70% | 1 of 6 | 14%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
-| Code Quality | 0.08 | 70% | 2 of 6 | 33%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 1 of 1 | 67% |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 4 | 45%, below threshold |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Documentation
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Error containment | Resilience & Error Handling | 0% | A failure inside the component is contained there rather than breaking what surrounds it. | Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: x, y, label, labelStyle, labelShowBg, labelBgStyle, labelBgPadding, labelBgBorderRadius, children, className. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Debug leftovers | Code Quality | 0% | The component ships no debugging output. | Remove the 3 debug artifact(s). They pollute the console, risk leaking information, and signal unfinished work. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 58 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 3614 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: x, y, label, labelStyle, labelShowBg, labelBgStyle, labelBgPadding, labelBgBorderRadius, children, className. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Missing required inputs | Resilience & Error Handling | 25% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'x', 'y', 'labelStyle', 'labelBgStyle', 'children', 'className', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 3 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: x, y, label, labelStyle, labelShowBg, labelBgStyle, labelBgPadding, labelBgBorderRadius, children, className. _Effort: small._
 
-### Not counted in the score
+#### Code Quality
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Debug leftovers.** Remove the 3 debug artifacts. Debug output pollutes the console, risks leaking information, and signals unfinished work. _Effort: small._
+- **Complexity.** The most complex function has a cyclomatic complexity of 58. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 3511 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Import hygiene.** Replace the 3 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Lint violations.** Fix these 44 errors. This does not affect the score. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 44 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Bundle size | Performance | 0% | Raw bundle is 161381 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | Gzipped bundle is 27136 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
-| Dependency weight | Performance | 44% | The component delivers 127.8 KB of code from outside its repository, most of it from d3-selection, d3-transition, d3-zoom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. |
+  <details>
+  <summary>All 44</summary>
 
-## What the linter found
+  - `index.js:163`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:275`: React Hook useEffect has missing dependencies: 'setDefaultNodesAndEdges', 'reset', 'props.defaultNodes', and 'props.defaultEdges'
+  - `index.js:318`: React Hook useEffect was passed a dependency list that is not an array literal. This means we can't statically verify whether you've passed the correct dependencies.
+  - `index.js:436`: React Hook useEffect has missing dependencies: 'options.preventDefault', 'options.target', 'options.actInsideInputWithModifier', 'keysToWatch', and 'keyCodes'
+  - `index.js:505`: React Hook useMemo has a missing dependency: 'store'
+  - `index.js:950`: React Hook useCallback has a missing dependency: 'store'
+  - `index.js:987`: React Hook useCallback has a missing dependency: 'store'
+  - `index.js:1003`: React Hook useMemo has missing dependencies: 'edgeQueue', and 'nodeQueue'
+  - `index.js:1048`: React Hook useMemo has missing dependencies: 'store', 'batchContext.nodeQueue', and 'batchContext.edgeQueue'
+  - `index.js:1222`: React Hook useMemo has missing dependencies: 'viewportHelper', and 'generalHelper'
+  - `index.js:1242`: React Hook useEffect has missing dependencies: 'store', and 'deleteElements'
+  - `index.js:1248`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:1266`: React Hook useEffect has missing dependencies: 'store', and 'domNode'
+  - `index.js:1277`: The ref's value `.current` is accessed directly in the effect cleanup function.
+  - `index.js:1278`: The ref's value `.current` is accessed directly in the effect cleanup function.
+  - `index.js:1308`: React Hook useCallback has a missing dependency: 'store'
+  - `index.js:1316`: React Hook useEffect has missing dependencies: 'maxZoom', 'defaultViewport', 'translateExtent', 'store', and 'minZoom'
+  - `index.js:1716`: React Hook useCallback has a missing dependency: 'store'
+  - `index.js:1757`: Expected expression to be used
+  - `index.js:2125`: React Hook useCallback received a function whose dependencies are unknown.
+  - `index.js:2174`: React Hook useEffect has a missing dependency: 'resizeObserver'
+  - `index.js:2183`: React Hook useEffect has a missing dependency: 'resizeObserver'
+  - `index.js:2201`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:2454`: React Hook useMemo has a missing dependency: 'store'
+  - `index.js:2940`: React Hook useCallback has missing dependencies: 'onError', and 'id'
+  - `index.js:3086`: React Hook useEffect has a missing dependency: 'rfInstance'
+  - `index.js:3105`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:3225`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:3242`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:3544`: `Set` accepts an iterable, so it's unnecessary to convert the iterable to an array.
+  - `index.js:3554`: `Set` accepts an iterable, so it's unnecessary to convert the iterable to an array.
+  - `index.js:3892`: React Hook useCallback has a missing dependency: 'store'
+  - `index.js:4121`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:4124`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:4127`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:4170`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:4365`: React Hook useEffect has missing dependencies: 'symbol', and 'store'
+  - `index.js:4368`: React Hook useEffect has missing dependencies: 'store', and 'symbol'
+  - `index.js:4385`: React Hook useEffect has missing dependencies: 'store', and 'symbol'
+  - `index.js:4389`: React Hook useEffect has missing dependencies: 'store', and 'symbol'
+  - `index.js:4733`: React Hook useEffect has a missing dependency: 'store'
+  - `index.js:4761`: React Hook useCallback has missing dependencies: 'onNodeClick', and 'store'
+  - `index.js:4811`: React Hook useCallback received a function whose dependencies are unknown.
+  - `index.js:4872`: React Hook useEffect has missing dependencies: 'resizeDirection', 'store', and 'id'
 
-44 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+  </details>
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/esm/index.js:163` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'store' |
-| `dist/esm/index.js:275` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'setDefaultNodesAndEdges', 'reset', 'props.defaultNodes', and 'props.defaultEdges' |
-| `dist/esm/index.js:318` | `react/exhaustive-deps` | error | React Hook useEffect was passed a dependency list that is not an array literal. This means we can't statically verify whether you've passed the correct dependencies. |
-| `dist/esm/index.js:436` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'options.preventDefault', 'options.target', 'options.actInsideInputWithModifier', 'keysToWatch', and 'keyCodes' |
-| `dist/esm/index.js:505` | `react/exhaustive-deps` | error | React Hook useMemo has a missing dependency: 'store' |
-| `dist/esm/index.js:950` | `react/exhaustive-deps` | error | React Hook useCallback has a missing dependency: 'store' |
-| `dist/esm/index.js:987` | `react/exhaustive-deps` | error | React Hook useCallback has a missing dependency: 'store' |
-| `dist/esm/index.js:1003` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'edgeQueue', and 'nodeQueue' |
-| `dist/esm/index.js:1048` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'store', 'batchContext.nodeQueue', and 'batchContext.edgeQueue' |
-| `dist/esm/index.js:1222` | `react/exhaustive-deps` | error | React Hook useMemo has missing dependencies: 'viewportHelper', and 'generalHelper' |
-| `dist/esm/index.js:1242` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'store', and 'deleteElements' |
-| `dist/esm/index.js:1248` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'store' |
-| `dist/esm/index.js:1266` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'store', and 'domNode' |
-| `dist/esm/index.js:1277` | `react/exhaustive-deps` | error | The ref's value `.current` is accessed directly in the effect cleanup function. |
-| `dist/esm/index.js:1278` | `react/exhaustive-deps` | error | The ref's value `.current` is accessed directly in the effect cleanup function. |
-| `dist/esm/index.js:1308` | `react/exhaustive-deps` | error | React Hook useCallback has a missing dependency: 'store' |
-| `dist/esm/index.js:1316` | `react/exhaustive-deps` | error | React Hook useEffect has missing dependencies: 'maxZoom', 'defaultViewport', 'translateExtent', 'store', and 'minZoom' |
-| `dist/esm/index.js:1716` | `react/exhaustive-deps` | error | React Hook useCallback has a missing dependency: 'store' |
-| `dist/esm/index.js:1757` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/esm/index.js:2125` | `react/exhaustive-deps` | error | React Hook useCallback received a function whose dependencies are unknown. |
-| `dist/esm/index.js:2174` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'resizeObserver' |
-| `dist/esm/index.js:2183` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'resizeObserver' |
-| `dist/esm/index.js:2201` | `react/exhaustive-deps` | error | React Hook useEffect has a missing dependency: 'store' |
-| `dist/esm/index.js:2454` | `react/exhaustive-deps` | error | React Hook useMemo has a missing dependency: 'store' |
-| `dist/esm/index.js:2940` | `react/exhaustive-deps` | error | React Hook useCallback has missing dependencies: 'onError', and 'id' |
+#### Resilience & Error Handling
 
-19 more, by rule: `react/exhaustive-deps` ×17, `unicorn/no-useless-spread` ×2.
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'x', 'y', 'labelStyle', 'labelBgStyle', 'children', 'className', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
 
-## Could not be checked
+#### API Design
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **Typed inputs.** Add types to every public input. Untyped: x, y, label, labelStyle, labelShowBg, labelBgStyle, labelBgPadding, labelBgBorderRadius, children, className. _Effort: medium._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+#### Composition & Integration
 
-## What it renders
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
-4 elements, nested 2 deep: 0 interactive, 1 shown only under a condition, and 1 place where it accepts other content. Read from the source code; the component was never run.
+#### Performance
 
-```text
-g            text from computed
-├─ rect      when labelShowBg is true
-├─ text      text from prop
-└─ children  text from prop  ·  slot: default
-```
+- **Bundle size.** The raw bundle is 161381 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 27136 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 127.8 KB of code from outside its repository, most of it from d3-selection, d3-transition, d3-zoom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-**Notes on these elements.** Each is a fact about that element, not a check's verdict on the component.
-
-- (~) **g** — Rhodist could not tell what kind of element \<g> is.
-- (~) **rect** — Rhodist could not tell what kind of element \<rect> is.
-- (~) **text** — Rhodist could not tell what kind of element \<text> is.
-
-## What it is built on
-
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title EdgeText
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     EdgeText: [0.93, 0.50] radius: 8, color: #1a7f37
-    DragOverlay: [0.82, 0.46]
-    DndContext: [0.78, 0.48]
-    Tooltip: [0.37, 0.45]
-    Panel: [0.17, 0.57]
-    InputIcon: [0.14, 0.82]
-    Dropdown.Popover: [0.14, 0.90]
-    CircularMeter.Value +1 tied: [0.08, 0.76]
-    DrawerViewport: [0.08, 0.60]
+    Announce: [0.55, 0.70]
+    ComboboxOptions: [0.55, 0.59]
+    ContextMenuPortal: [0.55, 0.53]
+    DndContext: [0.55, 0.39]
+    DragOverlay: [0.55, 0.45]
+    DropdownMenuPortal: [0.55, 0.55]
+    HoverCardPortal: [0.55, 0.53]
+    MenubarPortal: [0.55, 0.51]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Announce](../rhodist-pilot-primitives/radix-ui-react-announce-announce.md) | @radix-ui/react-announce | React | 78.2 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [ComboboxOptions](../rhodist-pilot-headlessui/headlessui-react-comboboxoptions.md) | @headlessui/react | React | 71.6 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [ContextMenuPortal](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenuportal.md) | @radix-ui/react-context-menu | React | 68.2 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) | @dnd-kit/core | React | 60.0 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) | @dnd-kit/core | React | 63.2 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [DropdownMenuPortal](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuportal.md) | @radix-ui/react-dropdown-menu | React | 69.4 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [HoverCardPortal](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardportal.md) | @radix-ui/react-hover-card | React | 67.9 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [MenubarPortal](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarportal.md) | @radix-ui/react-menubar | React | 67.3 | Both can appear elsewhere on the page, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.12 | 1 | [DragOverlay](../clauderic-dnd-kit/dnd-kit-core-dragoverlay.md) |
-| 0.13 | 1 | [DndContext](../clauderic-dnd-kit/dnd-kit-core-dndcontext.md) |
-| 0.21 | 1 | [Tooltip](../storybookjs-storybook/storybook-tooltip.md) |
-| 0.25 | 1 | [Panel](xyflow-react-panel.md) |
-| 0.25 | 1 | [InputIcon](../leboncoin-spark-web/spark-ui-components-inputicon.md) |
-| 0.26 | 1 | [Dropdown.Popover](../leboncoin-spark-web/spark-ui-components-dropdown-popover.md) |
-| 0.27 | 2 | [CircularMeter.Value](../leboncoin-spark-web/spark-ui-components-circularmeter-value.md), [Progress.Value](../leboncoin-spark-web/spark-ui-components-progress-value.md) |
-| 0.27 | 1 | [DrawerViewport](../mui-base-ui/base-ui-react-drawerviewport.md) |
-| 0.27 | 1 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) |
-| 0.28 | 2 | [Dialog.CloseButton](../leboncoin-spark-web/spark-ui-components-dialog-closebutton.md), [Drawer.CloseButton](../leboncoin-spark-web/spark-ui-components-drawer-closebutton.md) |
-| 0.28 | 1 | [NumberFieldScrubArea](../mui-base-ui/base-ui-react-numberfieldscrubarea.md) |
-| 0.28 | 3 | [Combobox.Portal](../leboncoin-spark-web/spark-ui-components-combobox-portal.md), [Dropdown.Portal](../leboncoin-spark-web/spark-ui-components-dropdown-portal.md), [Popover.Portal](../leboncoin-spark-web/spark-ui-components-popover-portal.md) |
-| 0.28 | 1 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) |
-| 0.29 | 1 | [Background](xyflow-react-background.md) |
-| 0.29 | 1 | [CircularMeter.Label](../leboncoin-spark-web/spark-ui-components-circularmeter-label.md) |
-| 0.29 | 1 | [ToastRoot](../mui-base-ui/base-ui-react-toastroot.md) |
-| 0.29 | 1 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) |
-| 0.29 | 2 | [Head · next](../vercel-next-js/next-head.md), [Head · next](../vercel-next-js/next-head.md) |
-| 0.29 | 1 | [Tour](../ant-design-ant-design/antd-tour.md) |
-| 0.29 | 1 | [MainTreeProvider](../tailwindlabs-headlessui/headlessui-react-maintreeprovider.md) |
-| 0.29 | 3 | [IdProvider](../tailwindlabs-headlessui/headlessui-react-idprovider.md), [PopoverProvider](../leboncoin-spark-web/spark-ui-components-popoverprovider.md), [PrimitiveNode](../rhodist-pilot-primitives/repo-ssr-testing-primitivenode.md) |
-| 0.30 | 2 | [MeterRoot](../mui-base-ui/base-ui-react-meterroot.md), [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) |
-| 0.30 | 1 | [ComboboxList](../mui-base-ui/base-ui-react-comboboxlist.md) |
-| 0.30 | 1 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) |
-| 0.30 | 1 | [PopoverPositioner](../mui-base-ui/base-ui-react-popoverpositioner.md) |
-| 0.30 | 1 | [Slider.Thumb](../leboncoin-spark-web/spark-ui-components-slider-thumb.md) |
-| 0.30 | 2 | [Meter.Label](../leboncoin-spark-web/spark-ui-components-meter-label.md), [Progress.Label](../leboncoin-spark-web/spark-ui-components-progress-label.md) |
-| 0.30 | 1 | [NavigationMenuContent](../mui-base-ui/base-ui-react-navigationmenucontent.md) |
-| 0.30 | 1 | [Menu.Submenu](../leboncoin-spark-web/spark-ui-components-menu-submenu.md) |
-| 0.30 | 1 | [ComboboxPositioner](../mui-base-ui/base-ui-react-comboboxpositioner.md) |
-| 0.30 | 1 | [Meter.Value](../leboncoin-spark-web/spark-ui-components-meter-value.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 3. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/esm/index.js`
-- Read on 2026-12-04
-- Fingerprint `a5837b84e942`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

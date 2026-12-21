@@ -1,220 +1,126 @@
 ---
-component: mui/base-ui#combobox/input/ComboboxInput.mjs:ComboboxInput
 name: ComboboxInput
 repository: mui/base-ui
-origin: installed
-owner: MUI Team
-ownerSource: manifest
-version: 1.9.0
-score: 62.9
-dimensions:
-  accessibility: null
-  api-design: 0.6
-  code-quality: 0.6636
-  composition: 0.75
-  dependencies: 1
-  documentation: 0.2143
-  i18n: null
-  performance: 0.8572
-  resilience: 0.6667
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 11
-failing:
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - input-documentation
-  - required-input-defaults
-  - simple-functions
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - react-component/notification#es/NotificationList/Content.js:Content
-  - mui/base-ui#select/popup/SelectPopup.mjs:SelectPopup
-  - tusen-ai/naive-ui#src/notification/src/NotificationContainer.tsx:NotificationContainer
-  - react-component/listy#es/GroupHeader.js:GroupHeaderWithRef
-  - react-component/progress#es/Circle/PtgCircle.js:PtgCircle
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 3f9789169922
+source: combobox/input/ComboboxInput.mjs
+framework: React
+written or installed: installed
+author: MUI Team
+score: 79.71
+findings:
+  - component description
+  - composed content
+  - few runtime dependencies
+  - form integration
+  - import hygiene
+  - input defaults
+  - input documentation
+  - null tolerance
+  - simple functions
+  - small files
+very similar components: none
+component version: 1.9.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # ComboboxInput
 
-[← all components](../../README.md) · 62.9 · react · mui/base-ui
+[← all components](../../README.md)
 
-**Author:** `MUI Team` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title ComboboxInput
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ComboboxInput"]{1.000, 0.600, 0.214, 0.000, 0.857, 0.664, 1.000, 0.667, 0.750, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["ComboboxInput"]{1.0000, 1.0000, 0.8400, 0.4571, 0.8572, 0.6639, 1.0000, 0.2000, 0.6000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | 1 could not be checked | _could not be checked_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 2 of 6 | 21%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 86% |
-| Code Quality | 0.08 | 70% | 4 of 6 | 66%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 1 of 2 | 67% |
-| Composition & Integration | 0.03 | 50% | 2 of 3 | 75% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-2 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-1 of 13 dimensions could not be checked by this audit, so they are left out rather than scored zero. That is a gap in the audit, not a problem with the component. "Could not be checked" below says what was missing.
+#### Resilience & Error Handling
 
-## What to do
+- **Missing optional inputs.** Add defensive access for the 4 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: render, className, disabled, id, style. |
-| Missing required inputs | Resilience & Error Handling | 0% | A required input that no declared type enforces degrades visibly when it is missing, rather than failing. | Add fallback behavior for the untyped required input(s) 'render', 'className', 'id', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 98 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: render, className, disabled, id, style. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 4 deep import(s) with imports from package entry points, which survive internal restructuring. |
+#### Documentation
 
-### Not counted in the score
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id. _Effort: small._
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+#### Composition & Integration
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Bundle size | Performance | 2% | Raw bundle is 45485 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Lint violations | Code Quality | 55% | Fix the 3 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
-## What the linter found
+#### Code Quality
 
-3 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Complexity.** The most complex function has a cyclomatic complexity of 98. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Import hygiene.** Replace the 4 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **File size.** The component is 310 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+  - `ComboboxInput.mjs:34`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
+  - `ComboboxInput.mjs:35`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
+  - `ComboboxInput.mjs:38`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `combobox/input/ComboboxInput.mjs:34` | `no-unused-vars` | error | Variable 'render' is declared but never used. Unused variables should start with a '_'. |
-| `combobox/input/ComboboxInput.mjs:35` | `no-unused-vars` | error | Variable 'className' is declared but never used. Unused variables should start with a '_'. |
-| `combobox/input/ComboboxInput.mjs:38` | `no-unused-vars` | error | Variable 'style' is declared but never used. Unused variables should start with a '_'. |
+#### API Design
 
-## Could not be checked
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### Performance
 
-- **Find where attributes set on it go.** Rhodist could not tell which element gets an attribute set on this component, such as a label. On iOS and Android, Rhodist does not yet work out how views are grouped for accessibility. On the web, this happens when the markup is built in code, or when the component passes its props on to something else. Left out: Labels from the page (Accessibility).
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Bundle size.** The raw bundle is 45485 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component delivers 5.8 KB of code from outside its repository, most of it from @floating-ui/utils. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
 
-## What it renders
+### Impact
 
-2 elements, nested 2 deep: 0 interactive, 1 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
-
-```text
-Fragment
-└─ ComboboxInternalDismissButton  when open is true and focusManagerModal is true
+```mermaid
+flowchart LR
+  p0["ComboboxInternalDismissButton"] --> c["ComboboxInput"]
+  p1["FieldRootContext.Provider"] --> c
 ```
 
-## What it is built on
-
-| Component | From | Score |
-| :--- | :--- | ---: |
-| [ComboboxInternalDismissButton](base-ui-react-comboboxinternaldismissbutton.md) | `../utils/ComboboxInternalDismissButton.mjs` | 73.8 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title ComboboxInput
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     ComboboxInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    Content: [0.82, 0.66]
-    SelectPopup: [0.55, 0.24]
-    NotificationContainer: [0.32, 0.45]
-    GroupHeaderWithRef: [0.20, 0.31]
-    PtgCircle: [0.11, 0.42]
-    ComboboxPopup: [0.11, 0.23]
-    CascaderSubmenu: [0.10, 0.45]
-    TabsIndicator: [0.08, 0.90]
+    Combobox.Input: [0.57, 0.50]
+    Input · base-ui/react: [0.56, 0.50]
+    FieldControl: [0.56, 0.57]
+    Input · spark-ui/components: [0.55, 0.52]
+    InputField: [0.55, 0.54]
+    NumberFieldInput: [0.53, 0.49]
+    Stepper.Input: [0.53, 0.43]
+    OTPFieldInput: [0.52, 0.45]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [Combobox.Input](../rhodist-pilot-spark-web/spark-ui-components-combobox-input.md) | @spark-ui/components | React | 79.7 | Both are text fields. Both have a text field that can carry a label, respond to keys, react to focus and be read-only. | Only this one has a text field that can work in a form and be required, and has text that can take focus. Only Combobox.Input has a text field that can be pressed, carry a description and be marked invalid. |
+| [Input · @base-ui/react](base-ui-react-input.md) | @base-ui/react | React | 79.8 | Both are text fields. Both have a text field that can carry a label, work in a form, respond to keys and react to focus. | Only this one has a text field that can be required and be read-only, and has text that can take focus. Only Input · @base-ui/react has a text field that can take focus when shown. |
+| [FieldControl](base-ui-react-fieldcontrol.md) | @base-ui/react | React | 84.0 | Both are text fields. Both have a text field that can carry a label, work in a form, respond to keys and react to focus. | Only this one has a text field that can be required and be read-only, and has text that can take focus. Only FieldControl has a text field that can take focus when shown. |
+| [Input · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-input.md) | @spark-ui/components | React | 80.7 | Both are text fields. Both have a text field that can work in a form, be required, respond to keys and be read-only. | Only this one has a text field that can carry a label and react to focus, and has text that can take focus. Only Input · @spark-ui/components has a text field that can carry a description and be marked invalid. |
+| [InputField](../compose-material3/material3-inputfield.md) | material3 | Jetpack Compose | 82.2 | Both are text fields. Both have a text field that can carry a label, respond to keys, react to focus and be read-only. | Only this one has a text field that can work in a form and be required, and has text that can take focus. Only InputField can appear elsewhere on the page, and has a text field that can ask for a kind of keyboard. |
+| [NumberFieldInput](base-ui-react-numberfieldinput.md) | @base-ui/react | React | 79.4 | Both are text fields. Both have a text field that can carry a label, be required, respond to keys and react to focus. | Only this one has a text field that can work in a form, and has text that can take focus and carry a label. Only NumberFieldInput has a text field that can react to pasting, be marked invalid and ask for a kind of keyboard. |
+| [Stepper.Input](../rhodist-pilot-spark-web/spark-ui-components-stepper-input.md) | @spark-ui/components | React | 75.3 | Both are text fields. Both have a text field that can carry a label, be required, respond to keys and react to focus. | Only this one has a text field that can work in a form, and has text that can take focus and carry a label. Only Stepper.Input has a text field that can react to pasting, be marked invalid and ask for a kind of keyboard. |
+| [OTPFieldInput](base-ui-react-otpfieldinput.md) | @base-ui/react | React | 76.6 | Both are text fields. Both have a text field that can carry a label, work in a form, be required and respond to keys. | Only this one has text that can take focus, carry a label and be pressed. Only OTPFieldInput has a text field that can be pressed, check a pattern and react to pasting. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.11 | 1 | [Content](../react-component-notification/rc-component-notification-content.md) |
-| 0.13 | 1 | [SelectPopup](base-ui-react-selectpopup.md) |
-| 0.14 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.15 | 1 | [GroupHeaderWithRef](../react-component-listy/rc-component-listy-groupheaderwithref.md) |
-| 0.16 | 1 | [PtgCircle](../react-component-progress/rc-component-progress-ptgcircle.md) |
-| 0.16 | 1 | [ComboboxPopup](base-ui-react-comboboxpopup.md) |
-| 0.16 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.16 | 1 | [TabsIndicator](base-ui-react-tabsindicator.md) |
-| 0.17 | 1 | [Message](../tusen-ai-naive-ui/naive-ui-message.md) |
-| 0.17 | 1 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) |
-| 0.17 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
-| 0.18 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.18 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.18 | 1 | [StepIcon](../react-component-steps/rc-component-steps-stepicon.md) |
-| 0.18 | 1 | [Card.Grid](../ant-design-ant-design/antd-card-grid.md) |
-| 0.18 | 1 | [UploadFileList](../tusen-ai-naive-ui/naive-ui-uploadfilelist.md) |
-| 0.18 | 1 | [InternalPanel](../ant-design-ant-design/antd-internalpanel.md) |
-| 0.18 | 1 | [CollapseItem](../tusen-ai-naive-ui/naive-ui-collapseitem.md) |
-| 0.18 | 1 | [Empty](../tusen-ai-naive-ui/naive-ui-src-empty-src-empty-empty.md) |
-| 0.19 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
-| 0.19 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
-| 0.19 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
-| 0.19 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.19 | 1 | [TabsList](base-ui-react-tabslist.md) |
-| 0.19 | 1 | [ToolbarRoot](base-ui-react-toolbarroot.md) |
-| 0.19 | 1 | [DatePicker](../tusen-ai-naive-ui/naive-ui-datepicker.md) |
-| 0.19 | 1 | [AlertDescription](../huntabyte-bits-ui/docs-alertdescription.md) |
-| 0.19 | 1 | [Stepper.Input](../leboncoin-spark-web/spark-ui-components-stepper-input.md) |
-| 0.19 | 2 | [NavigationMenuLink](base-ui-react-navigationmenulink.md), [ToolbarInput](base-ui-react-toolbarinput.md) |
-| 0.19 | 1 | [ToolbarButton](base-ui-react-toolbarbutton.md) |
-| 0.19 | 1 | [NavigationMenuList](base-ui-react-navigationmenulist.md) |
-| 0.19 | 1 | [FieldItem](base-ui-react-fielditem.md) |
-| 0.19 | 1 | [ScrollAreaRoot](base-ui-react-scrollarearoot.md) |
-| 0.19 | 1 | [ScrollAreaScrollbar](base-ui-react-scrollareascrollbar.md) |
-| 0.19 | 2 | [FieldsetRoot](base-ui-react-fieldsetroot.md), [ToolbarGroup](base-ui-react-toolbargroup.md) |
-| 0.19 | 1 | [ComboboxGroup](base-ui-react-comboboxgroup.md) |
-| 0.19 | 1 | [Result](../tusen-ai-naive-ui/naive-ui-result.md) |
-| 0.20 | 1 | [ToolbarLink](base-ui-react-toolbarlink.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 2. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `combobox/input/ComboboxInput.mjs`
-- Read on 2026-12-04
-- Fingerprint `3f9789169922`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

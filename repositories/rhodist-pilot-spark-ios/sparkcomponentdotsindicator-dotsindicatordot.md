@@ -1,0 +1,101 @@
+---
+name: DotsIndicatorDot
+repository: rhodist-pilot/spark-ios
+source: Modules/Components/DotsIndicator/Sources/Core/View/Internal/DotsIndicatorDot.swift
+framework: SwiftUI
+written or installed: written
+owner: none
+score: 80.62
+findings:
+  - accessibility tests
+  - component description
+  - composed content
+  - edge case coverage
+  - input documentation
+  - style overrides
+  - usage examples
+very similar components: none
+component version: 2.5.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+---
+
+# DotsIndicatorDot
+
+[← all components](../../README.md)
+
+## Quality
+
+### Scores by dimension
+
+```mermaid
+radar-beta
+  title DotsIndicatorDot
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
+  curve c["DotsIndicatorDot"]{1.0000, 1.0000, 0.2857, 0.5400, 1.0000, 1.0000, 1.0000, 0.3750, 1.0000}
+  max 1
+  min 0
+  showLegend false
+```
+
+Does not apply to this component: Accessibility, Internationalization, Resilience & Error Handling, Versioning & Stability.
+
+### Findings
+
+#### Documentation
+
+- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: isActive. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+
+#### Composition & Integration
+
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+
+#### Testing
+
+- **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  c["DotsIndicatorDot"] --> u0["SparkDotsIndicator"]
+```
+
+**Components built on DotsIndicatorDot**
+
+- [SparkDotsIndicator](sparkcomponentdotsindicator-sparkdotsindicator.md)
+
+## Similarity
+
+```mermaid
+quadrantChart
+    title DotsIndicatorDot
+    x-axis Less similar --> More similar
+    y-axis Scores lower --> Scores higher
+    DotsIndicatorDot: [0.93, 0.50] radius: 8, color: #1a7f37
+    A · docs: [0.03, 0.22]
+    A · naive-ui: [0.03, 0.36]
+    A11yAccordion: [0.03, 0.15]
+    A11yAlertDialog: [0.03, 0.15]
+    A11yAvatar: [0.03, 0.10]
+    A11yBadge: [0.03, 0.15]
+    A11yBreadcrumb: [0.03, 0.15]
+    A11yButton: [0.03, 0.15]
+```
+
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
+
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [A · docs](../rhodist-pilot-bits-ui/docs-a.md) | docs | Svelte | 63.6 | — | Only A · docs has a link that can open somewhere else, show content and go somewhere. Not found in this one: what it is for and what it is made of. |
+| [A · naive-ui](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | — | Only A · naive-ui can show content. Not found in this one: what it is for and what it is made of. Not found in A · naive-ui: what it is for. |
+| [A11yAccordion](../rhodist-pilot-spark-web/spark-a11yaccordion.md) | spark | React | 59.7 | — | Only A11yAccordion has a region that can carry a label, and has a button that can control another part and open and close. Not found in this one: what it is for and what it is made of. |
+| [A11yAlertDialog](../rhodist-pilot-spark-web/spark-a11yalertdialog.md) | spark | React | 59.7 | — | Only A11yAlertDialog has an alert dialog that can show content, has text that can control another part, and has a region that can show content. Not found in this one: what it is for and what it is made of. |
+| [A11yAvatar](../rhodist-pilot-spark-web/spark-a11yavatar.md) | spark | React | 56.8 | — | Only A11yAvatar has a status that can carry a label and show content, and has an image that can be hidden. Not found in this one: what it is for and what it is made of. |
+| [A11yBadge](../rhodist-pilot-spark-web/spark-a11ybadge.md) | spark | React | 59.7 | — | Only A11yBadge has a status that can carry a label and show content, and has a button that can announce changes. Not found in this one: what it is for and what it is made of. |
+| [A11yBreadcrumb](../rhodist-pilot-spark-web/spark-a11ybreadcrumb.md) | spark | React | 59.7 | — | Only A11yBreadcrumb has a link that can mark the current item, has a navigation that can carry a label, and has a list that can show content. Not found in this one: what it is for and what it is made of. |
+| [A11yButton](../rhodist-pilot-spark-web/spark-a11ybutton.md) | spark | React | 59.7 | — | Only A11yButton has a button that can announce changes, show that it is busy and be disabled. Not found in this one: what it is for and what it is made of. |

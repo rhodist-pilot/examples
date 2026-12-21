@@ -1,232 +1,140 @@
 ---
-component: wobsoriano/svelte-sonner#dist/Toast.svelte:Toast
 name: Toast
 repository: wobsoriano/svelte-sonner
-origin: installed
-owner: sorianorobertc@gmail.com
-ownerSource: manifest
-version: 1.2.3
-score: 59.66
-dimensions:
-  accessibility: 1
-  api-design: 0.1218
-  code-quality: 0.625
-  composition: 0.625
-  dependencies: 1
-  documentation: 0.4375
-  i18n: 0
-  performance: 1
-  resilience: 0.2308
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 17
-failing:
-  - changelog
-  - component-description
-  - controlled-uncontrolled-support
-  - edge-case-coverage
-  - element-access
-  - few-inputs
-  - import-hygiene
-  - input-defaults
-  - input-documentation
-  - null-tolerance
-  - simple-functions
-  - small-files
-  - ssr-compatibility
-  - test-existence
-  - translatable-text
-  - typed-inputs
-  - usage-guidance
-similar:
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/popover/components/popover-trigger.svelte:PopoverTrigger
-  - sveltejs/kit#tests/src/tests/context-menu/context-menu-force-mount-test.svelte:ContextMenuForceMountTest
-  - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-force-mount-test.svelte:DropdownMenuForceMountTest
-  - huntabyte/bits-ui#packages/bits-ui/src/lib/bits/menu/components/menu-trigger.svelte:MenuTrigger
-  - sveltejs/kit#tests/src/tests/dropdown-menu/dropdown-menu-test.svelte:DropdownMenuTest
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: b4e96b8f6fd2
+source: dist/Toast.svelte
+framework: Svelte
+written or installed: installed
+author: sorianorobertc@gmail.com
+score: 69.66
+findings:
+  - component description
+  - controlled uncontrolled support
+  - element access
+  - empty state handling
+  - error containment
+  - few inputs
+  - import hygiene
+  - input defaults
+  - input documentation
+  - null tolerance
+  - pluralization
+  - simple functions
+  - small files
+  - ssr compatibility
+  - translatable text
+very similar components: none
+component version: 1.2.3
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # Toast
 
-[← all components](../../README.md) · 59.7 · svelte · wobsoriano/svelte-sonner
+[← all components](../../README.md)
 
-**Author:** <sorianorobertc@gmail.com> · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title Toast
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Toast"]{1.000, 1.000, 0.122, 0.438, 0.000, 1.000, 0.625, 1.000, 0.000, 0.231, 0.625, 1.000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["Toast"]{1.0000, 1.0000, 0.5659, 0.1270, 1.0000, 0.6250, 1.0000, 0.0000, 0.2308, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.15 | 80% | 6 of 6 | 100% |
-| Design Token Compliance | 0.12 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 0 of 5 | 12%, below threshold |
-| Documentation | 0.10 | 70% | 3 of 7 | 44%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
-| Code Quality | 0.08 | 70% | 3 of 6 | 63%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 1 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | 0 of 1 | 0%, below threshold |
-| Resilience & Error Handling | 0.05 | 50% | 0 of 1 | 23%, below threshold |
-| Composition & Integration | 0.05 | 50% | 2 of 3 | 63% |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
 
-1 of 13 dimensions does not apply to this component. It is left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Internationalization
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Element access | API Design | 0% | A consumer can reach the component's underlying element to measure, focus or animate it. | Forward refs to the root element so consumers can measure it, focus it, or animate it. |
-| Input count | API Design | 0% | The component takes few enough inputs to be understood at a glance. | The component takes 26 inputs against an ideal maximum of 10. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: toast, index, expanded, invert, position, visibleToasts, expandByDefault, closeButton, interacting, cancelButtonStyle, actionButtonStyle, duration, descriptionClass, classes, unstyled, loadingIcon, successIcon, errorIcon, warningIcon, closeIcon, infoIcon, defaultRichColors, gap, swipeDirections, closeButtonAriaLabel, pauseWhenPageIsHidden. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Translatable text | Internationalization | 0% | Every piece of text the component shows can be translated. | Wrap the 0 hardcoded string(s) in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: toast, index, expanded, invert, position, visibleToasts, expandByDefault, closeButton, interacting, cancelButtonStyle, actionButtonStyle, duration, descriptionClass, classes, unstyled, loadingIcon, successIcon, errorIcon, warningIcon, closeIcon, infoIcon, defaultRichColors, gap, swipeDirections, closeButtonAriaLabel, pauseWhenPageIsHidden. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Complexity | Code Quality | 15% | No function in the component is too complex to follow. | The most complex function scores 27 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| Input defaults | API Design | 23% | Every optional input has a default value. | Provide sensible defaults for optional inputs so consumers configure only what they need to change. |
-| Missing optional inputs | Resilience & Error Handling | 23% | Every optional input can be left out without breaking the component. | Add defensive access for the 20 optional input(s) consumed without a guard — a null check, a default, or safe navigation. |
-| Controlled and uncontrolled state | API Design | 50% | A stateful component can be driven by its consumer, or left to manage its own state from an initial value. | Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 1 deep import(s) with imports from package entry points, which survive internal restructuring. |
-| File size | Code Quality | 53% | The component is small enough to read in one sitting. | The component is 585 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
+- **Pluralization.** Use a pluralization API rather than conditional string concatenation. Plural rules vary dramatically across languages and many have more than two forms. _Effort: medium._
+- **Translatable text.** Wrap the 0 hardcoded strings in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. _Effort: medium._
 
-## What the linter found
+#### Documentation
 
-2 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: toast, index, expanded, invert, position, visibleToasts, expandByDefault, closeButton, interacting, cancelButtonStyle, actionButtonStyle, duration, descriptionClass, classes, unstyled, defaultRichColors, gap, swipeDirections, closeButtonAriaLabel, pauseWhenPageIsHidden, class. _Effort: small._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/Toast.svelte:177` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/Toast.svelte:178` | `no-unused-expressions` | error | Expected expression to be used |
+#### Resilience & Error Handling
 
-## Could not be checked
+- **Empty state.** Handle the empty state explicitly. When data is absent, render something meaningful rather than a blank space. _Effort: medium._
+- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
+- **Missing optional inputs.** Add defensive access for the 7 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+#### API Design
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
+- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **Input count.** The component takes 27 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Controlled and uncontrolled state.** Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. _Effort: large._
 
-## What it renders
+#### Code Quality
 
-22 elements, nested 4 deep: 3 interactive, 19 shown only under a condition, and 7 places where it accepts other content. Read from the source code; the component was never run.
+- **Complexity.** The most complex function has a cyclomatic complexity of 27. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **File size.** The component is 585 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Lint violations.** Fix these 2 errors. This does not affect the score. _Effort: medium._
+  - `Toast.svelte:177`: Expected expression to be used
+  - `Toast.svelte:178`: Expected expression to be used
 
-```text
-li                    aria-live="(dynamic)"  ·  aria-atomic="true"
-├─ button             when closeButton is true and toast.component is false and toastType is not 'loading' and closeIcon is provided  ·  aria-label="(dynamic)"
-│  └─ slot            slot: closeIcon
-├─ Component          when toast.component is true
-├─ div                when toast.icon is provided
-│  ├─ toast.icon      when toastType is 'loading'
-│  ├─ slot            slot: LoadingIcon  ·  when toastType is 'loading'
-│  ├─ slot            slot: LoadingIcon  ·  when toastType is not 'loading' and toast.promise is true
-│  ├─ toast.icon      when toastType is not 'loading'
-│  ├─ slot            slot: successIcon  ·  when toastType is not 'loading'
-│  ├─ slot            slot: errorIcon  ·  when toastType is not 'loading'
-│  ├─ slot            slot: warningIcon  ·  when toastType is not 'loading'
-│  └─ slot            slot: infoIcon  ·  when toastType is not 'loading'
-├─ div                when toast.component is false
-│  ├─ div
-│  │  └─ Title        when toast.title is true
-│  └─ div             when toast.description is true
-│     └─ Description  when toast.description is not a string
-├─ toast.cancel       when toast.cancel is true
-├─ button             text from computed  ·  when toast.cancel is true
-├─ toast.action       when toast.action is true
-└─ button             text from computed  ·  when toast.action is true
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+
+#### Performance
+
+- **Bundle size.** The raw bundle is 42185 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+
+### Impact
+
+```mermaid
+flowchart LR
+  p0["Loader"] --> c["Toast"]
+  c --> u0["Toaster"]
 ```
 
-## What it is built on
+**Components built on Toast**
 
-This component renders no other component.
+- [Toaster](svelte-sonner-toaster.md)
 
-## What is built on it
-
-Fixing this component improves these too. They do not affect this component's own score.
-
-| Component | Score |
-| :--- | ---: |
-| [Toaster](svelte-sonner-toaster.md) | 53.7 |
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title Toast
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
-    Toast: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverTrigger: [0.82, 0.72]
-    ContextMenuForceMountTest +1 tied: [0.41, 0.90]
-    MenuTrigger: [0.34, 0.69]
-    DropdownMenuTest: [0.20, 0.88]
-    ContextMenuTest: [0.18, 0.88]
-    NavigationMenuTest: [0.12, 0.79]
-    MenubarTrigger +1 tied: [0.11, 0.67]
-    NavigationMenuTrigger: [0.08, 0.69]
+    y-axis Scores lower --> Scores higher
+    Toast · svelte-sonner: [0.93, 0.50] radius: 8, color: #1a7f37
+    DateRangePopup: [0.46, 0.58]
+    Toast · radix-ui/react-toast: [0.37, 0.53]
+    Toaster: [0.37, 0.46]
+    ProgressTracker.Step: [0.36, 0.73]
+    NzPaginationItem: [0.34, 0.64]
+    ListItem: [0.33, 0.70]
+    MenuItem: [0.31, 0.64]
+    FileUpload.RejectedFile: [0.31, 0.67]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [DateRangePopup](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-daterangepopup.md) | ng-zorro-antd | Angular | 74.3 | Both are list items. Both have a list item that can react to hover and be pressed, and have a button that can carry a label and show content. | Only this one has a list item that can announce changes and take drag and drop. Only DateRangePopup has a list that can show content, has a button that can be disabled, and has text that can show content. |
+| [Toast · @radix-ui/react-toast](../rhodist-pilot-primitives/radix-ui-react-toast-toast.md) | @radix-ui/react-toast | React | 71.5 | Both are list items. Both have a list item that can take focus, react to hover and be pressed. | Only this one has a list item that can announce changes and take drag and drop, and has a button that can carry a label. Only Toast · @radix-ui/react-toast has a list item that can respond to keys and show content, and has a status that can show content. |
+| [Toaster](svelte-sonner-toaster.md) | svelte-sonner | Svelte | 67.4 | Both have a list item that can announce changes, take drag and drop, take focus and react to hover. | This one is a list item and Toaster is a region. Only Toaster has a list that can take drag and drop, be pressed and react to hover. |
+| [ProgressTracker.Step](../rhodist-pilot-spark-web/spark-ui-components-progresstracker-step.md) | @spark-ui/components | React | 83.7 | Both are list items. Both have a button that can carry a label and be pressed, and have a button in a list item and a list item. | Only this one has a list item that can announce changes, take drag and drop and take focus. Only ProgressTracker.Step has a list item that can mark the current item, and has a button that can be disabled. |
+| [NzPaginationItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzpaginationitem.md) | ng-zorro-antd | Angular | 77.8 | Both are list items. Both have a list item that can be pressed, have a button that can carry a label, and have a button in a list item. | Only this one has a list item that can announce changes, take drag and drop and take focus. Only NzPaginationItem has a list item that can carry a label and show content, and has a button that can be disabled. |
+| [ListItem](../rhodist-pilot-ant-design/antd-components-transfer-listitem-listitem.md) | antd | React | 81.8 | Both are list items. Both can react to hover, have a button that can carry a label and be pressed, and have a button in a list item. | Only this one has a list item that can announce changes, take drag and drop and take focus. Only ListItem has a list item that can carry a label, and has text that can react to hover and be pressed. |
+| [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) | @rc-component/menu | React | 78.0 | Both are list items. Both can appear only sometimes, and have a list item that can take focus and be pressed. | Only this one has a list item that can announce changes, take drag and drop and react to hover. Only MenuItem has a list item that can react to focus, respond to keys and be disabled. |
+| [FileUpload.RejectedFile](../rhodist-pilot-spark-web/spark-ui-components-fileupload-rejectedfile.md) | @spark-ui/components | React | 80.0 | Both are list items. Both can announce changes, have a button that can show content and be pressed, and have a button in a list item. | Only this one has a list item that can announce changes, take drag and drop and take focus. Only FileUpload.RejectedFile has a button that can announce changes, show that it is busy and be disabled. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.42 | 1 | [PopoverTrigger](../huntabyte-bits-ui/bits-ui-popovertrigger.md) |
-| 0.44 | 2 | [ContextMenuForceMountTest](../sveltejs-kit/tests-contextmenuforcemounttest.md), [DropdownMenuForceMountTest](../sveltejs-kit/tests-dropdownmenuforcemounttest.md) |
-| 0.44 | 1 | [MenuTrigger](../huntabyte-bits-ui/bits-ui-menutrigger.md) |
-| 0.44 | 1 | [DropdownMenuTest](../sveltejs-kit/tests-dropdownmenutest.md) |
-| 0.44 | 1 | [ContextMenuTest](../sveltejs-kit/tests-contextmenutest.md) |
-| 0.45 | 1 | [NavigationMenuTest](../sveltejs-kit/tests-navigationmenutest.md) |
-| 0.45 | 2 | [MenubarTrigger](../huntabyte-bits-ui/bits-ui-menubartrigger.md), [SelectTrigger](../huntabyte-bits-ui/bits-ui-selecttrigger.md) |
-| 0.45 | 1 | [NavigationMenuTrigger](../huntabyte-bits-ui/bits-ui-navigationmenutrigger.md) |
-| 0.45 | 1 | [PaginationPage](../huntabyte-bits-ui/bits-ui-paginationpage.md) |
-| 0.45 | 1 | [Checkbox](../huntabyte-bits-ui/bits-ui-checkbox.md) |
-| 0.45 | 3 | [TabsTrigger](../huntabyte-bits-ui/bits-ui-tabstrigger.md), [ToggleGroupItem](../huntabyte-bits-ui/bits-ui-togglegroupitem.md), [ToolbarGroupItem](../huntabyte-bits-ui/bits-ui-toolbargroupitem.md) |
-| 0.46 | 1 | [Switch](../huntabyte-bits-ui/bits-ui-switch.md) |
-| 0.46 | 4 | [AccordionTrigger](../huntabyte-bits-ui/bits-ui-accordiontrigger.md), [PaginationNextButton](../huntabyte-bits-ui/bits-ui-paginationnextbutton.md), [PaginationPrevButton](../huntabyte-bits-ui/bits-ui-paginationprevbutton.md), [ToolbarButton](../huntabyte-bits-ui/bits-ui-toolbarbutton.md) |
-| 0.46 | 2 | [AlertDialogForceMountTest](../sveltejs-kit/tests-alertdialogforcemounttest.md), [DialogForceMountTest](../sveltejs-kit/tests-dialogforcemounttest.md) |
-| 0.46 | 1 | [RadioGroupItem](../huntabyte-bits-ui/bits-ui-radiogroupitem.md) |
-| 0.46 | 1 | [ComboboxForceMountTest](../sveltejs-kit/tests-comboboxforcemounttest.md) |
-| 0.46 | 1 | [TooltipTrigger](../huntabyte-bits-ui/bits-ui-tooltiptrigger.md) |
-| 0.46 | 1 | [Toggle](../huntabyte-bits-ui/bits-ui-toggle.md) |
-| 0.46 | 1 | [MenuSubTrigger](../huntabyte-bits-ui/bits-ui-menusubtrigger.md) |
-| 0.46 | 7 | [AlertDialogCancel](../huntabyte-bits-ui/bits-ui-alertdialogcancel.md), [CalendarNextButton](../huntabyte-bits-ui/bits-ui-calendarnextbutton.md), [CalendarPrevButton](../huntabyte-bits-ui/bits-ui-calendarprevbutton.md), [CollapsibleTrigger](../huntabyte-bits-ui/bits-ui-collapsibletrigger.md), [ComboboxTrigger](../huntabyte-bits-ui/bits-ui-comboboxtrigger.md), [DialogClose](../huntabyte-bits-ui/bits-ui-dialogclose.md) and 1 more |
-| 0.47 | 1 | [ProgressTracker.Step](../leboncoin-spark-web/spark-ui-components-progresstracker-step.md) |
-| 0.47 | 1 | [SelectForceMountTest](../sveltejs-kit/tests-selectforcemounttest.md) |
-| 0.47 | 1 | [NzInputWrapper](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzinputwrapper.md) |
-| 0.47 | 1 | [CommandItem](../huntabyte-bits-ui/bits-ui-commanditem.md) |
-| 0.47 | 1 | [ComboboxTest](../sveltejs-kit/tests-comboboxtest.md) |
-| 0.47 | 1 | [AlertDialogAction](../huntabyte-bits-ui/bits-ui-alertdialogaction.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 7. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Where these numbers came from
-
-- Source: `dist/Toast.svelte`
-- Read on 2026-12-04
-- Fingerprint `b4e96b8f6fd2`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

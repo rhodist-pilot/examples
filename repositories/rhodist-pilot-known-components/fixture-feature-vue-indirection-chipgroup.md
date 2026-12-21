@@ -1,0 +1,101 @@
+---
+name: ChipGroup
+repository: rhodist-pilot/known-components
+source: feature-vue-indirection/src/Chip/Chip.ts
+framework: Vue
+written or installed: written
+owner: none
+score: 86.31
+findings:
+  - accessibility tests
+  - component description
+  - edge case coverage
+  - typed inputs
+  - usage examples
+  - visual regression baseline
+very similar components:
+  - BadgeGroup
+  - CheckboxGroup
+  - Combobox.Group
+  - Dropdown.Group
+  - MenuFilterGroup
+  - MenuGroupPlain
+  - SelectGroup
+  - SliderRoot
+component version: 1.2.0
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
+---
+
+# ChipGroup
+
+[← all components](../../README.md)
+
+## Quality
+
+### Scores by dimension
+
+```mermaid
+radar-beta
+  title ChipGroup
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["ChipGroup"]{1.0000, 1.0000, 0.8000, 0.6875, 0.4000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000}
+  max 1
+  min 0
+  showLegend false
+```
+
+Does not apply to this component: Internationalization, Versioning & Stability.
+
+### Findings
+
+#### Testing
+
+- **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
+- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
+- **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
+
+#### Documentation
+
+- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
+- **Usage examples.** Add usage examples showing common configurations. 1 found. _Effort: small._
+
+#### API Design
+
+- **Typed inputs.** Add types to every public input. Untyped: tone. _Effort: medium._
+
+## Similarity
+
+```mermaid
+quadrantChart
+    title ChipGroup
+    x-axis Less similar --> More similar
+    y-axis Scores lower --> Scores higher
+    ChipGroup: [0.93, 0.50] radius: 8, color: #1a7f37
+    BadgeGroup: [0.84, 0.37]
+    Dropdown.Group: [0.84, 0.39]
+    Combobox.Group: [0.80, 0.40]
+    CheckboxGroup: [0.79, 0.39]
+    MenuFilterGroup: [0.79, 0.38]
+    MenuGroupPlain: [0.79, 0.26]
+    SelectGroup: [0.79, 0.44]
+    SliderRoot: [0.79, 0.42]
+```
+
+The most similar is BadgeGroup. Further right is more similar; higher scores more than this component.
+
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [BadgeGroup](fixture-feature-react-wrapper-badgegroup.md) | @fixture/feature-react-wrapper | React | 78.5 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | — |
+| [Dropdown.Group](../rhodist-pilot-spark-web/spark-ui-components-dropdown-group.md) | @spark-ui/components | React | 79.8 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | — |
+| [Combobox.Group](../rhodist-pilot-spark-web/spark-ui-components-combobox-group.md) | @spark-ui/components | React | 80.3 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | Only Combobox.Group can appear only sometimes. |
+| [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 79.5 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+| [MenuFilterGroup](../mui-base-ui/base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+| [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md) | @base-ui/react | React | 71.6 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+| [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) | @base-ui/react | React | 82.8 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+| [SliderRoot](../mui-base-ui/base-ui-react-sliderroot.md) | @base-ui/react | React | 81.7 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+
+## What could not be checked
+
+- **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

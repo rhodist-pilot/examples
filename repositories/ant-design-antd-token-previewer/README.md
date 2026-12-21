@@ -1,7 +1,7 @@
 # ant-design/antd-token-previewer
 
-[← all repositories](../../README.md) · 1 component · average score 61.7 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 74.7
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [ThemeEditor](antd-token-previewer-themeeditor.md) | `antd-token-previewer` | 61.7 | 11 |
+| [ThemeEditor](antd-token-previewer-themeeditor.md) | `antd-token-previewer` | 74.7 | 10 |

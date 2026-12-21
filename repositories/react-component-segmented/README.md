@@ -1,7 +1,7 @@
 # react-component/segmented
 
-[← all repositories](../../README.md) · 1 component · average score 68.3 · 1 with at least one finding
+[← all components](../../README.md) · 1 component the organization installed, average score 76.9
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [TypedSegmented](rc-component-segmented-typedsegmented.md) | `@rc-component/segmented` | 68.3 | 12 |
+| [TypedSegmented](rc-component-segmented-typedsegmented.md) | `@rc-component/segmented` | 76.9 | 10 |

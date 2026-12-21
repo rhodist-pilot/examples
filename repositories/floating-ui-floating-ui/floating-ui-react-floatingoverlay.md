@@ -1,251 +1,195 @@
 ---
-component: floating-ui/floating-ui#dist/floating-ui.react.mjs:FloatingOverlay
 name: FloatingOverlay
 repository: floating-ui/floating-ui
-origin: installed
-owner: atomiks
-ownerSource: manifest
-version: 0.26.16
-score: 58.43
-dimensions:
-  accessibility: null
-  api-design: 0.6
-  code-quality: 0.4833
-  composition: 0.375
-  dependencies: 1
-  documentation: 0
-  i18n: null
-  performance: 1
-  resilience: 0.75
-  security: 1
-  testing: 0
-  token-compliance: 1
-  versioning: null
-findings: 15
-failing:
-  - changelog
-  - component-description
-  - composed-content
-  - edge-case-coverage
-  - import-hygiene
-  - input-documentation
-  - loading-state-handling
-  - simple-functions
-  - small-files
-  - ssr-compatibility
-  - state-coverage
-  - test-existence
-  - typed-inputs
-  - usage-examples
-  - usage-guidance
-similar:
-  - radix-ui/primitives#packages/react/portal/src/portal.tsx:Portal
-  - vuejs/test-utils#dist/vue-test-utils.esm-bundler.mjs:RouterLinkStub
-  - vuejs/test-utils#dist/vue-test-utils.esm-bundler.mjs:RouterLinkStub
-  - tusen-ai/naive-ui#src/dropdown/src/DropdownRenderOption.tsx:DropdownRenderOption
-  - tusen-ai/naive-ui#src/menu/src/MenuDivider.tsx:MenuDivider
-contract: 0.1.0
-ir: 0.30.0
-rhodist: source-144cbd3ed743
-fingerprint: 949adca9991a
+source: dist/floating-ui.react.mjs
+framework: React
+written or installed: installed
+author: atomiks
+score: 89.33
+findings:
+  - composed content
+  - few todos
+  - import hygiene
+  - loading state handling
+  - simple functions
+  - small files
+  - ssr compatibility
+very similar components: none
+component version: 0.26.16
+contract version: 0.1.0
+rhodist version: source-42e1f44fabbe
 ---
 
 # FloatingOverlay
 
-[← all components](../../README.md) · 58.4 · react · floating-ui/floating-ui
+[← all components](../../README.md)
 
-**Author:** `atomiks` · from the package manifest. No owner is declared, so this is who wrote it.
+## Quality
 
-## How it scores
+### Scores by dimension
 
 ```mermaid
 radar-beta
   title FloatingOverlay
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["FloatingOverlay"]{1.000, 0.600, 0.000, 0.000, 1.000, 0.483, 1.000, 0.750, 0.375, 1.000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["FloatingOverlay"]{1.0000, 1.0000, 1.0000, 1.0000, 0.4833, 1.0000, 0.7500, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-| Dimension | Weight | Threshold | Checks passed | Score |
-| :--- | ---: | ---: | ---: | ---: |
-| Accessibility | 0.10 | 80% | — | _did not apply_ |
-| Design Token Compliance | 0.16 | 60% | 1 of 1 | 100% |
-| API Design | 0.10 | 70% | 3 of 4 | 60%, below threshold |
-| Documentation | 0.10 | 70% | 0 of 6 | 0%, below threshold |
-| Testing | 0.12 | 60% | 0 of 2 | 0%, below threshold |
-| Performance | 0.05 | 60% | 2 of 2 | 100% |
-| Code Quality | 0.08 | 70% | 3 of 6 | 48%, below threshold |
-| Dependencies | 0.07 | 70% | 1 of 1 · 2 could not be checked | 100% |
-| Internationalization | 0.04 | 50% | — | _did not apply_ |
-| Resilience & Error Handling | 0.05 | 50% | 2 of 3 | 75% |
-| Composition & Integration | 0.03 | 50% | 1 of 3 | 38%, below threshold |
-| Versioning & Stability | 0.03 | 50% | — | _did not apply_ |
-| Security | 0.04 | 90% | 7 of 7 | 100% |
+Does not apply to this component: Accessibility, Internationalization, Versioning & Stability. Could not be checked: Testing.
 
-3 of 13 dimensions do not apply to this component. They are left out rather than scored zero, so the score above is the weighted average of the rest.
+### Findings
 
-## What to do
+#### Composition & Integration
 
-| Finding | Dimension | Score | Expected | How to fix it |
-| :--- | :--- | ---: | :--- | :--- |
-| Changelog | Documentation | 0% | The component's package keeps a changelog of what changed in each version. | Add a CHANGELOG to this component's package, documenting what changed in each version, so consumers know what to expect when they update. This is one file per package, shared by every component in it. |
-| Component description | Documentation | 0% | The component is described in at least `minWords` words: what it does, when to use it, and how it fits in the system. | Add a description explaining what this component does, when to use it, and how it fits in the system. |
-| Composed content | Composition & Integration | 0% | A consumer can put their own content inside the component. | Accept composed content so consumers can customize the component's interior without forking it. |
-| Edge-case tests | Testing | 0% | The component is tested against every edge case the organization names. | Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. |
-| Input documentation | Documentation | 0% | Every input is documented: what it controls, which values are valid, and what happens by default. | Document each input with what it controls, which values are valid, and what happens by default. Undocumented: lockScroll. |
-| Loading state | Resilience & Error Handling | 0% | The component shows that content is on its way while it waits for it. | Handle the loading state explicitly, so users know content is on its way. |
-| Complexity | Code Quality | 0% | No function in the component is too complex to follow. | The most complex function scores 160 against a threshold of 10. Extract conditions into named helpers, or decompose the function. |
-| File size | Code Quality | 0% | The component is small enough to read in one sitting. | The component is 3982 lines against a 300 line budget. Extract sub-components, hooks, or utilities to keep each file focused. |
-| SSR compatibility | Composition & Integration | 0% | The component can render on a server, where browser-only APIs do not exist. | Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. |
-| Documented states | Documentation | 0% | Every required state the component has is shown in its documentation. | Add examples for each state this component has. Missing: default. |
-| Tests exist | Testing | 0% | The component has tests. | Create a test file for this component. Untested components cannot be confidently maintained or refactored. |
-| Typed inputs | API Design | 0% | Every input declares its type. | Add types to every public input. Untyped: lockScroll. |
-| Usage examples | Documentation | 0% | The component's documentation shows it in use in at least `requiredCount` examples. | Add usage examples showing common configurations — 0 of 3 found. |
-| Usage guidance | Documentation | 0% | The component's package says when to use its components, and when not to. | Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. |
-| Import hygiene | Code Quality | 50% | The component's imports form no cycle and reach no package's internals. | Replace the 2 deep import(s) with imports from package entry points, which survive internal restructuring. |
+- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
-### Not counted in the score
+#### Code Quality
 
-Your contract weighs these checks at zero, so they do not change this component's score. Rhodist's own contracts do that for the checks iOS and Android components can never be asked, so that scores compare across platforms. They are still worth fixing.
+- **Complexity.** The most complex function has a cyclomatic complexity of 160. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 3945 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Import hygiene.** Replace the 2 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
+- **Deferred work.** Resolve or file issues for the TODO/FIXME/HACK comment. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+- **Lint violations.** Fix these 77 errors. This does not affect the score. _Effort: medium._
 
-| Finding | Dimension | Score | How to fix it |
-| :--- | :--- | ---: | :--- |
-| Lint violations | Code Quality | 0% | Fix the 77 lint error(s) and address the 0 warning(s). These are violations of the organization's own code standards. |
-| Bundle size | Performance | 0% | Raw bundle is 144572 bytes against a 15360 byte budget. Remove unused code, replace heavy dependencies, or extract shared utilities. |
-| Compressed bundle size | Performance | 0% | Gzipped bundle is 19320 bytes against a 5120 byte budget. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. |
+  <details>
+  <summary>All 77</summary>
 
-## What the linter found
+  - `floating-ui.react.mjs:50`: Do not use `new Array(singleArgument)`.
+  - `floating-ui.react.mjs:107`: Expected expression to be used
+  - `floating-ui.react.mjs:133`: Expected expression to be used
+  - `floating-ui.react.mjs:159`: Expected expression to be used
+  - `floating-ui.react.mjs:182`: Expected expression to be used
+  - `floating-ui.react.mjs:307`: Expected expression to be used
+  - `floating-ui.react.mjs:490`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:576`: Expected expression to be used
+  - `floating-ui.react.mjs:577`: Expected expression to be used
+  - `floating-ui.react.mjs:613`: Expected expression to be used
+  - `floating-ui.react.mjs:614`: Expected expression to be used
+  - `floating-ui.react.mjs:622`: '\_extends' is a function.
+  - `floating-ui.react.mjs:670`: Do not use `new Array(singleArgument)`.
+  - `floating-ui.react.mjs:676`: Expected expression to be used
+  - `floating-ui.react.mjs:682`: Do not use `new Array(singleArgument)`.
+  - `floating-ui.react.mjs:688`: Expected expression to be used
+  - `floating-ui.react.mjs:796`: Expected expression to be used
+  - `floating-ui.react.mjs:839`: Expected expression to be used
+  - `floating-ui.react.mjs:841`: Expected expression to be used
+  - `floating-ui.react.mjs:1097`: Expected expression to be used
+  - `floating-ui.react.mjs:1111`: Expected expression to be used
+  - `floating-ui.react.mjs:1112`: Expected expression to be used
+  - `floating-ui.react.mjs:1113`: Expected expression to be used
+  - `floating-ui.react.mjs:1119`: Expected expression to be used
+  - `floating-ui.react.mjs:1120`: Expected expression to be used
+  - `floating-ui.react.mjs:1121`: Expected expression to be used
+  - `floating-ui.react.mjs:1126`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:1126`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:1172`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:1172`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:1435`: Expected expression to be used
+  - `floating-ui.react.mjs:1566`: 'timeoutId' is always 'undefined' because it's never assigned.
+  - `floating-ui.react.mjs:1569`: Expected expression to be used
+  - `floating-ui.react.mjs:1621`: Expected expression to be used
+  - `floating-ui.react.mjs:1702`: React Hook useEffect has missing dependencies: 'focusManagerState', and 'focusManagerState.modal'
+  - `floating-ui.react.mjs:1724`: React Hook useEffect has a complex expression in the dependency array.
+  - `floating-ui.react.mjs:1741`: Expected expression to be used
+  - `floating-ui.react.mjs:1744`: Expected expression to be used
+  - `floating-ui.react.mjs:1756`: Expected expression to be used
+  - `floating-ui.react.mjs:1759`: Expected expression to be used
+  - `floating-ui.react.mjs:1760`: Expected expression to be used
+  - `floating-ui.react.mjs:1926`: Expected expression to be used
+  - `floating-ui.react.mjs:1930`: Expected expression to be used
+  - `floating-ui.react.mjs:2094`: Expected expression to be used
+  - `floating-ui.react.mjs:2097`: Expected expression to be used
+  - `floating-ui.react.mjs:2113`: Expected expression to be used
+  - `floating-ui.react.mjs:2116`: Expected expression to be used
+  - `floating-ui.react.mjs:2450`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2486`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2579`: Expected expression to be used
+  - `floating-ui.react.mjs:2581`: Expected expression to be used
+  - `floating-ui.react.mjs:2679`: Expected expression to be used
+  - `floating-ui.react.mjs:2681`: Expected expression to be used
+  - `floating-ui.react.mjs:2693`: Expected expression to be used
+  - `floating-ui.react.mjs:2694`: Expected expression to be used
+  - `floating-ui.react.mjs:2719`: Expected expression to be used
+  - `floating-ui.react.mjs:2720`: Expected expression to be used
+  - `floating-ui.react.mjs:2725`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2725`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2725`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2725`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2755`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2783`: Expected expression to be used
+  - `floating-ui.react.mjs:2801`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:2997`: Catch parameter 'e' is caught but never used.
+  - `floating-ui.react.mjs:3080`: Expected expression to be used
+  - `floating-ui.react.mjs:3083`: Do not use `new Array(singleArgument)`.
+  - `floating-ui.react.mjs:3235`: Expected expression to be used
+  - `floating-ui.react.mjs:3269`: Expected expression to be used
+  - `floating-ui.react.mjs:3446`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:3446`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:3614`: Expected expression to be used
+  - `floating-ui.react.mjs:3676`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:4054`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:4054`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:4206`: Functions returned from `useEffectEvent` must not be included in the dependency array.
+  - `floating-ui.react.mjs:4241`: Functions returned from `useEffectEvent` must not be included in the dependency array.
 
-77 errors from the organization's lint rules, in this component's own code. The messages are the linter's own.
+  </details>
+- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
-| Where | Rule | Level | Message |
-| :--- | :--- | :--- | :--- |
-| `dist/floating-ui.react.mjs:50` | `unicorn/no-new-array` | error | Do not use `new Array(singleArgument)`. |
-| `dist/floating-ui.react.mjs:107` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:133` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:159` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:182` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:307` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:490` | `react/exhaustive-deps` | error | Functions returned from `useEffectEvent` must not be included in the dependency array. |
-| `dist/floating-ui.react.mjs:576` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:577` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:613` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:614` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:622` | `no-func-assign` | error | '_extends' is a function. |
-| `dist/floating-ui.react.mjs:670` | `unicorn/no-new-array` | error | Do not use `new Array(singleArgument)`. |
-| `dist/floating-ui.react.mjs:676` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:682` | `unicorn/no-new-array` | error | Do not use `new Array(singleArgument)`. |
-| `dist/floating-ui.react.mjs:688` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:796` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:839` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:841` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:1097` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:1111` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:1112` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:1113` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:1119` | `no-unused-expressions` | error | Expected expression to be used |
-| `dist/floating-ui.react.mjs:1120` | `no-unused-expressions` | error | Expected expression to be used |
+#### Resilience & Error Handling
 
-52 more, by rule: `no-unused-expressions` ×28, `react/exhaustive-deps` ×21, `no-unassigned-vars` ×1, `no-unused-vars` ×1, `unicorn/no-new-array` ×1.
+- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
 
-## Could not be checked
+#### Performance
 
-The audit could not do everything these checks need, so they are left out of the score, neither passed nor failed. The component may or may not meet them.
+- **Bundle size.** The raw bundle is 144572 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The gzipped bundle is 19320 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
 
-- **Read everything its dependencies bring in.** Rhodist reads everything a component's dependencies bring in from the repository's lockfile, and there was no lockfile it could read. Left out: Dependency tree size (Dependencies).
-- **Look up security advisories.** Each run asks GitHub's advisory database about every dependency by its published name and exact version. A dependency cannot be asked about when only a version range is known because nothing installed it, when it is pinned to a branch or a commit, or when its package manager has no advisories on GitHub, as with CocoaPods; and none can be when GitHub did not answer that run. Left out: Known vulnerabilities (Dependencies).
+### Other versions in this audit
 
-## What it renders
+The organization also uses these versions of this component. Each is scored separately.
 
-1 element, nested 1 deep: 0 interactive, 0 shown only under a condition, and 0 places where it accepts other content. Read from the source code; the component was never run.
+| Version | Where | Score |
+| :--- | :--- | ---: |
+| 0.24.8 | installed from floating-ui/floating-ui | 80.1 |
 
-```text
-div
-```
-
-## What it is built on
-
-This component renders no other component.
-
-## How it compares
+## Similarity
 
 ```mermaid
 quadrantChart
     title FloatingOverlay
     x-axis Less similar --> More similar
-    y-axis Low quality --> High quality
+    y-axis Scores lower --> Scores higher
     FloatingOverlay: [0.93, 0.50] radius: 8, color: #1a7f37
-    Portal: [0.82, 0.81]
-    RouterLinkStub · vue/test-utils +1 tied: [0.68, 0.53]
-    DropdownRenderOption: [0.51, 0.51]
-    MenuDivider: [0.48, 0.68]
-    KeyCaster: [0.42, 0.50]
-    Separator: [0.20, 0.90]
-    WaMarkdown: [0.19, 0.68]
-    DropdownDivider: [0.08, 0.66]
+    AlertDialogContent: [0.51, 0.18]
+    AlertDialogFlowRow: [0.51, 0.05]
+    AlertDialogImpl: [0.51, 0.05]
+    Composite: [0.51, 0.41]
+    ContextMenuArea: [0.51, 0.48]
+    DatePickerDialog: [0.51, 0.20]
+    DockedSearchBar: [0.51, 0.34]
+    Field: [0.51, 0.23]
 ```
 
-**Positions compare the components on this chart with each other**, not with the whole organization. Further right is more like this component. The horizontal line is this component's own score: above it scores higher, below it scores lower. The table below has the exact distances.
+Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
-The chart shows only the closest components, so the labels stay readable. The table below lists more.
+| Component | Package | Framework | Score | Alike | Different |
+| :--- | :--- | :--- | ---: | :--- | :--- |
+| [AlertDialogContent](../compose-material3/material3-alertdialogcontent.md) | material3 | Jetpack Compose | 70.3 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. Not found in AlertDialogContent: what it is for. |
+| [AlertDialogFlowRow](../compose-material3/material3-alertdialogflowrow.md) | material3 | Jetpack Compose | 62.5 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. Not found in AlertDialogFlowRow: what it is for. |
+| [AlertDialogImpl](../compose-material3/material3-alertdialogimpl.md) | material3 | Jetpack Compose | 62.5 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. |
+| [Composite](floating-ui-react-composite.md) | @floating-ui/react | React | 84.0 | Both can appear elsewhere on the page and show content. | Not found in either: what it is for and what it is made of. |
+| [ContextMenuArea](../compose-foundation/foundation-compose-foundation-contextmenu-contextmenuarea-a766ac9f-contextmenuarea.md) | foundation | Jetpack Compose | 88.1 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. Not found in ContextMenuArea: what it is for. |
+| [DatePickerDialog](../compose-material3/material3-datepickerdialog.md) | material3 | Jetpack Compose | 71.5 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. |
+| [DockedSearchBar](../compose-material3/material3-dockedsearchbar.md) | material3 | Jetpack Compose | 79.6 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. |
+| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 73.2 | Both can appear elsewhere on the page and show content. | Not found in either: what it is for and what it is made of. |
 
-### Closest matches
+## What could not be checked
 
-| Distance | Components | Which |
-| ---: | ---: | :--- |
-| 0.17 | 1 | [Portal](../radix-ui-primitives/radix-ui-react-portal-portal.md) |
-| 0.17 | 2 | [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md), [RouterLinkStub · @vue/test-utils](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) |
-| 0.17 | 1 | [DropdownRenderOption](../tusen-ai-naive-ui/naive-ui-dropdownrenderoption.md) |
-| 0.17 | 1 | [MenuDivider](../tusen-ai-naive-ui/naive-ui-menudivider.md) |
-| 0.17 | 1 | [KeyCaster](../tailwindlabs-headlessui/playground-vue-keycaster.md) |
-| 0.18 | 1 | [Separator](../radix-ui-primitives/radix-ui-react-separator-separator.md) |
-| 0.18 | 1 | [WaMarkdown](../shoelace-style-webawesome/awesome-me-webawesome-wamarkdown.md) |
-| 0.18 | 1 | [DropdownDivider](../tusen-ai-naive-ui/naive-ui-dropdowndivider.md) |
-| 0.18 | 1 | [CascaderOption](../tusen-ai-naive-ui/naive-ui-cascaderoption.md) |
-| 0.19 | 1 | [UploadTrigger](../tusen-ai-naive-ui/naive-ui-uploadtrigger.md) |
-| 0.19 | 1 | [Col](../tusen-ai-naive-ui/naive-ui-col.md) |
-| 0.19 | 1 | [InputOTP.Separator](../leboncoin-spark-web/spark-ui-components-inputotp-separator.md) |
-| 0.19 | 1 | [TreeNode](../tusen-ai-naive-ui/naive-ui-treenode.md) |
-| 0.20 | 4 | [A](../tusen-ai-naive-ui/naive-ui-a.md), [InputGroup](../tusen-ai-naive-ui/naive-ui-inputgroup.md), [LayoutHeader](../tusen-ai-naive-ui/naive-ui-layoutheader.md), [UploadDragger](../tusen-ai-naive-ui/naive-ui-uploaddragger.md) |
-| 0.20 | 1 | [CompositeItem](floating-ui-react-compositeitem.md) |
-| 0.20 | 1 | [InputGroupLabel](../tusen-ai-naive-ui/naive-ui-inputgrouplabel.md) |
-| 0.20 | 1 | [Wave](../tusen-ai-naive-ui/naive-ui-wave.md) |
-| 0.20 | 1 | [InputOTP.Group](../leboncoin-spark-web/spark-ui-components-inputotp-group.md) |
-| 0.21 | 1 | [NzListItemMetaDescription](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzlistitemmetadescription.md) |
-| 0.21 | 1 | [DismissableLayerBranch](../radix-ui-primitives/radix-ui-react-dismissable-layer-dismissablelayerbranch.md) |
-| 0.21 | 1 | [NotificationContainer](../tusen-ai-naive-ui/naive-ui-notificationcontainer.md) |
-| 0.21 | 1 | [NzDropdownMenu](../ng-zorro-ng-zorro-antd/ng-zorro-antd-nzdropdownmenu.md) |
-| 0.21 | 1 | [LayoutFooter](../tusen-ai-naive-ui/naive-ui-layoutfooter.md) |
-| 0.21 | 1 | [MainTable](../tusen-ai-naive-ui/naive-ui-maintable.md) |
-| 0.21 | 1 | [ExtraContent](../react-component-tabs/rc-component-tabs-extracontent.md) |
-| 0.21 | 2 | [MenuLabel](../radix-ui-primitives/radix-ui-react-menu-menulabel.md), [ProgressIndicator](../radix-ui-primitives/radix-ui-react-progress-progressindicator.md) |
-| 0.22 | 1 | [WaSkeleton](../shoelace-style-webawesome/awesome-me-webawesome-waskeleton.md) |
-| 0.22 | 1 | [Overlay](../react-component-dropdown/rc-component-dropdown-overlay.md) |
-| 0.22 | 1 | [WaResizeObserver](../shoelace-style-webawesome/awesome-me-webawesome-waresizeobserver.md) |
-| 0.22 | 1 | [CascaderSubmenu](../tusen-ai-naive-ui/naive-ui-cascadersubmenu.md) |
-| 0.22 | 2 | [SandpackLayout · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpacklayout.md), [SandpackLayout · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpacklayout.md) |
-| 0.22 | 1 | [Steps](../huntabyte-bits-ui/docs-steps.md) |
-| 0.22 | 1 | [WaToast](../shoelace-style-webawesome/awesome-me-webawesome-watoast.md) |
-| 0.22 | 1 | [BorderIllustrationView](../leboncoin-spark-ios/sparkdemo-borderillustrationview.md) |
-
-> [!NOTE]
->
-> Components at the same distance are grouped, because there is no order between them. The largest group here has 4. Rhodist measures them as identical, which is expected for thin wrappers that only pass another component through.
-
-## Other versions in this audit
-
-This page describes version 0.26.16 (installed). The organization also uses these versions of the same component. Each is scored separately and not compared with this one, because they are the same component at different points in time.
-
-| Version | Where | Score |
-| :--- | :--- | ---: |
-| 0.24.8 | installed from floating-ui/floating-ui | 57.7 |
-
-## Where these numbers came from
-
-- Source: `dist/floating-ui.react.mjs`
-- Read on 2026-12-04
-- Fingerprint `949adca9991a`
-- Scored against contract `0.1.0`
-- **Rhodist never ran this component.** Every number comes from reading its source code.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
+- **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
+- **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

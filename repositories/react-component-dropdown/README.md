@@ -1,8 +1,8 @@
 # react-component/dropdown
 
-[← all repositories](../../README.md) · 2 components · average score 64.5 · 2 with at least one finding
+[← all components](../../README.md) · 2 components the organization installed, average score 70.8
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [Overlay](rc-component-dropdown-overlay.md) | `@rc-component/dropdown` | 60.3 | 11 |
-| [Dropdown](rc-component-dropdown-dropdown.md) | `@rc-component/dropdown` | 68.7 | 11 |
+| [Overlay](rc-component-dropdown-overlay.md) | `@rc-component/dropdown` | 69.8 | 7 |
+| [Dropdown](rc-component-dropdown-dropdown.md) | `@rc-component/dropdown` | 71.9 | 11 |
