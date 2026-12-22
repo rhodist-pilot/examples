@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzMessageContainer
@@ -107,7 +107,7 @@ quadrantChart
     Countdown: [0.40, 0.59]
     Statistic: [0.40, 0.76]
     StatisticTimer: [0.40, 0.61]
-    ContextMenuTrigger: [0.34, 0.64]
+    ContextMenuTrigger: [0.34, 0.66]
     App: [0.32, 0.31]
     NzSubMenuTitle: [0.31, 0.59]
     AccordionDemo: [0.29, 0.29]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Countdown](../rhodist-pilot-ant-design/antd-countdown.md) | antd | React | 72.2 | Both can react to hover and appear only sometimes, and have text that can show content. | Only Countdown has a list item in a list. Not found in either: what it is for. |
 | [Statistic](../rhodist-pilot-ant-design/antd-statistic.md) | antd | React | 81.9 | Both can react to hover and appear only sometimes, and have text that can show content. | Only Statistic has a list item in a list. Not found in either: what it is for. |
 | [StatisticTimer](../rhodist-pilot-ant-design/antd-statistictimer.md) | antd | React | 73.3 | Both can react to hover and appear only sometimes, and have text that can show content. | Only StatisticTimer has a list item in a list. Not found in either: what it is for. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover and appear only sometimes, and have text that can show content. | Only ContextMenuTrigger has text that can be pressed. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover and appear only sometimes, and have text that can show content. | Only ContextMenuTrigger has text that can be pressed. Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover and appear only sometimes, and have text that can show content. | Only App has a button that can be pressed. Not found in either: what it is for. |
 | [NzSubMenuTitle](ng-zorro-antd-nzsubmenutitle.md) | ng-zorro-antd | Angular | 71.7 | Both can react to hover and appear only sometimes, and have text that can show content. | Only NzSubMenuTitle can be pressed. Not found in either: what it is for. |
 | [AccordionDemo](../rhodist-pilot-bits-ui/docs-accordiondemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text that can show content. | Only this one can react to hover. Not found in either: what it is for. |

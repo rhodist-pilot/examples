@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzSegmented
@@ -110,7 +110,7 @@ quadrantChart
     TypedSegmented: [0.33, 0.53]
     WaRadioGroup: [0.33, 0.49]
     RadioGroup · bits-ui: [0.30, 0.48]
-    RadioGroup · radix-ui/react-radio-group: [0.26, 0.59]
+    RadioGroup · radix-ui/react-radio-group: [0.26, 0.61]
     Rating: [0.25, 0.52]
     RangeSliderImpl: [0.23, 0.38]
 ```
@@ -124,6 +124,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) | @rc-component/segmented | React | 76.9 | Both are radio groups. Both can show content, and have a radio group that can take focus and carry a label. | Only this one can appear only sometimes. Only TypedSegmented has a radio group that can run in a set direction, and has a radio button that can respond to keys and react to focus. |
 | [WaRadioGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-waradiogroup.md) | @awesome.me/webawesome | Lit | 74.4 | Both are radio groups. Both have a radio group that can carry a label, have text that can show content, and have room for content in a radio group. | Only this one can appear only sometimes, and has a radio group that can take focus. Only WaRadioGroup has a radio group that can be pressed, run in a set direction and respond to keys. |
 | [RadioGroup · bits-ui](../rhodist-pilot-bits-ui/bits-ui-radiogroup.md) | bits-ui | Svelte | 73.8 | Both are radio groups. Both can take focus and appear only sometimes, and have room for content in a radio group and a radio group. | Only this one has a radio group that can take focus and carry a label, and has text that can show content. Only RadioGroup · bits-ui has a radio group that can be read-only, be disabled and be required. |
-| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 80.4 | Both are radio groups. Both can take focus and show content, and have a radio group. | Only this one can appear only sometimes, has a radio group that can carry a label, and has room for content in a radio group. Only RadioGroup · @radix-ui/react-radio-group has a radio group that can be disabled, run in a set direction and be required. |
+| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 81.8 | Both are radio groups. Both can take focus and show content, and have a radio group. | Only this one can appear only sometimes, has a radio group that can carry a label, and has room for content in a radio group. Only RadioGroup · @radix-ui/react-radio-group has a radio group that can be disabled, run in a set direction and be required. |
 | [Rating](../rhodist-pilot-spark-web/spark-ui-components-rating.md) | @spark-ui/components | React | 76.6 | Both are radio groups. Both can take focus, have a radio group that can carry a label, and have text that can show content. | Only this one has a radio group that can take focus, and has room for content in a radio group. Only Rating has a radio group that can react to hover and be marked invalid, and has a radio button that can react to hover. |
 | [RangeSliderImpl](../compose-material3/material3-rangesliderimpl.md) | material3 | Jetpack Compose | 68.0 | Both can take focus, carry a label and show content. | Only this one can appear only sometimes. Only RangeSliderImpl has room for content. Not found in RangeSliderImpl: what it is for. |

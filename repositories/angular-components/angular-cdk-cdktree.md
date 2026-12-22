@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 22.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CdkTree
@@ -81,7 +81,7 @@ quadrantChart
     Accordion: [0.23, 0.23]
     Calendar: [0.23, 0.18]
     RangeCalendar: [0.23, 0.19]
-    FocusScope: [0.18, 0.24]
+    FocusScope: [0.18, 0.26]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -95,7 +95,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordion.md) | @radix-ui/react-accordion | React | 72.0 | Both can respond to keys and show content. | Only Accordion can appear only sometimes. Not found in Accordion: what it is for. |
 | [Calendar](../rhodist-pilot-bits-ui/bits-ui-calendar.md) | bits-ui | Svelte | 69.0 | Both can respond to keys and show content. | Only Calendar can appear only sometimes, and has room for content. Not found in Calendar: what it is for. |
 | [RangeCalendar](../rhodist-pilot-bits-ui/bits-ui-rangecalendar.md) | bits-ui | Svelte | 69.5 | Both can respond to keys and show content. | Only RangeCalendar can appear only sometimes, and has room for content. Not found in RangeCalendar: what it is for. |
-| [FocusScope](../rhodist-pilot-primitives/radix-ui-react-focus-scope-focusscope.md) | @radix-ui/react-focus-scope | React | 72.2 | Both can respond to keys and show content. | Only FocusScope can take focus. Not found in FocusScope: what it is for. |
+| [FocusScope](../rhodist-pilot-primitives/radix-ui-react-focus-scope-focusscope.md) | @radix-ui/react-focus-scope | React | 73.7 | Both can respond to keys and show content. | Only FocusScope can take focus. Not found in FocusScope: what it is for. |
 
 ## What could not be checked
 

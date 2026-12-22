@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectIcon
@@ -107,12 +107,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    SelectItemIndicator: [0.61, 0.42]
+    SelectItemIndicator: [0.61, 0.43]
     CircularMeter.Value: [0.48, 0.44]
-    ComboboxIcon: [0.48, 0.64]
-    ItemIndicator: [0.48, 0.60]
-    MenuCheckboxItemIndicator: [0.48, 0.68]
-    MenuRadioItemIndicator: [0.48, 0.68]
+    ComboboxIcon: [0.48, 0.65]
+    ItemIndicator: [0.48, 0.61]
+    MenuCheckboxItemIndicator: [0.48, 0.69]
+    MenuRadioItemIndicator: [0.48, 0.69]
     Meter.Value: [0.48, 0.49]
     MeterValue: [0.48, 0.63]
 ```
@@ -121,11 +121,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [SelectItemIndicator](radix-ui-react-select-selectitemindicator.md) | @radix-ui/react-select | React | 70.3 | Both can appear elsewhere on the page, and have text that can be hidden and show content. | Only SelectItemIndicator can appear only sometimes. Not found in either: what it is for and what it is made of. |
+| [SelectItemIndicator](radix-ui-react-select-selectitemindicator.md) | @radix-ui/react-select | React | 71.1 | Both can appear elsewhere on the page, and have text that can be hidden and show content. | Only SelectItemIndicator can appear only sometimes. Not found in either: what it is for and what it is made of. |
 | [CircularMeter.Value](../rhodist-pilot-spark-web/spark-ui-components-circularmeter-value.md) | @spark-ui/components | React | 71.7 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in this one: what it is for and what it is made of. Not found in CircularMeter.Value: what it is for. |
-| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
-| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
-| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
-| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
+| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
+| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
+| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |
 | [Meter.Value](../rhodist-pilot-spark-web/spark-ui-components-meter-value.md) | @spark-ui/components | React | 74.8 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in this one: what it is for and what it is made of. Not found in Meter.Value: what it is for. |
 | [MeterValue](../mui-base-ui/base-ui-react-metervalue.md) | @base-ui/react | React | 83.2 | Both have text that can be hidden and show content. | Only this one can appear elsewhere on the page. Not found in either: what it is for and what it is made of. |

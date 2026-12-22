@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxButton
@@ -106,7 +106,7 @@ quadrantChart
     ComboboxButton: [0.93, 0.50] radius: 8, color: #1a7f37
     WaDetails: [0.31, 0.45]
     DialogTrigger: [0.31, 0.25]
-    DropdownMenuTrigger: [0.31, 0.46]
+    DropdownMenuTrigger: [0.31, 0.47]
     MenuTrigger: [0.31, 0.33]
     WaAccordionItem: [0.31, 0.43]
     ListboxButton: [0.27, 0.54]
@@ -120,7 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [WaDetails](../rhodist-pilot-webawesome/awesome-me-webawesome-wadetails.md) | @awesome.me/webawesome | Lit | 78.1 | Both can open and close, control another part, respond to keys and be disabled. | Only this one can open a popup. Only WaDetails has a region in a group, a button in a group and room for content in a region. Not found in this one: what it is for. |
 | [DialogTrigger](../rhodist-pilot-bits-ui/bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both can open a popup, open and close, control another part and respond to keys. | Only this one can take focus and carry a label. Only DialogTrigger can appear only sometimes, and has room for content in a button. Not found in this one: what it is for. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both can open a popup, open and close, control another part and respond to keys. | Only this one can take focus and carry a label. Only DropdownMenuTrigger can appear only sometimes. Not found in this one: what it is for. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both can open a popup, open and close, control another part and respond to keys. | Only this one can take focus and carry a label. Only DropdownMenuTrigger can appear only sometimes. Not found in this one: what it is for. |
 | [MenuTrigger](../rhodist-pilot-bits-ui/bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both can open a popup, open and close, control another part and respond to keys. | Only this one can take focus and carry a label. Only MenuTrigger can appear only sometimes, and has room for content in a button. Not found in either: what it is for. |
 | [WaAccordionItem](../rhodist-pilot-webawesome/awesome-me-webawesome-waaccordionitem.md) | @awesome.me/webawesome | Lit | 77.2 | Both can open and close, control another part, respond to keys and be disabled. | Only this one can open a popup. Only WaAccordionItem can appear only sometimes, and has a button in a heading and room for content in a region. Not found in this one: what it is for. |
 | [ListboxButton](headlessui-vue-listboxbutton.md) | @headlessui/vue | Vue | 83.5 | Both can open a popup, open and close, control another part and respond to keys. | Only this one can take focus. Not found in either: what it is for. |

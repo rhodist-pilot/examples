@@ -5,17 +5,16 @@ source: popover/description/PopoverDescription.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 81.25
+score: 82.35
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - null tolerance
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverDescription
@@ -30,7 +29,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title PopoverDescription
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["PopoverDescription"]{1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["PopoverDescription"]{1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -47,10 +46,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -75,13 +70,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PopoverDescription: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Description: [0.66, 0.37]
-    AlertDialogDescription: [0.66, 0.37]
+    AlertDialog.Description: [0.66, 0.35]
+    AlertDialogDescription: [0.66, 0.35]
     AvatarFallback: [0.66, 0.63]
-    CardTexts · spark-catalog: [0.66, 0.20]
-    CardTexts · spark-catalog: [0.66, 0.20]
-    CardTexts · spark-catalog: [0.66, 0.20]
-    Dialog.Description: [0.66, 0.37]
+    CardTexts · spark-catalog: [0.66, 0.18]
+    CardTexts · spark-catalog: [0.66, 0.18]
+    CardTexts · spark-catalog: [0.66, 0.18]
+    Dialog.Description: [0.66, 0.35]
     DialogDescription: [0.66, 0.47]
 ```
 
@@ -91,12 +86,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
 | [AlertDialogDescription](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [AvatarFallback](base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both are text. Both have text that can show content. | — |
+| [AvatarFallback](base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [Dialog.Description](../rhodist-pilot-spark-web/spark-ui-components-dialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [DialogDescription](base-ui-react-dialogdescription.md) | @base-ui/react | React | 79.2 | Both are text. Both have text that can show content. | — |
+| [DialogDescription](base-ui-react-dialogdescription.md) | @base-ui/react | React | 80.3 | Both are text. Both have text that can show content. | — |
 
 ## What could not be checked
 

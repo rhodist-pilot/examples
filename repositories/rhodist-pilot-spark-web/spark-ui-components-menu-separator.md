@@ -29,7 +29,7 @@ very similar components:
   - ToolbarSeparator
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Menu.Separator
@@ -115,8 +115,8 @@ quadrantChart
     ContextMenuSeparator: [0.86, 0.47]
     DropdownMenuSeparator: [0.86, 0.49]
     MenubarSeparator: [0.86, 0.46]
-    MenuSeparator: [0.86, 0.29]
-    Separator: [0.86, 0.68]
+    MenuSeparator: [0.86, 0.30]
+    Separator: [0.86, 0.70]
     ToolbarSeparator: [0.86, 0.63]
     Divider: [0.83, 0.69]
     WaDivider: [0.61, 0.63]
@@ -129,8 +129,8 @@ The most similar is ContextMenuSeparator. Further right is more similar; higher 
 | [ContextMenuSeparator](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenuseparator.md) | @radix-ui/react-context-menu | React | 70.7 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
 | [DropdownMenuSeparator](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuseparator.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
 | [MenubarSeparator](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarseparator.md) | @radix-ui/react-menubar | React | 69.8 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
-| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 59.9 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
-| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 83.3 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
+| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 60.7 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
+| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 84.3 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
 | [ToolbarSeparator](../mui-base-ui/base-ui-react-toolbarseparator.md) | @base-ui/react | React | 80.3 | Both are separators. Both have a separator that can show content and run in a set direction. | — |
 | [Divider](spark-ui-components-divider.md) | @spark-ui/components | React | 83.9 | Both are separators. Both have a separator that can show content and run in a set direction. | Only Divider has room for content. |
 | [WaDivider](../rhodist-pilot-webawesome/awesome-me-webawesome-wadivider.md) | @awesome.me/webawesome | Lit | 80.2 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can show content. Only WaDivider has room for content in a separator. |

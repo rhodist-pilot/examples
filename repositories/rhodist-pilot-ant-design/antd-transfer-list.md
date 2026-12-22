@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Transfer.List
@@ -123,7 +123,7 @@ quadrantChart
     Cell: [0.59, 0.32]
     Ellipsis: [0.59, 0.23]
     NPerformantEllipsis: [0.59, 0.42]
-    ContextMenuTrigger: [0.57, 0.50]
+    ContextMenuTrigger: [0.57, 0.52]
     Radio: [0.49, 0.60]
     RadioButton: [0.49, 0.53]
 ```
@@ -137,7 +137,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Cell can appear elsewhere on the page. Not found in this one: what it is for. |
 | [Ellipsis](../rhodist-pilot-naive-ui/naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Ellipsis can appear elsewhere on the page. Not found in this one: what it is for. |
 | [NPerformantEllipsis](../rhodist-pilot-naive-ui/naive-ui-nperformantellipsis.md) | naive-ui | Vue | 70.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only NPerformantEllipsis can appear elsewhere on the page. Not found in this one: what it is for. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has room for content in text and room for content. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has room for content in text and room for content. Not found in either: what it is for. |
 | [Radio](antd-radio.md) | antd | React | 80.8 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has room for content. Only Radio has text that can carry a label. Not found in either: what it is for. |
 | [RadioButton](antd-radiobutton.md) | antd | React | 76.6 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has room for content. Only RadioButton has text that can carry a label. Not found in either: what it is for. |
 

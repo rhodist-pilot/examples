@@ -5,9 +5,8 @@ source: dist/floating-ui.react.mjs
 framework: React
 written or installed: installed
 author: atomiks
-score: 89.33
+score: 90.43
 findings:
-  - composed content
   - few todos
   - import hygiene
   - loading state handling
@@ -17,7 +16,7 @@ findings:
 very similar components: none
 component version: 0.26.16
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FloatingOverlay
@@ -32,7 +31,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title FloatingOverlay
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["FloatingOverlay"]{1.0000, 1.0000, 1.0000, 1.0000, 0.4833, 1.0000, 0.7500, 0.3750, 1.0000}
+  curve c["FloatingOverlay"]{1.0000, 1.0000, 1.0000, 1.0000, 0.4833, 1.0000, 0.7500, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -41,11 +40,6 @@ radar-beta
 Does not apply to this component: Accessibility, Internationalization, Versioning & Stability. Could not be checked: Testing.
 
 ### Findings
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### Code Quality
 
@@ -139,6 +133,10 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
   </details>
 - **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
 
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+
 #### Resilience & Error Handling
 
 - **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
@@ -154,7 +152,7 @@ The organization also uses these versions of this component. Each is scored sepa
 
 | Version | Where | Score |
 | :--- | :--- | ---: |
-| 0.24.8 | installed from floating-ui/floating-ui | 80.1 |
+| 0.24.8 | installed from floating-ui/floating-ui | 81.2 |
 
 ## Similarity
 
@@ -164,14 +162,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FloatingOverlay: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogContent: [0.51, 0.18]
-    AlertDialogFlowRow: [0.51, 0.05]
-    AlertDialogImpl: [0.51, 0.05]
-    Composite: [0.51, 0.41]
-    ContextMenuArea: [0.51, 0.48]
-    DatePickerDialog: [0.51, 0.20]
-    DockedSearchBar: [0.51, 0.34]
-    Field: [0.51, 0.23]
+    AlertDialogContent: [0.51, 0.16]
+    AlertDialogFlowRow: [0.51, 0.03]
+    AlertDialogImpl: [0.51, 0.03]
+    Composite: [0.51, 0.39]
+    ContextMenuArea: [0.51, 0.46]
+    DatePickerDialog: [0.51, 0.18]
+    DockedSearchBar: [0.51, 0.32]
+    Field: [0.51, 0.21]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Home
@@ -113,8 +113,8 @@ quadrantChart
     Home: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuLinkItem: [0.49, 0.97]
     RouterLinkStub: [0.49, 0.91]
-    Link · repo/ssr-testing: [0.45, 0.60]
-    Link · repo/ssr-testing: [0.45, 0.60]
+    Link · repo/ssr-testing: [0.45, 0.62]
+    Link · repo/ssr-testing: [0.45, 0.62]
     LinkBox.Link: [0.45, 0.97]
     TextLink: [0.45, 0.97]
     A11yCard: [0.42, 0.66]
@@ -127,9 +127,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has an icon in text and text. Not found in this one: what it is for. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has an icon in text and text. Not found in this one: what it is for. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both have a link that can show content and go somewhere. | Only this one can appear only sometimes, and has an icon in text. Not found in this one: what it is for. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both have a link that can show content and go somewhere. | Only this one can appear only sometimes, and has an icon in text. Not found in this one: what it is for. |
-| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both have a link that can show content and go somewhere. | Only this one can appear only sometimes, and has an icon in text. Not found in this one: what it is for. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both have a link that can show content and go somewhere. | Only this one can appear only sometimes, and has an icon in text. Not found in this one: what it is for. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both have a link that can show content and go somewhere. | Only this one can appear only sometimes, and has an icon in text. Not found in this one: what it is for. |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both have a link that can show content and go somewhere. | Only this one can appear only sometimes, and has an icon in text. Not found in this one: what it is for. |
 | [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both have a link that can show content and go somewhere. | Only this one can appear only sometimes, and has an icon in text. Only TextLink has room for content in a link. Not found in this one: what it is for. |
 | [A11yCard](../rhodist-pilot-spark-web/spark-a11ycard.md) | spark | React | 59.7 | Both have a link that can show content and go somewhere, and have text. | Only this one can appear only sometimes, and has a link and an icon in text. Only A11yCard has a button in a region, text in a region and room for content in a link. Not found in this one: what it is for. |
 | [A11yTextLink](../rhodist-pilot-spark-web/spark-a11ytextlink.md) | spark | React | 54.6 | Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link and an icon in text. Only A11yTextLink has text that can show content, and has text in a region and room for content in a link. Not found in this one: what it is for. |

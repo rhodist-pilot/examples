@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Title
@@ -93,13 +93,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Title: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionHeader · base-ui/react: [0.29, 0.62]
-    AccordionHeader · radix-ui/react-accordion: [0.29, 0.47]
+    AccordionHeader · base-ui/react: [0.29, 0.64]
+    AccordionHeader · radix-ui/react-accordion: [0.29, 0.48]
     AlertDialog.Title: [0.29, 0.51]
     AlertDialogTitle: [0.29, 0.49]
     Dialog.Title: [0.29, 0.51]
-    DialogTitle · base-ui/react: [0.29, 0.59]
-    DialogTitle · radix-ui/react-dialog: [0.29, 0.49]
+    DialogTitle · base-ui/react: [0.29, 0.60]
+    DialogTitle · radix-ui/react-dialog: [0.29, 0.50]
     Drawer.Title: [0.29, 0.51]
 ```
 
@@ -107,13 +107,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 81.3 | Both are headings. Both have a heading. | Only AccordionHeader · @base-ui/react has a heading that can show content. |
-| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.0 | Both are headings. Both have a heading. | Only AccordionHeader · @radix-ui/react-accordion has a heading that can show content. |
+| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 82.3 | Both are headings. Both have a heading. | Only AccordionHeader · @base-ui/react has a heading that can show content. |
+| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.9 | Both are headings. Both have a heading. | Only AccordionHeader · @radix-ui/react-accordion has a heading that can show content. |
 | [AlertDialog.Title](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading. | Only AlertDialog.Title has a heading that can show content. |
 | [AlertDialogTitle](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are headings. Both have a heading. | Only AlertDialogTitle has a heading that can show content. |
 | [Dialog.Title](../rhodist-pilot-spark-web/spark-ui-components-dialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading. | Only Dialog.Title has a heading that can show content. |
-| [DialogTitle · @base-ui/react](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 79.2 | Both are headings. Both have a heading. | Only DialogTitle · @base-ui/react has a heading that can show content. |
-| [DialogTitle · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 73.2 | Both are headings. Both have a heading. | Only DialogTitle · @radix-ui/react-dialog has a heading that can show content. |
+| [DialogTitle · @base-ui/react](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 80.3 | Both are headings. Both have a heading. | Only DialogTitle · @base-ui/react has a heading that can show content. |
+| [DialogTitle · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 74.2 | Both are headings. Both have a heading. | Only DialogTitle · @radix-ui/react-dialog has a heading that can show content. |
 | [Drawer.Title](../rhodist-pilot-spark-web/spark-ui-components-drawer-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading. | Only Drawer.Title has a heading that can show content. |
 
 ## What could not be checked

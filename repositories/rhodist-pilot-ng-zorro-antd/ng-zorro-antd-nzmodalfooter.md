@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzModalFooter
@@ -102,7 +102,7 @@ quadrantChart
     FilledIconButton: [0.44, 0.62]
     IconButton: [0.44, 0.62]
     AppButton: [0.44, 0.26]
-    ToastClose: [0.43, 0.57]
+    ToastClose: [0.43, 0.60]
     NzPopconfirm: [0.41, 0.37]
 ```
 
@@ -116,5 +116,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FilledIconButton](../rhodist-pilot-spark-android/spark-fillediconbutton.md) | spark | Jetpack Compose | 86.9 | Both have a button that can be disabled, show content and be pressed. | Only this one can appear only sometimes, and has a button that can be hidden. Only FilledIconButton has room for content in a button. Not found in this one: what it is for. |
 | [IconButton](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) | spark | Jetpack Compose | 86.9 | Both have a button that can be disabled, show content and be pressed. | Only this one can appear only sometimes, and has a button that can be hidden. Only IconButton has room for content in a button. Not found in this one: what it is for. |
 | [AppButton](../rhodist-pilot-acme-storefront/acme-storefront-appbutton.md) | @acme/storefront | Vue | 65.4 | Both can appear only sometimes, and have a button that can be disabled, show content and be pressed. | Only this one has a button that can be hidden. Only AppButton has text in a button and room for content in a button. Not found in this one: what it is for. |
-| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 84.0 | Both have a button that can be hidden, show content and be pressed. | Only this one can appear only sometimes, and has a button that can be disabled. Only ToastClose has a button that can react to focus. Not found in this one: what it is for. |
+| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 85.5 | Both have a button that can be hidden, show content and be pressed. | Only this one can appear only sometimes, and has a button that can be disabled. Only ToastClose has a button that can react to focus. Not found in this one: what it is for. |
 | [NzPopconfirm](ng-zorro-antd-nzpopconfirm.md) | ng-zorro-antd | Angular | 71.6 | Both can appear only sometimes, and have a button that can be disabled, show content and be pressed. | Only this one has a button that can be hidden. Only NzPopconfirm can appear elsewhere on the page, and has text. Not found in either: what it is for. |

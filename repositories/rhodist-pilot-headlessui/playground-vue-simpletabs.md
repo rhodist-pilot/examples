@@ -26,7 +26,7 @@ very similar components:
   - TabsInDialog
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SimpleTabs
@@ -111,7 +111,7 @@ quadrantChart
     Tab · headlessui/vue: [0.39, 0.93]
     NzTabs: [0.36, 0.72]
     TabsTrigger · bits-ui: [0.36, 0.71]
-    TabsTrigger · radix-ui/react-tabs: [0.30, 0.82]
+    TabsTrigger · radix-ui/react-tabs: [0.30, 0.84]
     A11yTabs: [0.28, 0.43]
     Tab · acme/react: [0.28, 0.55]
 ```
@@ -125,6 +125,6 @@ The most similar is TabsInDialog. Further right is more similar; higher scores m
 | [Tab · @headlessui/vue](headlessui-vue-tab.md) | @headlessui/vue | Vue | 84.9 | Both have a tab that can respond to keys, take focus, show content and control another part. | This one is a button and Tab · @headlessui/vue is a tab. Only this one has a tab list that can run in a set direction and show content, and has a tab panel that can take focus. |
 | [NzTabs](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztabs.md) | ng-zorro-antd | Angular | 71.8 | Both have a tab list that can show content, and have a tab that can take focus, show content and control another part. | Only this one has a tab list that can run in a set direction, and has a tab panel that can take focus and be hidden. Only NzTabs has a button that can be hidden and react to hover, and has a list item that can be pressed. Not found in NzTabs: what it is for. |
 | [TabsTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabstrigger.md) | bits-ui | Svelte | 71.7 | Both have a tab that can respond to keys, take focus, show content and control another part. | This one is a button and TabsTrigger · bits-ui is a tab. Only this one has a tab list that can run in a set direction and show content, and has a tab panel that can take focus. Only TabsTrigger · bits-ui has a tab that can react to focus, and has room for content in a tab and room for content. |
-| [TabsTrigger · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabstrigger.md) | @radix-ui/react-tabs | React | 78.2 | Both have a tab that can respond to keys, show content, control another part and be disabled. | This one is a button and TabsTrigger · @radix-ui/react-tabs is a tab. Only this one has a tab list that can run in a set direction and show content, and has a tab panel that can take focus. Only TabsTrigger · @radix-ui/react-tabs has a tab that can react to focus, and has text that can react to focus and respond to keys. |
+| [TabsTrigger · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabstrigger.md) | @radix-ui/react-tabs | React | 79.5 | Both have a tab that can respond to keys, show content, control another part and be disabled. | This one is a button and TabsTrigger · @radix-ui/react-tabs is a tab. Only this one has a tab list that can run in a set direction and show content, and has a tab panel that can take focus. Only TabsTrigger · @radix-ui/react-tabs has a tab that can react to focus, and has text that can react to focus and respond to keys. |
 | [A11yTabs](../rhodist-pilot-spark-web/spark-a11ytabs.md) | spark | React | 54.6 | Both have a tab panel that can take focus and be hidden, and have a tab that can show content and control another part. | This one is a button and A11yTabs is a region. Only this one has a tab list that can run in a set direction and show content, and has a tab that can respond to keys. Only A11yTabs has a tab that can react to focus, has a tab panel that can show content, and has a button that can announce changes. |
 | [Tab · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tab.md) | @acme/react | React | 62.0 | Both have a tab that can take focus, show content, control another part and be pressed. | This one is a button and Tab · @acme/react is a tab. Only this one has a tab list that can run in a set direction, has a tab that can respond to keys, and has a tab panel that can take focus. Only Tab · @acme/react has room for content in a tab. |

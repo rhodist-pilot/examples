@@ -5,10 +5,9 @@ source: checkbox/root/CheckboxRoot.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 80.78
+score: 82.02
 findings:
   - component description
-  - composed content
   - few inputs
   - few runtime dependencies
   - form integration
@@ -23,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CheckboxRoot
@@ -38,7 +37,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title CheckboxRoot
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["CheckboxRoot"]{0.9286, 1.0000, 0.8111, 0.5414, 0.8572, 0.6658, 1.0000, 0.4737, 0.6000, 1.0000}
+  curve c["CheckboxRoot"]{0.9286, 1.0000, 0.8111, 0.5414, 0.8572, 0.6658, 1.0000, 0.4737, 0.8000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -57,11 +56,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: aria-labelledby. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
-
 #### Code Quality
 
 - **Complexity.** The most complex function has a cyclomatic complexity of 66. Extract conditions into named helpers, or decompose the function. _Effort: medium._
@@ -71,6 +65,10 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
   - `CheckboxRoot.mjs:42`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `CheckboxRoot.mjs:54`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
   - `CheckboxRoot.mjs:59`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+
+#### Composition & Integration
+
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
 #### API Design
 
@@ -103,14 +101,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CheckboxRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    Checkbox · bits-ui: [0.68, 0.35]
-    CheckboxBubbleInput: [0.62, 0.26]
-    SwitchBubbleInput: [0.62, 0.27]
-    CheckboxTrigger: [0.58, 0.28]
-    Tag.CheckableTagGroup: [0.50, 0.47]
-    Tag.CheckableTag: [0.50, 0.47]
-    BodyCheckbox: [0.47, 0.18]
-    Checkbox · naive-ui: [0.47, 0.24]
+    Checkbox · bits-ui: [0.68, 0.33]
+    CheckboxBubbleInput: [0.62, 0.24]
+    SwitchBubbleInput: [0.62, 0.25]
+    CheckboxTrigger: [0.58, 0.25]
+    Tag.CheckableTagGroup: [0.50, 0.45]
+    Tag.CheckableTag: [0.50, 0.45]
+    BodyCheckbox: [0.47, 0.16]
+    Checkbox · naive-ui: [0.47, 0.22]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

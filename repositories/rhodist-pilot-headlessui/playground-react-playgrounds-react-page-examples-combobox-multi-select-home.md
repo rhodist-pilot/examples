@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Home
@@ -129,11 +129,11 @@ quadrantChart
     Home · playground-react: [0.74, 0.53]
     App: [0.45, 0.55]
     Form · naive-ui: [0.36, 0.75]
-    Form · next: [0.35, 0.81]
+    Form · next: [0.35, 0.83]
     Form · base-ui/react: [0.34, 0.97]
     RadioGroupFormResetTest: [0.32, 0.97]
     MultiSelect: [0.30, 0.65]
-    Form · radix-ui/react-form: [0.30, 0.91]
+    Form · radix-ui/react-form: [0.30, 0.94]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -143,8 +143,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) | playground-react | React | 48.9 | Both are forms. Both can be read-only and appear elsewhere on the page, have an icon that can be pressed, and have a form that can submit a form. | — |
 | [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | playground-react | React | 50.4 | Both are forms. Both can be read-only and appear elsewhere on the page, have a form that can submit a form, and have text that can show content. | Only this one has an icon that can be pressed, and has room for content in a form. Only App has a link that can open somewhere else and go somewhere, and has a link in a group. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both are forms. Both can show content, have a form that can submit a form, and have room for content in a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · naive-ui has a form that can show content. |
-| [Form · next](../vercel-next-js/next-form.md) | next | React | 66.1 | Both are forms. Both can appear only sometimes and show content, and have a form that can submit a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · next has a form that can show content. |
+| [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both are forms. Both can appear only sometimes and show content, and have a form that can submit a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · next has a form that can show content. |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · @base-ui/react has a form that can show content. |
 | [RadioGroupFormResetTest](../rhodist-pilot-bits-ui/tests-radiogroupformresettest.md) | tests | Svelte | 75.6 | Both are forms. Both can be pressed, have text that can show content, and have a button in a form and text in a form. | Only this one can be read-only, has an icon that can be pressed, and has a form that can submit a form. Only RadioGroupFormResetTest has a button that can be pressed. |
 | [MultiSelect](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | playground-vue | Vue | 56.5 | Both are forms. Both have an icon that can be pressed, have a form that can submit a form, have text that can show content, and have a button in a form. | Only this one can be read-only, appear elsewhere on the page and be hidden. Only MultiSelect has a list box that can track an active item, run in a set direction and respond to keys. |
-| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 72.1 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · @radix-ui/react-form has a form that can reset a form and show content. |
+| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 73.7 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · @radix-ui/react-form has a form that can reset a form and show content. |

@@ -23,7 +23,7 @@ very similar components:
   - Slider
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SliderRoot
@@ -93,10 +93,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SliderRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    CheckboxGroup: [0.84, 0.46]
+    CheckboxGroup: [0.84, 0.49]
     MenuFilterGroup: [0.84, 0.45]
-    MenuGroupPlain: [0.84, 0.33]
-    SelectGroup: [0.84, 0.52]
+    MenuGroupPlain: [0.84, 0.35]
+    SelectGroup: [0.84, 0.53]
     Slider: [0.81, 0.52]
     BadgeGroup: [0.79, 0.45]
     ChipGroup: [0.79, 0.58]
@@ -107,10 +107,10 @@ The most similar is CheckboxGroup. Further right is more similar; higher scores 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CheckboxGroup](base-ui-react-checkboxgroup.md) | @base-ui/react | React | 79.5 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [CheckboxGroup](base-ui-react-checkboxgroup.md) | @base-ui/react | React | 81.0 | Both are groups. Both have a group that can carry a label and show content. | — |
 | [MenuFilterGroup](base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both are groups. Both have a group that can carry a label and show content. | — |
-| [MenuGroupPlain](base-ui-react-menugroupplain.md) | @base-ui/react | React | 71.6 | Both are groups. Both have a group that can carry a label and show content. | — |
-| [SelectGroup](base-ui-react-selectgroup.md) | @base-ui/react | React | 82.8 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [MenuGroupPlain](base-ui-react-menugroupplain.md) | @base-ui/react | React | 72.6 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [SelectGroup](base-ui-react-selectgroup.md) | @base-ui/react | React | 83.8 | Both are groups. Both have a group that can carry a label and show content. | — |
 | [Slider](../rhodist-pilot-spark-web/spark-ui-components-slider.md) | @spark-ui/components | React | 83.2 | Both are groups. Both have a group that can carry a label and show content. | Only Slider has room for content. |
 | [BadgeGroup](../rhodist-pilot-known-components/fixture-feature-react-wrapper-badgegroup.md) | @fixture/feature-react-wrapper | React | 78.5 | Both are groups. Both have a group that can carry a label and show content. | Only BadgeGroup has room for content in a group. |
 | [ChipGroup](../rhodist-pilot-known-components/fixture-feature-vue-indirection-chipgroup.md) | @fixture/feature-vue-indirection | Vue | 86.3 | Both are groups. Both have a group that can carry a label and show content. | Only ChipGroup has room for content in a group. |

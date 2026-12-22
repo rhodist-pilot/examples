@@ -5,10 +5,9 @@ source: scroll-area/root/ScrollAreaRoot.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 76.32
+score: 77.24
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -18,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollAreaRoot
@@ -33,7 +32,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ScrollAreaRoot
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ScrollAreaRoot"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.6667, 1.0000, 0.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ScrollAreaRoot"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.6667, 1.0000, 0.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -64,10 +63,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
   - `ScrollAreaRoot.mjs:46`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `ScrollAreaRoot.mjs:48`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -94,20 +89,20 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ScrollAreaRoot: [0.93, 0.50] radius: 8, color: #1a7f37
     ContextMenuTrigger: [0.27, 0.48]
-    App: [0.24, 0.14]
-    Checkbox: [0.24, 0.56]
-    Group: [0.24, 0.48]
-    Transfer.List: [0.24, 0.48]
-    ScrollBar: [0.22, 0.37]
-    Mermaid: [0.21, 0.45]
-    Popup: [0.21, 0.28]
+    App: [0.24, 0.13]
+    Checkbox: [0.24, 0.55]
+    Group: [0.24, 0.47]
+    Transfer.List: [0.24, 0.46]
+    ScrollBar: [0.22, 0.36]
+    Mermaid: [0.21, 0.43]
+    Popup: [0.21, 0.26]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed and show content. | Only ContextMenuTrigger can appear only sometimes. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed and show content. | Only ContextMenuTrigger can appear only sometimes. Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and show content. | Only App can appear only sometimes. Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed and show content. | Only Checkbox can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and show content. | Only Group can appear only sometimes, and has room for content in text. Not found in either: what it is for. |

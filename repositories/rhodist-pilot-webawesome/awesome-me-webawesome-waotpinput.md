@@ -31,7 +31,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaOtpInput
@@ -115,7 +115,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     WaOtpInput: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOTP: [0.61, 0.64]
-    OTPFieldRoot: [0.51, 0.64]
+    OTPFieldRoot: [0.51, 0.66]
     WaTextarea: [0.44, 0.48]
     A11yInputOTP: [0.44, 0.26]
     NumberFieldInput: [0.36, 0.59]
@@ -129,7 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [InputOTP](../rhodist-pilot-spark-web/spark-ui-components-inputotp.md) | @spark-ui/components | React | 82.3 | Both are groups. Both have a group that can be pressed, and have a text field that can react to pasting, carry a description and ask for a kind of keyboard. | Only this one has a group that can carry a label, and has text that can be hidden and show content. Only InputOTP has a text field that can react to copying and check a pattern, and has a group that can carry a description. |
-| [OTPFieldRoot](../mui-base-ui/base-ui-react-otpfieldroot.md) | @base-ui/react | React | 82.4 | Both are groups. Both have a text field that can be required, ask for a kind of keyboard and suggest entries, and have a group that can carry a label. | Only this one has a group that can be pressed, and has a text field that can react to pasting and carry a description. Only OTPFieldRoot has a group that can carry a description, and has a text field that can check a pattern and be hidden. |
+| [OTPFieldRoot](../mui-base-ui/base-ui-react-otpfieldroot.md) | @base-ui/react | React | 83.6 | Both are groups. Both have a text field that can be required, ask for a kind of keyboard and suggest entries, and have a group that can carry a label. | Only this one has a group that can be pressed, and has a text field that can react to pasting and carry a description. Only OTPFieldRoot has a group that can carry a description, and has a text field that can check a pattern and be hidden. |
 | [WaTextarea](awesome-me-webawesome-watextarea.md) | @awesome.me/webawesome | Lit | 72.9 | Both have a text field that can be required, carry a description, ask for a kind of keyboard and suggest entries. | This one is a group and WaTextarea is a text field. Only this one has a group that can be pressed, and has a text field that can react to pasting and respond to keys. Only WaTextarea has a text field that can work in a form, set how many lines it shows and show a hint. |
 | [A11yInputOTP](../rhodist-pilot-spark-web/spark-a11yinputotp.md) | spark | React | 59.7 | Both have a group that can be pressed, and have a text field that can react to pasting, carry a description and ask for a kind of keyboard. | This one is a group and A11yInputOTP is a region. Only this one has a group that can carry a label, and has room for content in text and text. Only A11yInputOTP has a text field that can react to copying and check a pattern, and has a group that can carry a description. |
 | [NumberFieldInput](../mui-base-ui/base-ui-react-numberfieldinput.md) | @base-ui/react | React | 79.4 | Both have a text field that can react to pasting, be required, ask for a kind of keyboard and suggest entries. | This one is a group and NumberFieldInput is a text field. Only this one has a group that can be pressed, and has a text field that can carry a description and limit its length. Only NumberFieldInput has a text field that can be marked invalid. |

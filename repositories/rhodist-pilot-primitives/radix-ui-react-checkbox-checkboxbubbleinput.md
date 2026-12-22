@@ -28,7 +28,7 @@ very similar components:
   - SwitchBubbleInput
 component version: 1.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CheckboxBubbleInput
@@ -111,7 +111,7 @@ quadrantChart
     CheckboxBubbleInput: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchBubbleInput: [0.91, 0.51]
     Checkbox · bits-ui: [0.65, 0.59]
-    CheckboxRoot: [0.62, 0.74]
+    CheckboxRoot: [0.62, 0.76]
     CheckboxTrigger: [0.59, 0.52]
     WaCheckbox: [0.58, 0.63]
     NzCheckbox: [0.49, 0.61]
@@ -125,7 +125,7 @@ The most similar is SwitchBubbleInput. Further right is more similar; higher sco
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SwitchBubbleInput](radix-ui-react-switch-switchbubbleinput.md) | @radix-ui/react-switch | React | 67.0 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Not found in either: what it is made of. |
 | [Checkbox · bits-ui](../rhodist-pilot-bits-ui/bits-ui-checkbox.md) | bits-ui | Svelte | 71.8 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Only Checkbox · bits-ui has a checkbox that can show content and be read-only, and has a text field that can be hidden. Not found in this one: what it is made of. |
-| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 80.8 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Only CheckboxRoot has a checkbox that can show content, react to focus and be read-only. Not found in this one: what it is made of. |
+| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 82.0 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Only CheckboxRoot has a checkbox that can show content, react to focus and be read-only. Not found in this one: what it is made of. |
 | [CheckboxTrigger](radix-ui-react-checkbox-checkboxtrigger.md) | @radix-ui/react-checkbox | React | 67.3 | Both are checkboxes. Both have a checkbox that can be required, be disabled, hold a value and be pressed. | Only this one has a checkbox that can work in a form, be hidden and take focus. Only CheckboxTrigger has a checkbox that can show content and respond to keys. Not found in this one: what it is made of. |
 | [WaCheckbox](../rhodist-pilot-webawesome/awesome-me-webawesome-wacheckbox.md) | @awesome.me/webawesome | Lit | 74.2 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be disabled and hold a value. | Only this one has a checkbox that can be hidden, take focus and change a value. Only WaCheckbox has a checkbox that can carry a description and carry a label, and has text that can show content. Not found in this one: what it is made of. |
 | [NzCheckbox](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcheckbox.md) | ng-zorro-antd | Angular | 73.1 | Both are checkboxes. Both have a checkbox that can work in a form, be disabled, change a value and be on or off. | Only this one has a checkbox that can be required, be hidden and hold a value. Only NzCheckbox has a checkbox that can take focus when shown, and has text that can show content. Not found in this one: what it is made of. |

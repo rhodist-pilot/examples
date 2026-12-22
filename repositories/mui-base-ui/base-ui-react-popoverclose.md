@@ -5,10 +5,9 @@ source: popover/close/PopoverClose.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 85.69
+score: 87.23
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - input documentation
@@ -24,7 +23,7 @@ very similar components:
   - Button · playground-react
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverClose
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title PopoverClose
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["PopoverClose"]{1.0000, 1.0000, 0.8800, 0.4571, 0.8572, 1.0000, 1.0000, 0.4000, 0.7500, 1.0000}
+  curve c["PopoverClose"]{1.0000, 1.0000, 0.8800, 0.4571, 0.8572, 1.0000, 1.0000, 0.4000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -57,10 +56,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: disabled. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Performance
 
@@ -86,12 +81,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PopoverClose: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Action: [0.80, 0.41]
-    AlertDialog.Cancel: [0.80, 0.41]
-    AlertDialogAction: [0.80, 0.29]
-    AlertDialogCancel: [0.80, 0.29]
+    AlertDialog.Action: [0.80, 0.39]
+    AlertDialog.Cancel: [0.80, 0.39]
+    AlertDialogAction: [0.80, 0.27]
+    AlertDialogCancel: [0.80, 0.27]
     Button · base-ui/react: [0.80, 0.52]
-    Button · playground-react: [0.80, 0.06]
+    Button · playground-react: [0.80, 0.03]
     Button · repo/ssr-testing: [0.80, 0.08]
     Button · repo/ssr-testing: [0.80, 0.08]
 ```
@@ -104,10 +99,10 @@ The most similar is AlertDialog.Action. Further right is more similar; higher sc
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogAction](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogCancel](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @base-ui/react](base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @base-ui/react](base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [Button · playground-react](../rhodist-pilot-headlessui/playground-react-button.md) | playground-react | React | 59.1 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
 
 ## What could not be checked
 

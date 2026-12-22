@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Rate
@@ -93,7 +93,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Rate: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuTrigger: [0.32, 0.65]
+    ContextMenuTrigger: [0.32, 0.67]
     App: [0.28, 0.31]
     Checkbox: [0.28, 0.73]
     Group: [0.28, 0.65]
@@ -107,7 +107,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |

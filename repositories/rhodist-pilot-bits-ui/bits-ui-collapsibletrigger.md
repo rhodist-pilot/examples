@@ -24,7 +24,7 @@ very similar components:
   - DialogTrigger
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CollapsibleTrigger
@@ -90,10 +90,10 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     CollapsibleTrigger · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogTrigger: [0.77, 0.50]
-    DropdownMenuTrigger: [0.70, 0.70]
+    DropdownMenuTrigger: [0.70, 0.72]
     AccordionTrigger · bits-ui: [0.70, 0.51]
     AccordionTrigger · radix-ui/react-accordion: [0.70, 0.64]
-    CollapsibleTrigger · radix-ui/react-collapsible: [0.70, 0.66]
+    CollapsibleTrigger · radix-ui/react-collapsible: [0.70, 0.68]
     NavigationMenuTrigger: [0.63, 0.58]
     PaginationNextButton: [0.62, 0.51]
     PaginationPrevButton: [0.62, 0.51]
@@ -104,10 +104,10 @@ The most similar is DialogTrigger. Further right is more similar; higher scores 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [DialogTrigger](bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only DialogTrigger has a button that can open a popup. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has room for content in a button and room for content. Only DropdownMenuTrigger has a button that can open a popup. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has room for content in a button and room for content. Only DropdownMenuTrigger has a button that can open a popup. |
 | [AccordionTrigger · bits-ui](bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can open and close, respond to keys, be disabled and show content. | Only this one has a button that can control another part. Only AccordionTrigger · bits-ui has a button that can take focus. |
 | [AccordionTrigger · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordiontrigger.md) | @radix-ui/react-accordion | React | 75.1 | Both are buttons. Both have a button that can control another part, open and close, be disabled and show content. | Only this one can appear only sometimes, has a button that can respond to keys, and has room for content in a button. |
-| [CollapsibleTrigger · @radix-ui/react-collapsible](../rhodist-pilot-primitives/radix-ui-react-collapsible-collapsibletrigger.md) | @radix-ui/react-collapsible | React | 76.3 | Both are buttons. Both have a button that can control another part, open and close, be disabled and show content. | Only this one can appear only sometimes, has a button that can respond to keys, and has room for content in a button. |
+| [CollapsibleTrigger · @radix-ui/react-collapsible](../rhodist-pilot-primitives/radix-ui-react-collapsible-collapsibletrigger.md) | @radix-ui/react-collapsible | React | 77.6 | Both are buttons. Both have a button that can control another part, open and close, be disabled and show content. | Only this one can appear only sometimes, has a button that can respond to keys, and has room for content in a button. |
 | [NavigationMenuTrigger](bits-ui-navigationmenutrigger.md) | bits-ui | Svelte | 71.3 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only NavigationMenuTrigger has a button that can react to hover and take focus, and has text that can control another part. |
 | [PaginationNextButton](bits-ui-paginationnextbutton.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, be disabled, show content and be pressed. | Only this one has a button that can control another part and open and close. |
 | [PaginationPrevButton](bits-ui-paginationprevbutton.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, be disabled, show content and be pressed. | Only this one has a button that can control another part and open and close. |

@@ -5,10 +5,9 @@ source: packages/react/menubar/src/menubar.tsx
 framework: React
 written or installed: written
 owner: none
-score: 78.11
+score: 79.45
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -23,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenubarTrigger
@@ -38,7 +37,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title MenubarTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MenubarTrigger"]{1.0000, 1.0000, 0.9000, 0.0714, 0.7692, 0.5000, 0.8681, 1.0000, 0.5000, 0.7500, 1.0000}
+  curve c["MenubarTrigger"]{1.0000, 1.0000, 0.9000, 0.0714, 0.7692, 0.5000, 0.8681, 1.0000, 0.5000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -63,10 +62,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Testing
 
@@ -102,14 +97,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenubarTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuItem: [0.62, 0.38]
-    ContextMenuSubTrigger: [0.62, 0.38]
-    DropdownMenuItem: [0.62, 0.40]
-    DropdownMenuSubTrigger: [0.62, 0.40]
-    MenubarItem: [0.62, 0.36]
-    MenubarSubTrigger: [0.62, 0.36]
-    MenuItem: [0.62, 0.28]
-    MenuSubTrigger: [0.62, 0.22]
+    ContextMenuItem: [0.62, 0.35]
+    ContextMenuSubTrigger: [0.62, 0.35]
+    DropdownMenuItem: [0.62, 0.37]
+    DropdownMenuSubTrigger: [0.62, 0.37]
+    MenubarItem: [0.62, 0.34]
+    MenubarSubTrigger: [0.62, 0.34]
+    MenuItem: [0.62, 0.26]
+    MenuSubTrigger: [0.62, 0.20]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

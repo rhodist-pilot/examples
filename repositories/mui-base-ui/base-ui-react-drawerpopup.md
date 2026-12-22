@@ -5,10 +5,9 @@ source: drawer/popup/DrawerPopup.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 73.76
+score: 74.72
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -19,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DrawerPopup
@@ -34,7 +33,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title DrawerPopup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["DrawerPopup"]{0.5000, 1.0000, 0.8000, 0.5714, 0.8572, 0.6600, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["DrawerPopup"]{0.5000, 1.0000, 0.8000, 0.5714, 0.8572, 0.6600, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -66,10 +65,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
   - `DrawerPopup.mjs:119`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `DrawerPopup.mjs:120`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -97,25 +92,25 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     DrawerPopup: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverPopup: [0.28, 0.60]
-    RadioGroup: [0.28, 0.64]
-    WaCheckboxGroup: [0.26, 0.58]
-    AlertDialog.Content: [0.26, 0.56]
-    Dialog.Content: [0.26, 0.63]
+    RadioGroup: [0.28, 0.63]
+    WaCheckboxGroup: [0.26, 0.56]
+    AlertDialog.Content: [0.26, 0.54]
+    Dialog.Content: [0.26, 0.62]
     DialogPopup: [0.26, 0.54]
-    Drawer.Content: [0.26, 0.62]
-    CheckboxGroup: [0.19, 0.66]
+    Drawer.Content: [0.26, 0.60]
+    CheckboxGroup: [0.19, 0.64]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [PopoverPopup](base-ui-react-popoverpopup.md) | @base-ui/react | React | 79.6 | Both can carry a description, respond to keys, carry a label and show content. | Only this one can be hidden. Not found in this one: what it is for. |
+| [PopoverPopup](base-ui-react-popoverpopup.md) | @base-ui/react | React | 80.6 | Both can carry a description, respond to keys, carry a label and show content. | Only this one can be hidden. Not found in this one: what it is for. |
 | [RadioGroup](../rhodist-pilot-headlessui/headlessui-vue-radiogroup.md) | @headlessui/vue | Vue | 82.3 | Both can carry a description, respond to keys, carry a label and show content. | Only this one can be hidden. Not found in this one: what it is for. |
 | [WaCheckboxGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-wacheckboxgroup.md) | @awesome.me/webawesome | Lit | 78.5 | Both can carry a description, be hidden, carry a label and show content. | Only this one can respond to keys. Only WaCheckboxGroup has text in a group and room for content in a group. Not found in this one: what it is for. |
 | [AlertDialog.Content](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-content.md) | @spark-ui/components | React | 77.4 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in this one: what it is for. |
 | [Dialog.Content](../rhodist-pilot-spark-web/spark-ui-components-dialog-content.md) | @spark-ui/components | React | 81.6 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in this one: what it is for. |
-| [DialogPopup](base-ui-react-dialogpopup.md) | @base-ui/react | React | 76.4 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in either: what it is for. |
+| [DialogPopup](base-ui-react-dialogpopup.md) | @base-ui/react | React | 77.3 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in either: what it is for. |
 | [Drawer.Content](../rhodist-pilot-spark-web/spark-ui-components-drawer-content.md) | @spark-ui/components | React | 81.0 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in this one: what it is for. |
 | [CheckboxGroup](../rhodist-pilot-spark-web/spark-ui-components-checkboxgroup.md) | @spark-ui/components | React | 83.2 | Both can carry a description, carry a label and show content. | Only this one can respond to keys and be hidden. Only CheckboxGroup has room for content in a group. Not found in this one: what it is for. |
 

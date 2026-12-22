@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.8.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # InputNumber
@@ -101,7 +101,7 @@ quadrantChart
     InputNumber: [0.93, 0.50] radius: 8, color: #1a7f37
     NzInputNumber: [0.59, 0.46]
     WaNumberInput: [0.53, 0.53]
-    NumberFieldRoot: [0.49, 0.73]
+    NumberFieldRoot: [0.49, 0.75]
     StepperConfigurationItemView: [0.45, 0.53]
     Stepper: [0.41, 0.63]
     NzColorFormat: [0.35, 0.43]
@@ -115,7 +115,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzInputNumber](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both are number fields. Both have a number field that can suggest entries, be disabled, be read-only and move in steps. | Only this one can react to focus, and has a button that can take focus and carry a label. Only NzInputNumber has a number field that can scroll and show a hint, and has text that can show content. |
 | [WaNumberInput](../rhodist-pilot-webawesome/awesome-me-webawesome-wanumberinput.md) | @awesome.me/webawesome | Lit | 76.5 | Both are number fields. Both have a number field that can suggest entries, be disabled, be read-only and move in steps. | Only this one can react to focus and react to hover, and has a button that can respond to keys. Only WaNumberInput has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. |
-| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 88.6 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can suggest entries, and has a button that can respond to keys and take focus. Only NumberFieldRoot has a number field that can be hidden, take focus and work in a form. Not found in NumberFieldRoot: what it is made of. |
+| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 89.9 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can suggest entries, and has a button that can respond to keys and take focus. Only NumberFieldRoot has a number field that can be hidden, take focus and work in a form. Not found in NumberFieldRoot: what it is made of. |
 | [StepperConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-stepperconfigurationitemview.md) | SparkDemo | SwiftUI | 76.7 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only this one has a number field that can suggest entries, be disabled and be read-only. |
 | [Stepper](../rhodist-pilot-spark-web/spark-ui-components-stepper.md) | @spark-ui/components | React | 82.7 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can suggest entries, and has a button that can respond to keys and take focus. Only Stepper has a number field that can be hidden, take focus and work in a form. |
 | [NzColorFormat](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcolorformat.md) | ng-zorro-antd | Angular | 70.3 | Both have a number field that can suggest entries, be disabled, be read-only and move in steps. | This one is a number field and NzColorFormat is a text field. Only this one can react to focus. Only NzColorFormat has a number field that can scroll and show a hint, and has a text field that can suggest entries. |

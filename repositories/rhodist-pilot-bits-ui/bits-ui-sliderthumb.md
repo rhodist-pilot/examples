@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SliderThumb
@@ -92,7 +92,7 @@ quadrantChart
     ItemHolder: [0.35, 0.40]
     NzSlider: [0.34, 0.42]
     FormItemLabel: [0.33, 0.55]
-    ToolbarButton: [0.32, 0.65]
+    ToolbarButton: [0.32, 0.66]
     ScrollingList: [0.30, 0.80]
 ```
 
@@ -106,5 +106,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ItemHolder](../rhodist-pilot-ant-design/antd-itemholder.md) | antd | React | 60.5 | Both can appear only sometimes, have text that can take focus and show content, and have room for content in text. | Only this one has text that can respond to keys. Only ItemHolder has text that can carry a label. Not found in either: what it is for. |
 | [NzSlider](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzslider.md) | ng-zorro-antd | Angular | 61.6 | Both can respond to keys, take focus and appear only sometimes, and have text that can show content. | Only NzSlider can react to hover. Not found in either: what it is for. |
 | [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 69.6 | Both can appear only sometimes, have text that can take focus and show content, and have room for content in text. | Only this one has text that can respond to keys, and has room for content. Only FormItemLabel has text that can carry a label. Not found in either: what it is for. |
-| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both can appear only sometimes, and have text that can respond to keys, take focus and show content. | Only this one has room for content in text and room for content. Only ToolbarButton has text that can react to focus and be pressed, and has a button that can show content. Not found in this one: what it is for. |
+| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both can appear only sometimes, and have text that can respond to keys, take focus and show content. | Only this one has room for content in text and room for content. Only ToolbarButton has text that can react to focus and be pressed, and has a button that can show content. Not found in this one: what it is for. |
 | [ScrollingList](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist.md) | @spark-ui/components | React | 84.4 | Both can show content, have text that can take focus, and have room for content. | Only this one can appear only sometimes, and has text that can respond to keys and show content. Not found in either: what it is for. |

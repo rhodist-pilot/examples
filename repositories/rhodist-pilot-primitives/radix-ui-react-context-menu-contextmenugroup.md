@@ -33,7 +33,7 @@ very similar components:
   - NumberFieldGroup
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ContextMenuGroup
@@ -117,9 +117,9 @@ quadrantChart
     DropdownMenuRadioGroup: [0.75, 0.52]
     MenubarGroup: [0.75, 0.48]
     MenubarRadioGroup: [0.75, 0.48]
-    MenuGroup: [0.75, 0.32]
+    MenuGroup: [0.75, 0.33]
     MenuRadioGroup: [0.75, 0.19]
-    NumberFieldGroup: [0.75, 0.72]
+    NumberFieldGroup: [0.75, 0.73]
 ```
 
 The most similar is ContextMenuRadioGroup. Further right is more similar; higher scores more than this component.
@@ -131,6 +131,6 @@ The most similar is ContextMenuRadioGroup. Further right is more similar; higher
 | [DropdownMenuRadioGroup](radix-ui-react-dropdown-menu-dropdownmenuradiogroup.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both are groups. Both have a group that can show content. | — |
 | [MenubarGroup](radix-ui-react-menubar-menubargroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | — |
 | [MenubarRadioGroup](radix-ui-react-menubar-menubarradiogroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | — |
-| [MenuGroup](radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 59.9 | Both are groups. Both have a group that can show content. | — |
+| [MenuGroup](radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 60.7 | Both are groups. Both have a group that can show content. | — |
 | [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) | @radix-ui/react-menu | React | 51.9 | Both are groups. Both have a group that can show content. | — |
-| [NumberFieldGroup](../mui-base-ui/base-ui-react-numberfieldgroup.md) | @base-ui/react | React | 83.7 | Both are groups. Both have a group that can show content. | — |
+| [NumberFieldGroup](../mui-base-ui/base-ui-react-numberfieldgroup.md) | @base-ui/react | React | 84.6 | Both are groups. Both have a group that can show content. | — |

@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Statistic
@@ -65,7 +65,7 @@ Does not apply to this component: Accessibility.
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, classNames, styles, rootClassName, style, value, valueStyle, valueRender, title, prefix, suffix, loading, onMouseEnter, onMouseLeave, formatter, decimalSeparator, groupSeparator, precision. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, style, valueRender, onMouseEnter, onMouseLeave. _Effort: small._
 
 #### Testing
 

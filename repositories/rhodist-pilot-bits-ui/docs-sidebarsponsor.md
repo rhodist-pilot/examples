@@ -23,7 +23,7 @@ very similar components:
   - SidebarSponsorMobile
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SidebarSponsor
@@ -100,9 +100,9 @@ quadrantChart
     SidebarSponsorMobile: [0.83, 0.50]
     LinkSlottable · repo/ssr-testing: [0.70, 0.43]
     LinkSlottable · repo/ssr-testing: [0.70, 0.43]
-    Link · repo/ssr-testing: [0.53, 0.44]
-    Link · repo/ssr-testing: [0.53, 0.44]
-    LinkBox.Link: [0.53, 0.82]
+    Link · repo/ssr-testing: [0.53, 0.46]
+    Link · repo/ssr-testing: [0.53, 0.46]
+    LinkBox.Link: [0.53, 0.84]
     TextLink: [0.53, 0.89]
     MenuLinkItem: [0.51, 0.95]
 ```
@@ -114,8 +114,8 @@ The most similar is SidebarSponsorMobile. Further right is more similar; higher 
 | [SidebarSponsorMobile](docs-sidebarsponsormobile.md) | docs | Svelte | 59.9 | Both are links. Both have a link that can go somewhere, and have a heading in a link, an icon in a link and text in a link. | — |
 | [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkslottable.md) | @repo/ssr-testing | React | 55.5 | Both are links. Both have a link that can go somewhere, and have text in a link. | Only this one has an icon that can draw a picture, and has a heading in a link and an icon in a link. Only LinkSlottable · @repo/ssr-testing can show content. |
 | [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) | @repo/ssr-testing | React | 55.5 | Both are links. Both have a link that can go somewhere, and have text in a link. | Only this one has an icon that can draw a picture, and has a heading in a link and an icon in a link. Only LinkSlottable · @repo/ssr-testing can show content. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
-| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only LinkBox.Link has a link that can show content. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only LinkBox.Link has a link that can show content. |
 | [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only TextLink has a link that can show content, and has room for content in a link. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both have a link that can go somewhere. | Only this one has a heading in a link, an icon in a link and text in a link. Only MenuLinkItem can appear only sometimes, and has a link that can show content. |

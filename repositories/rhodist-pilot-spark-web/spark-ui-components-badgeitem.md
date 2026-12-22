@@ -24,7 +24,7 @@ very similar components:
   - Badge
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # BadgeItem
@@ -106,12 +106,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     BadgeItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar.OnlineBadge: [0.81, 0.56]
+    Avatar.OnlineBadge: [0.81, 0.57]
     Badge: [0.79, 0.52]
     Toast: [0.47, 0.49]
     ComboboxEmpty: [0.43, 0.64]
     ComboboxStatus: [0.43, 0.64]
-    FilterDropdownEmpty: [0.43, 0.36]
+    FilterDropdownEmpty: [0.43, 0.37]
     MenuEmpty: [0.43, 0.64]
     SliderValue: [0.43, 0.58]
 ```
@@ -120,11 +120,11 @@ The most similar is Avatar.OnlineBadge. Further right is more similar; higher sc
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 81.5 | Both are statuses. Both have a status that can carry a label and show content. | Only Avatar.OnlineBadge can appear only sometimes. |
+| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 82.3 | Both are statuses. Both have a status that can carry a label and show content. | Only Avatar.OnlineBadge can appear only sometimes. |
 | [Badge](spark-ui-components-badge.md) | @spark-ui/components | React | 78.9 | Both are statuses. Both have a status that can carry a label and show content. | Only Badge can appear only sometimes, and has room for content. |
 | [Toast](../rhodist-pilot-known-components/fixture-feature-markdown-outliers-toast.md) | @fixture/feature-markdown-outliers | React | 77.5 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only Toast has room for content in a status. |
 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only ComboboxEmpty has a status that can announce changes. |
 | [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only ComboboxStatus has a status that can announce changes. |
-| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 69.5 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only FilterDropdownEmpty has a status that can announce changes. |
+| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 70.5 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only FilterDropdownEmpty has a status that can announce changes. |
 | [MenuEmpty](../mui-base-ui/base-ui-react-menuempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only MenuEmpty has a status that can announce changes. |
 | [SliderValue](../mui-base-ui/base-ui-react-slidervalue.md) | @base-ui/react | React | 83.1 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only SliderValue has a status that can announce changes. |

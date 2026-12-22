@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SegmentedControl
@@ -95,7 +95,7 @@ quadrantChart
     Rating: [0.38, 0.33]
     NzSegmented: [0.37, 0.30]
     RadioGroup · bits-ui: [0.36, 0.28]
-    RadioGroup · radix-ui/react-radio-group: [0.35, 0.39]
+    RadioGroup · radix-ui/react-radio-group: [0.35, 0.41]
     TypedSegmented: [0.27, 0.33]
     A11yRating: [0.20, 0.09]
 ```
@@ -109,6 +109,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Rating](spark-ui-components-rating.md) | @spark-ui/components | React | 76.6 | Both are radio groups. Both have a radio group that can be marked invalid, be required, carry a description and carry a label. | Only this one has a radio group that can respond to keys and show content, and has room for content in a radio group. Only Rating has a radio group that can react to hover, and has a radio button that can react to hover and carry a label. |
 | [NzSegmented](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzsegmented.md) | ng-zorro-antd | Angular | 75.1 | Both are radio groups. Both can show content, have a radio group that can carry a label, and have room for content in a radio group. | Only this one has a radio group that can be marked invalid, respond to keys and be required. Only NzSegmented can appear only sometimes, has a radio group that can take focus, and has text that can show content. |
 | [RadioGroup · bits-ui](../rhodist-pilot-bits-ui/bits-ui-radiogroup.md) | bits-ui | Svelte | 73.8 | Both are radio groups. Both have a radio group that can be required and show content, and have room for content in a radio group. | Only this one has a radio group that can be marked invalid, respond to keys and carry a description. Only RadioGroup · bits-ui has a radio group that can be read-only and be disabled, and has a text field that can be hidden. |
-| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 80.4 | Both are radio groups. Both have a radio group that can be required and show content. | Only this one has a radio group that can be marked invalid, respond to keys and carry a description. Only RadioGroup · @radix-ui/react-radio-group can react to focus, and has a radio group that can be disabled and run in a set direction. |
+| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 81.8 | Both are radio groups. Both have a radio group that can be required and show content. | Only this one has a radio group that can be marked invalid, respond to keys and carry a description. Only RadioGroup · @radix-ui/react-radio-group can react to focus, and has a radio group that can be disabled and run in a set direction. |
 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) | @rc-component/segmented | React | 76.9 | Both are radio groups. Both can respond to keys and show content, and have a radio group that can carry a label. | Only this one has a radio group that can be marked invalid, respond to keys and be required. Only TypedSegmented has a radio group that can take focus and run in a set direction, and has a radio button that can respond to keys. |
 | [A11yRating](spark-a11yrating.md) | spark | React | 62.5 | Both have a radio group that can be marked invalid, be required, carry a description and carry a label. | This one is a radio group and A11yRating is a region. Only this one has a radio group that can respond to keys and show content, and has room for content in a radio group. Only A11yRating has a radio group that can react to hover, and has a radio button that can react to hover and carry a label. |

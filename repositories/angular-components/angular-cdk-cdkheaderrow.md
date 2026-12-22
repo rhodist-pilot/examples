@@ -20,7 +20,7 @@ very similar components:
   - ComboboxRow
 component version: 22.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CdkHeaderRow
@@ -79,7 +79,7 @@ quadrantChart
     CdkHeaderRow: [0.93, 0.50] radius: 8, color: #1a7f37
     CdkFooterRow: [0.79, 0.50]
     CdkRow: [0.79, 0.50]
-    ComboboxRow: [0.79, 0.63]
+    ComboboxRow: [0.79, 0.65]
     TableRow: [0.74, 0.15]
     Tr · docs: [0.74, 0.15]
     Tr · naive-ui: [0.74, 0.44]
@@ -93,7 +93,7 @@ The most similar is CdkFooterRow. Further right is more similar; higher scores m
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CdkFooterRow](angular-cdk-cdkfooterrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | — |
 | [CdkRow](angular-cdk-cdkrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | — |
-| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 84.0 | Both are rows. Both have a row that can show content. | — |
+| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 85.0 | Both are rows. Both have a row that can show content. | — |
 | [TableRow](../rhodist-pilot-bits-ui/docs-tablerow.md) | docs | Svelte | 55.4 | Both are rows. Both have a row that can show content. | Only TableRow has room for content in a row. |
 | [Tr · docs](../rhodist-pilot-bits-ui/docs-tr.md) | docs | Svelte | 55.4 | Both are rows. Both have a row that can show content. | Only Tr · docs has room for content in a row. |
 | [Tr · naive-ui](../rhodist-pilot-naive-ui/naive-ui-tr.md) | naive-ui | Vue | 72.4 | Both are rows. Both have a row that can show content. | Only Tr · naive-ui has room for content in a row. |

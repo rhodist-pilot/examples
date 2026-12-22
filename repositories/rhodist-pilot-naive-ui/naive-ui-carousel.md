@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Carousel
@@ -122,7 +122,7 @@ quadrantChart
     CarouselDots: [0.60, 0.60]
     RefOptionList: [0.28, 0.63]
     SelectContent: [0.27, 0.76]
-    ComboboxChipRemove: [0.26, 0.94]
+    ComboboxChipRemove: [0.26, 0.97]
     DialogClose: [0.24, 0.62]
     ToolbarButton: [0.24, 0.70]
     BaseSelect: [0.24, 0.57]
@@ -136,7 +136,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CarouselDots](naive-ui-carouseldots.md) | naive-ui | Vue | 65.4 | Both have a button that can be selected, react to hover, respond to keys and take focus. | This one is a list box and CarouselDots is a tab list. Only this one can appear only sometimes, has an icon that can draw a picture, and has an icon in a button. |
 | [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both are list boxes. Both can be selected, react to hover and be pressed, and have a list box. | Only this one has a button that can respond to keys and take focus, and has an icon that can draw a picture. Only RefOptionList has a list box that can be pressed and show content, and has a group that can carry a label. |
 | [SelectContent](../rhodist-pilot-primitives/radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both are list boxes. Both can respond to keys, take focus and appear only sometimes, and have a list box. | Only this one has a button that can be selected, react to hover and be pressed. Only SelectContent can appear elsewhere on the page, and has a list box that can show content. |
-| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 85.7 | Both have a button that can respond to keys, take focus and be pressed. | This one is a list box and ComboboxChipRemove is a button. Only this one has a button that can be selected and react to hover, and has a button in a tab list. Only ComboboxChipRemove has a button that can show content. |
+| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 87.2 | Both have a button that can respond to keys, take focus and be pressed. | This one is a list box and ComboboxChipRemove is a button. Only this one has a button that can be selected and react to hover, and has a button in a tab list. Only ComboboxChipRemove has a button that can show content. |
 | [DialogClose](../rhodist-pilot-bits-ui/bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have a button that can respond to keys, take focus and be pressed. | This one is a list box and DialogClose is a button. Only this one has a button that can be selected and react to hover, and has a button in a tab list. Only DialogClose has a button that can be disabled and show content, and has room for content in a button. |
 | [ToolbarButton](../rhodist-pilot-bits-ui/bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both can appear only sometimes, and have a button that can respond to keys, take focus and be pressed. | This one is a list box and ToolbarButton is a button. Only this one has a button that can be selected and react to hover, and has a button in a tab list. Only ToolbarButton has a button that can be disabled and show content, and has room for content in a button. |
 | [BaseSelect](../react-component-select/rc-component-select-baseselect.md) | @rc-component/select | React | 63.6 | Both can appear only sometimes, and have a button that can respond to keys, take focus and be pressed. | Only this one has a button that can be selected and react to hover, and has an icon that can draw a picture. Only BaseSelect has a button that can carry a label and show content. Not found in BaseSelect: what it is for. |

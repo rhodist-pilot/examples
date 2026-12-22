@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectPopup
@@ -93,10 +93,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    SelectList: [0.32, 0.62]
+    SelectList: [0.32, 0.64]
     ComboboxList: [0.21, 0.53]
-    ComboboxChip: [0.12, 0.63]
-    ScrollAreaViewport: [0.12, 0.59]
+    ComboboxChip: [0.12, 0.65]
+    ScrollAreaViewport: [0.12, 0.61]
     WaScroller: [0.10, 0.56]
     PrimaryScrollableTabRow: [0.10, 0.49]
     ScrollableTabRowImpl: [0.10, 0.34]
@@ -107,10 +107,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [SelectList](base-ui-react-selectlist.md) | @base-ui/react | React | 81.0 | Both can take several choices, scroll, be read-only and show content. | Only this one can respond to keys. Not found in this one: what it is for. |
+| [SelectList](base-ui-react-selectlist.md) | @base-ui/react | React | 82.2 | Both can take several choices, scroll, be read-only and show content. | Only this one can respond to keys. Not found in this one: what it is for. |
 | [ComboboxList](base-ui-react-comboboxlist.md) | @base-ui/react | React | 75.3 | Both can take several choices, be read-only, respond to keys and show content. | Only this one can scroll. Only ComboboxList can take focus and appear only sometimes. Not found in either: what it is for. |
-| [ComboboxChip](base-ui-react-comboboxchip.md) | @base-ui/react | React | 81.5 | Both can be read-only, respond to keys and show content. | Only this one can take several choices and scroll. Only ComboboxChip can be disabled and take focus. Not found in either: what it is for. |
-| [ScrollAreaViewport](base-ui-react-scrollareaviewport.md) | @base-ui/react | React | 79.2 | Both can scroll, respond to keys and show content. | Only this one can take several choices and be read-only. Only ScrollAreaViewport can react to hover and take focus. Not found in either: what it is for. |
+| [ComboboxChip](base-ui-react-comboboxchip.md) | @base-ui/react | React | 82.5 | Both can be read-only, respond to keys and show content. | Only this one can take several choices and scroll. Only ComboboxChip can be disabled and take focus. Not found in either: what it is for. |
+| [ScrollAreaViewport](base-ui-react-scrollareaviewport.md) | @base-ui/react | React | 80.3 | Both can scroll, respond to keys and show content. | Only this one can take several choices and be read-only. Only ScrollAreaViewport can react to hover and take focus. Not found in either: what it is for. |
 | [WaScroller](../rhodist-pilot-webawesome/awesome-me-webawesome-wascroller.md) | @awesome.me/webawesome | Lit | 77.3 | Both can scroll, respond to keys and show content. | Only this one can take several choices and be read-only. Only WaScroller can be hidden, and has a region that can take focus and carry a label. Not found in this one: what it is for. |
 | [PrimaryScrollableTabRow](../compose-material3/material3-primaryscrollabletabrow.md) | material3 | Jetpack Compose | 72.9 | Both can scroll and show content. | Only this one can take several choices, be read-only and respond to keys. Not found in either: what it is for. |
 | [ScrollableTabRowImpl](../compose-material3/material3-scrollabletabrowimpl.md) | material3 | Jetpack Compose | 63.7 | Both can scroll and show content. | Only this one can take several choices, be read-only and respond to keys. Not found in either: what it is for. |

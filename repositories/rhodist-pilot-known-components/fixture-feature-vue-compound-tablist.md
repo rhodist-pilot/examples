@@ -14,7 +14,7 @@ findings:
 very similar components: none
 component version: 1.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabList
@@ -60,7 +60,7 @@ quadrantChart
     TabList · acme/react: [0.64, 0.03]
     TabsList · bits-ui: [0.41, 0.03]
     TabList · headlessui/vue: [0.38, 0.33]
-    TabsList · radix-ui/react-tabs: [0.33, 0.25]
+    TabsList · radix-ui/react-tabs: [0.33, 0.26]
     TabNavList: [0.26, 0.08]
     WaTabGroup: [0.23, 0.19]
     CarouselDots: [0.22, 0.03]
@@ -74,7 +74,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TabList · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tablist.md) | @acme/react | React | 62.1 | Both are tab lists. Both have a tab list that can carry a label and show content, and have room for content in a tab list. | Only TabList · @acme/react has a tab list that can respond to keys. |
 | [TabsList · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabslist.md) | bits-ui | Svelte | 64.5 | Both are tab lists. Both have a tab list that can show content, and have room for content in a tab list. | Only this one has a tab list that can carry a label. Only TabsList · bits-ui can appear only sometimes, has a tab list that can run in a set direction, and has room for content. |
 | [TabList · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tablist.md) | @headlessui/vue | Vue | 83.6 | Both are tab lists. Both have a tab list that can show content. | Only this one has a tab list that can carry a label, and has room for content in a tab list. Only TabList · @headlessui/vue has a tab list that can run in a set direction. |
-| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 78.8 | Both are tab lists. Both have a tab list that can show content. | Only this one has a tab list that can carry a label, and has room for content in a tab list. Only TabsList · @radix-ui/react-tabs can react to focus and take focus, and has a tab list that can run in a set direction. |
+| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 79.6 | Both are tab lists. Both have a tab list that can show content. | Only this one has a tab list that can carry a label, and has room for content in a tab list. Only TabsList · @radix-ui/react-tabs can react to focus and take focus, and has a tab list that can run in a set direction. |
 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) | @rc-component/tabs | React | 68.5 | Both are tab lists. Both can carry a label and show content, and have a tab list. | Only this one has a tab list that can carry a label and show content. Only TabNavList has a tab list that can respond to keys and run in a set direction, and has a button that can carry a label. |
 | [WaTabGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-watabgroup.md) | @awesome.me/webawesome | Lit | 75.4 | Both have a tab list that can show content, and have room for content in a tab list. | Only this one has a tab list that can carry a label. Only WaTabGroup can react to focus, respond to keys and be pressed. Not found in WaTabGroup: what it is for. |
 | [CarouselDots](../rhodist-pilot-naive-ui/naive-ui-carouseldots.md) | naive-ui | Vue | 65.4 | Both are tab lists. Both have a tab list. | Only this one has a tab list that can carry a label and show content, and has room for content in a tab list. Only CarouselDots has a button that can be selected, react to hover and respond to keys. |

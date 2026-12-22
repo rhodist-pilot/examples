@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabUIView
@@ -88,10 +88,10 @@ quadrantChart
     AlertDialog.Cancel: [0.72, 0.49]
     AlertDialogAction: [0.72, 0.37]
     AlertDialogCancel: [0.72, 0.37]
-    Button · base-ui/react: [0.72, 0.60]
+    Button · base-ui/react: [0.72, 0.63]
     Button · playground-react: [0.72, 0.13]
-    Button · repo/ssr-testing: [0.72, 0.16]
-    Button · repo/ssr-testing: [0.72, 0.16]
+    Button · repo/ssr-testing: [0.72, 0.18]
+    Button · repo/ssr-testing: [0.72, 0.18]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -102,7 +102,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
 | [AlertDialogAction](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
 | [AlertDialogCancel](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
-| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
+| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
 | [Button · playground-react](../rhodist-pilot-headlessui/playground-react-button.md) | playground-react | React | 59.1 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
-| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
-| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
+| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |
+| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | Only this one has a scrolling area in a button. |

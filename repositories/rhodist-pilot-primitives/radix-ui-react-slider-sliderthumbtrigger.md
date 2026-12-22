@@ -5,10 +5,9 @@ source: packages/react/slider/src/slider.tsx
 framework: React
 written or installed: written
 owner: none
-score: 71.51
+score: 72.59
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - form integration
@@ -24,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.6.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SliderThumbTrigger
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SliderThumbTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SliderThumbTrigger"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7692, 0.5000, 0.6325, 1.0000, 0.0000, 0.6000, 1.0000}
+  curve c["SliderThumbTrigger"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7692, 0.5000, 0.6325, 1.0000, 0.0000, 0.8000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -65,11 +64,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 
 - **Runtime dependencies.** The component declares 10 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
-
 #### Code Quality
 
 - **File size.** The component is 858 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
@@ -83,6 +77,10 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+
+#### Composition & Integration
+
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
 ### Impact
 
@@ -99,14 +97,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SliderThumbTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    Slider · naive-ui: [0.54, 0.28]
-    WaSlider: [0.44, 0.49]
-    SliderConfigurationItemView: [0.42, 0.54]
-    WaRating: [0.41, 0.53]
-    LabelledSlider: [0.41, 0.38]
-    WaColorPicker: [0.41, 0.51]
-    RangeSlider: [0.41, 0.76]
-    Slider · spark: [0.41, 0.72]
+    Slider · naive-ui: [0.54, 0.26]
+    WaSlider: [0.44, 0.47]
+    SliderConfigurationItemView: [0.42, 0.53]
+    WaRating: [0.41, 0.51]
+    LabelledSlider: [0.41, 0.36]
+    WaColorPicker: [0.41, 0.49]
+    RangeSlider: [0.41, 0.75]
+    Slider · spark: [0.41, 0.70]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

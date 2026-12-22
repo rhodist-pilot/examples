@@ -5,17 +5,16 @@ source: menu/radio-item-indicator/MenuRadioItemIndicator.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 85.9
+score: 86.86
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - null tolerance
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuRadioItemIndicator
@@ -30,7 +29,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title MenuRadioItemIndicator
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["MenuRadioItemIndicator"]{1.0000, 1.0000, 0.8500, 0.5714, 0.8572, 1.0000, 1.0000, 0.2500, 0.7500, 1.0000}
+  curve c["MenuRadioItemIndicator"]{1.0000, 1.0000, 0.8500, 0.5714, 0.8572, 1.0000, 1.0000, 0.2500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -47,10 +46,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -87,14 +82,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenuRadioItemIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    CircularMeter.Value: [0.63, 0.26]
+    CircularMeter.Value: [0.63, 0.25]
     ComboboxIcon: [0.63, 0.46]
     ItemIndicator: [0.63, 0.42]
     MenuCheckboxItemIndicator: [0.63, 0.50]
-    Meter.Value: [0.63, 0.31]
-    MeterValue: [0.63, 0.46]
+    Meter.Value: [0.63, 0.30]
+    MeterValue: [0.63, 0.44]
     NavigationMenuIcon: [0.63, 0.46]
-    Progress.Value: [0.63, 0.26]
+    Progress.Value: [0.63, 0.25]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -102,12 +97,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CircularMeter.Value](../rhodist-pilot-spark-web/spark-ui-components-circularmeter-value.md) | @spark-ui/components | React | 71.7 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in CircularMeter.Value: what it is for. |
-| [ComboboxIcon](base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [ItemIndicator](base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [ComboboxIcon](base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [ItemIndicator](base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
 | [Meter.Value](../rhodist-pilot-spark-web/spark-ui-components-meter-value.md) | @spark-ui/components | React | 74.8 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in Meter.Value: what it is for. |
 | [MeterValue](base-ui-react-metervalue.md) | @base-ui/react | React | 83.2 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [NavigationMenuIcon](base-ui-react-navigationmenuicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [NavigationMenuIcon](base-ui-react-navigationmenuicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
 | [Progress.Value](../rhodist-pilot-spark-web/spark-ui-components-progress-value.md) | @spark-ui/components | React | 71.7 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in Progress.Value: what it is for. |
 
 ## What could not be checked

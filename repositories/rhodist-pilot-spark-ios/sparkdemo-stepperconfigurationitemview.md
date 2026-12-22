@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # StepperConfigurationItemView
@@ -98,7 +98,7 @@ quadrantChart
     PopoverDemoTransition: [0.50, 0.19]
     PopoverDemo: [0.48, 0.19]
     PopoverDemoOverlay: [0.48, 0.19]
-    NumberFieldRoot: [0.45, 0.70]
+    NumberFieldRoot: [0.45, 0.72]
     InputNumber: [0.45, 0.47]
     NzInputNumber: [0.41, 0.43]
     FileUploadFilesConfigurationView: [0.40, 0.59]
@@ -112,7 +112,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [PopoverDemoTransition](../rhodist-pilot-bits-ui/docs-popoverdemotransition.md) | docs | Svelte | 58.3 | Both are number fields. Both can appear only sometimes, and have a number field that can change a value and hold a value. | Only this one has a number field that can move in steps and keep a value within limits. Only PopoverDemoTransition has text that can be hidden, and has a heading. |
 | [PopoverDemo](../rhodist-pilot-bits-ui/docs-popoverdemo.md) | docs | Svelte | 58.3 | Both are number fields. Both have a number field that can change a value and hold a value, and have text. | Only this one can appear only sometimes, and has a number field that can move in steps and keep a value within limits. Only PopoverDemo has text that can be hidden, and has a heading. |
 | [PopoverDemoOverlay](../rhodist-pilot-bits-ui/docs-popoverdemooverlay.md) | docs | Svelte | 58.3 | Both are number fields. Both have a number field that can change a value and hold a value, and have text. | Only this one can appear only sometimes, and has a number field that can move in steps and keep a value within limits. Only PopoverDemoOverlay has text that can be hidden, and has a heading. |
-| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 88.6 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only this one can appear only sometimes. Only NumberFieldRoot has a number field that can be hidden, react to focus and take focus. Not found in NumberFieldRoot: what it is made of. |
+| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 89.9 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only this one can appear only sometimes. Only NumberFieldRoot has a number field that can be hidden, react to focus and take focus. Not found in NumberFieldRoot: what it is made of. |
 | [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only InputNumber has a number field that can suggest entries, be disabled and be read-only. |
 | [NzInputNumber](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only NzInputNumber has a number field that can scroll, show a hint and suggest entries. |
 | [FileUploadFilesConfigurationView](sparkdemo-fileuploadfilesconfigurationview.md) | SparkDemo | SwiftUI | 82.3 | Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | This one is a number field and FileUploadFilesConfigurationView is a region. Only this one has text. Only FileUploadFilesConfigurationView has a switch that can change a value and be on or off, and has a combo box that can change a value. |

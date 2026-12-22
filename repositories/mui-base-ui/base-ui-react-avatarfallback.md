@@ -5,9 +5,8 @@ source: avatar/fallback/AvatarFallback.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 89.15
+score: 90.25
 findings:
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -15,7 +14,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # AvatarFallback
@@ -30,7 +29,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title AvatarFallback
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["AvatarFallback"]{1.0000, 0.8500, 1.0000, 0.8572, 0.9167, 1.0000, 0.2500, 0.7500, 1.0000}
+  curve c["AvatarFallback"]{1.0000, 0.8500, 1.0000, 0.8572, 0.9167, 1.0000, 0.2500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -43,10 +42,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -72,12 +67,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     AvatarFallback: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Description: [0.66, 0.24]
-    AlertDialogDescription: [0.66, 0.24]
-    CardTexts · spark-catalog: [0.66, 0.07]
-    CardTexts · spark-catalog: [0.66, 0.07]
-    CardTexts · spark-catalog: [0.66, 0.07]
-    Dialog.Description: [0.66, 0.24]
+    AlertDialog.Description: [0.66, 0.22]
+    AlertDialogDescription: [0.66, 0.22]
+    CardTexts · spark-catalog: [0.66, 0.05]
+    CardTexts · spark-catalog: [0.66, 0.05]
+    CardTexts · spark-catalog: [0.66, 0.05]
+    Dialog.Description: [0.66, 0.22]
     DialogDescription · base-ui/react: [0.66, 0.33]
     DialogDescription · radix-ui/react-dialog: [0.66, 0.23]
 ```
@@ -92,8 +87,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [Dialog.Description](../rhodist-pilot-spark-web/spark-ui-components-dialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [DialogDescription · @base-ui/react](base-ui-react-dialogdescription.md) | @base-ui/react | React | 79.2 | Both are text. Both have text that can show content. | — |
-| [DialogDescription · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogdescription.md) | @radix-ui/react-dialog | React | 73.2 | Both are text. Both have text that can show content. | — |
+| [DialogDescription · @base-ui/react](base-ui-react-dialogdescription.md) | @base-ui/react | React | 80.3 | Both are text. Both have text that can show content. | — |
+| [DialogDescription · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogdescription.md) | @radix-ui/react-dialog | React | 74.2 | Both are text. Both have text that can show content. | — |
 
 ## What could not be checked
 

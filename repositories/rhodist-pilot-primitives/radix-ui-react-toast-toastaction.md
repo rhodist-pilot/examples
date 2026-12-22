@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToastAction
@@ -106,9 +106,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ToastAction · radix-ui/react-toast: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToastClose: [0.63, 0.57]
+    ToastClose: [0.63, 0.59]
     CommandGridDemo: [0.53, 0.40]
-    ToastAction · base-ui/react: [0.53, 0.85]
+    ToastAction · base-ui/react: [0.53, 0.87]
     SparkCard: [0.52, 0.80]
     AlertDialog.Action: [0.48, 0.79]
     AlertDialog.Cancel: [0.48, 0.79]
@@ -120,9 +120,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ToastClose](radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 67.3 | Both can appear elsewhere on the page, and have a button that can show content and be pressed. | Only this one can appear only sometimes. Not found in either: what it is for. |
+| [ToastClose](radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 68.6 | Both can appear elsewhere on the page, and have a button that can show content and be pressed. | Only this one can appear only sometimes. Not found in either: what it is for. |
 | [CommandGridDemo](../rhodist-pilot-bits-ui/docs-commandgriddemo.md) | docs | Svelte | 57.1 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one can appear elsewhere on the page. Not found in either: what it is for. |
-| [ToastAction · @base-ui/react](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 84.0 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one can appear elsewhere on the page. Not found in this one: what it is for. |
+| [ToastAction · @base-ui/react](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 85.5 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one can appear elsewhere on the page. Not found in this one: what it is for. |
 | [SparkCard](../rhodist-pilot-spark-ios/sparkcomponentcard-sparkcard.md) | SparkComponentCard | SwiftUI | 81.2 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one has a button that can show content. Not found in either: what it is for. |
 | [AlertDialog.Action](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-action.md) | @spark-ui/components | React | 80.5 | Both have a button that can show content and be pressed. | Only this one can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for. |
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both have a button that can show content and be pressed. | Only this one can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for. |

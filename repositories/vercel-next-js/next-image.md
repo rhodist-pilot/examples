@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 16.2.11
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Image
@@ -107,7 +107,7 @@ quadrantChart
     Image: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUpload.PreviewImage: [0.38, 0.80]
     NzQrcodeCanvas: [0.38, 0.36]
-    QRCodeCanvas: [0.37, 0.63]
+    QRCodeCanvas: [0.37, 0.65]
     WaAvatar: [0.37, 0.70]
     QRCode: [0.37, 0.82]
     NzAvatar: [0.36, 0.64]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something and show an image or media. | Only this one can work in a form and go somewhere. Only FileUpload.PreviewImage has an image that can carry a label. Not found in either: what it is for. |
 | [NzQrcodeCanvas](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can appear only sometimes, and have an image that can load something and show an image or media. | Only this one can work in a form, go somewhere and show content. Only NzQrcodeCanvas has an image that can carry a label. Not found in this one: what it is for. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both can appear only sometimes, and have an image that can load something and show an image or media. | Only this one can work in a form and go somewhere. Only QRCodeCanvas has an image that can carry a label and show content. Not found in either: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can appear only sometimes, and have an image that can load something and show an image or media. | Only this one can work in a form and go somewhere. Only QRCodeCanvas has an image that can carry a label and show content. Not found in either: what it is for. |
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both can appear only sometimes, and have an image that can load something and show an image or media. | Only this one can work in a form and go somewhere. Only WaAvatar has an image that can carry a label and show content. Not found in this one: what it is for. |
 | [QRCode](../rhodist-pilot-ant-design/antd-qrcode.md) | antd | React | 83.4 | Both can go somewhere and appear only sometimes, and have an image that can load something and show an image or media. | Only this one can work in a form. Only QRCode has an image that can carry a label, show content and draw a picture. Not found in either: what it is for. |
 | [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, and have an image that can load something and show an image or media. | Only this one can work in a form and go somewhere. Only NzAvatar has text that can show content, and has an image that can carry a label. Not found in either: what it is for. |

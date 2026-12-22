@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzListItemActions
@@ -102,8 +102,8 @@ quadrantChart
     NavigationMenuItem · bits-ui: [0.51, 0.50]
     NzPaginationDefault: [0.48, 0.47]
     NzCronExpressionPreview: [0.45, 0.47]
-    Breadcrumb.Item: [0.42, 0.61]
-    NavigationMenuItem · base-ui/react: [0.42, 0.69]
+    Breadcrumb.Item: [0.42, 0.63]
+    NavigationMenuItem · base-ui/react: [0.42, 0.71]
     Li · docs: [0.42, 0.28]
     Li · naive-ui: [0.42, 0.56]
 ```
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NavigationMenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenuitem.md) | bits-ui | Svelte | 68.7 | Both can appear only sometimes, and have a list item that can show content. | This one is a list and NavigationMenuItem · bits-ui is a list item. Only this one has text in a list item and a list item in a list. Only NavigationMenuItem · bits-ui has room for content in a list item and room for content. |
 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) | ng-zorro-antd | Angular | 67.0 | Both are lists. Both can appear only sometimes, have a list item that can show content, and have a list item in a list and a list. | Only this one has text in a list item. Only NzPaginationDefault has a list item that can be disabled. |
 | [NzCronExpressionPreview](ng-zorro-antd-nzcronexpressionpreview.md) | ng-zorro-antd | Angular | 67.3 | Both can appear only sometimes, have a list item that can show content, and have a list item in a list and a list. | Only NzCronExpressionPreview can be pressed. Not found in NzCronExpressionPreview: what it is for. |
-| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both have a list item that can show content. | This one is a list and Breadcrumb.Item is a list item. Only this one can appear only sometimes, and has text in a list item and a list item in a list. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both have a list item that can show content. | This one is a list and NavigationMenuItem · @base-ui/react is a list item. Only this one can appear only sometimes, and has text in a list item and a list item in a list. |
+| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both have a list item that can show content. | This one is a list and Breadcrumb.Item is a list item. Only this one can appear only sometimes, and has text in a list item and a list item in a list. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both have a list item that can show content. | This one is a list and NavigationMenuItem · @base-ui/react is a list item. Only this one can appear only sometimes, and has text in a list item and a list item in a list. |
 | [Li · docs](../rhodist-pilot-bits-ui/docs-li.md) | docs | Svelte | 55.4 | Both have a list item that can show content. | This one is a list and Li · docs is a list item. Only this one can appear only sometimes, and has text in a list item and a list item in a list. Only Li · docs has room for content in a list item. |
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both have a list item that can show content. | This one is a list and Li · naive-ui is a list item. Only this one can appear only sometimes, and has text in a list item and a list item in a list. Only Li · naive-ui has room for content in a list item. |

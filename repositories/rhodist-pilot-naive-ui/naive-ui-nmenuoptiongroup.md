@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NMenuOptionGroup
@@ -95,7 +95,7 @@ quadrantChart
     DropdownMenuRadioGroup: [0.30, 0.62]
     MenubarGroup: [0.30, 0.59]
     MenubarRadioGroup: [0.30, 0.59]
-    MenuGroup: [0.30, 0.42]
+    MenuGroup: [0.30, 0.44]
     MenuRadioGroup: [0.30, 0.29]
 ```
 
@@ -109,7 +109,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropdownMenuRadioGroup](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuradiogroup.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both are groups. Both can show content, and have a group. | Only DropdownMenuRadioGroup has a group that can show content. |
 | [MenubarGroup](../rhodist-pilot-primitives/radix-ui-react-menubar-menubargroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both can show content, and have a group. | Only MenubarGroup has a group that can show content. |
 | [MenubarRadioGroup](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarradiogroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both can show content, and have a group. | Only MenubarRadioGroup has a group that can show content. |
-| [MenuGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 59.9 | Both are groups. Both can show content, and have a group. | Only MenuGroup has a group that can show content. |
+| [MenuGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 60.7 | Both are groups. Both can show content, and have a group. | Only MenuGroup has a group that can show content. |
 | [MenuRadioGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menuradiogroup.md) | @radix-ui/react-menu | React | 51.9 | Both are groups. Both can show content, and have a group. | Only MenuRadioGroup has a group that can show content. |
 
 ## What could not be checked

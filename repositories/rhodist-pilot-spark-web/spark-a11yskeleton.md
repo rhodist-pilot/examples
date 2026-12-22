@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11ySkeleton
@@ -106,7 +106,7 @@ quadrantChart
     A11yRatingDisplay: [0.49, 0.58]
     A11yIcon: [0.48, 0.50]
     ComboboxItemIndicator: [0.41, 0.88]
-    SegmentedControl.Indicator: [0.41, 0.85]
+    SegmentedControl.Indicator: [0.41, 0.86]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -120,4 +120,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [A11yRatingDisplay](spark-a11yratingdisplay.md) | spark | React | 62.5 | Both are regions. Both can appear only sometimes, have text that can show content, and have text in a region and a region. | Only this one can be hidden. Only A11yRatingDisplay has an icon in a region, room for content in a region and room for content in text. |
 | [A11yIcon](spark-a11yicon.md) | spark | React | 57.5 | Both are regions. Both can appear only sometimes, have text that can show content, and have text in a region and a region. | Only this one can be hidden. Only A11yIcon has an icon that can draw a picture, and has an icon in a region. |
 | [ComboboxItemIndicator](../mui-base-ui/base-ui-react-comboboxitemindicator.md) | @base-ui/react | React | 80.2 | Both can be hidden and appear only sometimes, and have text that can show content. | Only ComboboxItemIndicator has text that can be hidden. Not found in ComboboxItemIndicator: what it is for and what it is made of. |
-| [SegmentedControl.Indicator](spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 78.6 | Both can be hidden and appear only sometimes, and have text that can show content. | Only SegmentedControl.Indicator has text that can be hidden. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |
+| [SegmentedControl.Indicator](spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 79.4 | Both can be hidden and appear only sometimes, and have text that can show content. | Only SegmentedControl.Indicator has text that can be hidden. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |

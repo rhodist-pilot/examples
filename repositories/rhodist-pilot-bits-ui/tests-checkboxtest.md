@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CheckboxTest
@@ -93,7 +93,7 @@ quadrantChart
     SelectMultiTest: [0.59, 0.35]
     Form · base-ui/react: [0.34, 0.49]
     Form · naive-ui: [0.34, 0.21]
-    Form · next: [0.32, 0.27]
+    Form · next: [0.32, 0.29]
     TooltipSingletonTest: [0.30, 0.34]
 ```
 
@@ -107,5 +107,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SelectMultiTest](tests-selectmultitest.md) | tests | Svelte | 71.1 | Both are mains. Both have a form that can submit a form, and have a form in a main, a button in a form and text in a form. | Only this one has text that can show content. Only SelectMultiTest can appear only sometimes, and has a button that can show content and be pressed. |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both can show content, and have a form that can submit a form. | This one is a main and Form · @base-ui/react is a form. Only this one has text that can show content, and has a form in a main and a button in a form. Only Form · @base-ui/react has a form that can show content. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both can show content, and have a form that can submit a form. | This one is a main and Form · naive-ui is a form. Only this one has text that can show content, and has a form in a main and a button in a form. Only Form · naive-ui has a form that can show content, and has room for content in a form. |
-| [Form · next](../vercel-next-js/next-form.md) | next | React | 66.1 | Both can show content, and have a form that can submit a form. | This one is a main and Form · next is a form. Only this one has text that can show content, and has a form in a main and a button in a form. Only Form · next can appear only sometimes, and has a form that can show content. |
+| [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both can show content, and have a form that can submit a form. | This one is a main and Form · next is a form. Only this one has text that can show content, and has a form in a main and a button in a form. Only Form · next can appear only sometimes, and has a form that can show content. |
 | [TooltipSingletonTest](tests-tooltipsingletontest.md) | tests | Svelte | 70.2 | Both are mains. Both have text that can show content, and have a main. | Only this one has a form that can submit a form, and has a form in a main and a button in a form. Only TooltipSingletonTest has text in a main. |

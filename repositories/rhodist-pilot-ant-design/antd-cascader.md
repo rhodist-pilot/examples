@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Cascader
@@ -75,7 +75,7 @@ Could not be checked: Accessibility.
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: multiple, size, showArrow, disabled, bordered, placement, suffix, suffixIcon, showSearch, options, status, rootClassName, popupClassName, dropdownClassName, dropdownStyle, dropdownRender, popupRender, dropdownMenuColumnStyle, popupMenuColumnStyle, onDropdownVisibleChange, onPopupVisibleChange, onOpenChange, variant, classNames, styles, prefixCls, className, transitionName, choiceTransitionName, expandIcon, allowClear, notFoundContent, direction, getPopupContainer, builtinPlacements, style, loadingIcon, clearIcon, removeIcon. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: rootClassName, prefixCls, className, transitionName, choiceTransitionName, direction, builtinPlacements, style. _Effort: small._
 
 #### Code Quality
 
@@ -109,7 +109,7 @@ quadrantChart
     Accordion: [0.06, 0.59]
     Accordion.Item: [0.06, 0.54]
     AccordionDemoCustomItem: [0.06, 0.16]
-    AccordionItem · base-ui/react: [0.06, 0.56]
+    AccordionItem · base-ui/react: [0.06, 0.59]
     AccordionItem · radix-ui/react-accordion: [0.06, 0.51]
     AccordionRoot: [0.06, 0.56]
     Affix: [0.06, 0.31]
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
-| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Page
@@ -109,8 +109,8 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Page: [0.93, 0.50] radius: 8, color: #1a7f37
     Form · base-ui/react: [0.14, 0.94]
-    Form · radix-ui/react-form: [0.14, 0.82]
-    Form · next: [0.14, 0.72]
+    Form · radix-ui/react-form: [0.14, 0.84]
+    Form · next: [0.14, 0.74]
     Form · naive-ui: [0.09, 0.66]
     RadioGroupFormResetTest: [0.06, 0.88]
     Home · playground-react: [0.04, 0.43]
@@ -123,8 +123,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both have a form. | Only Form · @base-ui/react has a form that can show content and submit a form. Not found in this one: what it is for. |
-| [Form · @radix-ui/react-form](radix-ui-react-form-form.md) | @radix-ui/react-form | React | 72.1 | Both have a form. | Only Form · @radix-ui/react-form has a form that can reset a form, show content and submit a form. Not found in this one: what it is for. |
-| [Form · next](../vercel-next-js/next-form.md) | next | React | 66.1 | Both have a form. | Only Form · next can appear only sometimes, and has a form that can show content and submit a form. Not found in this one: what it is for. |
+| [Form · @radix-ui/react-form](radix-ui-react-form-form.md) | @radix-ui/react-form | React | 73.7 | Both have a form. | Only Form · @radix-ui/react-form has a form that can reset a form, show content and submit a form. Not found in this one: what it is for. |
+| [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both have a form. | Only Form · next can appear only sometimes, and has a form that can show content and submit a form. Not found in this one: what it is for. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both have a form. | Only Form · naive-ui has a form that can show content and submit a form, and has room for content in a form. Not found in this one: what it is for. |
 | [RadioGroupFormResetTest](../rhodist-pilot-bits-ui/tests-radiogroupformresettest.md) | tests | Svelte | 75.6 | Both have a form. | Only RadioGroupFormResetTest has a button that can be pressed, has text that can show content, and has a button in a form. Not found in this one: what it is for. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) | playground-react | React | 48.9 | Both have a form. | Only Home · playground-react can be read-only, has an icon that can be pressed, and has a form that can submit a form. Not found in this one: what it is for. |

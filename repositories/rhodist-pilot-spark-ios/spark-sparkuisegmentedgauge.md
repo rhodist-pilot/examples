@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SparkUISegmentedGauge
@@ -82,9 +82,9 @@ quadrantChart
     SparkUIDivider: [0.40, 0.36]
     CartBadge: [0.38, 0.09]
     FocusScope: [0.33, 0.45]
-    ComboboxIcon: [0.32, 0.40]
-    ItemIndicator: [0.32, 0.36]
-    MenuCheckboxItemIndicator: [0.32, 0.43]
+    ComboboxIcon: [0.32, 0.41]
+    ItemIndicator: [0.32, 0.37]
+    MenuCheckboxItemIndicator: [0.32, 0.45]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -96,6 +96,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SparkUIDivider](spark-sparkuidivider.md) | Spark | UIKit | 81.3 | Both have text that can be hidden. | Only this one can carry a label. Not found in either: what it is for. |
 | [CartBadge](../rhodist-pilot-acme-storefront/acme-storefront-cartbadge.md) | @acme/storefront | Vue | 65.1 | Both can carry a label, and have text that can be hidden. | Only CartBadge can appear only sometimes, has text that can show content, and has room for content in text. Not found in this one: what it is for. |
 | [FocusScope](../adobe-react-spectrum/react-aria-focus-focusscope.md) | @react-aria/focus | React | 87.0 | Both have text that can be hidden. | Only this one can carry a label, and has text. Only FocusScope can show content. Not found in either: what it is for. |
-| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden. | Only this one can carry a label. Only ComboboxIcon has text that can show content. Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
-| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both have text that can be hidden. | Only this one can carry a label. Only ItemIndicator has text that can show content. Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
-| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden. | Only this one can carry a label. Only MenuCheckboxItemIndicator has text that can show content. Not found in this one: what it is for. Not found in MenuCheckboxItemIndicator: what it is for and what it is made of. |
+| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden. | Only this one can carry a label. Only ComboboxIcon has text that can show content. Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
+| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both have text that can be hidden. | Only this one can carry a label. Only ItemIndicator has text that can show content. Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden. | Only this one can carry a label. Only MenuCheckboxItemIndicator has text that can show content. Not found in this one: what it is for. Not found in MenuCheckboxItemIndicator: what it is for and what it is made of. |

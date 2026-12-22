@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.6.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollBar
@@ -95,12 +95,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ScrollBar: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuTrigger: [0.24, 0.61]
+    ContextMenuTrigger: [0.24, 0.62]
     Mermaid: [0.23, 0.58]
     Popup: [0.23, 0.41]
     NzRateItem: [0.22, 0.51]
-    ScrollAreaRoot: [0.22, 0.63]
-    ScrollAreaThumb: [0.22, 0.81]
+    ScrollAreaRoot: [0.22, 0.64]
+    ScrollAreaThumb: [0.22, 0.83]
     App: [0.22, 0.27]
     Checkbox: [0.22, 0.69]
 ```
@@ -109,12 +109,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover and be pressed. | Only ContextMenuTrigger can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover and be pressed. | Only ContextMenuTrigger can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) | @ant-design/x | React | 73.3 | Both can react to hover and be pressed. | Only Mermaid can appear only sometimes and show content. Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover and be pressed. | Only Popup can appear only sometimes and show content. Not found in either: what it is for. |
 | [NzRateItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) | ng-zorro-antd | Angular | 69.0 | Both can react to hover and be pressed. | Only NzRateItem can show content. Not found in either: what it is for. |
-| [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) | @base-ui/react | React | 76.3 | Both can react to hover and be pressed. | Only ScrollAreaRoot can show content. Not found in either: what it is for. |
-| [ScrollAreaThumb](../mui-base-ui/base-ui-react-scrollareathumb.md) | @base-ui/react | React | 87.5 | Both can react to hover and be pressed. | Only ScrollAreaThumb can show content. Not found in either: what it is for. |
+| [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) | @base-ui/react | React | 77.2 | Both can react to hover and be pressed. | Only ScrollAreaRoot can show content. Not found in either: what it is for. |
+| [ScrollAreaThumb](../mui-base-ui/base-ui-react-scrollareathumb.md) | @base-ui/react | React | 88.7 | Both can react to hover and be pressed. | Only ScrollAreaThumb can show content. Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover and be pressed. | Only App can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover and be pressed. | Only Checkbox can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 

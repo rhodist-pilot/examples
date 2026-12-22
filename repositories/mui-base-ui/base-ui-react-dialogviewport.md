@@ -14,7 +14,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogViewport
@@ -85,9 +85,9 @@ quadrantChart
     Avatar.Placeholder: [0.46, 0.37]
     Carousel.Slide: [0.46, 0.37]
     CollapsibleContent: [0.46, 0.32]
-    ComboboxArrow: [0.46, 0.42]
-    ComboboxBackdrop: [0.46, 0.42]
-    ComboboxGroupLabel: [0.46, 0.37]
+    ComboboxArrow: [0.46, 0.43]
+    ComboboxBackdrop: [0.46, 0.43]
+    ComboboxGroupLabel: [0.46, 0.39]
     Dialog.Overlay: [0.46, 0.27]
 ```
 
@@ -99,9 +99,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Avatar.Placeholder](../rhodist-pilot-spark-web/spark-ui-components-avatar-placeholder.md) | @spark-ui/components | React | 81.1 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
 | [Carousel.Slide](../rhodist-pilot-spark-web/spark-ui-components-carousel-slide.md) | @spark-ui/components | React | 81.0 | Both can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in Carousel.Slide: what it is for. |
 | [CollapsibleContent](../rhodist-pilot-primitives/radix-ui-react-collapsible-collapsiblecontent.md) | @radix-ui/react-collapsible | React | 78.0 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [ComboboxArrow](base-ui-react-comboboxarrow.md) | @base-ui/react | React | 83.7 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [ComboboxBackdrop](base-ui-react-comboboxbackdrop.md) | @base-ui/react | React | 83.7 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [ComboboxGroupLabel](base-ui-react-comboboxgrouplabel.md) | @base-ui/react | React | 81.0 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [ComboboxArrow](base-ui-react-comboboxarrow.md) | @base-ui/react | React | 84.6 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [ComboboxBackdrop](base-ui-react-comboboxbackdrop.md) | @base-ui/react | React | 84.6 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [ComboboxGroupLabel](base-ui-react-comboboxgrouplabel.md) | @base-ui/react | React | 81.9 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
 | [Dialog.Overlay](../rhodist-pilot-spark-web/spark-ui-components-dialog-overlay.md) | @spark-ui/components | React | 74.6 | Both can be hidden and show content. | Not found in either: what it is for and what it is made of. |
 
 ## What could not be checked

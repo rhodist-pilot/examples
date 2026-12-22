@@ -31,7 +31,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaSlider
@@ -119,7 +119,7 @@ quadrantChart
     Slider · naive-ui: [0.51, 0.29]
     RatingGroup: [0.48, 0.49]
     WaColorPicker: [0.44, 0.52]
-    SliderThumbTrigger: [0.44, 0.51]
+    SliderThumbTrigger: [0.44, 0.53]
     RangeSlider: [0.34, 0.77]
     Slider · spark: [0.34, 0.73]
     SparkRangeSlider: [0.34, 0.67]
@@ -133,7 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Slider · naive-ui](../rhodist-pilot-naive-ui/naive-ui-slider.md) | naive-ui | Vue | 58.0 | Both are sliders. Both have a slider that can react to focus, run in a set direction, take focus and be disabled. | Only this one has a slider that can carry a description, be read-only and describe its value in words. Only Slider · naive-ui can appear elsewhere on the page, and has a slider that can react to hover and show content. |
 | [RatingGroup](../rhodist-pilot-bits-ui/bits-ui-ratinggroup.md) | bits-ui | Svelte | 70.4 | Both are sliders. Both have a slider that can describe its value in words, respond to keys, run in a set direction and carry a label. | Only this one has a slider that can carry a description, be read-only and react to focus. Only RatingGroup has a slider that can be required, react to hover and show content. |
 | [WaColorPicker](awesome-me-webawesome-wacolorpicker.md) | @awesome.me/webawesome | Lit | 72.2 | Both are sliders. Both have a slider that can respond to keys, run in a set direction, carry a label and take focus. | Only this one has a slider that can carry a description, be read-only and describe its value in words. Only WaColorPicker has an application that can carry a label, take focus and respond to keys. |
-| [SliderThumbTrigger](../rhodist-pilot-primitives/radix-ui-react-slider-sliderthumbtrigger.md) | @radix-ui/react-slider | React | 71.5 | Both are sliders. Both have a slider that can react to focus, run in a set direction, carry a label and take focus. | Only this one has a slider that can carry a description, be read-only and describe its value in words. Only SliderThumbTrigger has a slider that can show content and change a value, and has a slider in text. |
+| [SliderThumbTrigger](../rhodist-pilot-primitives/radix-ui-react-slider-sliderthumbtrigger.md) | @radix-ui/react-slider | React | 72.6 | Both are sliders. Both have a slider that can react to focus, run in a set direction, carry a label and take focus. | Only this one has a slider that can carry a description, be read-only and describe its value in words. Only SliderThumbTrigger has a slider that can show content and change a value, and has a slider in text. |
 | [RangeSlider](../rhodist-pilot-spark-android/spark-rangeslider.md) | spark | Jetpack Compose | 87.3 | Both are sliders. Both have a slider that can be disabled, keep a value within limits and hold a value, and have room for content in a slider. | Only this one has a slider that can carry a description, be read-only and describe its value in words. Only RangeSlider has a slider that can show content, move in steps and change a value. |
 | [Slider · spark](../rhodist-pilot-spark-android/spark-slider.md) | spark | Jetpack Compose | 84.5 | Both are sliders. Both have a slider that can be disabled, keep a value within limits and hold a value, and have room for content in a slider. | Only this one has a slider that can carry a description, be read-only and describe its value in words. Only Slider · spark has a slider that can show content, move in steps and change a value. |
 | [SparkRangeSlider](../rhodist-pilot-spark-android/spark-sparkrangeslider.md) | spark | Jetpack Compose | 81.0 | Both are sliders. Both have a slider that can be disabled, keep a value within limits and hold a value, and have room for content in a slider. | Only this one has a slider that can carry a description, be read-only and describe its value in words. Only SparkRangeSlider has a slider that can show content, move in steps and change a value. |

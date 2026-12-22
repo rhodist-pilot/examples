@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RatingGroup
@@ -114,7 +114,7 @@ quadrantChart
     Slider · spark: [0.43, 0.74]
     SparkRangeSlider: [0.43, 0.68]
     SparkSlider: [0.43, 0.63]
-    SliderThumbTrigger: [0.40, 0.52]
+    SliderThumbTrigger: [0.40, 0.54]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -128,4 +128,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Slider · spark](../rhodist-pilot-spark-android/spark-slider.md) | spark | Jetpack Compose | 84.5 | Both are sliders. Both have a slider that can show content, be disabled, change a value and keep a value within limits. | Only this one has a slider that can be required, describe its value in words and react to hover. Only Slider · spark has a slider that can move in steps. |
 | [SparkRangeSlider](../rhodist-pilot-spark-android/spark-sparkrangeslider.md) | spark | Jetpack Compose | 81.0 | Both are sliders. Both have a slider that can show content, be disabled, change a value and keep a value within limits. | Only this one has a slider that can be required, describe its value in words and react to hover. Only SparkRangeSlider has a slider that can move in steps. |
 | [SparkSlider](../rhodist-pilot-spark-android/spark-sparkslider.md) | spark | Jetpack Compose | 78.5 | Both are sliders. Both have a slider that can show content, be disabled, change a value and keep a value within limits. | Only this one has a slider that can be required, describe its value in words and react to hover. Only SparkSlider has a slider that can move in steps. |
-| [SliderThumbTrigger](../rhodist-pilot-primitives/radix-ui-react-slider-sliderthumbtrigger.md) | @radix-ui/react-slider | React | 71.5 | Both are sliders. Both have a slider that can run in a set direction, carry a label, take focus and show content. | Only this one has a slider that can be required, describe its value in words and react to hover. Only SliderThumbTrigger has a slider that can react to focus, and has a slider in text and text. |
+| [SliderThumbTrigger](../rhodist-pilot-primitives/radix-ui-react-slider-sliderthumbtrigger.md) | @radix-ui/react-slider | React | 72.6 | Both are sliders. Both have a slider that can run in a set direction, carry a label, take focus and show content. | Only this one has a slider that can be required, describe its value in words and react to hover. Only SliderThumbTrigger has a slider that can react to focus, and has a slider in text and text. |

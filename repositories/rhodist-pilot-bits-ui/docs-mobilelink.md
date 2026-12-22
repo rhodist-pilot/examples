@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MobileLink
@@ -107,9 +107,9 @@ quadrantChart
     Link · next: [0.67, 0.61]
     TextLink: [0.67, 0.74]
     RouterLink: [0.63, 0.67]
-    Link · repo/ssr-testing: [0.62, 0.29]
-    Link · repo/ssr-testing: [0.62, 0.29]
-    LinkBox.Link: [0.62, 0.66]
+    Link · repo/ssr-testing: [0.62, 0.30]
+    Link · repo/ssr-testing: [0.62, 0.30]
+    LinkBox.Link: [0.62, 0.68]
     Breadcrumb.Link: [0.62, 0.67]
 ```
 
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Link · next](../vercel-next-js/next-link.md) | next | React | 75.7 | Both are links. Both have a link that can be pressed, show content and go somewhere, and have room for content in a link. | Only Link · next can appear only sometimes, and has a link that can react to hover. |
 | [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a link that can be pressed. |
 | [RouterLink](../vuejs-router/vue-router-routerlink.md) | vue-router | Vue | 79.7 | Both are links. Both have a link that can be pressed, show content and go somewhere, and have room for content in a link. | Only RouterLink can appear only sometimes, has a link that can mark the current item, and has room for content. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be pressed, and has room for content in a link. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be pressed, and has room for content in a link. |
-| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be pressed, and has room for content in a link. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be pressed, and has room for content in a link. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be pressed, and has room for content in a link. |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be pressed, and has room for content in a link. |
 | [Breadcrumb.Link](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-link.md) | @spark-ui/components | React | 79.4 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a link that can be pressed. |

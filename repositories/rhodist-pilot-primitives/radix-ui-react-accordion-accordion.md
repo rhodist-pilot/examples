@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Accordion
@@ -100,7 +100,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Accordion: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationMenuList: [0.30, 0.62]
+    NavigationMenuList: [0.30, 0.64]
     TableBodyCellRenderer: [0.30, 0.35]
     CdkTree: [0.23, 0.77]
     ScrollingList.Items: [0.23, 0.62]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 79.4 | Both can respond to keys, appear only sometimes and show content. | Not found in either: what it is for. |
+| [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 80.5 | Both can respond to keys, appear only sometimes and show content. | Not found in either: what it is for. |
 | [TableBodyCellRenderer](../rhodist-pilot-spark-web/spark-ui-components-tablebodycellrenderer.md) | @spark-ui/components | React | 63.1 | Both can respond to keys, appear only sometimes and show content. | Only TableBodyCellRenderer has text in a cell and room for content in text. Not found in this one: what it is for. |
 | [CdkTree](../angular-components/angular-cdk-cdktree.md) | @angular/cdk | Angular | 88.0 | Both can respond to keys and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. |
 | [ScrollingList.Items](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist-items.md) | @spark-ui/components | React | 79.3 | Both can respond to keys and show content. | Only this one can appear only sometimes. Only ScrollingList.Items has room for content in a list. Not found in this one: what it is for. |

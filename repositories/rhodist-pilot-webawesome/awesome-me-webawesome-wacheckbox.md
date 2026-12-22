@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaCheckbox
@@ -114,7 +114,7 @@ quadrantChart
     SwitchBubbleInput: [0.58, 0.38]
     NzCheckbox: [0.50, 0.48]
     CheckboxTrigger: [0.45, 0.39]
-    CheckboxRoot: [0.44, 0.61]
+    CheckboxRoot: [0.44, 0.63]
     Checkbox: [0.41, 0.46]
     TreeNodeCheckbox: [0.41, 0.41]
     ConfigedCheckbox: [0.38, 0.41]
@@ -128,7 +128,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SwitchBubbleInput](../rhodist-pilot-primitives/radix-ui-react-switch-switchbubbleinput.md) | @radix-ui/react-switch | React | 67.0 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be disabled and hold a value. | Only this one has a checkbox that can carry a description and carry a label, and has text that can show content. Only SwitchBubbleInput has a checkbox that can be hidden, take focus and change a value. Not found in SwitchBubbleInput: what it is made of. |
 | [NzCheckbox](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcheckbox.md) | ng-zorro-antd | Angular | 73.1 | Both are checkboxes. Both have a checkbox that can work in a form, be disabled and be on or off, and have text that can show content. | Only this one has a checkbox that can carry a description, be required and carry a label. Only NzCheckbox has a checkbox that can take focus when shown and change a value. |
 | [CheckboxTrigger](../rhodist-pilot-primitives/radix-ui-react-checkbox-checkboxtrigger.md) | @radix-ui/react-checkbox | React | 67.3 | Both are checkboxes. Both have a checkbox that can be required, be disabled, hold a value and be pressed. | Only this one has a checkbox that can carry a description, work in a form and carry a label. Only CheckboxTrigger has a checkbox that can show content, respond to keys and change a value. |
-| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 80.8 | Both are checkboxes. Both have a checkbox that can be required, work in a form, carry a label and be disabled. | Only this one has a checkbox that can carry a description, has text that can show content, and has a checkbox in text. Only CheckboxRoot has a checkbox that can show content, react to focus and be read-only. |
+| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 82.0 | Both are checkboxes. Both have a checkbox that can be required, work in a form, carry a label and be disabled. | Only this one has a checkbox that can carry a description, has text that can show content, and has a checkbox in text. Only CheckboxRoot has a checkbox that can show content, react to focus and be read-only. |
 | [Checkbox](../rhodist-pilot-bits-ui/bits-ui-checkbox.md) | bits-ui | Svelte | 71.8 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be disabled and hold a value. | Only this one has a checkbox that can carry a description and carry a label, and has text that can show content. Only Checkbox has a checkbox that can show content and be read-only, and has a text field that can be hidden. |
 | [TreeNodeCheckbox](../rhodist-pilot-naive-ui/naive-ui-treenodecheckbox.md) | naive-ui | Vue | 68.9 | Both are checkboxes. Both have a checkbox that can carry a label, be pressed and be on or off, and have text that can show content. | Only this one has a checkbox that can carry a description, be required and work in a form. Only TreeNodeCheckbox has a checkbox that can respond to keys, take focus and change a value. |
 | [ConfigedCheckbox](../rhodist-pilot-spark-android/spark-catalog-configedcheckbox.md) | spark-catalog | Jetpack Compose | 68.7 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed and be on or off, and have text that can show content. | Only this one has a checkbox that can carry a description, be required and work in a form. Only ConfigedCheckbox has a checkbox that can be marked invalid and change a value. |

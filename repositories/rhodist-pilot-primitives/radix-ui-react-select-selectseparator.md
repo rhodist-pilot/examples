@@ -5,10 +5,9 @@ source: packages/react/select/src/select.tsx
 framework: React
 written or installed: written
 owner: none
-score: 70.26
+score: 71.09
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - few todos
@@ -25,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectSeparator
@@ -40,7 +39,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SelectSeparator
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SelectSeparator"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7800, 0.5000, 0.5667, 1.0000, 0.0000, 0.3750, 1.0000}
+  curve c["SelectSeparator"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7800, 0.5000, 0.5667, 1.0000, 0.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -62,11 +61,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 - **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 20 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -84,6 +78,10 @@ Does not apply to this component: Internationalization, Versioning & Stability.
   - `select.tsx:1235`: Using a spread operator here creates a new object unnecessarily.
   - `select.tsx:1547`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `select.tsx:1547`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### Testing
 
@@ -109,14 +107,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectSeparator: [0.93, 0.50] radius: 8, color: #1a7f37
-    DialogBackdrop: [0.59, 0.70]
-    BorderBeam: [0.51, 0.58]
-    BorderBeamEffect: [0.51, 0.57]
-    NavigationMenuIndicator: [0.51, 0.56]
-    AlertDialogContent: [0.34, 0.50]
-    AlertDialogFlowRow: [0.34, 0.37]
-    AlertDialogImpl: [0.34, 0.37]
-    Composite: [0.34, 0.73]
+    DialogBackdrop: [0.59, 0.69]
+    BorderBeam: [0.51, 0.56]
+    BorderBeamEffect: [0.51, 0.56]
+    NavigationMenuIndicator: [0.51, 0.55]
+    AlertDialogContent: [0.34, 0.49]
+    AlertDialogFlowRow: [0.34, 0.36]
+    AlertDialogImpl: [0.34, 0.36]
+    Composite: [0.34, 0.71]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

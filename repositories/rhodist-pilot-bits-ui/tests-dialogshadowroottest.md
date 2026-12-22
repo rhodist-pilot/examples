@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogShadowRootTest
@@ -96,11 +96,11 @@ quadrantChart
     DialogShadowRootTest: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogShadowFieldTest: [0.62, 0.46]
     NavigationMenuTest: [0.46, 0.41]
-    ComboboxClear: [0.35, 0.69]
+    ComboboxClear: [0.35, 0.72]
     FilterDropdown: [0.31, 0.10]
     NzAlert: [0.29, 0.60]
     NzPageHeader: [0.29, 0.38]
-    ComboboxChipRemove: [0.29, 0.65]
+    ComboboxChipRemove: [0.29, 0.68]
     SelectChildTriggerTest: [0.28, 0.49]
 ```
 
@@ -110,9 +110,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [DialogShadowFieldTest](tests-dialogshadowfieldtest.md) | tests | Svelte | 74.1 | Both have a button that can take focus. | Not found in either: what it is for. |
 | [NavigationMenuTest](tests-navigationmenutest.md) | tests | Svelte | 71.1 | Both have a button that can take focus. | Only this one has a button. Only NavigationMenuTest can appear only sometimes, and has a button in a main and a main. Not found in this one: what it is for. |
-| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 87.9 | Both have a button that can take focus. | Only ComboboxClear can appear only sometimes, and has a button that can show content and be pressed. Not found in this one: what it is for. |
+| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 89.5 | Both have a button that can take focus. | Only ComboboxClear can appear only sometimes, and has a button that can show content and be pressed. Not found in this one: what it is for. |
 | [FilterDropdown](../rhodist-pilot-ant-design/antd-filterdropdown.md) | antd | React | 52.5 | Both have a button that can take focus. | Only FilterDropdown can appear only sometimes, has a button that can show content, and has text that can show content. Not found in either: what it is for. |
 | [NzAlert](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzalert.md) | ng-zorro-antd | Angular | 82.3 | Both have a button that can take focus. | Only NzAlert can appear only sometimes, has a button that can be pressed, and has text that can show content. Not found in either: what it is for. |
 | [NzPageHeader](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzpageheader.md) | ng-zorro-antd | Angular | 69.5 | Both have a button that can take focus. | Only NzPageHeader can be pressed and appear only sometimes, and has text that can show content. Not found in either: what it is for. |
-| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 85.7 | Both have a button that can take focus. | Only ComboboxChipRemove has a button that can respond to keys, show content and be pressed. Not found in this one: what it is for. |
+| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 87.2 | Both have a button that can take focus. | Only ComboboxChipRemove has a button that can respond to keys, show content and be pressed. Not found in this one: what it is for. |
 | [SelectChildTriggerTest](tests-selectchildtriggertest.md) | tests | Svelte | 76.0 | Both can take focus, and have a button. | Only this one has a button. Only SelectChildTriggerTest has a button in a main and a main. Not found in this one: what it is for. |

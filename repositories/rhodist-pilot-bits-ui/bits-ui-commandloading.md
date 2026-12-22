@@ -25,7 +25,7 @@ very similar components:
   - WaProgressBar
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CommandLoading
@@ -98,7 +98,7 @@ quadrantChart
     Progress · spark-ui/components: [0.68, 0.72]
     WaProgressRing: [0.67, 0.60]
     ProgressRoot: [0.66, 0.85]
-    Progress · radix-ui/react-progress: [0.56, 0.72]
+    Progress · radix-ui/react-progress: [0.56, 0.73]
     Progress · antd: [0.55, 0.72]
     ProgressIcon: [0.52, 0.69]
 ```
@@ -112,6 +112,6 @@ The most similar is WaProgressBar. Further right is more similar; higher scores 
 | [Progress · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-progress.md) | @spark-ui/components | React | 80.5 | Both are progress bars. Both have a progress bar that can show content, carry a label, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has room for content in a progress bar. Only Progress · @spark-ui/components has a progress bar that can describe its value in words. |
 | [WaProgressRing](../rhodist-pilot-webawesome/awesome-me-webawesome-waprogressring.md) | @awesome.me/webawesome | Lit | 73.8 | Both are progress bars. Both have a progress bar that can show content, carry a label, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has room for content. Only WaProgressRing has a progress bar that can carry a description, and has an icon in a progress bar. |
 | [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) | @base-ui/react | React | 88.6 | Both are progress bars. Both have a progress bar that can show content, carry a label, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has room for content in a progress bar and room for content. Only ProgressRoot has a progress bar that can describe its value in words. |
-| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both are progress bars. Both have a progress bar that can show content, keep a value within limits and hold a value. | Only this one can appear only sometimes, has a progress bar that can carry a label, and has room for content in a progress bar. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words. |
+| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 81.7 | Both are progress bars. Both have a progress bar that can show content, keep a value within limits and hold a value. | Only this one can appear only sometimes, has a progress bar that can carry a label, and has room for content in a progress bar. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words. |
 | [Progress · antd](../rhodist-pilot-ant-design/antd-components-progress-progress-progress.md) | antd | React | 80.5 | Both are progress bars. Both can carry a label, have a progress bar that can keep a value within limits and hold a value, and have room for content in a progress bar. | Only this one has a progress bar that can show content and carry a label, and has room for content. Only Progress · antd has text that can carry a label and show content, and has text in a progress bar. |
 | [ProgressIcon](../rhodist-pilot-ant-design/antd-progressicon.md) | antd | React | 79.2 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value, and have room for content. | Only this one has a progress bar that can show content and carry a label, and has room for content in a progress bar. Only ProgressIcon has a progress bar that can draw a picture. |

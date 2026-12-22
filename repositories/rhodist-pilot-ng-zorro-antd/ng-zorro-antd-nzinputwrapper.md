@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzInputWrapper
@@ -119,7 +119,7 @@ quadrantChart
     NzInputWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
     TabsTest: [0.59, 0.42]
     BaseInput: [0.53, 0.52]
-    ComboboxClear: [0.50, 0.71]
+    ComboboxClear: [0.50, 0.74]
     NzAlert: [0.50, 0.62]
     FilterDropdown: [0.49, 0.12]
     NzPageHeader: [0.47, 0.41]
@@ -133,7 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [TabsTest](../rhodist-pilot-bits-ui/tests-tabstest.md) | tests | Svelte | 70.3 | Both have a button that can take focus, show content and be pressed, and have text that can show content. | Only this one has a button in text and room for content in a button. Only TabsTest has text in a main, a button in a main and a main. Not found in this one: what it is for. |
 | [BaseInput](../react-component-input/rc-component-input-baseinput.md) | @rc-component/input | React | 76.1 | Both have a button that can take focus, show content and be pressed, and have text that can show content. | Only BaseInput has a button that can carry a label. Not found in either: what it is for. |
-| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 87.9 | Both can appear only sometimes, and have a button that can take focus, show content and be pressed. | Only this one has text that can show content, and has a button in text and room for content in a button. Only ComboboxClear has a button. Not found in this one: what it is for. |
+| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 89.5 | Both can appear only sometimes, and have a button that can take focus, show content and be pressed. | Only this one has text that can show content, and has a button in text and room for content in a button. Only ComboboxClear has a button. Not found in this one: what it is for. |
 | [NzAlert](ng-zorro-antd-nzalert.md) | ng-zorro-antd | Angular | 82.3 | Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has a button that can show content, and has a button in text and room for content in a button. Only NzAlert has text in a button and a button. Not found in either: what it is for. |
 | [FilterDropdown](../rhodist-pilot-ant-design/antd-filterdropdown.md) | antd | React | 52.5 | Both can appear only sometimes, have a button that can take focus and show content, and have text that can show content. | Only this one has a button that can be pressed, and has a button in text and room for content in a button. Only FilterDropdown has a button. Not found in either: what it is for. |
 | [NzPageHeader](ng-zorro-antd-nzpageheader.md) | ng-zorro-antd | Angular | 69.5 | Both can be pressed and appear only sometimes, have a button that can take focus, and have text that can show content. | Only this one has a button that can show content, and has room for content in a button. Not found in either: what it is for. |

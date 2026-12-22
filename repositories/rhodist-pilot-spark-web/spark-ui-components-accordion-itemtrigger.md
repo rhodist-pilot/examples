@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Accordion.ItemTrigger
@@ -99,25 +99,25 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Accordion.ItemTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionTrigger · base-ui/react: [0.73, 0.54]
+    AccordionTrigger · base-ui/react: [0.73, 0.57]
     Collapsible.Trigger: [0.73, 0.51]
-    CollapsibleTrigger · base-ui/react: [0.73, 0.61]
+    CollapsibleTrigger · base-ui/react: [0.73, 0.63]
     AccordionTrigger · radix-ui/react-accordion: [0.65, 0.43]
-    CollapsibleTrigger · radix-ui/react-collapsible: [0.65, 0.45]
-    PopoverTrigger: [0.62, 0.43]
+    CollapsibleTrigger · radix-ui/react-collapsible: [0.65, 0.47]
+    PopoverTrigger: [0.62, 0.45]
     AlertDialogTrigger: [0.61, 0.40]
-    DialogTrigger: [0.61, 0.42]
+    DialogTrigger: [0.61, 0.44]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AccordionTrigger · @base-ui/react](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 81.9 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. |
+| [AccordionTrigger · @base-ui/react](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 83.5 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. |
 | [Collapsible.Trigger](spark-ui-components-collapsible-trigger.md) | @spark-ui/components | React | 80.1 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. |
-| [CollapsibleTrigger · @base-ui/react](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 85.7 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. |
+| [CollapsibleTrigger · @base-ui/react](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 87.2 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. |
 | [AccordionTrigger · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordiontrigger.md) | @radix-ui/react-accordion | React | 75.1 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. Only AccordionTrigger · @radix-ui/react-accordion has a button that can be disabled. |
-| [CollapsibleTrigger · @radix-ui/react-collapsible](../rhodist-pilot-primitives/radix-ui-react-collapsible-collapsibletrigger.md) | @radix-ui/react-collapsible | React | 76.3 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. Only CollapsibleTrigger · @radix-ui/react-collapsible has a button that can be disabled. |
-| [PopoverTrigger](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 74.9 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one has text that can show content, and has an icon that can show content. Only PopoverTrigger has a button that can open a popup. |
+| [CollapsibleTrigger · @radix-ui/react-collapsible](../rhodist-pilot-primitives/radix-ui-react-collapsible-collapsibletrigger.md) | @radix-ui/react-collapsible | React | 77.6 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. Only CollapsibleTrigger · @radix-ui/react-collapsible has a button that can be disabled. |
+| [PopoverTrigger](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 76.2 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one has text that can show content, and has an icon that can show content. Only PopoverTrigger has a button that can open a popup. |
 | [AlertDialogTrigger](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. Only AlertDialogTrigger has a button that can open a popup. |
-| [DialogTrigger](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 74.5 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. Only DialogTrigger has a button that can open a popup. |
+| [DialogTrigger](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 75.9 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has text that can show content. Only DialogTrigger has a button that can open a popup. |

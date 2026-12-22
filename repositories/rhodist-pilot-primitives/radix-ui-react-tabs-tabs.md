@@ -5,10 +5,9 @@ source: packages/react/tabs/src/tabs.tsx
 framework: React
 written or installed: written
 owner: none
-score: 78.35
+score: 79.95
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -22,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Tabs
@@ -37,7 +36,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Tabs
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Tabs"]{1.0000, 0.8810, 0.3163, 0.7692, 0.6429, 0.9750, 1.0000, 0.4286, 0.7500, 1.0000}
+  curve c["Tabs"]{1.0000, 0.8810, 0.3163, 0.7692, 0.6429, 0.9750, 1.0000, 0.4286, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -62,10 +61,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Performance
 
 - **Runtime dependencies.** The component declares 8 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Testing
 
@@ -95,14 +90,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Tabs: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.06, 0.40]
-    Accordion: [0.06, 0.57]
-    Accordion.Item: [0.06, 0.52]
-    AccordionDemoCustomItem: [0.06, 0.14]
-    AccordionItem · base-ui/react: [0.06, 0.53]
-    AccordionItem · radix-ui/react-accordion: [0.06, 0.49]
-    AccordionRoot: [0.06, 0.54]
-    Affix: [0.06, 0.29]
+    A: [0.06, 0.37]
+    Accordion: [0.06, 0.54]
+    Accordion.Item: [0.06, 0.49]
+    AccordionDemoCustomItem: [0.06, 0.11]
+    AccordionItem · base-ui/react: [0.06, 0.54]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.46]
+    AccordionRoot: [0.06, 0.51]
+    Affix: [0.06, 0.26]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -113,7 +108,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
-| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |

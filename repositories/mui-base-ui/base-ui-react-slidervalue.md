@@ -22,7 +22,7 @@ very similar components:
   - WaRandomContent
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SliderValue
@@ -93,7 +93,7 @@ quadrantChart
     SliderValue: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxEmpty: [0.85, 0.56]
     ComboboxStatus: [0.85, 0.56]
-    FilterDropdownEmpty: [0.85, 0.27]
+    FilterDropdownEmpty: [0.85, 0.29]
     MenuEmpty: [0.85, 0.56]
     Slider.Value: [0.83, 0.37]
     WaRandomContent: [0.83, 0.29]
@@ -107,7 +107,7 @@ The most similar is ComboboxEmpty. Further right is more similar; higher scores 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ComboboxEmpty](base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can announce changes and show content. | — |
 | [ComboboxStatus](base-ui-react-comboboxstatus.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can announce changes and show content. | — |
-| [FilterDropdownEmpty](base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 69.5 | Both are statuses. Both have a status that can announce changes and show content. | — |
+| [FilterDropdownEmpty](base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 70.5 | Both are statuses. Both have a status that can announce changes and show content. | — |
 | [MenuEmpty](base-ui-react-menuempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can announce changes and show content. | — |
 | [Slider.Value](../rhodist-pilot-spark-web/spark-ui-components-slider-value.md) | @spark-ui/components | React | 75.3 | Both are statuses. Both have a status that can announce changes and show content. | Only Slider.Value has room for content. |
 | [WaRandomContent](../rhodist-pilot-webawesome/awesome-me-webawesome-warandomcontent.md) | @awesome.me/webawesome | Lit | 70.6 | Both are statuses. Both have a status that can announce changes and show content. | Only WaRandomContent has room for content. |

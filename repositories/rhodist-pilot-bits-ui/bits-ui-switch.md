@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Switch
@@ -103,7 +103,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Switch · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     Toggle: [0.53, 0.89]
-    SwitchRoot: [0.52, 0.64]
+    SwitchRoot: [0.52, 0.66]
     SwitchTrigger: [0.51, 0.39]
     SwitchInput: [0.49, 0.69]
     Switch · rc-component/switch: [0.46, 0.60]
@@ -117,7 +117,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Toggle](../rhodist-pilot-known-components/fixture-feature-angular-host-toggle.md) | @fixture/feature-angular-host | Angular | 96.2 | Both are switches. Both have a switch that can respond to keys, show content, be disabled and be pressed. | Only this one has a switch that can be required, has a text field that can be hidden, and has a checkbox that can be hidden. Only Toggle has a switch that can take focus and carry a label, and has text that can be hidden. |
-| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 81.2 | Both are switches. Both have a switch that can be required, show content and be pressed, and have a checkbox that can be hidden. | Only this one has a switch that can respond to keys, and has a text field that can be hidden and take focus. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
+| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 82.4 | Both are switches. Both have a switch that can be required, show content and be pressed, and have a checkbox that can be hidden. | Only this one has a switch that can respond to keys, and has a text field that can be hidden and take focus. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
 | [SwitchTrigger](../rhodist-pilot-primitives/radix-ui-react-switch-switchtrigger.md) | @radix-ui/react-switch | React | 66.1 | Both are switches. Both have a switch that can be required, show content, be disabled and be pressed. | Only this one has a switch that can respond to keys, has a text field that can be hidden, and has a checkbox that can be hidden. Only SwitchTrigger has a switch that can hold a value. |
 | [SwitchInput](../rhodist-pilot-spark-web/spark-ui-components-switchinput.md) | @spark-ui/components | React | 84.3 | Both are switches. Both have a switch that can be required, show content and be pressed, and have a checkbox that can be hidden. | Only this one has a switch that can respond to keys, and has a text field that can be hidden and take focus. Only SwitchInput has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
 | [Switch · @rc-component/switch](../react-component-switch/rc-component-switch-switch.md) | @rc-component/switch | React | 78.5 | Both are switches. Both have a switch that can respond to keys, show content, be disabled and be pressed. | Only this one has a switch that can be required, has a text field that can be hidden, and has a checkbox that can be hidden. Only Switch · @rc-component/switch has text that can show content, and has text in a switch. |

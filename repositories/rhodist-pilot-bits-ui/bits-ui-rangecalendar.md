@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RangeCalendar
@@ -90,7 +90,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RangeCalendar: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationMenuList: [0.30, 0.67]
+    NavigationMenuList: [0.30, 0.68]
     TableBodyCellRenderer: [0.30, 0.39]
     Calendar: [0.28, 0.49]
     PopoverClose: [0.27, 0.44]
@@ -104,7 +104,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 79.4 | Both can respond to keys, appear only sometimes and show content. | Only this one has room for content. Not found in either: what it is for. |
+| [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 80.5 | Both can respond to keys, appear only sometimes and show content. | Only this one has room for content. Not found in either: what it is for. |
 | [TableBodyCellRenderer](../rhodist-pilot-spark-web/spark-ui-components-tablebodycellrenderer.md) | @spark-ui/components | React | 63.1 | Both can respond to keys, appear only sometimes and show content. | Only this one has room for content. Only TableBodyCellRenderer has text in a cell. Not found in this one: what it is for. |
 | [Calendar](bits-ui-calendar.md) | bits-ui | Svelte | 69.0 | Both can respond to keys, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 | [PopoverClose](bits-ui-popoverclose.md) | bits-ui | Svelte | 65.6 | Both can respond to keys, appear only sometimes and show content, and have room for content. | Only PopoverClose has a button that can be pressed. Not found in this one: what it is for. |

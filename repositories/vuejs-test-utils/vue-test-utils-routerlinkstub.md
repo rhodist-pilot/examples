@@ -24,7 +24,7 @@ very similar components:
   - TextLink
 component version: 2.6.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RouterLinkStub
@@ -95,9 +95,9 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     RouterLinkStub: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuLinkItem: [0.84, 0.70]
-    Link · repo/ssr-testing: [0.80, 0.20]
-    Link · repo/ssr-testing: [0.80, 0.20]
-    LinkBox.Link: [0.80, 0.57]
+    Link · repo/ssr-testing: [0.80, 0.21]
+    Link · repo/ssr-testing: [0.80, 0.21]
+    LinkBox.Link: [0.80, 0.59]
     TextLink: [0.75, 0.65]
     Breadcrumb.Link: [0.67, 0.58]
     MobileLink: [0.60, 0.41]
@@ -109,9 +109,9 @@ The most similar is MenuLinkItem. Further right is more similar; higher scores m
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both can appear only sometimes, and have a link that can show content and go somewhere. | — |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. |
-| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. |
 | [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. Only TextLink has room for content in a link. |
 | [Breadcrumb.Link](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-link.md) | @spark-ui/components | React | 79.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. Only Breadcrumb.Link has room for content in a link. |
 | [MobileLink](../rhodist-pilot-bits-ui/docs-mobilelink.md) | docs | Svelte | 69.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one can appear only sometimes. Only MobileLink has a link that can be pressed, and has room for content in a link. |

@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CommandGridDemo
@@ -113,7 +113,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CommandGridDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToastAction: [0.65, 0.95]
+    ToastAction: [0.65, 0.97]
     ThemeSwitcher: [0.60, 0.62]
     AlertDialogAction: [0.60, 0.64]
     AlertDialogCancel: [0.60, 0.66]
@@ -127,7 +127,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 84.0 | Both can appear only sometimes, and have a button that can show content and be pressed. | Not found in this one: what it is for. |
+| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 85.5 | Both can appear only sometimes, and have a button that can show content and be pressed. | Not found in this one: what it is for. |
 | [ThemeSwitcher](docs-themeswitcher.md) | docs | Svelte | 64.1 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only ThemeSwitcher has text. Not found in either: what it is for. |
 | [AlertDialogAction](bits-ui-alertdialogaction.md) | bits-ui | Svelte | 65.6 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only AlertDialogAction has room for content in a button and room for content. Not found in this one: what it is for. |
 | [AlertDialogCancel](bits-ui-alertdialogcancel.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only AlertDialogCancel has room for content in a button and room for content. Not found in this one: what it is for. |

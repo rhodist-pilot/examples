@@ -5,11 +5,10 @@ source: packages/react/popper/src/popper.tsx
 framework: React
 written or installed: written
 owner: none
-score: 69
+score: 69.93
 findings:
   - accessibility tests
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -24,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopperAnchor
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title PopperAnchor
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["PopperAnchor"]{1.0000, 0.8333, 0.0714, 0.4000, 0.5000, 0.8875, 1.0000, 0.5000, 0.7500, 1.0000}
+  curve c["PopperAnchor"]{1.0000, 0.8333, 0.0714, 0.4000, 0.5000, 0.8875, 1.0000, 0.5000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -70,10 +69,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -114,14 +109,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PopperAnchor: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yRadioGroup: [0.32, 0.26]
-    Accordion: [0.32, 0.39]
-    AccordionContent: [0.32, 0.48]
-    AccordionDemoTransitions: [0.32, 0.25]
-    AccordionItem: [0.32, 0.50]
-    AccordionMountAnimationTest: [0.32, 0.55]
-    AccordionMultiTest: [0.32, 0.57]
-    AccordionSingleForceMountTest: [0.32, 0.55]
+    A11yRadioGroup: [0.32, 0.24]
+    Accordion: [0.32, 0.37]
+    AccordionContent: [0.32, 0.46]
+    AccordionDemoTransitions: [0.32, 0.24]
+    AccordionItem: [0.32, 0.48]
+    AccordionMountAnimationTest: [0.32, 0.53]
+    AccordionMultiTest: [0.32, 0.56]
+    AccordionSingleForceMountTest: [0.32, 0.53]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

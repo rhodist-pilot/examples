@@ -5,10 +5,9 @@ source: scroll-area/viewport/ScrollAreaViewport.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 79.17
+score: 80.27
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -18,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollAreaViewport
@@ -33,7 +32,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ScrollAreaViewport
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["ScrollAreaViewport"]{1.0000, 0.8000, 0.5714, 0.8572, 0.6667, 1.0000, 0.2500, 0.7500, 1.0000}
+  curve c["ScrollAreaViewport"]{1.0000, 0.8000, 0.5714, 0.8572, 0.6667, 1.0000, 0.2500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -61,10 +60,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
   - `ScrollAreaViewport.mjs:70`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `ScrollAreaViewport.mjs:71`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -89,14 +84,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ScrollAreaViewport: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzSlider: [0.20, 0.21]
-    Monthrange: [0.19, 0.16]
-    WaScroller: [0.18, 0.47]
-    NzRate: [0.17, 0.33]
-    Toast: [0.16, 0.37]
-    List: [0.16, 0.39]
-    CarouselDots: [0.15, 0.27]
-    Command: [0.15, 0.40]
+    NzSlider: [0.20, 0.19]
+    Monthrange: [0.19, 0.14]
+    WaScroller: [0.18, 0.45]
+    NzRate: [0.17, 0.31]
+    Toast: [0.16, 0.35]
+    List: [0.16, 0.37]
+    CarouselDots: [0.15, 0.25]
+    Command: [0.15, 0.38]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

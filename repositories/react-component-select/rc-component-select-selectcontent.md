@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.12.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectContent
@@ -79,7 +79,7 @@ quadrantChart
     SelectContent: [0.93, 0.50] radius: 8, color: #1a7f37
     Accordion.ItemContent: [0.26, 0.53]
     AccordionPanel: [0.26, 0.51]
-    Avatar.OnlineBadge: [0.26, 0.57]
+    Avatar.OnlineBadge: [0.26, 0.58]
     Badge · antd: [0.26, 0.53]
     Badge · spark-ui/components: [0.26, 0.53]
     Callout: [0.26, 0.69]
@@ -93,7 +93,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Accordion.ItemContent](../rhodist-pilot-spark-web/spark-ui-components-accordion-itemcontent.md) | @spark-ui/components | React | 79.3 | Both can carry a label, appear only sometimes and show content. | Not found in this one: what it is for. |
 | [AccordionPanel](../mui-base-ui/base-ui-react-accordionpanel.md) | @base-ui/react | React | 78.0 | Both can carry a label, appear only sometimes and show content. | Not found in this one: what it is for. |
-| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 81.5 | Both can carry a label, appear only sometimes and show content. | Not found in this one: what it is for. |
+| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 82.3 | Both can carry a label, appear only sometimes and show content. | Not found in this one: what it is for. |
 | [Badge · antd](../rhodist-pilot-ant-design/antd-badge.md) | antd | React | 79.1 | Both can carry a label, appear only sometimes and show content. | Not found in this one: what it is for. |
 | [Badge · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-badge.md) | @spark-ui/components | React | 78.9 | Both can carry a label, appear only sometimes and show content. | Not found in this one: what it is for. |
 | [Callout](../rhodist-pilot-known-components/fixture-feature-vue-scss-callout.md) | @fixture/feature-vue-scss | Vue | 88.6 | Both can carry a label, appear only sometimes and show content. | Not found in this one: what it is for. |

@@ -5,10 +5,9 @@ source: dist/esm/client/form.js
 framework: React
 written or installed: installed
 owner: none
-score: 66.1
+score: 67.2
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - few todos
   - import hygiene
@@ -22,7 +21,7 @@ very similar components:
   - Form · naive-ui
 component version: 16.2.11
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Form
@@ -37,7 +36,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Form
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["Form"]{1.0000, 0.5000, 0.0000, 0.4524, 0.8458, 1.0000, 0.3333, 0.7500, 1.0000}
+  curve c["Form"]{1.0000, 0.5000, 0.0000, 0.4524, 0.8458, 1.0000, 0.3333, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -65,10 +64,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 - **Typed inputs.** Add types to every public input. Untyped: replace, scroll, prefetch. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### Code Quality
 
 - **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
@@ -81,7 +76,7 @@ The organization also uses these versions of this component. Each is scored sepa
 
 | Version | Where | Score |
 | :--- | :--- | ---: |
-| 16.2.2 | installed from vercel/next.js | 59.9 |
+| 16.2.2 | installed from vercel/next.js | 61.0 |
 
 ## Similarity
 
@@ -91,14 +86,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Form · next: [0.93, 0.50] radius: 8, color: #1a7f37
-    Form · base-ui/react: [0.83, 0.73]
-    Form · naive-ui: [0.78, 0.44]
-    Form · radix-ui/react-form: [0.60, 0.60]
-    CheckboxExternalFormTest: [0.37, 0.69]
-    Home · playground-react: [0.35, 0.21]
-    Home · playground-react: [0.35, 0.19]
-    CheckboxTest: [0.32, 0.73]
-    App: [0.31, 0.24]
+    Form · base-ui/react: [0.83, 0.71]
+    Form · naive-ui: [0.78, 0.42]
+    Form · radix-ui/react-form: [0.60, 0.61]
+    CheckboxExternalFormTest: [0.37, 0.67]
+    Home · playground-react: [0.35, 0.20]
+    Home · playground-react: [0.35, 0.17]
+    CheckboxTest: [0.32, 0.71]
+    App: [0.31, 0.22]
 ```
 
 The most similar is Form · @base-ui/react. Further right is more similar; higher scores more than this component.
@@ -107,7 +102,7 @@ The most similar is Form · @base-ui/react. Further right is more similar; highe
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both are forms. Both have a form that can show content and submit a form. | Only this one can appear only sometimes. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both are forms. Both have a form that can show content and submit a form. | Only this one can appear only sometimes. Only Form · naive-ui has room for content in a form. |
-| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 72.1 | Both are forms. Both have a form that can show content and submit a form. | Only this one can appear only sometimes. Only Form · @radix-ui/react-form has a form that can reset a form. |
+| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 73.7 | Both are forms. Both have a form that can show content and submit a form. | Only this one can appear only sometimes. Only Form · @radix-ui/react-form has a form that can reset a form. |
 | [CheckboxExternalFormTest](../rhodist-pilot-bits-ui/tests-checkboxexternalformtest.md) | tests | Svelte | 77.5 | Both have a form that can submit a form. | This one is a form and CheckboxExternalFormTest is a main. Only this one can appear only sometimes, and has a form that can show content. Only CheckboxExternalFormTest has a form in a main. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) | playground-react | React | 48.9 | Both are forms. Both can appear only sometimes and show content, and have a form that can submit a form. | Only this one has a form that can show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md) | playground-react | React | 47.3 | Both are forms. Both can appear only sometimes and show content, and have a form that can submit a form. | Only this one has a form that can show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |

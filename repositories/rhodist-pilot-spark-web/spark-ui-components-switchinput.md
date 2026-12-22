@@ -23,7 +23,7 @@ very similar components:
   - SwitchRoot
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SwitchInput
@@ -102,7 +102,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SwitchInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchRoot: [0.80, 0.45]
+    SwitchRoot: [0.80, 0.47]
     Switch · spark-ui/components: [0.69, 0.48]
     A11ySwitch: [0.61, 0.09]
     Switch · bits-ui: [0.49, 0.31]
@@ -116,7 +116,7 @@ The most similar is SwitchRoot. Further right is more similar; higher scores mor
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 81.2 | Both are switches. Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only this one has text that can show content. |
+| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 82.4 | Both are switches. Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only this one has text that can show content. |
 | [Switch · @spark-ui/components](spark-ui-components-switch.md) | @spark-ui/components | React | 82.9 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Not found in Switch · @spark-ui/components: what it is for. |
 | [A11ySwitch](spark-a11yswitch.md) | spark | React | 59.7 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | This one is a switch and A11ySwitch is a region. Only this one has text. Only A11ySwitch has a switch in a region, room for content in a region and text in a region. |
 | [Switch · bits-ui](../rhodist-pilot-bits-ui/bits-ui-switch.md) | bits-ui | Svelte | 72.7 | Both are switches. Both have a switch that can be required, show content and be pressed, and have a checkbox that can be hidden. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Only Switch · bits-ui has a switch that can respond to keys, and has a text field that can be hidden and take focus. |

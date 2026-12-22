@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToggleGroupItem
@@ -100,13 +100,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ToggleGroupItem: [0.93, 0.50] radius: 8, color: #1a7f37
     ToolbarToggleItem: [0.74, 0.43]
-    ToolbarButton: [0.58, 0.49]
+    ToolbarButton: [0.58, 0.50]
     RovingFocusGroupItem: [0.43, 0.32]
     CollapsePanel: [0.33, 0.41]
-    ToolbarLink: [0.32, 0.49]
+    ToolbarLink: [0.32, 0.50]
     Toggle: [0.30, 0.61]
     ToggleGroup.Toggle: [0.30, 0.60]
-    ComboboxPopup: [0.29, 0.38]
+    ComboboxPopup: [0.29, 0.40]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -114,10 +114,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) | @radix-ui/react-toolbar | React | 72.4 | Both have a button that can stay pressed, and have text that can react to focus, respond to keys and take focus. | Not found in this one: what it is for. |
-| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has a button that can stay pressed. Not found in this one: what it is for. |
+| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has a button that can stay pressed. Not found in this one: what it is for. |
 | [RovingFocusGroupItem](radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has a button that can stay pressed, show content and be pressed. Only RovingFocusGroupItem has room for content in text. Not found in either: what it is for. |
 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) | @rc-component/collapse | React | 70.7 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has a button that can stay pressed, and has text that can react to focus. Only CollapsePanel has room for content. Not found in either: what it is for. |
-| [ToolbarLink](radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 75.5 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has a button that can stay pressed, show content and be pressed. Only ToolbarLink has a link that can respond to keys, show content and go somewhere. Not found in this one: what it is for. |
+| [ToolbarLink](radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has a button that can stay pressed, show content and be pressed. Only ToolbarLink has a link that can respond to keys, show content and go somewhere. Not found in this one: what it is for. |
 | [Toggle](../mui-base-ui/base-ui-react-toggle.md) | @base-ui/react | React | 82.7 | Both can appear only sometimes, and have a button that can stay pressed, show content and be pressed. | Only this one has text that can react to focus, respond to keys and take focus. Not found in this one: what it is for. |
 | [ToggleGroup.Toggle](../rhodist-pilot-spark-web/spark-ui-components-togglegroup-toggle.md) | @spark-ui/components | React | 82.0 | Both can appear only sometimes, and have a button that can stay pressed, show content and be pressed. | Only this one has text that can react to focus, respond to keys and take focus. Not found in this one: what it is for. |
-| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 69.2 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has a button that can stay pressed and be pressed, and has text that can respond to keys. Only ComboboxPopup has text that can carry a label. Not found in either: what it is for. |
+| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 70.2 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has a button that can stay pressed and be pressed, and has text that can respond to keys. Only ComboboxPopup has text that can carry a label. Not found in either: what it is for. |

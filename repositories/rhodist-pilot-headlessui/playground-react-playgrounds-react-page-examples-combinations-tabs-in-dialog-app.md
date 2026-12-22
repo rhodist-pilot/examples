@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # App
@@ -110,7 +110,7 @@ quadrantChart
     App · playground-react: [0.71, 0.51]
     DialogFocusIssue: [0.65, 0.50]
     Home: [0.63, 0.50]
-    Button: [0.55, 0.39]
+    Button: [0.55, 0.42]
     Example: [0.54, 0.44]
     Page: [0.50, 0.44]
     Dialog: [0.48, 0.88]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [App · playground-react](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | playground-react | React | 53.5 | Both can appear elsewhere on the page, and have a button that can react to focus, show content and be pressed. | Not found in either: what it is for. |
 | [DialogFocusIssue](playground-react-dialogfocusissue.md) | playground-react | React | 52.7 | Both can appear elsewhere on the page, and have a button that can react to focus, show content and be pressed. | Only DialogFocusIssue has a heading. Not found in either: what it is for. |
 | [Home](playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | playground-react | React | 52.7 | Both can appear elsewhere on the page, and have a button that can react to focus, show content and be pressed. | Only Home has a heading and text. Not found in either: what it is for. |
-| [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 46.4 | Both have a button that can react to focus, show content and be pressed. | Only this one can appear elsewhere on the page and appear only sometimes, and has room for content. Not found in this one: what it is for. |
+| [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 47.7 | Both have a button that can react to focus, show content and be pressed. | Only this one can appear elsewhere on the page and appear only sometimes, and has room for content. Not found in this one: what it is for. |
 | [Example](playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) | playground-react | React | 49.3 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can react to focus and be pressed. | Only this one has a button that can show content. Only Example has a heading and text. Not found in either: what it is for. |
 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | @repo/ssr-testing | React | 48.9 | Both have a button that can react to focus, show content and be pressed. | Only this one can appear elsewhere on the page and appear only sometimes, and has room for content. Only Page has a heading. Not found in either: what it is for. |
 | [Dialog](headlessui-react-dialog.md) | @headlessui/react | React | 75.7 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can react to focus. | Only this one has a button that can show content and be pressed. Not found in either: what it is for. |

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Dialog
@@ -115,8 +115,8 @@ quadrantChart
     DialogContent: [0.22, 0.43]
     CheckboxGroup: [0.18, 0.67]
     A11yCheckbox: [0.17, 0.19]
-    NavigationMenu: [0.15, 0.57]
-    SelectGroup: [0.15, 0.46]
+    NavigationMenu: [0.15, 0.59]
+    SelectGroup: [0.15, 0.47]
     WaCheckboxGroup: [0.14, 0.59]
 ```
 
@@ -129,8 +129,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DialogContent](../rhodist-pilot-bits-ui/bits-ui-dialogcontent.md) | bits-ui | Svelte | 68.5 | Both can hold focus until dismissed, carry a description, carry a label and show content. | Only this one can appear elsewhere on the page. Only DialogContent can take focus and appear only sometimes. Not found in either: what it is for. |
 | [CheckboxGroup](../rhodist-pilot-spark-web/spark-ui-components-checkboxgroup.md) | @spark-ui/components | React | 83.2 | Both can carry a description, carry a label and show content. | Only this one can hold focus until dismissed and appear elsewhere on the page. Only CheckboxGroup has room for content in a group. Not found in this one: what it is for. |
 | [A11yCheckbox](../rhodist-pilot-spark-web/spark-a11ycheckbox.md) | spark | React | 54.6 | Both can carry a description, carry a label and show content. | Only this one can hold focus until dismissed and appear elsewhere on the page. Only A11yCheckbox has a group in a region, text in a group and text in a region. Not found in this one: what it is for. |
-| [NavigationMenu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 76.9 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed and carry a description. Not found in this one: what it is for. |
-| [SelectGroup](../rhodist-pilot-primitives/radix-ui-react-select-selectgroup.md) | @radix-ui/react-select | React | 70.3 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed and carry a description. Not found in this one: what it is for. |
+| [NavigationMenu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 78.2 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed and carry a description. Not found in this one: what it is for. |
+| [SelectGroup](../rhodist-pilot-primitives/radix-ui-react-select-selectgroup.md) | @radix-ui/react-select | React | 71.1 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed and carry a description. Not found in this one: what it is for. |
 | [WaCheckboxGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-wacheckboxgroup.md) | @awesome.me/webawesome | Lit | 78.5 | Both can carry a description, carry a label and show content. | Only this one can hold focus until dismissed and appear elsewhere on the page. Only WaCheckboxGroup has text that can be hidden, and has text in a group. Not found in this one: what it is for. |
 
 ## What could not be checked

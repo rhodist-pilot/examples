@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Popover
@@ -107,7 +107,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Popover: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToastClose: [0.51, 0.94]
+    ToastClose: [0.51, 0.97]
     App · playground-react: [0.40, 0.42]
     App · playground-react: [0.40, 0.42]
     App · playground-react: [0.40, 0.43]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 84.0 | Both can be pressed, and have a button that can be hidden and react to focus. | Only this one can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for. |
+| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 85.5 | Both can be pressed, and have a button that can be hidden and react to focus. | Only this one can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for. |
 | [App · playground-react](playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) | playground-react | React | 52.7 | Both can appear elsewhere on the page, be pressed and appear only sometimes, and have a button that can react to focus. | Only this one has a button that can be hidden. Only App · playground-react has room for content. Not found in either: what it is for. |
 | [App · playground-react](playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) | playground-react | React | 52.7 | Both can appear elsewhere on the page, be pressed and appear only sometimes, and have a button that can react to focus. | Only this one has a button that can be hidden. Only App · playground-react has room for content. Not found in either: what it is for. |
 | [App · playground-react](playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | playground-react | React | 53.5 | Both can appear elsewhere on the page, be pressed and appear only sometimes, and have a button that can react to focus. | Only this one has a button that can be hidden. Only App · playground-react has room for content. Not found in either: what it is for. |

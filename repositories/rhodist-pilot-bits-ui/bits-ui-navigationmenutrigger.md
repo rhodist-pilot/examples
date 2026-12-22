@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenuTrigger
@@ -101,9 +101,9 @@ quadrantChart
     NavigationMenuTrigger · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     CollapsibleTrigger: [0.63, 0.42]
     AccordionTrigger: [0.60, 0.43]
-    NavigationMenuTrigger · radix-ui/react-navigation-menu: [0.60, 0.53]
+    NavigationMenuTrigger · radix-ui/react-navigation-menu: [0.60, 0.55]
     DialogTrigger: [0.58, 0.42]
-    DropdownMenuTrigger: [0.53, 0.63]
+    DropdownMenuTrigger: [0.53, 0.64]
     DialogClose: [0.51, 0.42]
     ToolbarButton: [0.51, 0.50]
     Accordion.ItemTrigger: [0.51, 0.63]
@@ -115,9 +115,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CollapsibleTrigger](bits-ui-collapsibletrigger.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a button that can react to hover and take focus, and has text that can control another part. |
 | [AccordionTrigger](bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can open and close, respond to keys, take focus and be disabled. | Only this one has a button that can react to hover and control another part, and has text that can control another part. |
-| [NavigationMenuTrigger · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenutrigger.md) | @radix-ui/react-navigation-menu | React | 73.0 | Both have a button that can react to hover, control another part and open and close, and have text that can control another part. | Only this one has a button that can take focus, and has room for content in a button and room for content in text. Only NavigationMenuTrigger · @radix-ui/react-navigation-menu can appear elsewhere on the page. Not found in NavigationMenuTrigger · @radix-ui/react-navigation-menu: what it is for. |
+| [NavigationMenuTrigger · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenutrigger.md) | @radix-ui/react-navigation-menu | React | 74.3 | Both have a button that can react to hover, control another part and open and close, and have text that can control another part. | Only this one has a button that can take focus, and has room for content in a button and room for content in text. Only NavigationMenuTrigger · @radix-ui/react-navigation-menu can appear elsewhere on the page. Not found in NavigationMenuTrigger · @radix-ui/react-navigation-menu: what it is for. |
 | [DialogTrigger](bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a button that can react to hover and take focus, and has text that can control another part. Only DialogTrigger has a button that can open a popup. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a button that can react to hover and take focus, and has text that can control another part. Only DropdownMenuTrigger has a button that can open a popup. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a button that can react to hover and take focus, and has text that can control another part. Only DropdownMenuTrigger has a button that can open a popup. |
 | [DialogClose](bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can respond to keys, take focus, be disabled and show content. | Only this one has a button that can react to hover and control another part, and has text that can control another part. |
 | [ToolbarButton](bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both are buttons. Both have a button that can respond to keys, take focus, be disabled and show content. | Only this one has a button that can react to hover and control another part, and has text that can control another part. |
 | [Accordion.ItemTrigger](../rhodist-pilot-spark-web/spark-ui-components-accordion-itemtrigger.md) | @spark-ui/components | React | 79.3 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one has a button that can react to hover and respond to keys, and has text that can control another part. Only Accordion.ItemTrigger has an icon that can show content and draw a picture. |

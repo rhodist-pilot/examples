@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RatingGroupItem
@@ -87,7 +87,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     RatingGroupItem: [0.93, 0.50] radius: 8, color: #1a7f37
     App: [0.33, 0.24]
-    ContextMenuTrigger: [0.32, 0.58]
+    ContextMenuTrigger: [0.32, 0.60]
     Group: [0.32, 0.58]
     Transfer.List: [0.32, 0.58]
     Popup: [0.31, 0.38]
@@ -101,7 +101,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one has room for content. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one has room for content. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
 | [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |

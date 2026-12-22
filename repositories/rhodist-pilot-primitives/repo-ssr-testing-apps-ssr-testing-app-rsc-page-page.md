@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Page
@@ -103,9 +103,9 @@ quadrantChart
     NzHighlight: [0.52, 0.64]
     AlertDialog.Description: [0.46, 0.81]
     AlertDialogDescription: [0.46, 0.81]
-    Avatar: [0.46, 0.78]
+    Avatar: [0.46, 0.80]
     AvatarFallback: [0.46, 0.97]
-    AvatarRoot: [0.46, 0.93]
+    AvatarRoot: [0.46, 0.95]
     BadgeUIView: [0.46, 0.90]
     BitsConfigTest: [0.46, 0.74]
 ```
@@ -117,8 +117,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzHighlight](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) | ng-zorro-antd | Angular | 62.9 | Both have text that can show content. | Not found in this one: what it is for. |
 | [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
 | [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
-| [Avatar](radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 71.5 | Both have text that can show content. | Not found in either: what it is for. |
-| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both have text that can show content. | Not found in this one: what it is for. |
-| [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 80.3 | Both have text that can show content. | Not found in either: what it is for. |
+| [Avatar](radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 72.5 | Both have text that can show content. | Not found in either: what it is for. |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both have text that can show content. | Not found in this one: what it is for. |
+| [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 81.4 | Both have text that can show content. | Not found in either: what it is for. |
 | [BadgeUIView](../rhodist-pilot-spark-ios/spark-badgeuiview.md) | Spark | UIKit | 78.2 | Both have text that can show content. | Not found in either: what it is for. |
 | [BitsConfigTest](../rhodist-pilot-bits-ui/tests-bitsconfigtest.md) | tests | Svelte | 69.0 | Both have text that can show content. | Not found in either: what it is for. |

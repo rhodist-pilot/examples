@@ -5,10 +5,9 @@ source: combobox/popup/ComboboxPopup.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 69.21
+score: 70.17
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -18,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxPopup
@@ -33,7 +32,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ComboboxPopup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ComboboxPopup"]{0.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.8417, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ComboboxPopup"]{0.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.8417, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -54,10 +53,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -95,14 +90,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ComboboxPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxInternalDismissButton: [0.53, 0.71]
-    Form.Item: [0.39, 0.36]
-    FormItemLabel: [0.39, 0.51]
-    ItemHolder: [0.39, 0.35]
-    RovingFocusGroupItem: [0.38, 0.44]
+    ComboboxInternalDismissButton: [0.53, 0.69]
+    Form.Item: [0.39, 0.34]
+    FormItemLabel: [0.39, 0.49]
+    ItemHolder: [0.39, 0.34]
+    RovingFocusGroupItem: [0.38, 0.43]
     ToolbarButton: [0.35, 0.60]
-    NzSelectItem: [0.30, 0.47]
-    Circle: [0.30, 0.52]
+    NzSelectItem: [0.30, 0.46]
+    Circle: [0.30, 0.50]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -114,7 +109,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 69.6 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one can react to focus, and has text that can be pressed. Only FormItemLabel has room for content in text. Not found in either: what it is for. |
 | [ItemHolder](../rhodist-pilot-ant-design/antd-itemholder.md) | antd | React | 60.5 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one can react to focus, and has text that can be pressed. Only ItemHolder has room for content in text. Not found in either: what it is for. |
 | [RovingFocusGroupItem](../rhodist-pilot-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has text that can carry a label. Only RovingFocusGroupItem has text that can respond to keys, and has room for content in text. Not found in either: what it is for. |
-| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has text that can carry a label. Only ToolbarButton has text that can respond to keys, has a button that can be pressed, and has a button in text. Not found in this one: what it is for. |
+| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has text that can carry a label. Only ToolbarButton has text that can respond to keys, has a button that can be pressed, and has a button in text. Not found in this one: what it is for. |
 | [NzSelectItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzselectitem.md) | ng-zorro-antd | Angular | 67.6 | Both can carry a label and appear only sometimes, and have text that can be pressed and show content. | Only this one can react to focus, and has text that can take focus. Not found in either: what it is for. |
 | [Circle](../rhodist-pilot-naive-ui/naive-ui-circle.md) | naive-ui | Vue | 70.2 | Both can appear only sometimes, and have text that can carry a label, be pressed and show content. | Only this one can react to focus, and has text that can take focus. Only Circle has text that can be disabled and be hidden, and has an icon that can draw a picture. Not found in either: what it is for. |
 

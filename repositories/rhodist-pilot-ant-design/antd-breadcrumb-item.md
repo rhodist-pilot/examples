@@ -23,7 +23,7 @@ very similar components:
   - InternalBreadcrumbItem
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Breadcrumb.Item
@@ -101,9 +101,9 @@ quadrantChart
     Li · docs: [0.53, 0.17]
     Li · naive-ui: [0.53, 0.46]
     ScrollingList.Item: [0.53, 0.67]
-    Breadcrumb.Item · spark-ui/components: [0.50, 0.51]
-    NavigationMenuItem · base-ui/react: [0.50, 0.59]
-    NavigationMenuItem · radix-ui/react-navigation-menu: [0.43, 0.35]
+    Breadcrumb.Item · spark-ui/components: [0.50, 0.52]
+    NavigationMenuItem · base-ui/react: [0.50, 0.61]
+    NavigationMenuItem · radix-ui/react-navigation-menu: [0.43, 0.37]
 ```
 
 The most similar is InternalBreadcrumbItem. Further right is more similar; higher scores more than this component.
@@ -115,9 +115,9 @@ The most similar is InternalBreadcrumbItem. Further right is more similar; highe
 | [Li · docs](../rhodist-pilot-bits-ui/docs-li.md) | docs | Svelte | 55.4 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only this one can appear only sometimes, has text that can show content, and has text in a list item. |
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only this one can appear only sometimes, has text that can show content, and has text in a list item. |
 | [ScrollingList.Item](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist-item.md) | @spark-ui/components | React | 84.9 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only this one can appear only sometimes, has text that can show content, and has text in a list item. |
-| [Breadcrumb.Item · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both are list items. Both have a list item that can show content. | Only this one has text that can show content, and has room for content in a list item and text in a list item. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both are list items. Both have a list item that can show content. | Only this one has text that can show content, and has room for content in a list item and text in a list item. |
-| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both are list items. Both have a list item that can show content. | Only this one has text that can show content, and has room for content in a list item and text in a list item. Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
+| [Breadcrumb.Item · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both are list items. Both have a list item that can show content. | Only this one has text that can show content, and has room for content in a list item and text in a list item. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both are list items. Both have a list item that can show content. | Only this one has text that can show content, and has room for content in a list item and text in a list item. |
+| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.9 | Both are list items. Both have a list item that can show content. | Only this one has text that can show content, and has room for content in a list item and text in a list item. Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
 
 ## What could not be checked
 

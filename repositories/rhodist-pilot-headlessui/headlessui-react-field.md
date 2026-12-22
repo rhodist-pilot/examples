@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.2.10
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Field
@@ -105,7 +105,7 @@ quadrantChart
     ContextMenuArea: [0.51, 0.75]
     DatePickerDialog: [0.51, 0.47]
     DockedSearchBar: [0.51, 0.61]
-    FloatingOverlay: [0.51, 0.77]
+    FloatingOverlay: [0.51, 0.79]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ContextMenuArea](../compose-foundation/foundation-compose-foundation-contextmenu-contextmenuarea-a766ac9f-contextmenuarea.md) | foundation | Jetpack Compose | 88.1 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. Not found in ContextMenuArea: what it is for. |
 | [DatePickerDialog](../compose-material3/material3-datepickerdialog.md) | material3 | Jetpack Compose | 71.5 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. |
 | [DockedSearchBar](../compose-material3/material3-dockedsearchbar.md) | material3 | Jetpack Compose | 79.6 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. |
-| [FloatingOverlay](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) | @floating-ui/react | React | 89.3 | Both can appear elsewhere on the page and show content. | Not found in either: what it is for and what it is made of. |
+| [FloatingOverlay](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) | @floating-ui/react | React | 90.4 | Both can appear elsewhere on the page and show content. | Not found in either: what it is for and what it is made of. |
 
 ## What could not be checked
 

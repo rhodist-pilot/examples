@@ -27,7 +27,7 @@ very similar components:
   - SliderRoot
 component version: 1.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # BadgeGroup
@@ -87,10 +87,10 @@ quadrantChart
     ChipGroup: [0.84, 0.63]
     Dropdown.Group: [0.84, 0.52]
     Combobox.Group: [0.80, 0.53]
-    CheckboxGroup: [0.79, 0.52]
+    CheckboxGroup: [0.79, 0.54]
     MenuFilterGroup: [0.79, 0.51]
-    MenuGroupPlain: [0.79, 0.39]
-    SelectGroup: [0.79, 0.57]
+    MenuGroupPlain: [0.79, 0.40]
+    SelectGroup: [0.79, 0.59]
     SliderRoot: [0.79, 0.55]
 ```
 
@@ -101,10 +101,10 @@ The most similar is ChipGroup. Further right is more similar; higher scores more
 | [ChipGroup](fixture-feature-vue-indirection-chipgroup.md) | @fixture/feature-vue-indirection | Vue | 86.3 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | — |
 | [Dropdown.Group](../rhodist-pilot-spark-web/spark-ui-components-dropdown-group.md) | @spark-ui/components | React | 79.8 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | — |
 | [Combobox.Group](../rhodist-pilot-spark-web/spark-ui-components-combobox-group.md) | @spark-ui/components | React | 80.3 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | Only Combobox.Group can appear only sometimes. |
-| [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 79.5 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+| [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 81.0 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
 | [MenuFilterGroup](../mui-base-ui/base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
-| [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md) | @base-ui/react | React | 71.6 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
-| [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) | @base-ui/react | React | 82.8 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+| [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md) | @base-ui/react | React | 72.6 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
+| [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) | @base-ui/react | React | 83.8 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
 | [SliderRoot](../mui-base-ui/base-ui-react-sliderroot.md) | @base-ui/react | React | 81.7 | Both are groups. Both have a group that can carry a label and show content. | Only this one has room for content in a group. |
 
 ## What could not be checked

@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToolbarLink
@@ -100,7 +100,7 @@ quadrantChart
     MenuLinkItem: [0.49, 0.87]
     RouterLinkStub: [0.49, 0.67]
     MobileLink: [0.47, 0.58]
-    Link: [0.47, 0.36]
+    Link: [0.47, 0.38]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -114,4 +114,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link that can respond to keys and take focus, and has room for content in a link. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both are links. Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link that can respond to keys and take focus, and has room for content in a link. |
 | [MobileLink](docs-mobilelink.md) | docs | Svelte | 69.4 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one can appear only sometimes, and has a link that can respond to keys and take focus. Only MobileLink has a link that can be pressed. |
-| [Link](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can respond to keys and take focus, and has room for content in a link. |
+| [Link](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can respond to keys and take focus, and has room for content in a link. |

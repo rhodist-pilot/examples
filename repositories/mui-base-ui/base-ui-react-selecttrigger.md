@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectTrigger
@@ -89,7 +89,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SelectTrigger · base-ui/react: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxInput: [0.57, 0.41]
-    SelectTrigger · radix-ui/react-select: [0.56, 0.37]
+    SelectTrigger · radix-ui/react-select: [0.56, 0.39]
     SelectTrigger · bits-ui: [0.51, 0.22]
     CommandInput: [0.47, 0.30]
     Select.Items: [0.44, 0.41]
@@ -103,7 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ComboboxInput](../rhodist-pilot-headlessui/headlessui-vue-comboboxinput.md) | @headlessui/vue | Vue | 76.1 | Both are combo boxes. Both have a combo box that can react to focus, take focus, control another part and carry a label. | Only this one has a combo box that can be read-only, open a popup and be pressed. Only ComboboxInput has a combo box that can track an active item, respond to keys and suggest entries. |
-| [SelectTrigger · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selecttrigger.md) | @radix-ui/react-select | React | 73.9 | Both are combo boxes. Both have a combo box that can be pressed, be required, control another part and show content. | Only this one has a combo box that can be read-only, open a popup and react to focus. Only SelectTrigger · @radix-ui/react-select has a combo box that can respond to keys, suggest entries and be disabled. |
+| [SelectTrigger · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selecttrigger.md) | @radix-ui/react-select | React | 75.0 | Both are combo boxes. Both have a combo box that can be pressed, be required, control another part and show content. | Only this one has a combo box that can be read-only, open a popup and react to focus. Only SelectTrigger · @radix-ui/react-select has a combo box that can respond to keys, suggest entries and be disabled. |
 | [SelectTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-selecttrigger.md) | bits-ui | Svelte | 64.6 | Both are combo boxes. Both have a combo box that can open a popup, be pressed, control another part and show content. | Only this one has a combo box that can be read-only, be required and react to focus. Only SelectTrigger · bits-ui has a combo box that can track an active item, respond to keys and be disabled. |
 | [CommandInput](../rhodist-pilot-bits-ui/bits-ui-commandinput.md) | bits-ui | Svelte | 69.6 | Both are combo boxes. Both have a combo box that can control another part, carry a label, open and close and change a value. | Only this one has a combo box that can be read-only, open a popup and be pressed. Only CommandInput can appear only sometimes, and has a combo box that can track an active item and suggest entries. |
 | [Select.Items](../rhodist-pilot-spark-web/spark-ui-components-select-items.md) | @spark-ui/components | React | 76.4 | Both are combo boxes. Both have a combo box that can be required, carry a label, show content and change a value. | Only this one has a combo box that can be read-only, open a popup and be pressed. Only Select.Items has a combo box that can work in a form and be disabled, and has room for content in a combo box. |

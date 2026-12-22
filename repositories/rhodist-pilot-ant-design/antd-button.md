@@ -30,7 +30,7 @@ very similar components:
   - NormalOkBtn
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Button
@@ -85,7 +85,7 @@ radar-beta
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: href, htmlType, autoInsertSpace, type, color, variant, icon, iconPosition, iconPlacement, shape, size, disabled, loading, prefixCls, className, rootClassName, ghost, danger, block, children, classNames, styles, \_skipSemantic, style, autoFocus. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, children, \_skipSemantic, style, autoFocus. _Effort: small._
 
 #### Security
 

@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuSubmenuTrigger
@@ -99,7 +99,7 @@ quadrantChart
     MenuSubmenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     Menu.SubmenuTrigger: [0.28, 0.51]
     RovingFocusGroupItem: [0.21, 0.27]
-    ToolbarButton: [0.19, 0.43]
+    ToolbarButton: [0.19, 0.45]
     ContextMenuContent: [0.19, 0.35]
     ContextMenuSubContent: [0.19, 0.35]
     DropdownMenuContent: [0.19, 0.42]
@@ -113,7 +113,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Menu.SubmenuTrigger](../rhodist-pilot-spark-web/spark-ui-components-menu-submenutrigger.md) | @spark-ui/components | React | 80.0 | Both can control another part, react to focus, respond to keys and take focus. | Only Menu.SubmenuTrigger has an icon that can draw a picture. Not found in either: what it is for. |
 | [RovingFocusGroupItem](../rhodist-pilot-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both can react to focus, respond to keys, take focus and appear only sometimes. | Only this one can control another part. Only RovingFocusGroupItem has text that can be pressed, and has room for content in text. Not found in either: what it is for. |
-| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both can react to focus, respond to keys, take focus and appear only sometimes. | Only this one can control another part. Only ToolbarButton has text that can be pressed, has a button that can be pressed, and has a button in text. Not found in this one: what it is for. |
+| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both can react to focus, respond to keys, take focus and appear only sometimes. | Only this one can control another part. Only ToolbarButton has text that can be pressed, has a button that can be pressed, and has a button in text. Not found in this one: what it is for. |
 | [ContextMenuContent](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenucontent.md) | @radix-ui/react-context-menu | React | 70.7 | Both can react to focus, respond to keys, take focus and appear only sometimes. | Only this one can control another part. Only ContextMenuContent can be pressed. Not found in either: what it is for. |
 | [ContextMenuSubContent](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenusubcontent.md) | @radix-ui/react-context-menu | React | 70.7 | Both can react to focus, respond to keys, take focus and appear only sometimes. | Only this one can control another part. Only ContextMenuSubContent can be pressed. Not found in this one: what it is for. |
 | [DropdownMenuContent](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenucontent.md) | @radix-ui/react-dropdown-menu | React | 75.0 | Both can react to focus, respond to keys, take focus and appear only sometimes. | Only this one can control another part. Only DropdownMenuContent can be pressed. Not found in either: what it is for. |

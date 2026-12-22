@@ -5,9 +5,8 @@ source: number-field/root/NumberFieldRoot.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 88.62
+score: 89.86
 findings:
-  - composed content
   - few inputs
   - few runtime dependencies
   - form integration
@@ -20,7 +19,7 @@ very similar components:
   - Stepper
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NumberFieldRoot
@@ -35,7 +34,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title NumberFieldRoot
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["NumberFieldRoot"]{1.0000, 1.0000, 0.8068, 1.0000, 0.8572, 0.6633, 1.0000, 0.6250, 0.6000, 1.0000}
+  curve c["NumberFieldRoot"]{1.0000, 1.0000, 0.8068, 1.0000, 0.8572, 0.6633, 1.0000, 0.6250, 0.8000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -44,11 +43,6 @@ radar-beta
 Does not apply to this component: Internationalization, Versioning & Stability. Could not be checked: Testing.
 
 ### Findings
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -63,6 +57,10 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
   - `NumberFieldRoot.mjs:56`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
   - `NumberFieldRoot.mjs:57`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `NumberFieldRoot.mjs:59`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+
+#### Composition & Integration
+
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
 #### API Design
 
@@ -94,12 +92,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NumberFieldRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    Stepper: [0.92, 0.40]
-    InputNumber: [0.49, 0.27]
-    WaNumberInput: [0.48, 0.30]
-    StepperConfigurationItemView: [0.45, 0.30]
-    NzInputNumber: [0.44, 0.23]
-    A11yStepper: [0.42, 0.07]
+    Stepper: [0.92, 0.38]
+    InputNumber: [0.49, 0.25]
+    WaNumberInput: [0.48, 0.28]
+    StepperConfigurationItemView: [0.45, 0.28]
+    NzInputNumber: [0.44, 0.21]
+    A11yStepper: [0.42, 0.04]
     PopoverDemo: [0.32, 0.03]
     PopoverDemoOverlay: [0.32, 0.03]
 ```

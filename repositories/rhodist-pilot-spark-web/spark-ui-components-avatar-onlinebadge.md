@@ -5,10 +5,9 @@ source: packages/components/src/avatar/AvatarOnlineBadge.tsx
 framework: React
 written or installed: written
 owner: none
-score: 81.46
+score: 82.27
 findings:
   - component description
-  - composed content
   - edge case coverage
   - element access
   - few runtime dependencies
@@ -22,7 +21,7 @@ very similar components:
   - BadgeItem
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Avatar.OnlineBadge
@@ -37,7 +36,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Avatar.OnlineBadge
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Avatar.OnlineBadge"]{0.8000, 1.0000, 0.8000, 0.5625, 0.7400, 0.1667, 1.0000, 0.8819, 1.0000, 0.7500, 1.0000, 1.0000}
+  curve c["Avatar.OnlineBadge"]{0.8000, 1.0000, 0.8000, 0.5625, 0.7400, 0.1667, 1.0000, 0.8819, 1.0000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -62,10 +61,6 @@ Does not apply to this component: Internationalization.
 
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, disabled, overflow, boundary. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Accessibility
 
@@ -104,14 +99,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Avatar.OnlineBadge: [0.93, 0.50] radius: 8, color: #1a7f37
-    Badge: [0.83, 0.46]
-    BadgeItem: [0.81, 0.44]
-    Toast: [0.45, 0.43]
-    Banner: [0.42, 0.53]
-    ComboboxEmpty: [0.42, 0.59]
-    ComboboxStatus: [0.42, 0.59]
+    Badge: [0.83, 0.44]
+    BadgeItem: [0.81, 0.43]
+    Toast: [0.45, 0.42]
+    Banner: [0.42, 0.52]
+    ComboboxEmpty: [0.42, 0.57]
+    ComboboxStatus: [0.42, 0.57]
     FilterDropdownEmpty: [0.42, 0.30]
-    MenuEmpty: [0.42, 0.59]
+    MenuEmpty: [0.42, 0.57]
 ```
 
 The most similar is Badge. Further right is more similar; higher scores more than this component.
@@ -124,5 +119,5 @@ The most similar is Badge. Further right is more similar; higher scores more tha
 | [Banner](../rhodist-pilot-known-components/fixture-feature-rhodist-ignore-banner.md) | @fixture/feature-rhodist-ignore | Vue | 83.5 | Both are statuses. Both can appear only sometimes and show content, and have a status that can carry a label. | Only this one has a status that can show content. Only Banner has a button that can carry a label and be pressed, and has text that can show content. |
 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, and has a status that can carry a label. Only ComboboxEmpty has a status that can announce changes. |
 | [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, and has a status that can carry a label. Only ComboboxStatus has a status that can announce changes. |
-| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 69.5 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, and has a status that can carry a label. Only FilterDropdownEmpty has a status that can announce changes. |
+| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 70.5 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, and has a status that can carry a label. Only FilterDropdownEmpty has a status that can announce changes. |
 | [MenuEmpty](../mui-base-ui/base-ui-react-menuempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, and has a status that can carry a label. Only MenuEmpty has a status that can announce changes. |

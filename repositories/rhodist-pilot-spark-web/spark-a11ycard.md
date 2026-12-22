@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11yCard
@@ -108,9 +108,9 @@ quadrantChart
     A11yCard: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yTextLink: [0.69, 0.42]
     TextLink: [0.57, 0.90]
-    Link · repo/ssr-testing: [0.56, 0.45]
-    Link · repo/ssr-testing: [0.56, 0.45]
-    LinkBox.Link: [0.56, 0.83]
+    Link · repo/ssr-testing: [0.56, 0.46]
+    Link · repo/ssr-testing: [0.56, 0.46]
+    LinkBox.Link: [0.56, 0.84]
     MenuLinkItem: [0.52, 0.96]
     RouterLinkStub: [0.52, 0.75]
     Footer: [0.50, 0.62]
@@ -122,9 +122,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [A11yTextLink](spark-a11ytextlink.md) | spark | React | 54.6 | Both are regions. Both have a link that can show content and go somewhere, and have a link in text and text in a region. | Only this one has a link in a region, a button in a region and text in a button. Only A11yTextLink can appear only sometimes, and has text that can show content. |
 | [TextLink](spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both have a link that can show content and go somewhere, and have room for content in a link. | This one is a region and TextLink is a link. Only this one has a link in a region, a link in text and a button in a region. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both have a link that can show content and go somewhere. | This one is a region and Link · @repo/ssr-testing is a link. Only this one has a link in a region, a link in text and a button in a region. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both have a link that can show content and go somewhere. | This one is a region and Link · @repo/ssr-testing is a link. Only this one has a link in a region, a link in text and a button in a region. |
-| [LinkBox.Link](spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both have a link that can show content and go somewhere. | This one is a region and LinkBox.Link is a link. Only this one has a link in a region, a link in text and a button in a region. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both have a link that can show content and go somewhere. | This one is a region and Link · @repo/ssr-testing is a link. Only this one has a link in a region, a link in text and a button in a region. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both have a link that can show content and go somewhere. | This one is a region and Link · @repo/ssr-testing is a link. Only this one has a link in a region, a link in text and a button in a region. |
+| [LinkBox.Link](spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both have a link that can show content and go somewhere. | This one is a region and LinkBox.Link is a link. Only this one has a link in a region, a link in text and a button in a region. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both have a link that can show content and go somewhere. | This one is a region and MenuLinkItem is a link. Only this one has a link in a region, a link in text and a button in a region. Only MenuLinkItem can appear only sometimes. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both have a link that can show content and go somewhere. | This one is a region and RouterLinkStub is a link. Only this one has a link in a region, a link in text and a button in a region. Only RouterLinkStub can appear only sometimes. |
 | [Footer](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-footer.md) | ng-zorro-antd | Angular | 66.8 | Both are regions. Both have a link that can show content and go somewhere, and have text in a region and a region. | Only Footer can carry a label, has a link that can open somewhere else, and has text that can show content. |

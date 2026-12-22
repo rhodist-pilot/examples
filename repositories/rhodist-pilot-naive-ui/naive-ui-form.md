@@ -26,7 +26,7 @@ very similar components:
   - Form · next
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Form
@@ -93,8 +93,8 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Form · naive-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     Form · base-ui/react: [0.81, 0.79]
-    Form · next: [0.78, 0.56]
-    Form · radix-ui/react-form: [0.57, 0.66]
+    Form · next: [0.78, 0.58]
+    Form · radix-ui/react-form: [0.57, 0.69]
     CheckboxExternalFormTest: [0.38, 0.75]
     Home · playground-react: [0.36, 0.27]
     Home · playground-react: [0.36, 0.25]
@@ -107,8 +107,8 @@ The most similar is Form · @base-ui/react. Further right is more similar; highe
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both are forms. Both have a form that can show content and submit a form. | Only this one has room for content in a form. |
-| [Form · next](../vercel-next-js/next-form.md) | next | React | 66.1 | Both are forms. Both have a form that can show content and submit a form. | Only this one has room for content in a form. Only Form · next can appear only sometimes. |
-| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 72.1 | Both are forms. Both have a form that can show content and submit a form. | Only this one has room for content in a form. Only Form · @radix-ui/react-form has a form that can reset a form. |
+| [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both are forms. Both have a form that can show content and submit a form. | Only this one has room for content in a form. Only Form · next can appear only sometimes. |
+| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 73.7 | Both are forms. Both have a form that can show content and submit a form. | Only this one has room for content in a form. Only Form · @radix-ui/react-form has a form that can reset a form. |
 | [CheckboxExternalFormTest](../rhodist-pilot-bits-ui/tests-checkboxexternalformtest.md) | tests | Svelte | 77.5 | Both have a form that can submit a form. | This one is a form and CheckboxExternalFormTest is a main. Only this one has a form that can show content, and has room for content in a form. Only CheckboxExternalFormTest has a form in a main. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) | playground-react | React | 48.9 | Both are forms. Both can show content, have a form that can submit a form, and have room for content in a form. | Only this one has a form that can show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md) | playground-react | React | 47.3 | Both are forms. Both can show content, have a form that can submit a form, and have room for content in a form. | Only this one has a form that can show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |

@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaDropdownItem
@@ -118,7 +118,7 @@ quadrantChart
     MenuItem · bits-ui: [0.35, 0.47]
     MenuItem · headlessui/vue: [0.34, 0.66]
     MenuItem · fixture/feature-barrel-compound: [0.33, 0.54]
-    MenubarTrigger: [0.32, 0.57]
+    MenubarTrigger: [0.32, 0.59]
     NzAutocompleteOption: [0.31, 0.54]
     ContextMenuItem: [0.29, 0.44]
     ContextMenuSubTrigger: [0.29, 0.44]
@@ -132,7 +132,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [MenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-menuitem.md) | bits-ui | Svelte | 72.6 | Both are menu items. Both have a menu item that can take focus, be pressed, react to hover and show content. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. Only MenuItem · bits-ui has a menu item that can respond to keys and react to focus, and has room for content. |
 | [MenuItem · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-menuitem.md) | @headlessui/vue | Vue | 83.6 | Both are menu items. Both have a menu item that can take focus, be pressed, react to hover and show content. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. Only MenuItem · @headlessui/vue has a menu item that can react to focus. |
 | [MenuItem · @fixture/feature-barrel-compound](../rhodist-pilot-known-components/fixture-feature-barrel-compound-menuitem.md) | @fixture/feature-barrel-compound | React | 76.2 | Both are menu items. Both have a menu item that can take focus, be pressed, show content and be disabled. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. |
-| [MenubarTrigger](../rhodist-pilot-primitives/radix-ui-react-menubar-menubartrigger.md) | @radix-ui/react-menubar | React | 78.1 | Both are menu items. Both have a menu item that can open a popup, be pressed, react to hover and show content. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. Only MenubarTrigger has a menu item that can respond to keys, control another part and open and close. |
+| [MenubarTrigger](../rhodist-pilot-primitives/radix-ui-react-menubar-menubartrigger.md) | @radix-ui/react-menubar | React | 79.5 | Both are menu items. Both have a menu item that can open a popup, be pressed, react to hover and show content. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. Only MenubarTrigger has a menu item that can respond to keys, control another part and open and close. |
 | [NzAutocompleteOption](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzautocompleteoption.md) | ng-zorro-antd | Angular | 76.3 | Both are menu items. Both have a menu item that can be pressed, react to hover and be disabled, and have room for content in a menu item. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. Only NzAutocompleteOption has a menu item that can be selected. |
 | [ContextMenuItem](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenuitem.md) | @radix-ui/react-context-menu | React | 70.7 | Both are menu items. Both have a menu item that can react to hover, show content and be disabled, and have text that can show content. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. Only ContextMenuItem has a menu item that can react to focus, and has text that can react to focus and respond to keys. |
 | [ContextMenuSubTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenusubtrigger.md) | @radix-ui/react-context-menu | React | 70.7 | Both are menu items. Both have a menu item that can react to hover, show content and be disabled, and have text that can show content. | Only this one has a menu that can be hidden, has a menu item that can be on or off, and has a link that can download a file. Only ContextMenuSubTrigger has a menu item that can react to focus, and has text that can react to focus and respond to keys. |

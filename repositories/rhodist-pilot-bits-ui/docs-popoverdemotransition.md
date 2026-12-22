@@ -26,7 +26,7 @@ very similar components:
   - PopoverDemoOverlay
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverDemoTransition
@@ -130,7 +130,7 @@ The most similar is PopoverDemo. Further right is more similar; higher scores mo
 | [PopoverDemoOverlay](docs-popoverdemooverlay.md) | docs | Svelte | 58.3 | Both are number fields. Both have a number field that can change a value and hold a value, and have text that can be hidden. | Only this one can appear only sometimes. |
 | [StepperConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-stepperconfigurationitemview.md) | SparkDemo | SwiftUI | 76.7 | Both are number fields. Both can appear only sometimes, and have a number field that can change a value and hold a value. | Only this one has text that can be hidden, and has a heading. Only StepperConfigurationItemView has a number field that can move in steps and keep a value within limits. |
 | [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both are number fields. Both can appear only sometimes, and have a number field that can change a value and hold a value. | Only this one has text that can be hidden. Only InputNumber has a number field that can suggest entries, be disabled and be read-only. |
-| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 88.6 | Both are number fields. Both can be hidden, and have a number field that can change a value and hold a value. | Only this one can appear only sometimes, and has text that can be hidden. Only NumberFieldRoot has a number field that can be hidden, react to focus and take focus. Not found in NumberFieldRoot: what it is made of. |
+| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 89.9 | Both are number fields. Both can be hidden, and have a number field that can change a value and hold a value. | Only this one can appear only sometimes, and has text that can be hidden. Only NumberFieldRoot has a number field that can be hidden, react to focus and take focus. Not found in NumberFieldRoot: what it is made of. |
 | [WaNumberInput](../rhodist-pilot-webawesome/awesome-me-webawesome-wanumberinput.md) | @awesome.me/webawesome | Lit | 76.5 | Both are number fields. Both have a number field that can change a value and hold a value, and have text that can be hidden. | Only this one has a heading. Only WaNumberInput has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. |
 | [NzInputNumber](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both are number fields. Both can appear only sometimes, and have a number field that can change a value and hold a value. | Only this one has text that can be hidden. Only NzInputNumber has a number field that can scroll, show a hint and suggest entries. |
 | [Stepper](../rhodist-pilot-spark-web/spark-ui-components-stepper.md) | @spark-ui/components | React | 82.7 | Both are number fields. Both can be hidden, and have a number field that can change a value and hold a value. | Only this one has text that can be hidden, and has a number field and a heading. Only Stepper has a number field that can be hidden, react to focus and take focus. |

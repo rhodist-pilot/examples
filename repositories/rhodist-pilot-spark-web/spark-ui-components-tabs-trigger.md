@@ -23,7 +23,7 @@ very similar components:
   - TabsTab
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Tabs.Trigger
@@ -105,11 +105,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Tabs.Trigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabsTab: [0.87, 0.47]
+    TabsTab: [0.87, 0.50]
     Tab · acme/react: [0.63, 0.14]
     TabsTrigger · bits-ui: [0.62, 0.30]
     Tab · headlessui/vue: [0.58, 0.52]
-    TabsTrigger · radix-ui/react-tabs: [0.50, 0.41]
+    TabsTrigger · radix-ui/react-tabs: [0.50, 0.43]
     CatalogTab: [0.46, 0.13]
     Tab · spark: [0.46, 0.59]
     Tab · material3: [0.45, 0.53]
@@ -119,11 +119,11 @@ The most similar is TabsTab. Further right is more similar; higher scores more t
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) | @base-ui/react | React | 82.2 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only this one can appear only sometimes. |
+| [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) | @base-ui/react | React | 83.7 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only this one can appear only sometimes. |
 | [Tab · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tab.md) | @acme/react | React | 62.0 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one can appear only sometimes, and has a tab that can react to focus. Only Tab · @acme/react has a tab that can take focus, and has room for content in a tab. |
 | [TabsTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabstrigger.md) | bits-ui | Svelte | 71.7 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only TabsTrigger · bits-ui has a tab that can respond to keys, take focus and be disabled. |
 | [Tab · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tab.md) | @headlessui/vue | Vue | 84.9 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one can appear only sometimes, and has a tab that can react to focus. Only Tab · @headlessui/vue has a tab that can respond to keys, take focus and be disabled. |
-| [TabsTrigger · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabstrigger.md) | @radix-ui/react-tabs | React | 78.2 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only this one has a tab. Only TabsTrigger · @radix-ui/react-tabs has a tab that can respond to keys and be disabled, and has text that can react to focus. |
+| [TabsTrigger · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabstrigger.md) | @radix-ui/react-tabs | React | 79.5 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only this one has a tab. Only TabsTrigger · @radix-ui/react-tabs has a tab that can respond to keys and be disabled, and has text that can react to focus. |
 | [CatalogTab](../rhodist-pilot-spark-android/spark-catalog-catalogtab.md) | spark-catalog | Jetpack Compose | 61.8 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has a tab that can react to focus, show content and control another part. Only CatalogTab has text in a tab. |
 | [Tab · spark](../rhodist-pilot-spark-android/spark-tab.md) | spark | Jetpack Compose | 89.1 | Both are tabs. Both can show content, and have a tab that can be pressed and be selected. | Only this one can appear only sometimes, and has a tab that can react to focus and control another part. Only Tab · spark has a tab that can be disabled, and has room for content in a tab. |
 | [Tab · material3](../compose-material3/material3-tab.md) | material3 | Jetpack Compose | 85.3 | Both are tabs. Both can appear only sometimes, and have a tab that can be pressed and be selected. | Only this one has a tab that can react to focus, show content and control another part. Only Tab · material3 has a tab that can be disabled, and has room for content in a tab. |

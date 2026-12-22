@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuTrigger
@@ -77,9 +77,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionTrigger: [0.62, 0.60]
+    AccordionTrigger: [0.62, 0.63]
     Collapsible.Trigger: [0.62, 0.57]
-    CollapsibleTrigger: [0.62, 0.67]
+    CollapsibleTrigger: [0.62, 0.69]
     BaseAction: [0.55, 0.52]
     Button · docs: [0.55, 0.40]
     Button · playground-vue: [0.55, 0.32]
@@ -91,9 +91,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 81.9 | Both are buttons. Both have a button that can open and close, show content and be pressed. | Only this one has room for content in a button. Only AccordionTrigger has a button that can control another part. |
+| [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 83.5 | Both are buttons. Both have a button that can open and close, show content and be pressed. | Only this one has room for content in a button. Only AccordionTrigger has a button that can control another part. |
 | [Collapsible.Trigger](../rhodist-pilot-spark-web/spark-ui-components-collapsible-trigger.md) | @spark-ui/components | React | 80.1 | Both are buttons. Both have a button that can open and close, show content and be pressed. | Only this one has room for content in a button. Only Collapsible.Trigger has a button that can control another part. |
-| [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 85.7 | Both are buttons. Both have a button that can open and close, show content and be pressed. | Only this one has room for content in a button. Only CollapsibleTrigger has a button that can control another part. |
+| [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 87.2 | Both are buttons. Both have a button that can open and close, show content and be pressed. | Only this one has room for content in a button. Only CollapsibleTrigger has a button that can control another part. |
 | [BaseAction](fixture-feature-rendered-by-tag-baseaction.md) | @fixture/feature-rendered-by-tag | Vue | 77.2 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one has a button that can open and close. |
 | [Button · docs](../rhodist-pilot-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) | docs | Svelte | 69.7 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one has a button that can open and close. |
 | [Button · playground-vue](../rhodist-pilot-headlessui/playground-vue-button.md) | playground-vue | Vue | 64.8 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one has a button that can open and close. |

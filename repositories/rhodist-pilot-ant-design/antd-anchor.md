@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Anchor
@@ -96,7 +96,7 @@ Does not apply to this component: Accessibility.
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, style, classNames, styles, children, offsetTop, bounds, affix, showInkInFixed, getContainer, onClick, items, direction, replace. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, style. _Effort: small._
 
 ### Impact
 
@@ -119,8 +119,8 @@ quadrantChart
     DateRangePickerDemo: [0.52, 0.27]
     Folder: [0.52, 0.36]
     NzSplitter: [0.52, 0.47]
-    ScrollAreaCorner: [0.52, 0.77]
-    SelectArrow: [0.52, 0.68]
+    ScrollAreaCorner: [0.52, 0.79]
+    SelectArrow: [0.52, 0.69]
     Skeleton.Line: [0.52, 0.53]
     Splitter: [0.52, 0.66]
 ```
@@ -133,8 +133,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DateRangePickerDemo](../rhodist-pilot-bits-ui/docs-daterangepickerdemo.md) | docs | Svelte | 59.0 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in DateRangePickerDemo: what it is for and what it is made of. |
 | [Folder](../ant-design-x/ant-design-x-folder.md) | @ant-design/x | React | 64.3 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in Folder: what it is for and what it is made of. |
 | [NzSplitter](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzsplitter.md) | ng-zorro-antd | Angular | 71.3 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in NzSplitter: what it is for and what it is made of. |
-| [ScrollAreaCorner](../mui-base-ui/base-ui-react-scrollareacorner.md) | @base-ui/react | React | 89.2 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in ScrollAreaCorner: what it is for and what it is made of. |
-| [SelectArrow](../mui-base-ui/base-ui-react-selectarrow.md) | @base-ui/react | React | 83.7 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in SelectArrow: what it is for and what it is made of. |
+| [ScrollAreaCorner](../mui-base-ui/base-ui-react-scrollareacorner.md) | @base-ui/react | React | 90.1 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in ScrollAreaCorner: what it is for and what it is made of. |
+| [SelectArrow](../mui-base-ui/base-ui-react-selectarrow.md) | @base-ui/react | React | 84.6 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in SelectArrow: what it is for and what it is made of. |
 | [Skeleton.Line](../rhodist-pilot-spark-web/spark-ui-components-skeleton-line.md) | @spark-ui/components | React | 74.9 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in Skeleton.Line: what it is for and what it is made of. |
 | [Splitter](antd-splitter.md) | antd | React | 82.8 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in Splitter: what it is for and what it is made of. |
 

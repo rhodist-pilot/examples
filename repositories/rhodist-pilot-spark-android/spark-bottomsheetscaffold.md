@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # BottomSheetScaffold
@@ -98,7 +98,7 @@ quadrantChart
     ConfiguredBottomSheet · spark-catalog: [0.55, 0.03]
     ConfiguredBottomSheet · spark-catalog: [0.55, 0.03]
     SparkModalBottomSheet: [0.55, 0.33]
-    PopoverPopup: [0.38, 0.46]
+    PopoverPopup: [0.38, 0.48]
     WaDialog: [0.33, 0.36]
     WaDrawer: [0.33, 0.36]
     Content: [0.32, 0.29]
@@ -112,7 +112,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ConfiguredBottomSheet · spark-catalog](spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-configuredbottomsheet.md) | spark-catalog | Jetpack Compose | 51.1 | Both are dialogs. Both can appear only sometimes, have a dialog that can show content, and have room for content in a dialog. | Only this one can carry a label. Only ConfiguredBottomSheet · spark-catalog can appear elsewhere on the page. |
 | [ConfiguredBottomSheet · spark-catalog](spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-configuredbottomsheet.md) | spark-catalog | Jetpack Compose | 52.8 | Both are dialogs. Both can appear only sometimes, have a dialog that can show content, and have room for content in a dialog. | Only this one can carry a label. Only ConfiguredBottomSheet · spark-catalog can appear elsewhere on the page. |
 | [SparkModalBottomSheet](spark-sparkmodalbottomsheet.md) | spark | Jetpack Compose | 71.9 | Both are dialogs. Both can appear only sometimes, have a dialog that can show content, and have room for content in a dialog. | Only this one can carry a label. Only SparkModalBottomSheet can appear elsewhere on the page. |
-| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 79.6 | Both are dialogs. Both can carry a label, and have a dialog that can show content. | Only this one can appear only sometimes, and has room for content in a dialog. Only PopoverPopup has a dialog that can carry a description and respond to keys. |
+| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 80.6 | Both are dialogs. Both can carry a label, and have a dialog that can show content. | Only this one can appear only sometimes, and has room for content in a dialog. Only PopoverPopup has a dialog that can carry a description and respond to keys. |
 | [WaDialog](../rhodist-pilot-webawesome/awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 73.7 | Both are dialogs. Both can carry a label and appear only sometimes, and have room for content in a dialog and a dialog. | Only this one has a dialog that can show content. Only WaDialog can be hidden, has a dialog that can be pressed, and has a heading that can show content. |
 | [WaDrawer](../rhodist-pilot-webawesome/awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 73.8 | Both are dialogs. Both can carry a label and appear only sometimes, and have room for content in a dialog and a dialog. | Only this one has a dialog that can show content. Only WaDrawer can be hidden, has a dialog that can be pressed, and has a heading that can show content. |
 | [Content](../react-component-dialog/rc-component-dialog-content.md) | @rc-component/dialog | React | 69.3 | Both are dialogs. Both can carry a label and appear only sometimes, and have room for content in a dialog and a dialog. | Only this one has a dialog that can show content. Only Content has a dialog that can react to focus, take focus and be pressed. |

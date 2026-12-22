@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Home
@@ -116,7 +116,7 @@ quadrantChart
     Home · playground-react: [0.26, 0.49]
     Home · playground-react: [0.25, 0.49]
     Home · playground-react: [0.25, 0.49]
-    SelectItemIndicator: [0.25, 0.82]
+    SelectItemIndicator: [0.25, 0.83]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -130,4 +130,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | playground-react | React | 50.5 | Both can appear elsewhere on the page and be hidden, have a link that can go somewhere, and have text that can show content. | Only this one can be read-only, and has a heading in text and an icon in a group. Only Home · playground-react has a link that can be disabled, and has a button that can react to focus and show content. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-menu-menu-with-floating-ui-home.md) | playground-react | React | 50.6 | Both can appear elsewhere on the page and appear only sometimes, and have a link that can go somewhere. | Only this one can be read-only and be hidden, and has text that can show content. Only Home · playground-react has a link that can be disabled, and has an icon in text. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-menu-menu-with-popper-home.md) | playground-react | React | 50.6 | Both can appear elsewhere on the page and appear only sometimes, and have a link that can go somewhere. | Only this one can be read-only and be hidden, and has text that can show content. Only Home · playground-react has a link that can be disabled, and has an icon in text. Not found in either: what it is for. |
-| [SelectItemIndicator](../rhodist-pilot-primitives/radix-ui-react-select-selectitemindicator.md) | @radix-ui/react-select | React | 70.3 | Both can appear elsewhere on the page, be hidden and appear only sometimes, and have text that can show content. | Only this one can be read-only, has a link that can go somewhere, and has an icon that can draw a picture. Not found in this one: what it is for. Not found in SelectItemIndicator: what it is for and what it is made of. |
+| [SelectItemIndicator](../rhodist-pilot-primitives/radix-ui-react-select-selectitemindicator.md) | @radix-ui/react-select | React | 71.1 | Both can appear elsewhere on the page, be hidden and appear only sometimes, and have text that can show content. | Only this one can be read-only, has a link that can go somewhere, and has an icon that can draw a picture. Not found in this one: what it is for. Not found in SelectItemIndicator: what it is for and what it is made of. |

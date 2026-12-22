@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Avatar.Image
@@ -106,7 +106,7 @@ quadrantChart
     Avatar.Image: [0.93, 0.50] radius: 8, color: #1a7f37
     NzQrcodeCanvas: [0.53, 0.08]
     FileUpload.PreviewImage: [0.52, 0.52]
-    QRCodeCanvas: [0.50, 0.35]
+    QRCodeCanvas: [0.50, 0.36]
     WaAvatar: [0.50, 0.42]
     Avatar: [0.49, 0.47]
     Avatar.Group: [0.49, 0.36]
@@ -120,7 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzQrcodeCanvas](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can be hidden. Not found in this one: what it is for and what it is made of. |
 | [FileUpload.PreviewImage](spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can be hidden. Only FileUpload.PreviewImage can show content. Not found in this one: what it is for and what it is made of. Not found in FileUpload.PreviewImage: what it is for. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can be hidden. Only QRCodeCanvas has an image that can show content. Not found in this one: what it is for and what it is made of. Not found in QRCodeCanvas: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can be hidden. Only QRCodeCanvas has an image that can show content. Not found in this one: what it is for and what it is made of. Not found in QRCodeCanvas: what it is for. |
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can be hidden. Only WaAvatar has an image that can show content. Not found in this one: what it is for and what it is made of. |
 | [Avatar](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can be hidden. Only Avatar has text that can show content. Not found in this one: what it is for and what it is made of. |
 | [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can be hidden. Only Avatar.Group has text that can show content. Not found in this one: what it is for and what it is made of. Not found in Avatar.Group: what it is for. |

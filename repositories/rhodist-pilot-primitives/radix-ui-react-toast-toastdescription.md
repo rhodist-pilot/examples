@@ -5,11 +5,10 @@ source: packages/react/toast/src/toast.tsx
 framework: React
 written or installed: written
 owner: none
-score: 61.42
+score: 62.36
 findings:
   - accessibility tests
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -25,7 +24,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToastDescription
@@ -40,7 +39,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ToastDescription
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ToastDescription"]{1.0000, 0.8000, 0.0714, 0.4000, 0.5000, 0.6245, 1.0000, 0.0000, 0.3750, 1.0000}
+  curve c["ToastDescription"]{1.0000, 0.8000, 0.0714, 0.4000, 0.5000, 0.6245, 1.0000, 0.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -62,11 +61,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Testing
 
 - **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
@@ -84,6 +78,10 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **File size.** The component is 797 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
 - **Lint violations.** Fix this error. This does not affect the score. _Effort: medium._
   - `toast.tsx:314`: Expected expression to be used
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### API Design
 
@@ -104,14 +102,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ToastDescription: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogContent: [0.51, 0.65]
-    AlertDialogFlowRow: [0.51, 0.52]
-    AlertDialogImpl: [0.51, 0.52]
-    Composite: [0.51, 0.88]
-    ContextMenuArea: [0.51, 0.94]
-    DatePickerDialog: [0.51, 0.67]
-    DockedSearchBar: [0.51, 0.80]
-    Field: [0.51, 0.70]
+    AlertDialogContent: [0.51, 0.63]
+    AlertDialogFlowRow: [0.51, 0.50]
+    AlertDialogImpl: [0.51, 0.50]
+    Composite: [0.51, 0.86]
+    ContextMenuArea: [0.51, 0.93]
+    DatePickerDialog: [0.51, 0.65]
+    DockedSearchBar: [0.51, 0.79]
+    Field: [0.51, 0.68]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

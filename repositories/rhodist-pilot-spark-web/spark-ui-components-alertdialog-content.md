@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # AlertDialog.Content
@@ -107,10 +107,10 @@ quadrantChart
     AlertDialog: [0.30, 0.59]
     SparkAlertDialog: [0.30, 0.39]
     Dialog.Content: [0.26, 0.57]
-    DialogPopup: [0.26, 0.48]
+    DialogPopup: [0.26, 0.50]
     Drawer.Content: [0.26, 0.56]
-    DrawerPopup: [0.26, 0.44]
-    PopoverPopup: [0.22, 0.54]
+    DrawerPopup: [0.26, 0.46]
+    PopoverPopup: [0.22, 0.55]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialog](../rhodist-pilot-spark-android/spark-alertdialog.md) | spark | Jetpack Compose | 83.0 | Both are alert dialogs. Both have an alert dialog that can show content. | Only this one can carry a description, respond to keys and be hidden. Only AlertDialog has room for content in an alert dialog. |
 | [SparkAlertDialog](../rhodist-pilot-spark-android/spark-sparkalertdialog.md) | spark | Jetpack Compose | 70.5 | Both are alert dialogs. Both have an alert dialog that can show content. | Only this one can carry a description, respond to keys and be hidden. Only SparkAlertDialog has room for content in an alert dialog. |
 | [Dialog.Content](spark-ui-components-dialog-content.md) | @spark-ui/components | React | 81.6 | Both can carry a description, respond to keys, be hidden and carry a label. | This one is an alert dialog and Dialog.Content is a dialog. |
-| [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md) | @base-ui/react | React | 76.4 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in DialogPopup: what it is for. |
+| [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md) | @base-ui/react | React | 77.3 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in DialogPopup: what it is for. |
 | [Drawer.Content](spark-ui-components-drawer-content.md) | @spark-ui/components | React | 81.0 | Both can carry a description, respond to keys, be hidden and carry a label. | This one is an alert dialog and Drawer.Content is a dialog. |
-| [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) | @base-ui/react | React | 73.8 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in DrawerPopup: what it is for. |
-| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 79.6 | Both can carry a description, respond to keys, carry a label and show content. | This one is an alert dialog and PopoverPopup is a dialog. Only this one can be hidden, and has an alert dialog that can show content. |
+| [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) | @base-ui/react | React | 74.7 | Both can carry a description, respond to keys, be hidden and carry a label. | Not found in DrawerPopup: what it is for. |
+| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 80.6 | Both can carry a description, respond to keys, carry a label and show content. | This one is an alert dialog and PopoverPopup is a dialog. Only this one can be hidden, and has an alert dialog that can show content. |

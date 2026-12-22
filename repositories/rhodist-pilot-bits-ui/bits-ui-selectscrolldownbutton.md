@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectScrollDownButton
@@ -95,7 +95,7 @@ quadrantChart
     SelectScrollDownButton · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     SelectScrollUpButton · bits-ui: [0.29, 0.50]
     App: [0.27, 0.25]
-    DrawerSwipeArea: [0.26, 0.79]
+    DrawerSwipeArea: [0.26, 0.81]
     Popup: [0.26, 0.39]
     Group: [0.26, 0.59]
     Transfer.List: [0.26, 0.59]
@@ -109,7 +109,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SelectScrollUpButton · bits-ui](bits-ui-selectscrollupbutton.md) | bits-ui | Svelte | 69.8 | Both can react to hover, be hidden, be pressed and appear only sometimes. | Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only this one can be hidden. Not found in either: what it is for. |
-| [DrawerSwipeArea](../mui-base-ui/base-ui-react-drawerswipearea.md) | @base-ui/react | React | 87.3 | Both can react to hover, be hidden, be pressed and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in DrawerSwipeArea: what it is for and what it is made of. |
+| [DrawerSwipeArea](../mui-base-ui/base-ui-react-drawerswipearea.md) | @base-ui/react | React | 88.2 | Both can react to hover, be hidden, be pressed and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in DrawerSwipeArea: what it is for and what it is made of. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only this one can be hidden. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only this one can be hidden. Not found in either: what it is for. |
 | [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only this one can be hidden. Not found in either: what it is for. |

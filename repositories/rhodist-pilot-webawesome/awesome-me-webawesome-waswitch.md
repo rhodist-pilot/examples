@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaSwitch
@@ -108,7 +108,7 @@ quadrantChart
     SwitchInput: [0.40, 0.62]
     Toggle · fixture/feature-angular-host: [0.40, 0.82]
     Switch · bits-ui: [0.38, 0.43]
-    SwitchRoot: [0.35, 0.57]
+    SwitchRoot: [0.35, 0.59]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -122,4 +122,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SwitchInput](../rhodist-pilot-spark-web/spark-ui-components-switchinput.md) | @spark-ui/components | React | 84.3 | Both are switches. Both have a switch that can be required, carry a label, be pressed and be on or off. | Only this one has a switch that can carry a description and respond to keys, and has a switch in text. Only SwitchInput has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
 | [Toggle · @fixture/feature-angular-host](../rhodist-pilot-known-components/fixture-feature-angular-host-toggle.md) | @fixture/feature-angular-host | Angular | 96.2 | Both are switches. Both have a switch that can respond to keys, carry a label, be disabled and be pressed. | Only this one has a switch that can work in a form, hold a value and carry a description. Only Toggle · @fixture/feature-angular-host has a switch that can take focus, show content and change a value. |
 | [Switch · bits-ui](../rhodist-pilot-bits-ui/bits-ui-switch.md) | bits-ui | Svelte | 72.7 | Both are switches. Both have a switch that can be required, respond to keys, be disabled and be pressed. | Only this one has a switch that can work in a form, hold a value and carry a description. Only Switch · bits-ui has a switch that can show content, has a text field that can be hidden, and has a checkbox that can be hidden. |
-| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 81.2 | Both are switches. Both have a switch that can be required, carry a label, be pressed and be on or off. | Only this one has a switch that can carry a description and respond to keys, and has text that can show content. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
+| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 82.4 | Both are switches. Both have a switch that can be required, carry a label, be pressed and be on or off. | Only this one has a switch that can carry a description and respond to keys, and has text that can show content. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |

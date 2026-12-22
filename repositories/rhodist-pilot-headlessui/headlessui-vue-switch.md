@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Switch
@@ -95,7 +95,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Switch · headlessui/vue: [0.93, 0.50] radius: 8, color: #1a7f37
     Switch · playground-vue: [0.63, 0.04]
-    SwitchRoot: [0.54, 0.47]
+    SwitchRoot: [0.54, 0.49]
     Toggle · fixture/feature-angular-host: [0.50, 0.72]
     SwitchInput: [0.49, 0.52]
     Switch · naive-ui: [0.48, 0.23]
@@ -109,7 +109,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Switch · playground-vue](playground-vue-switch.md) | playground-vue | Vue | 55.6 | Both have a switch that can carry a description, take focus and respond to keys, and have a checkbox that can be read-only. | Only Switch · playground-vue has a button that can change a value and hold a value, and has text. Not found in Switch · playground-vue: what it is for. |
-| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 81.2 | Both are switches. Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a switch that can carry a description and take focus, and has a checkbox that can be read-only. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
+| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 82.4 | Both are switches. Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a switch that can carry a description and take focus, and has a checkbox that can be read-only. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
 | [Toggle · @fixture/feature-angular-host](../rhodist-pilot-known-components/fixture-feature-angular-host-toggle.md) | @fixture/feature-angular-host | Angular | 96.2 | Both are switches. Both have a switch that can take focus, respond to keys, carry a label and show content. | Only this one has a switch that can carry a description, and has a checkbox that can be read-only and work in a form. Only Toggle · @fixture/feature-angular-host has a switch that can be disabled and change a value, and has text that can be hidden. |
 | [SwitchInput](../rhodist-pilot-spark-web/spark-ui-components-switchinput.md) | @spark-ui/components | React | 84.3 | Both are switches. Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a switch that can carry a description and take focus, and has a checkbox that can be read-only. Only SwitchInput has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. |
 | [Switch · naive-ui](../rhodist-pilot-naive-ui/naive-ui-switch.md) | naive-ui | Vue | 66.8 | Both are switches. Both have a switch that can take focus, respond to keys, be pressed and be on or off. | Only this one has a switch that can carry a description and carry a label, and has a checkbox that can be read-only. Only Switch · naive-ui has a switch that can react to focus and change a value, and has an image that can carry a label. |

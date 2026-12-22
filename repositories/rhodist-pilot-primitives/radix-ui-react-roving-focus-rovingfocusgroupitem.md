@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RovingFocusGroupItem
@@ -118,13 +118,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RovingFocusGroupItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToolbarButton: [0.55, 0.66]
+    ToolbarButton: [0.55, 0.68]
     SliderThumb: [0.44, 0.52]
     ToggleGroupItem: [0.43, 0.68]
     ToolbarToggleItem: [0.43, 0.61]
-    ToolbarLink: [0.42, 0.66]
+    ToolbarLink: [0.42, 0.68]
     CollapsePanel: [0.41, 0.58]
-    ComboboxPopup: [0.38, 0.56]
+    ComboboxPopup: [0.38, 0.57]
     ContextMenuItem: [0.34, 0.58]
 ```
 
@@ -132,11 +132,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has room for content in text. Only ToolbarButton has a button that can show content and be pressed, and has a button in text. Not found in this one: what it is for. |
+| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has room for content in text. Only ToolbarButton has a button that can show content and be pressed, and has a button in text. Not found in this one: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have text that can respond to keys, take focus and show content. | Only this one has text that can react to focus and be pressed. Only SliderThumb has room for content. Not found in either: what it is for. |
 | [ToggleGroupItem](radix-ui-react-toggle-group-togglegroupitem.md) | @radix-ui/react-toggle-group | React | 76.3 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has room for content in text. Only ToggleGroupItem has a button that can stay pressed, show content and be pressed. Not found in either: what it is for. |
 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) | @radix-ui/react-toolbar | React | 72.4 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has room for content in text. Only ToolbarToggleItem has a button that can stay pressed, show content and be pressed. Not found in this one: what it is for. |
-| [ToolbarLink](radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 75.5 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has room for content in text. Only ToolbarLink has a link that can respond to keys, show content and go somewhere. Not found in this one: what it is for. |
+| [ToolbarLink](radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has room for content in text. Only ToolbarLink has a link that can respond to keys, show content and go somewhere. Not found in this one: what it is for. |
 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) | @rc-component/collapse | React | 70.7 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has text that can react to focus. Only CollapsePanel has room for content. Not found in either: what it is for. |
-| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 69.2 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has text that can respond to keys, and has room for content in text. Only ComboboxPopup has text that can carry a label. Not found in either: what it is for. |
+| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 70.2 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has text that can respond to keys, and has room for content in text. Only ComboboxPopup has text that can carry a label. Not found in either: what it is for. |
 | [ContextMenuItem](radix-ui-react-context-menu-contextmenuitem.md) | @radix-ui/react-context-menu | React | 70.7 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has room for content in text. Only ContextMenuItem has a menu item that can react to focus, react to hover and show content. Not found in this one: what it is for. |

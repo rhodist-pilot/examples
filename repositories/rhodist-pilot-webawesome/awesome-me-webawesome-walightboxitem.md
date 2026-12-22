@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaLightboxItem
@@ -103,7 +103,7 @@ quadrantChart
     GithubButton: [0.42, 0.36]
     NavigationMenuLink: [0.41, 0.42]
     WaBreadcrumbItem: [0.40, 0.53]
-    ToolbarLink · radix-ui/react-toolbar: [0.38, 0.47]
+    ToolbarLink · radix-ui/react-toolbar: [0.38, 0.49]
     SidebarNavMainItems: [0.38, 0.28]
 ```
 
@@ -117,5 +117,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [GithubButton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-githubbutton.md) | ng-zorro-antd | Angular | 68.6 | Both are links. Both have a link that can take focus, show content and go somewhere, and have text that can be hidden. | Only this one has a link that can open a popup, respond to keys and carry a label. Only GithubButton has a link that can be hidden and open somewhere else. |
 | [NavigationMenuLink](../rhodist-pilot-bits-ui/bits-ui-navigationmenulink.md) | bits-ui | Svelte | 72.0 | Both are links. Both have a link that can respond to keys, take focus, show content and go somewhere. | Only this one has a link that can open a popup and carry a label, and has text that can be hidden. Only NavigationMenuLink has a link that can react to focus, react to hover and mark the current item. |
 | [WaBreadcrumbItem](awesome-me-webawesome-wabreadcrumbitem.md) | @awesome.me/webawesome | Lit | 78.8 | Both are links. Both have a link that can show content and go somewhere, and have text that can be hidden and show content. | Only this one has a link that can open a popup, respond to keys and carry a label. Only WaBreadcrumbItem can appear only sometimes, has a link that can open somewhere else, and has a button that can show content. |
-| [ToolbarLink · @radix-ui/react-toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 75.5 | Both are links. Both have a link that can respond to keys, show content and go somewhere, and have text that can show content. | Only this one has a link that can open a popup, carry a label and take focus. Only ToolbarLink · @radix-ui/react-toolbar has text that can react to focus, respond to keys and take focus. |
+| [ToolbarLink · @radix-ui/react-toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 76.3 | Both are links. Both have a link that can respond to keys, show content and go somewhere, and have text that can show content. | Only this one has a link that can open a popup, carry a label and take focus. Only ToolbarLink · @radix-ui/react-toolbar has text that can react to focus, respond to keys and take focus. |
 | [SidebarNavMainItems](../rhodist-pilot-bits-ui/docs-sidebarnavmainitems.md) | docs | Svelte | 64.1 | Both are links. Both have a link that can show content and go somewhere, have text that can show content, and have text in a link. | Only this one has a link that can open a popup, respond to keys and carry a label. Only SidebarNavMainItems can appear only sometimes, and has a link that can open somewhere else. |

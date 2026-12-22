@@ -5,10 +5,9 @@ source: navigation-menu/popup/NavigationMenuPopup.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 79.15
+score: 80.25
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - input documentation
@@ -16,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenuPopup
@@ -31,7 +30,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title NavigationMenuPopup
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["NavigationMenuPopup"]{1.0000, 0.8000, 0.4286, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["NavigationMenuPopup"]{1.0000, 0.8000, 0.4286, 0.8572, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -49,10 +48,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -78,14 +73,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NavigationMenuPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    DismissibleNavigationDrawer: [0.45, 0.54]
-    ModalNavigationDrawer: [0.45, 0.54]
-    NavigationRail: [0.45, 0.65]
-    PermanentNavigationDrawer: [0.45, 0.66]
-    SparkDismissibleNavigationDrawer: [0.45, 0.44]
-    SparkModalNavigationDrawer: [0.45, 0.44]
-    SparkNavigationRail: [0.45, 0.56]
-    SparkPermanentNavigationDrawer: [0.45, 0.52]
+    DismissibleNavigationDrawer: [0.45, 0.52]
+    ModalNavigationDrawer: [0.45, 0.52]
+    NavigationRail: [0.45, 0.63]
+    PermanentNavigationDrawer: [0.45, 0.65]
+    SparkDismissibleNavigationDrawer: [0.45, 0.42]
+    SparkModalNavigationDrawer: [0.45, 0.42]
+    SparkNavigationRail: [0.45, 0.54]
+    SparkPermanentNavigationDrawer: [0.45, 0.50]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

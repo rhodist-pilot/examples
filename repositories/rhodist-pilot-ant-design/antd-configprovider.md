@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ConfigProvider
@@ -78,7 +78,7 @@ Does not apply to this component: Accessibility, Internationalization.
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: getTargetContainer, getPopupContainer, prefixCls, iconPrefixCls, children, renderEmpty, csp, autoInsertSpaceInButton, variant, form, input, inputPassword, inputSearch, otp, inputNumber, textArea, autoComplete, select, pagination, locale, componentSize, componentDisabled, direction, space, splitter, virtual, dropdownMatchSelectWidth, popupMatchSelectWidth, popupOverflow, theme, warning, alert, affix, anchor, app, button, calendar, carousel, cascader, treeSelect, collapse, divider, drawer, typography, skeleton, spin, segmented, statistic, steps, image, layout, list, listy, mentions, modal, progress, result, slider, masonry, breadcrumb, menu, floatButton, floatButtonGroup, checkbox, descriptions, empty, badge, borderBeam, radio, rate, ribbon, switch, transfer, avatar, message, tag, table, card, cardMeta, tabs, timeline, timePicker, upload, notification, tree, colorPicker, datePicker, rangePicker, dropdown, flex, tour, tooltip, popover, popconfirm, watermark, qrcode. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, form, input, inputPassword, inputSearch, otp, inputNumber, textArea, autoComplete, select, pagination, space, splitter, alert, affix, anchor, app, button, calendar, carousel, cascader, treeSelect, collapse, divider, drawer, typography, skeleton, spin, segmented, statistic, steps, image, layout, list, listy, mentions, modal, progress, result, slider, masonry, breadcrumb, menu, floatButton, floatButtonGroup, checkbox, descriptions, empty, badge, borderBeam, radio, rate, ribbon, switch, transfer, avatar, message, tag, table, card, cardMeta, tabs, timeline, timePicker, upload, notification, tree, colorPicker, datePicker, rangePicker, dropdown, flex, tour, tooltip, popover, popconfirm, watermark, qrcode. _Effort: small._
 
 #### Composition & Integration
 

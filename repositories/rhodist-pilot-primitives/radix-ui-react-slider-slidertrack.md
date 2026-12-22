@@ -5,10 +5,9 @@ source: packages/react/slider/src/slider.tsx
 framework: React
 written or installed: written
 owner: none
-score: 67.41
+score: 68.34
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -23,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.6.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SliderTrack
@@ -38,7 +37,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SliderTrack
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SliderTrack"]{1.0000, 0.8000, 0.0714, 0.7000, 0.5000, 0.6325, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["SliderTrack"]{1.0000, 0.8000, 0.0714, 0.7000, 0.5000, 0.6325, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -75,10 +74,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -98,13 +93,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SliderTrack: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Description: [0.66, 0.60]
-    AlertDialogDescription: [0.66, 0.60]
-    AvatarFallback: [0.66, 0.86]
-    CardTexts · spark-catalog: [0.66, 0.43]
-    CardTexts · spark-catalog: [0.66, 0.43]
-    CardTexts · spark-catalog: [0.66, 0.43]
-    Dialog.Description: [0.66, 0.60]
+    AlertDialog.Description: [0.66, 0.58]
+    AlertDialogDescription: [0.66, 0.58]
+    AvatarFallback: [0.66, 0.87]
+    CardTexts · spark-catalog: [0.66, 0.42]
+    CardTexts · spark-catalog: [0.66, 0.42]
+    CardTexts · spark-catalog: [0.66, 0.42]
+    Dialog.Description: [0.66, 0.58]
     DialogDescription: [0.66, 0.70]
 ```
 
@@ -114,9 +109,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
 | [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both are text. Both have text that can show content. | — |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [Dialog.Description](../rhodist-pilot-spark-web/spark-ui-components-dialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [DialogDescription](../mui-base-ui/base-ui-react-dialogdescription.md) | @base-ui/react | React | 79.2 | Both are text. Both have text that can show content. | — |
+| [DialogDescription](../mui-base-ui/base-ui-react-dialogdescription.md) | @base-ui/react | React | 80.3 | Both are text. Both have text that can show content. | — |

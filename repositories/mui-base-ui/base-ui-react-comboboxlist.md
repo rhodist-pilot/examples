@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxList
@@ -92,10 +92,10 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ComboboxList: [0.93, 0.50] radius: 8, color: #1a7f37
     SelectPopup: [0.21, 0.47]
-    ComboboxChip: [0.17, 0.60]
+    ComboboxChip: [0.17, 0.62]
     Command: [0.16, 0.46]
     SliderThumb: [0.16, 0.35]
-    SelectList: [0.16, 0.59]
+    SelectList: [0.16, 0.61]
     WaTree: [0.14, 0.44]
     AlertDialogContent: [0.14, 0.55]
     DialogContent: [0.14, 0.54]
@@ -106,10 +106,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SelectPopup](base-ui-react-selectpopup.md) | @base-ui/react | React | 73.5 | Both can take several choices, be read-only, respond to keys and show content. | Only this one can take focus and appear only sometimes. Only SelectPopup can scroll. Not found in either: what it is for. |
-| [ComboboxChip](base-ui-react-comboboxchip.md) | @base-ui/react | React | 81.5 | Both can be read-only, respond to keys, take focus and show content. | Only this one can take several choices and appear only sometimes. Only ComboboxChip can be disabled. Not found in either: what it is for. |
+| [ComboboxChip](base-ui-react-comboboxchip.md) | @base-ui/react | React | 82.5 | Both can be read-only, respond to keys, take focus and show content. | Only this one can take several choices and appear only sometimes. Only ComboboxChip can be disabled. Not found in either: what it is for. |
 | [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 73.1 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one can take several choices and be read-only. Only Command has room for content in an application, text in an application and room for content in text. Not found in this one: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one can take several choices and be read-only. Only SliderThumb has room for content in text. Not found in either: what it is for. |
-| [SelectList](base-ui-react-selectlist.md) | @base-ui/react | React | 81.0 | Both can take several choices, be read-only and show content. | Only this one can respond to keys, take focus and appear only sometimes. Only SelectList has a list box that can scroll. Not found in this one: what it is for. |
+| [SelectList](base-ui-react-selectlist.md) | @base-ui/react | React | 82.2 | Both can take several choices, be read-only and show content. | Only this one can respond to keys, take focus and appear only sometimes. Only SelectList has a list box that can scroll. Not found in this one: what it is for. |
 | [WaTree](../rhodist-pilot-webawesome/awesome-me-webawesome-watree.md) | @awesome.me/webawesome | Lit | 71.7 | Both can take several choices, respond to keys, take focus and show content. | Only this one can be read-only and appear only sometimes. Only WaTree can be pressed, has a tree that can react to focus, and has text that can be hidden. Not found in this one: what it is for. |
 | [AlertDialogContent](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogcontent.md) | @radix-ui/react-alert-dialog | React | 78.4 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one can take several choices and be read-only. Not found in this one: what it is for. |
 | [DialogContent](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogcontent.md) | @radix-ui/react-dialog | React | 77.9 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one can take several choices and be read-only. Not found in either: what it is for. |

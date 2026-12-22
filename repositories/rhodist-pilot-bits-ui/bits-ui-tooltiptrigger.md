@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TooltipTrigger
@@ -87,7 +87,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     TooltipTrigger · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     RangeCalendarDay: [0.71, 0.35]
-    TooltipTrigger · radix-ui/react-tooltip: [0.67, 0.52]
+    TooltipTrigger · radix-ui/react-tooltip: [0.67, 0.54]
     CalendarDay: [0.53, 0.35]
     CalendarNextButton: [0.53, 0.42]
     CalendarPrevButton: [0.53, 0.42]
@@ -101,7 +101,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [RangeCalendarDay](bits-ui-rangecalendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can react to hover, react to focus, take focus and be disabled. | Only this one has a button that can carry a description. Only RangeCalendarDay has a button that can carry a label. |
-| [TooltipTrigger · @radix-ui/react-tooltip](../rhodist-pilot-primitives/radix-ui-react-tooltip-tooltiptrigger.md) | @radix-ui/react-tooltip | React | 72.3 | Both are buttons. Both have a button that can carry a description, react to hover, react to focus and show content. | Only this one has a button that can take focus and be disabled, and has room for content in a button. |
+| [TooltipTrigger · @radix-ui/react-tooltip](../rhodist-pilot-primitives/radix-ui-react-tooltip-tooltiptrigger.md) | @radix-ui/react-tooltip | React | 73.7 | Both are buttons. Both have a button that can carry a description, react to hover, react to focus and show content. | Only this one has a button that can take focus and be disabled, and has room for content in a button. |
 | [CalendarDay](bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can carry a description, react to hover and react to focus. Only CalendarDay has a button that can carry a label. |
 | [CalendarNextButton](bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can carry a description, react to hover and react to focus. Only CalendarNextButton has a button that can carry a label. |
 | [CalendarPrevButton](bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can carry a description, react to hover and react to focus. Only CalendarPrevButton has a button that can carry a label. |

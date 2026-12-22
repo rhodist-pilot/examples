@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Page
@@ -109,7 +109,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Page: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button: [0.62, 0.46]
+    Button: [0.62, 0.48]
     DialogFocusIssue: [0.58, 0.56]
     Home: [0.55, 0.56]
     App · playground-react: [0.50, 0.56]
@@ -123,11 +123,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Button](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 46.4 | Both have a button that can react to focus, show content and be pressed. | Only this one has a heading. Not found in this one: what it is for. |
+| [Button](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 47.7 | Both have a button that can react to focus, show content and be pressed. | Only this one has a heading. Not found in this one: what it is for. |
 | [DialogFocusIssue](../rhodist-pilot-headlessui/playground-react-dialogfocusissue.md) | playground-react | React | 52.7 | Both have a button that can react to focus, show content and be pressed, and have a heading. | Only DialogFocusIssue can appear elsewhere on the page and appear only sometimes, and has room for content. Not found in either: what it is for. |
 | [Home](../rhodist-pilot-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | playground-react | React | 52.7 | Both have a button that can react to focus, show content and be pressed, and have a heading. | Only Home can appear elsewhere on the page and appear only sometimes, and has text. Not found in either: what it is for. |
 | [App · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-combinations-tabs-in-dialog-app.md) | playground-react | React | 52.7 | Both have a button that can react to focus, show content and be pressed. | Only this one has a heading. Only App · playground-react can appear elsewhere on the page and appear only sometimes, and has room for content. Not found in either: what it is for. |
 | [App · playground-react](../rhodist-pilot-headlessui/playground-react-page-examples-dialog-dialog-with-shadow-children-9e28fb29-app.md) | playground-react | React | 52.7 | Both have a button that can react to focus, show content and be pressed. | Only this one has a heading. Only App · playground-react can appear elsewhere on the page and appear only sometimes, and has room for content. Not found in either: what it is for. |
 | [App · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-dialog-sibling-dialogs-app.md) | playground-react | React | 53.5 | Both have a button that can react to focus, show content and be pressed. | Only this one has a heading. Only App · playground-react can appear elsewhere on the page and appear only sometimes, and has room for content. Not found in either: what it is for. |
 | [Example](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) | playground-react | React | 49.3 | Both have a button that can react to focus and be pressed, and have a heading. | Only this one has a button that can show content. Only Example can appear elsewhere on the page and appear only sometimes, and has text. Not found in either: what it is for. |
-| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 84.0 | Both have a button that can react to focus, show content and be pressed. | Only this one has a heading. Only ToastClose has a button that can be hidden. Not found in this one: what it is for. |
+| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 85.5 | Both have a button that can react to focus, show content and be pressed. | Only this one has a heading. Only ToastClose has a button that can be hidden. Not found in this one: what it is for. |

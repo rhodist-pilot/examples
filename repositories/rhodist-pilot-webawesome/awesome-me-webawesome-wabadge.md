@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaBadge
@@ -88,11 +88,11 @@ quadrantChart
     WaBadge: [0.93, 0.50] radius: 8, color: #1a7f37
     Toast: [0.62, 0.53]
     BadgeItem: [0.41, 0.54]
-    Avatar.OnlineBadge: [0.40, 0.59]
+    Avatar.OnlineBadge: [0.40, 0.61]
     Badge: [0.39, 0.55]
     ComboboxEmpty: [0.39, 0.68]
     ComboboxStatus: [0.39, 0.68]
-    FilterDropdownEmpty: [0.39, 0.39]
+    FilterDropdownEmpty: [0.39, 0.41]
     MenuEmpty: [0.39, 0.68]
 ```
 
@@ -102,9 +102,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Toast](../rhodist-pilot-known-components/fixture-feature-markdown-outliers-toast.md) | @fixture/feature-markdown-outliers | React | 77.5 | Both are statuses. Both have a status that can show content, and have room for content in a status. | Only this one has text that can show content, and has room for content in text. |
 | [BadgeItem](../rhodist-pilot-spark-web/spark-ui-components-badgeitem.md) | @spark-ui/components | React | 78.0 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only BadgeItem has a status that can carry a label. |
-| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 81.5 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only Avatar.OnlineBadge can appear only sometimes, and has a status that can carry a label. |
+| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 82.3 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only Avatar.OnlineBadge can appear only sometimes, and has a status that can carry a label. |
 | [Badge](../rhodist-pilot-spark-web/spark-ui-components-badge.md) | @spark-ui/components | React | 78.9 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only Badge can appear only sometimes, has a status that can carry a label, and has room for content. |
 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only ComboboxEmpty has a status that can announce changes. |
 | [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only ComboboxStatus has a status that can announce changes. |
-| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 69.5 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only FilterDropdownEmpty has a status that can announce changes. |
+| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 70.5 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only FilterDropdownEmpty has a status that can announce changes. |
 | [MenuEmpty](../mui-base-ui/base-ui-react-menuempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has text that can show content, and has room for content in a status and room for content in text. Only MenuEmpty has a status that can announce changes. |

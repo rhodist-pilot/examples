@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Home
@@ -106,12 +106,12 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Home: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDialogTrigger: [0.22, 0.86]
-    DialogTrigger · radix-ui/react-dialog: [0.22, 0.88]
-    PopoverTrigger: [0.22, 0.89]
+    DialogTrigger · radix-ui/react-dialog: [0.22, 0.91]
+    PopoverTrigger: [0.22, 0.91]
     MenuList: [0.19, 0.97]
     DialogTrigger · bits-ui: [0.19, 0.75]
     MenuTrigger: [0.19, 0.83]
-    DropdownMenuTrigger: [0.18, 0.96]
+    DropdownMenuTrigger: [0.18, 0.97]
     LinkPreviewTrigger: [0.18, 0.74]
 ```
 
@@ -120,10 +120,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialogTrigger](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only AlertDialogTrigger has a button that can control another part and show content. Not found in this one: what it is for. |
-| [DialogTrigger · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 74.5 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only DialogTrigger · @radix-ui/react-dialog has a button that can control another part and show content. Not found in this one: what it is for. |
-| [PopoverTrigger](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 74.9 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only PopoverTrigger can appear only sometimes, and has a button that can control another part and show content. Not found in this one: what it is for. |
+| [DialogTrigger · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 75.9 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only DialogTrigger · @radix-ui/react-dialog has a button that can control another part and show content. Not found in this one: what it is for. |
+| [PopoverTrigger](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 76.2 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only PopoverTrigger can appear only sometimes, and has a button that can control another part and show content. Not found in this one: what it is for. |
 | [MenuList](../mui-base-ui/base-ui-react-menulist.md) | @base-ui/react | React | 88.3 | Both can show content, and have a menu that can run in a set direction and carry a label. | Only this one has a menu item that can go somewhere, and has a button that can open a popup and open and close. Only MenuList has a menu that can take focus and show content. Not found in this one: what it is for. |
 | [DialogTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only DialogTrigger · bits-ui has a button that can control another part, respond to keys and be disabled. Not found in this one: what it is for. |
 | [MenuTrigger](../rhodist-pilot-bits-ui/bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only MenuTrigger has a button that can control another part, respond to keys and be disabled. Not found in either: what it is for. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only DropdownMenuTrigger has a button that can control another part, respond to keys and be disabled. Not found in this one: what it is for. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only DropdownMenuTrigger has a button that can control another part, respond to keys and be disabled. Not found in this one: what it is for. |
 | [LinkPreviewTrigger](../rhodist-pilot-bits-ui/bits-ui-linkpreviewtrigger.md) | bits-ui | Svelte | 65.6 | Both have a button that can open a popup, open and close and be pressed. | Only this one has a menu item that can go somewhere, and has a menu that can run in a set direction and carry a label. Only LinkPreviewTrigger has a button that can react to hover, control another part and react to focus. Not found in either: what it is for. |

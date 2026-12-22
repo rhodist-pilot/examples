@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaKnownDate
@@ -105,7 +105,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     WaKnownDate: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOTP: [0.39, 0.60]
-    OTPFieldRoot: [0.35, 0.60]
+    OTPFieldRoot: [0.35, 0.62]
     WaOtpInput: [0.35, 0.46]
     A11yInputOTP: [0.35, 0.23]
     WaInput: [0.29, 0.50]
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [InputOTP](../rhodist-pilot-spark-web/spark-ui-components-inputotp.md) | @spark-ui/components | React | 82.3 | Both have a text field that can check a pattern, carry a description, be marked invalid and ask for a kind of keyboard. | Only this one has a date field that can take focus, be hidden and keep a value within limits. Only InputOTP has a text field that can react to copying, and has a group that can be pressed and carry a description. Not found in this one: what it is for. |
-| [OTPFieldRoot](../mui-base-ui/base-ui-react-otpfieldroot.md) | @base-ui/react | React | 82.4 | Both have a text field that can check a pattern, be required, ask for a kind of keyboard and suggest entries. | Only this one has a date field that can take focus, be hidden and keep a value within limits. Only OTPFieldRoot has a group that can carry a description, and has a text field that can be hidden and work in a form. Not found in this one: what it is for. |
+| [OTPFieldRoot](../mui-base-ui/base-ui-react-otpfieldroot.md) | @base-ui/react | React | 83.6 | Both have a text field that can check a pattern, be required, ask for a kind of keyboard and suggest entries. | Only this one has a date field that can take focus, be hidden and keep a value within limits. Only OTPFieldRoot has a group that can carry a description, and has a text field that can be hidden and work in a form. Not found in this one: what it is for. |
 | [WaOtpInput](awesome-me-webawesome-waotpinput.md) | @awesome.me/webawesome | Lit | 73.9 | Both have a text field that can be required, carry a description, ask for a kind of keyboard and suggest entries. | Only this one has a date field that can take focus, be hidden and keep a value within limits. Only WaOtpInput has a group that can be pressed, and has a text field that can react to pasting and take focus when shown. Not found in this one: what it is for. |
 | [A11yInputOTP](../rhodist-pilot-spark-web/spark-a11yinputotp.md) | spark | React | 59.7 | Both have a text field that can check a pattern, carry a description, be marked invalid and ask for a kind of keyboard. | Only this one has a date field that can take focus, be hidden and keep a value within limits. Only A11yInputOTP has a text field that can react to copying, and has a group that can be pressed and carry a description. Not found in this one: what it is for. |
 | [WaInput](awesome-me-webawesome-wainput.md) | @awesome.me/webawesome | Lit | 76.2 | Both have a text field that can check a pattern, be required, carry a description and ask for a kind of keyboard. | Only this one has a date field that can take focus, be hidden and keep a value within limits. Only WaInput has a text field that can keep a value within limits, move in steps and carry a label. Not found in this one: what it is for. |

@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 16.2.11
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Error
@@ -103,12 +103,12 @@ quadrantChart
     Error: [0.93, 0.50] radius: 8, color: #1a7f37
     Home: [0.39, 0.41]
     Meta: [0.39, 0.68]
-    AccordionHeader · base-ui/react: [0.34, 0.82]
-    AccordionHeader · radix-ui/react-accordion: [0.34, 0.66]
+    AccordionHeader · base-ui/react: [0.34, 0.83]
+    AccordionHeader · radix-ui/react-accordion: [0.34, 0.68]
     AlertDialog.Title: [0.34, 0.71]
     AlertDialogTitle: [0.34, 0.68]
     Dialog.Title: [0.34, 0.71]
-    DialogTitle: [0.34, 0.78]
+    DialogTitle: [0.34, 0.80]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -117,12 +117,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Home](../rhodist-pilot-headlessui/playground-vue-home.md) | playground-vue | Vue | 57.0 | Both can appear only sometimes, and have a heading that can show content. | Only this one can work in a form. Not found in this one: what it is for. |
 | [Meta](../rhodist-pilot-ant-design/antd-meta.md) | antd | React | 73.1 | Both can appear only sometimes, and have a heading that can show content. | Only this one can work in a form. Not found in either: what it is for. |
-| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 81.3 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
-| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.0 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
+| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 82.3 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
+| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.9 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
 | [AlertDialog.Title](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-title.md) | @spark-ui/components | React | 74.6 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
 | [AlertDialogTitle](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
 | [Dialog.Title](../rhodist-pilot-spark-web/spark-ui-components-dialog-title.md) | @spark-ui/components | React | 74.6 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
-| [DialogTitle](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 79.2 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
+| [DialogTitle](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 80.3 | Both have a heading that can show content. | Only this one can work in a form and appear only sometimes. Not found in this one: what it is for. |
 
 ## What could not be checked
 

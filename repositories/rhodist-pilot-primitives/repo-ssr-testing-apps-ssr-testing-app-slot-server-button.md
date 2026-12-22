@@ -5,11 +5,10 @@ source: apps/ssr-testing/app/slot/server.tsx
 framework: React
 written or installed: written
 owner: none
-score: 60.66
+score: 62.01
 findings:
   - changelog
   - component description
-  - composed content
   - edge case coverage
   - few hardcoded values
   - few runtime dependencies
@@ -32,7 +31,7 @@ very similar components:
   - Dialog.Close
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Button
@@ -47,7 +46,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Button"]{1.0000, 0.2400, 1.0000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 1.0000, 0.7500, 1.0000}
+  curve c["Button"]{1.0000, 0.2400, 1.0000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -81,10 +80,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 
 - **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -108,14 +103,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Button · repo/ssr-testing: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Action: [0.80, 0.83]
-    AlertDialog.Cancel: [0.80, 0.83]
-    AlertDialogAction: [0.80, 0.71]
-    AlertDialogCancel: [0.80, 0.71]
+    AlertDialog.Action: [0.80, 0.81]
+    AlertDialog.Cancel: [0.80, 0.81]
+    AlertDialogAction: [0.80, 0.69]
+    AlertDialogCancel: [0.80, 0.69]
     Button · base-ui/react: [0.80, 0.94]
-    Button · playground-react: [0.80, 0.47]
+    Button · playground-react: [0.80, 0.45]
     Button · repo/ssr-testing: [0.80, 0.50]
-    Dialog.Close: [0.80, 0.83]
+    Dialog.Close: [0.80, 0.81]
 ```
 
 The most similar is AlertDialog.Action. Further right is more similar; higher scores more than this component.
@@ -126,7 +121,7 @@ The most similar is AlertDialog.Action. Further right is more similar; higher sc
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [Button · playground-react](../rhodist-pilot-headlessui/playground-react-button.md) | playground-react | React | 59.1 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [Dialog.Close](../rhodist-pilot-spark-web/spark-ui-components-dialog-close.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | — |

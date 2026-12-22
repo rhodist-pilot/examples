@@ -5,9 +5,8 @@ source: number-field/scrub-area-cursor/NumberFieldScrubAreaCursor.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 88.29
+score: 89.26
 findings:
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -15,7 +14,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NumberFieldScrubAreaCursor
@@ -30,7 +29,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title NumberFieldScrubAreaCursor
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["NumberFieldScrubAreaCursor"]{1.0000, 1.0000, 0.8000, 1.0000, 0.8572, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["NumberFieldScrubAreaCursor"]{1.0000, 1.0000, 0.8000, 1.0000, 0.8572, 0.9167, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -43,10 +42,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -72,14 +67,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NumberFieldScrubAreaCursor: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogPortal: [0.55, 0.21]
-    Announce: [0.55, 0.33]
-    ComboboxOptions: [0.55, 0.22]
-    ContextMenuPortal: [0.55, 0.17]
-    CursorHandle: [0.55, 0.28]
-    DialogPortal: [0.55, 0.21]
+    AlertDialogPortal: [0.55, 0.19]
+    Announce: [0.55, 0.32]
+    ComboboxOptions: [0.55, 0.21]
+    ContextMenuPortal: [0.55, 0.15]
+    CursorHandle: [0.55, 0.26]
+    DialogPortal: [0.55, 0.20]
     DndContext: [0.55, 0.03]
-    DragOverlay: [0.55, 0.08]
+    DragOverlay: [0.55, 0.06]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.12.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ProvideDefaultTextContextMenuDropdown
@@ -92,7 +92,7 @@ quadrantChart
     ContextMenuColumnBuilder: [0.31, 0.54]
     DefaultTextContextMenuDropdown: [0.31, 0.52]
     OpenContextMenu: [0.31, 0.52]
-    SelectViewport: [0.31, 0.47]
+    SelectViewport: [0.31, 0.48]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -106,7 +106,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ContextMenuColumnBuilder](foundation-contextmenucolumnbuilder.md) | foundation | Jetpack Compose | 74.8 | Both can scroll, appear elsewhere on the page and show content. | Not found in either: what it is for. |
 | [DefaultTextContextMenuDropdown](foundation-defaulttextcontextmenudropdown.md) | foundation | Jetpack Compose | 73.4 | Both can scroll, appear elsewhere on the page and show content. | Not found in either: what it is for. |
 | [OpenContextMenu](foundation-opencontextmenu.md) | foundation | Jetpack Compose | 73.4 | Both can scroll, appear elsewhere on the page and show content. | Not found in either: what it is for. |
-| [SelectViewport](../rhodist-pilot-primitives/radix-ui-react-select-selectviewport.md) | @radix-ui/react-select | React | 70.3 | Both can scroll, appear elsewhere on the page and show content. | Not found in either: what it is for. |
+| [SelectViewport](../rhodist-pilot-primitives/radix-ui-react-select-selectviewport.md) | @radix-ui/react-select | React | 71.1 | Both can scroll, appear elsewhere on the page and show content. | Not found in either: what it is for. |
 
 ## What could not be checked
 

@@ -5,10 +5,9 @@ source: packages/react/popover/src/popover.tsx
 framework: React
 written or installed: written
 owner: none
-score: 74.87
+score: 76.21
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - few todos
@@ -25,7 +24,7 @@ very similar components:
   - DialogTrigger
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverTrigger
@@ -40,7 +39,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title PopoverTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["PopoverTrigger"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7692, 0.5000, 0.9292, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["PopoverTrigger"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7692, 0.5000, 0.9292, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -65,10 +64,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### Performance
 
 - **Runtime dependencies.** The component declares 15 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Testing
 
@@ -102,14 +97,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PopoverTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogTrigger: [0.86, 0.47]
+    AlertDialogTrigger: [0.86, 0.45]
     DialogTrigger · radix-ui/react-dialog: [0.86, 0.49]
-    DropdownMenuTrigger: [0.72, 0.57]
+    DropdownMenuTrigger: [0.72, 0.56]
     AccordionTrigger · base-ui/react: [0.69, 0.62]
-    Collapsible.Trigger: [0.69, 0.59]
+    Collapsible.Trigger: [0.69, 0.56]
     CollapsibleTrigger: [0.69, 0.68]
-    DialogTrigger · bits-ui: [0.66, 0.36]
-    AccordionTrigger · radix-ui/react-accordion: [0.64, 0.50]
+    DialogTrigger · bits-ui: [0.66, 0.34]
+    AccordionTrigger · radix-ui/react-accordion: [0.64, 0.48]
 ```
 
 The most similar is AlertDialogTrigger. Further right is more similar; higher scores more than this component.
@@ -117,10 +112,10 @@ The most similar is AlertDialogTrigger. Further right is more similar; higher sc
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only this one can appear only sometimes. |
-| [DialogTrigger · @radix-ui/react-dialog](radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 74.5 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only this one can appear only sometimes. |
-| [DropdownMenuTrigger](radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only DropdownMenuTrigger has a button that can respond to keys and be disabled. |
-| [AccordionTrigger · @base-ui/react](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 81.9 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has a button that can open a popup. |
+| [DialogTrigger · @radix-ui/react-dialog](radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 75.9 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only this one can appear only sometimes. |
+| [DropdownMenuTrigger](radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only DropdownMenuTrigger has a button that can respond to keys and be disabled. |
+| [AccordionTrigger · @base-ui/react](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 83.5 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has a button that can open a popup. |
 | [Collapsible.Trigger](../rhodist-pilot-spark-web/spark-ui-components-collapsible-trigger.md) | @spark-ui/components | React | 80.1 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has a button that can open a popup. |
-| [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 85.7 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has a button that can open a popup. |
+| [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 87.2 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has a button that can open a popup. |
 | [DialogTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only DialogTrigger · bits-ui has a button that can respond to keys and be disabled, and has room for content in a button. |
 | [AccordionTrigger · @radix-ui/react-accordion](radix-ui-react-accordion-accordiontrigger.md) | @radix-ui/react-accordion | React | 75.1 | Both are buttons. Both have a button that can control another part, open and close, show content and be pressed. | Only this one can appear only sometimes, and has a button that can open a popup. Only AccordionTrigger · @radix-ui/react-accordion has a button that can be disabled. |

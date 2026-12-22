@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 7.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # InfiniteScroll
@@ -87,9 +87,9 @@ quadrantChart
     FilterDropdown: [0.26, 0.31]
     NavigationMenuTest: [0.25, 0.62]
     ContextMenuTrigger: [0.19, 0.54]
-    ToastViewport: [0.19, 0.53]
+    ToastViewport: [0.19, 0.55]
     NzPageHeader: [0.18, 0.59]
-    NavigationMenuPopup: [0.18, 0.75]
+    NavigationMenuPopup: [0.18, 0.77]
     ScrollingList: [0.18, 0.84]
     DialogShadowFieldTest: [0.17, 0.67]
 ```
@@ -101,9 +101,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FilterDropdown](../rhodist-pilot-ant-design/antd-filterdropdown.md) | antd | React | 52.5 | Both can take focus, appear only sometimes and show content. | Not found in either: what it is for. |
 | [NavigationMenuTest](../rhodist-pilot-bits-ui/tests-navigationmenutest.md) | tests | Svelte | 71.1 | Both can take focus and appear only sometimes. | Only this one can show content. Only NavigationMenuTest has a button in a main. Not found in this one: what it is for. |
 | [ContextMenuTrigger](../rhodist-pilot-bits-ui/bits-ui-contextmenutrigger.md) | bits-ui | Svelte | 66.1 | Both can take focus, appear only sometimes and show content. | Not found in either: what it is for. |
-| [ToastViewport](../rhodist-pilot-primitives/radix-ui-react-toast-toastviewport.md) | @radix-ui/react-toast | React | 66.0 | Both can take focus, appear only sometimes and show content. | Only ToastViewport can appear elsewhere on the page. Not found in this one: what it is for. |
+| [ToastViewport](../rhodist-pilot-primitives/radix-ui-react-toast-toastviewport.md) | @radix-ui/react-toast | React | 66.8 | Both can take focus, appear only sometimes and show content. | Only ToastViewport can appear elsewhere on the page. Not found in this one: what it is for. |
 | [NzPageHeader](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzpageheader.md) | ng-zorro-antd | Angular | 69.5 | Both can take focus, appear only sometimes and show content. | Only NzPageHeader can be pressed. Not found in either: what it is for. |
-| [NavigationMenuPopup](../mui-base-ui/base-ui-react-navigationmenupopup.md) | @base-ui/react | React | 79.2 | Both can take focus and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. |
+| [NavigationMenuPopup](../mui-base-ui/base-ui-react-navigationmenupopup.md) | @base-ui/react | React | 80.3 | Both can take focus and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. |
 | [ScrollingList](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist.md) | @spark-ui/components | React | 84.4 | Both can take focus and show content. | Only this one can appear only sometimes. Not found in either: what it is for. |
 | [DialogShadowFieldTest](../rhodist-pilot-bits-ui/tests-dialogshadowfieldtest.md) | tests | Svelte | 74.1 | Both can take focus. | Only this one can appear only sometimes and show content. Not found in either: what it is for. |
 

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Switch
@@ -107,7 +107,7 @@ quadrantChart
     Switch · playground-vue: [0.93, 0.50] radius: 8, color: #1a7f37
     Switch · headlessui/vue: [0.63, 0.96]
     Tabs: [0.41, 0.50]
-    SwitchRoot: [0.38, 0.93]
+    SwitchRoot: [0.38, 0.95]
     SwitchInput: [0.37, 0.97]
     Switch · spark-ui/components: [0.35, 0.96]
     Toggle · fixture/feature-angular-host: [0.32, 0.97]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Switch · @headlessui/vue](headlessui-vue-switch.md) | @headlessui/vue | Vue | 83.1 | Both have a switch that can carry a description, take focus and respond to keys, and have a checkbox that can be read-only. | Only this one has a button that can change a value and hold a value, and has text. Not found in this one: what it is for. |
 | [Tabs](playground-vue-tabs.md) | playground-vue | Vue | 55.9 | Both have a button that can change a value and hold a value, have a switch that can carry a description, and have a checkbox that can be read-only. | Only Tabs has a tab list that can run in a set direction, has a tab that can respond to keys, and has a tab panel that can take focus. Not found in either: what it is for. |
-| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 81.2 | Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a button that can change a value, has a switch that can carry a description, and has a checkbox that can be read-only. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in this one: what it is for. |
+| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 82.4 | Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a button that can change a value, has a switch that can carry a description, and has a checkbox that can be read-only. Only SwitchRoot has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in this one: what it is for. |
 | [SwitchInput](../rhodist-pilot-spark-web/spark-ui-components-switchinput.md) | @spark-ui/components | React | 84.3 | Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a button that can change a value, has a switch that can carry a description, and has a checkbox that can be read-only. Only SwitchInput has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in this one: what it is for. |
 | [Switch · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-switch.md) | @spark-ui/components | React | 82.9 | Both have a switch that can carry a label, show content and be pressed, and have a checkbox that can work in a form. | Only this one has a button that can change a value, has a switch that can carry a description, and has a checkbox that can be read-only. Only Switch · @spark-ui/components has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in either: what it is for. |
 | [Toggle · @fixture/feature-angular-host](../rhodist-pilot-known-components/fixture-feature-angular-host-toggle.md) | @fixture/feature-angular-host | Angular | 96.2 | Both have a switch that can take focus, respond to keys, carry a label and show content. | Only this one has a button that can change a value and hold a value, and has a switch that can carry a description. Only Toggle · @fixture/feature-angular-host has a switch that can be disabled and change a value, and has text that can be hidden. Not found in this one: what it is for. |

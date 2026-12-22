@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ApiSection
@@ -119,7 +119,7 @@ quadrantChart
     Input.OTP: [0.48, 0.61]
     OTPInput: [0.47, 0.63]
     ComboboxItemIndicator: [0.46, 0.84]
-    SegmentedControl.Indicator: [0.46, 0.81]
+    SegmentedControl.Indicator: [0.46, 0.83]
     SelectItemIndicator: [0.46, 0.84]
     PropsTable: [0.44, 0.52]
     ProgressTracker.StepIndicator: [0.43, 0.78]
@@ -133,7 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Input.OTP](../rhodist-pilot-ant-design/antd-input-otp.md) | antd | React | 66.3 | Both can appear only sometimes, and have text that can be hidden and show content. | This one is a heading and Input.OTP is a group. Only this one has text in a heading and room for content in a heading. Only Input.OTP has text in a group. |
 | [OTPInput](../rhodist-pilot-ant-design/antd-otpinput.md) | antd | React | 67.8 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has text in a heading and room for content in a heading. Not found in OTPInput: what it is for. |
 | [ComboboxItemIndicator](../mui-base-ui/base-ui-react-comboboxitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has a heading that can show content. Not found in ComboboxItemIndicator: what it is for and what it is made of. |
-| [SegmentedControl.Indicator](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 78.6 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has a heading that can show content. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |
+| [SegmentedControl.Indicator](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 79.4 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has a heading that can show content. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |
 | [SelectItemIndicator](../mui-base-ui/base-ui-react-selectitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has a heading that can show content. Not found in SelectItemIndicator: what it is for and what it is made of. |
 | [PropsTable](docs-propstable.md) | docs | Svelte | 60.9 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has a heading that can show content, and has text in a heading and room for content in a heading. Not found in PropsTable: what it is for. |
 | [ProgressTracker.StepIndicator](../rhodist-pilot-spark-web/spark-ui-components-progresstracker-stepindicator.md) | @spark-ui/components | React | 76.9 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has a heading that can show content. Only ProgressTracker.StepIndicator has an icon that can show content and draw a picture. Not found in ProgressTracker.StepIndicator: what it is for and what it is made of. |

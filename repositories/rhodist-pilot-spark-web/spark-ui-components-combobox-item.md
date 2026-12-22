@@ -21,7 +21,7 @@ very similar components:
   - Dropdown.Item
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Combobox.Item
@@ -107,8 +107,8 @@ quadrantChart
     Li · naive-ui: [0.41, 0.38]
     ScrollingList.Item: [0.41, 0.59]
     NzPaginationItem: [0.40, 0.47]
-    Breadcrumb.Item: [0.36, 0.43]
-    NavigationMenuItem · base-ui/react: [0.36, 0.51]
+    Breadcrumb.Item: [0.36, 0.45]
+    NavigationMenuItem · base-ui/react: [0.36, 0.53]
 ```
 
 The most similar is Dropdown.Item. Further right is more similar; higher scores more than this component.
@@ -121,5 +121,5 @@ The most similar is Dropdown.Item. Further right is more similar; higher scores 
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only this one can appear only sometimes, and has a list item that can be selected and carry a label. |
 | [ScrollingList.Item](spark-ui-components-scrollinglist-item.md) | @spark-ui/components | React | 84.9 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only this one can appear only sometimes, and has a list item that can be selected and carry a label. |
 | [NzPaginationItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzpaginationitem.md) | ng-zorro-antd | Angular | 77.8 | Both are list items. Both can appear only sometimes, and have a list item that can carry a label and show content. | Only this one has a list item that can be selected, and has room for content in a list item. Only NzPaginationItem has a list item that can be pressed, and has a button that can carry a label and be disabled. |
-| [Breadcrumb.Item](spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can be selected and carry a label, and has room for content in a list item. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can be selected and carry a label, and has room for content in a list item. |
+| [Breadcrumb.Item](spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can be selected and carry a label, and has room for content in a list item. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can be selected and carry a label, and has room for content in a list item. |

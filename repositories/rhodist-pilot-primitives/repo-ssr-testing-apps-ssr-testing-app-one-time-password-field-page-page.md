@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Page
@@ -100,24 +100,24 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Page: [0.93, 0.50] radius: 8, color: #1a7f37
     AccordionHeader · base-ui/react: [0.13, 0.97]
-    AccordionHeader · radix-ui/react-accordion: [0.13, 0.82]
+    AccordionHeader · radix-ui/react-accordion: [0.13, 0.83]
     AlertDialog.Title: [0.13, 0.86]
     AlertDialogTitle: [0.13, 0.84]
     CollapsibleDemo: [0.13, 0.57]
     CollapsibleDemoTransitions: [0.13, 0.57]
     Dialog.Title: [0.13, 0.86]
-    DialogTitle: [0.13, 0.94]
+    DialogTitle: [0.13, 0.95]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 81.3 | Both have a heading. | Only AccordionHeader · @base-ui/react has a heading that can show content. Not found in this one: what it is for. |
-| [AccordionHeader · @radix-ui/react-accordion](radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.0 | Both have a heading. | Only AccordionHeader · @radix-ui/react-accordion has a heading that can show content. Not found in this one: what it is for. |
+| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 82.3 | Both have a heading. | Only AccordionHeader · @base-ui/react has a heading that can show content. Not found in this one: what it is for. |
+| [AccordionHeader · @radix-ui/react-accordion](radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.9 | Both have a heading. | Only AccordionHeader · @radix-ui/react-accordion has a heading that can show content. Not found in this one: what it is for. |
 | [AlertDialog.Title](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-title.md) | @spark-ui/components | React | 74.6 | Both have a heading. | Only AlertDialog.Title has a heading that can show content. Not found in this one: what it is for. |
 | [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have a heading. | Only AlertDialogTitle has a heading that can show content. Not found in this one: what it is for. |
 | [CollapsibleDemo](../rhodist-pilot-bits-ui/docs-collapsibledemo.md) | docs | Svelte | 57.5 | Both have a heading. | Not found in either: what it is for. |
 | [CollapsibleDemoTransitions](../rhodist-pilot-bits-ui/docs-collapsibledemotransitions.md) | docs | Svelte | 57.5 | Both have a heading. | Only CollapsibleDemoTransitions can appear only sometimes. Not found in either: what it is for. |
 | [Dialog.Title](../rhodist-pilot-spark-web/spark-ui-components-dialog-title.md) | @spark-ui/components | React | 74.6 | Both have a heading. | Only Dialog.Title has a heading that can show content. Not found in this one: what it is for. |
-| [DialogTitle](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 79.2 | Both have a heading. | Only DialogTitle has a heading that can show content. Not found in this one: what it is for. |
+| [DialogTitle](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 80.3 | Both have a heading. | Only DialogTitle has a heading that can show content. Not found in this one: what it is for. |

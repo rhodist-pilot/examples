@@ -26,7 +26,7 @@ very similar components:
   - NPerformantEllipsis
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Ellipsis
@@ -116,7 +116,7 @@ quadrantChart
     Group: [0.59, 0.78]
     Transfer.List: [0.59, 0.77]
     Checkbox: [0.56, 0.86]
-    ContextMenuTrigger: [0.54, 0.78]
+    ContextMenuTrigger: [0.54, 0.79]
     Radio: [0.47, 0.87]
     RadioButton: [0.47, 0.80]
 ```
@@ -130,7 +130,7 @@ The most similar is Cell. Further right is more similar; higher scores more than
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page. Not found in Group: what it is for. |
 | [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page. Not found in Transfer.List: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content. Not found in Checkbox: what it is for. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content in text. Not found in ContextMenuTrigger: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content in text. Not found in ContextMenuTrigger: what it is for. |
 | [Radio](../rhodist-pilot-ant-design/antd-radio.md) | antd | React | 80.8 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content. Only Radio has text that can carry a label. Not found in Radio: what it is for. |
 | [RadioButton](../rhodist-pilot-ant-design/antd-radiobutton.md) | antd | React | 76.6 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content. Only RadioButton has text that can carry a label. Not found in RadioButton: what it is for. |
 

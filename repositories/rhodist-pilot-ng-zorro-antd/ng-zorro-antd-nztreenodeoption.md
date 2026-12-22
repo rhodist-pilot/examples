@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzTreeNodeOption
@@ -98,9 +98,9 @@ quadrantChart
     Banner: [0.41, 0.40]
     ButtonNestedSlottable · repo/ssr-testing: [0.41, 0.25]
     ButtonNestedSlottable · repo/ssr-testing: [0.41, 0.25]
-    FieldLabel: [0.41, 0.69]
+    FieldLabel: [0.41, 0.71]
     FormLabel: [0.41, 0.55]
-    Label: [0.41, 0.61]
+    Label: [0.41, 0.63]
     TooltipDemoControlledTriggerId: [0.41, 0.38]
     AlertDialogTest: [0.39, 0.61]
 ```
@@ -112,8 +112,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Banner](../rhodist-pilot-known-components/acmebanner-banner.md) | AcmeBanner | SwiftUI | 63.1 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in either: what it is for. |
 | [ButtonNestedSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonnestedslottable.md) | @repo/ssr-testing | React | 54.3 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in this one: what it is for. |
 | [ButtonNestedSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonnestedslottable.md) | @repo/ssr-testing | React | 54.3 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in this one: what it is for. |
-| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 80.7 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in this one: what it is for. |
+| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 81.8 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in this one: what it is for. |
 | [FormLabel](../rhodist-pilot-primitives/radix-ui-react-form-formlabel.md) | @radix-ui/react-form | React | 72.0 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in this one: what it is for. |
-| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 75.9 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in this one: what it is for. |
+| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 76.9 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in this one: what it is for. |
 | [TooltipDemoControlledTriggerId](../rhodist-pilot-bits-ui/docs-tooltipdemocontrolledtriggerid.md) | docs | Svelte | 62.2 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Not found in either: what it is for. |
 | [AlertDialogTest](../rhodist-pilot-bits-ui/tests-alertdialogtest.md) | tests | Svelte | 76.0 | Both can be pressed, and have text that can show content. | Only this one has room for content in text. Only AlertDialogTest has a button in a main. Not found in this one: what it is for. |

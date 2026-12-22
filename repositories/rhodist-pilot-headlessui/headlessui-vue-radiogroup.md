@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RadioGroup
@@ -103,10 +103,10 @@ quadrantChart
     SegmentedControl: [0.61, 0.58]
     WaRadioGroup: [0.52, 0.37]
     NzSegmented: [0.35, 0.38]
-    RadioGroup · radix-ui/react-radio-group: [0.32, 0.47]
+    RadioGroup · radix-ui/react-radio-group: [0.32, 0.49]
     Rating: [0.29, 0.40]
-    DialogPopup: [0.28, 0.40]
-    DrawerPopup: [0.28, 0.36]
+    DialogPopup: [0.28, 0.42]
+    DrawerPopup: [0.28, 0.37]
     TypedSegmented: [0.28, 0.41]
 ```
 
@@ -117,10 +117,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SegmentedControl](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol.md) | @spark-ui/components | React | 87.0 | Both are radio groups. Both have a radio group that can respond to keys, carry a description, show content and carry a label. | Only SegmentedControl has a radio group that can be marked invalid and be required, and has room for content in a radio group. |
 | [WaRadioGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-waradiogroup.md) | @awesome.me/webawesome | Lit | 74.4 | Both are radio groups. Both have a radio group that can respond to keys, carry a description, show content and carry a label. | Only WaRadioGroup has a radio group that can be pressed and run in a set direction, and has text that can be pressed. |
 | [NzSegmented](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzsegmented.md) | ng-zorro-antd | Angular | 75.1 | Both are radio groups. Both can show content, and have a radio group that can carry a label. | Only this one has a radio group that can respond to keys, carry a description and show content. Only NzSegmented has a radio group that can take focus, has text that can show content, and has room for content in a radio group. |
-| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 80.4 | Both are radio groups. Both have a radio group that can show content. | Only this one has a radio group that can respond to keys, carry a description and carry a label. Only RadioGroup · @radix-ui/react-radio-group has a radio group that can be disabled, run in a set direction and be required. |
+| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 81.8 | Both are radio groups. Both have a radio group that can show content. | Only this one has a radio group that can respond to keys, carry a description and carry a label. Only RadioGroup · @radix-ui/react-radio-group has a radio group that can be disabled, run in a set direction and be required. |
 | [Rating](../rhodist-pilot-spark-web/spark-ui-components-rating.md) | @spark-ui/components | React | 76.6 | Both are radio groups. Both can respond to keys, and have a radio group that can carry a description and carry a label. | Only this one has a radio group that can respond to keys and show content. Only Rating has a radio group that can react to hover and be marked invalid, and has a radio button that can react to hover. |
-| [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md) | @base-ui/react | React | 76.4 | Both can carry a description, respond to keys, carry a label and show content. | Only DialogPopup can be hidden. Not found in DialogPopup: what it is for. |
-| [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) | @base-ui/react | React | 73.8 | Both can carry a description, respond to keys, carry a label and show content. | Only DrawerPopup can be hidden. Not found in DrawerPopup: what it is for. |
+| [DialogPopup](../mui-base-ui/base-ui-react-dialogpopup.md) | @base-ui/react | React | 77.3 | Both can carry a description, respond to keys, carry a label and show content. | Only DialogPopup can be hidden. Not found in DialogPopup: what it is for. |
+| [DrawerPopup](../mui-base-ui/base-ui-react-drawerpopup.md) | @base-ui/react | React | 74.7 | Both can carry a description, respond to keys, carry a label and show content. | Only DrawerPopup can be hidden. Not found in DrawerPopup: what it is for. |
 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) | @rc-component/segmented | React | 76.9 | Both are radio groups. Both can respond to keys and show content, and have a radio group that can carry a label. | Only this one has a radio group that can respond to keys and carry a description. Only TypedSegmented has a radio group that can take focus and run in a set direction, and has a radio button that can respond to keys. |
 
 ## What could not be checked

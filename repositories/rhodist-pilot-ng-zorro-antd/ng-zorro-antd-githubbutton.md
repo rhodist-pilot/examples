@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # GithubButton
@@ -107,9 +107,9 @@ quadrantChart
     WaBreadcrumbItem: [0.54, 0.67]
     SidebarNavMainItems: [0.52, 0.42]
     Anchor.Link: [0.49, 0.63]
-    Link · repo/ssr-testing: [0.46, 0.30]
-    Link · repo/ssr-testing: [0.46, 0.30]
-    LinkBox.Link: [0.46, 0.68]
+    Link · repo/ssr-testing: [0.46, 0.31]
+    Link · repo/ssr-testing: [0.46, 0.31]
+    LinkBox.Link: [0.46, 0.69]
     MenuLinkItem: [0.46, 0.81]
 ```
 
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [WaBreadcrumbItem](../rhodist-pilot-webawesome/awesome-me-webawesome-wabreadcrumbitem.md) | @awesome.me/webawesome | Lit | 78.8 | Both are links. Both have a link that can open somewhere else, show content and go somewhere, and have text that can be hidden. | Only this one has a link that can be hidden and take focus. Only WaBreadcrumbItem has a button that can show content, has text that can show content, and has room for content in a link. |
 | [SidebarNavMainItems](../rhodist-pilot-bits-ui/docs-sidebarnavmainitems.md) | docs | Svelte | 64.1 | Both are links. Both have a link that can open somewhere else, show content and go somewhere. | Only this one has a link that can be hidden and take focus, and has text that can be hidden. Only SidebarNavMainItems can appear only sometimes, has text that can show content, and has text in a link. |
 | [Anchor.Link](../rhodist-pilot-ant-design/antd-anchor-link.md) | antd | React | 76.5 | Both are links. Both have a link that can open somewhere else, show content and go somewhere. | Only this one has a link that can be hidden and take focus, and has text that can be hidden. Only Anchor.Link can appear only sometimes, and has a link that can carry a label and be pressed. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be hidden, take focus and open somewhere else. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be hidden, take focus and open somewhere else. |
-| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be hidden, take focus and open somewhere else. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be hidden, take focus and open somewhere else. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be hidden, take focus and open somewhere else. |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be hidden, take focus and open somewhere else. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can be hidden, take focus and open somewhere else. Only MenuLinkItem can appear only sometimes. |

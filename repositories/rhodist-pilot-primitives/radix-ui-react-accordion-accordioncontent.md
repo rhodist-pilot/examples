@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # AccordionContent
@@ -102,7 +102,7 @@ quadrantChart
     Carousel: [0.60, 0.61]
     Dialog.Footer: [0.60, 0.54]
     Dialog.Header: [0.60, 0.54]
-    Drawer.Footer: [0.60, 0.51]
+    Drawer.Footer: [0.60, 0.52]
     Drawer.Header: [0.60, 0.54]
     PageHeader: [0.60, 0.17]
 ```
@@ -116,6 +116,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Carousel](../rhodist-pilot-spark-web/spark-ui-components-carousel.md) | @spark-ui/components | React | 81.5 | Both are regions. Both have a region that can show content. | Only this one can be hidden. Not found in this one: what it is made of. |
 | [Dialog.Footer](../rhodist-pilot-spark-web/spark-ui-components-dialog-footer.md) | @spark-ui/components | React | 77.4 | Both are regions. Both have a region that can show content. | Only this one can be hidden. Not found in this one: what it is made of. |
 | [Dialog.Header](../rhodist-pilot-spark-web/spark-ui-components-dialog-header.md) | @spark-ui/components | React | 77.4 | Both are regions. Both have a region that can show content. | Only this one can be hidden. Not found in this one: what it is made of. |
-| [Drawer.Footer](../rhodist-pilot-spark-web/spark-ui-components-drawer-footer.md) | @spark-ui/components | React | 75.4 | Both are regions. Both have a region that can show content. | Only this one can be hidden. Not found in this one: what it is made of. |
+| [Drawer.Footer](../rhodist-pilot-spark-web/spark-ui-components-drawer-footer.md) | @spark-ui/components | React | 76.3 | Both are regions. Both have a region that can show content. | Only this one can be hidden. Not found in this one: what it is made of. |
 | [Drawer.Header](../rhodist-pilot-spark-web/spark-ui-components-drawer-header.md) | @spark-ui/components | React | 77.4 | Both are regions. Both have a region that can show content. | Only this one can be hidden. Not found in this one: what it is made of. |
 | [PageHeader](../rhodist-pilot-bits-ui/docs-pageheader.md) | docs | Svelte | 55.4 | Both are regions. Both have a region that can show content. | Only this one can be hidden. Not found in this one: what it is made of. |

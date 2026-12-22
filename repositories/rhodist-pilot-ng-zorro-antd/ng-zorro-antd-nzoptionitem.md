@@ -35,7 +35,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzOptionItem
@@ -135,7 +135,7 @@ quadrantChart
     Notification: [0.25, 0.75]
     PurePanel · antd: [0.25, 0.61]
     PurePanel · antd: [0.25, 0.67]
-    ContextMenuTrigger: [0.23, 0.73]
+    ContextMenuTrigger: [0.23, 0.74]
     Mermaid: [0.23, 0.70]
     Popup: [0.23, 0.53]
 ```
@@ -149,6 +149,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Notification](../react-component-notification/rc-component-notification-notification.md) | @rc-component/notification | React | 76.7 | Both can react to hover, carry a label, be pressed and appear only sometimes. | Only Notification has a button that can show content. Not found in either: what it is for. |
 | [PurePanel · antd](../rhodist-pilot-ant-design/antd-components-message-purepanel-purepanel.md) | antd | React | 67.9 | Both can react to hover, carry a label, be pressed and appear only sometimes. | Only PurePanel · antd has a button that can show content. Not found in either: what it is for. |
 | [PurePanel · antd](../rhodist-pilot-ant-design/antd-components-notification-purepanel-purepanel.md) | antd | React | 71.8 | Both can react to hover, carry a label, be pressed and appear only sometimes. | Only PurePanel · antd has a button that can show content. Not found in either: what it is for. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one can carry a label. Only ContextMenuTrigger has text that can show content. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one can carry a label. Only ContextMenuTrigger has text that can show content. Not found in either: what it is for. |
 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) | @ant-design/x | React | 73.3 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one can carry a label. Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one can carry a label. Not found in either: what it is for. |

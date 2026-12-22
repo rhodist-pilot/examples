@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.6.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SubMenu
@@ -112,7 +112,7 @@ quadrantChart
     Menu.SubMenu: [0.71, 0.52]
     MenubarTrigger · bits-ui: [0.54, 0.45]
     MenuSubTrigger: [0.54, 0.48]
-    MenubarTrigger · radix-ui/react-menubar: [0.42, 0.57]
+    MenubarTrigger · radix-ui/react-menubar: [0.42, 0.60]
     MenuItem · headlessui/vue: [0.33, 0.67]
     MenuItem · bits-ui: [0.33, 0.48]
     MenuWithTransition: [0.31, 0.28]
@@ -126,7 +126,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Menu.SubMenu](../rhodist-pilot-ant-design/antd-menu-submenu.md) | antd | React | 74.8 | Both have a menu item that can carry a label, control another part, open and close and open a popup. | Not found in either: what it is for. |
 | [MenubarTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-menubartrigger.md) | bits-ui | Svelte | 70.7 | Both have a menu item that can control another part, open and close, open a popup and take focus. | Only this one has a menu item that can carry a label, and has text in a menu item. Only MenubarTrigger · bits-ui has a menu item that can respond to keys. Not found in either: what it is for. |
 | [MenuSubTrigger](../rhodist-pilot-bits-ui/bits-ui-menusubtrigger.md) | bits-ui | Svelte | 72.2 | Both have a menu item that can control another part, open and close, open a popup and take focus. | Only this one has a menu item that can carry a label, and has text in a menu item. Only MenuSubTrigger has a menu item that can respond to keys. Not found in either: what it is for. |
-| [MenubarTrigger · @radix-ui/react-menubar](../rhodist-pilot-primitives/radix-ui-react-menubar-menubartrigger.md) | @radix-ui/react-menubar | React | 78.1 | Both have a menu item that can control another part, open and close, open a popup and be pressed. | Only this one has a menu item that can carry a label and take focus, and has text in a menu item. Only MenubarTrigger · @radix-ui/react-menubar has a menu item that can respond to keys, and has text that can react to focus and respond to keys. Not found in this one: what it is for. |
+| [MenubarTrigger · @radix-ui/react-menubar](../rhodist-pilot-primitives/radix-ui-react-menubar-menubartrigger.md) | @radix-ui/react-menubar | React | 79.5 | Both have a menu item that can control another part, open and close, open a popup and be pressed. | Only this one has a menu item that can carry a label and take focus, and has text in a menu item. Only MenubarTrigger · @radix-ui/react-menubar has a menu item that can respond to keys, and has text that can react to focus and respond to keys. Not found in this one: what it is for. |
 | [MenuItem · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-menuitem.md) | @headlessui/vue | Vue | 83.6 | Both have a menu item that can take focus, be pressed, react to focus and show content. | Only this one has a menu item that can carry a label, control another part and open and close. Not found in this one: what it is for. |
 | [MenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-menuitem.md) | bits-ui | Svelte | 72.6 | Both have a menu item that can take focus, be pressed, react to focus and show content. | Only this one has a menu item that can carry a label, control another part and open and close. Only MenuItem · bits-ui has a menu item that can respond to keys. Not found in this one: what it is for. |
 | [MenuWithTransition](../rhodist-pilot-headlessui/playground-vue-menuwithtransition.md) | playground-vue | Vue | 60.6 | Both have a menu item that can take focus, be pressed, react to focus and show content. | Only this one can appear only sometimes, has a menu item that can carry a label, and has text in a menu item. Only MenuWithTransition has a menu that can track an active item, respond to keys and carry a label. Not found in either: what it is for. |

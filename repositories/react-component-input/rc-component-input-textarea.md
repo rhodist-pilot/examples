@@ -20,7 +20,7 @@ very similar components:
   - Input.TextArea
 component version: 1.4.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TextArea

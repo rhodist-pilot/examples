@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollingList.Items
@@ -88,7 +88,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ScrollingList.Items: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationMenuList · base-ui/react: [0.61, 0.50]
+    NavigationMenuList · base-ui/react: [0.61, 0.52]
     Dropdown.Items: [0.49, 0.46]
     Ol · docs: [0.49, 0.10]
     Ol · naive-ui: [0.49, 0.40]
@@ -102,7 +102,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NavigationMenuList · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 79.4 | Both have a list that can respond to keys and show content. | Only this one has room for content in a list. Only NavigationMenuList · @base-ui/react can appear only sometimes. Not found in NavigationMenuList · @base-ui/react: what it is for. |
+| [NavigationMenuList · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 80.5 | Both have a list that can respond to keys and show content. | Only this one has room for content in a list. Only NavigationMenuList · @base-ui/react can appear only sometimes. Not found in NavigationMenuList · @base-ui/react: what it is for. |
 | [Dropdown.Items](spark-ui-components-dropdown-items.md) | @spark-ui/components | React | 76.7 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one has a list that can respond to keys. |
 | [Ol · docs](../rhodist-pilot-bits-ui/docs-ol.md) | docs | Svelte | 55.4 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one has a list that can respond to keys. |
 | [Ol · naive-ui](../rhodist-pilot-naive-ui/naive-ui-ol.md) | naive-ui | Vue | 73.1 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one has a list that can respond to keys. |

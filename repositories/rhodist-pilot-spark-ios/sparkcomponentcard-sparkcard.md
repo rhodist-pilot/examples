@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SparkCard
@@ -90,7 +90,7 @@ quadrantChart
     ChipView: [0.60, 0.35]
     SparkAwarenessCard: [0.55, 0.50]
     ToastAction: [0.52, 0.20]
-    ToastClose: [0.48, 0.27]
+    ToastClose: [0.48, 0.29]
     TabItemViewDeprecated: [0.47, 0.49]
     TabSingleItemDeprecated: [0.47, 0.58]
     ParentOutroTest: [0.46, 0.40]
@@ -104,7 +104,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ChipView](sparkcomponentchip-chipview.md) | SparkComponentChip | SwiftUI | 72.3 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only ChipView has text in a button. Not found in this one: what it is for. |
 | [SparkAwarenessCard](sparkcomponentcard-sparkawarenesscard.md) | SparkComponentCard | SwiftUI | 81.2 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only SparkAwarenessCard can be hidden. Not found in either: what it is for. |
 | [ToastAction](../rhodist-pilot-primitives/radix-ui-react-toast-toastaction.md) | @radix-ui/react-toast | React | 63.2 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only ToastAction has a button that can show content. Not found in either: what it is for. |
-| [ToastClose](../rhodist-pilot-primitives/radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 67.3 | Both can appear elsewhere on the page, and have a button that can be pressed. | Only this one can appear only sometimes. Only ToastClose has a button that can show content. Not found in either: what it is for. |
+| [ToastClose](../rhodist-pilot-primitives/radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 68.6 | Both can appear elsewhere on the page, and have a button that can be pressed. | Only this one can appear only sometimes. Only ToastClose has a button that can show content. Not found in either: what it is for. |
 | [TabItemViewDeprecated](sparkcomponenttab-tabitemviewdeprecated.md) | SparkComponentTab | SwiftUI | 80.8 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only TabItemViewDeprecated can carry a label, and has text. Not found in this one: what it is for. |
 | [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) | SparkComponentTab | SwiftUI | 86.1 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only TabSingleItemDeprecated can carry a label, and has text. Not found in this one: what it is for. |
 | [ParentOutroTest](../rhodist-pilot-bits-ui/tests-parentoutrotest.md) | tests | Svelte | 75.3 | Both can appear only sometimes, and have a button that can be pressed. | Only this one can appear elsewhere on the page. Not found in this one: what it is for. |

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CalendarGridRow
@@ -94,7 +94,7 @@ quadrantChart
     CdkFooterRow: [0.67, 0.77]
     CdkHeaderRow: [0.67, 0.77]
     CdkRow: [0.67, 0.77]
-    ComboboxRow: [0.67, 0.90]
+    ComboboxRow: [0.67, 0.91]
     Descriptions: [0.52, 0.60]
 ```
 
@@ -108,5 +108,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CdkFooterRow](../angular-components/angular-cdk-cdkfooterrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | Only this one can appear only sometimes, and has room for content in a row and room for content. |
 | [CdkHeaderRow](../angular-components/angular-cdk-cdkheaderrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | Only this one can appear only sometimes, and has room for content in a row and room for content. |
 | [CdkRow](../angular-components/angular-cdk-cdkrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | Only this one can appear only sometimes, and has room for content in a row and room for content. |
-| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 84.0 | Both are rows. Both have a row that can show content. | Only this one can appear only sometimes, and has room for content in a row and room for content. |
+| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 85.0 | Both are rows. Both have a row that can show content. | Only this one can appear only sometimes, and has room for content in a row and room for content. |
 | [Descriptions](../rhodist-pilot-naive-ui/naive-ui-descriptions.md) | naive-ui | Vue | 66.3 | Both can appear only sometimes, and have a row that can show content. | This one is a row and Descriptions is a table. Only this one has room for content in a row and room for content. Only Descriptions has a cell in a row, a row group in a table and a row in a row group. |

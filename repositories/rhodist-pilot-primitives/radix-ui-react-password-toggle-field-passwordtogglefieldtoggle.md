@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 0.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PasswordToggleFieldToggle
@@ -110,10 +110,10 @@ quadrantChart
     WaCopyButton: [0.55, 0.41]
     Carousel.PageIndicator: [0.55, 0.62]
     AddButton: [0.49, 0.44]
-    AccordionTrigger: [0.49, 0.60]
+    AccordionTrigger: [0.49, 0.62]
     Collapsible.Trigger: [0.49, 0.57]
-    CollapsibleTrigger: [0.49, 0.66]
-    ToastClose: [0.48, 0.63]
+    CollapsibleTrigger: [0.49, 0.69]
+    ToastClose: [0.48, 0.66]
     PaginationPage: [0.48, 0.37]
 ```
 
@@ -124,8 +124,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [WaCopyButton](../rhodist-pilot-webawesome/awesome-me-webawesome-wacopybutton.md) | @awesome.me/webawesome | Lit | 70.5 | Both are buttons. Both can be pressed, and have a button that can be hidden, carry a label and show content. | Only this one has a button that can control another part. Only WaCopyButton can appear only sometimes, and has a button that can be disabled. |
 | [Carousel.PageIndicator](../rhodist-pilot-spark-web/spark-ui-components-carousel-pageindicator.md) | @spark-ui/components | React | 83.1 | Both are buttons. Both have a button that can carry a label, show content and be pressed, and have room for content in a button. | Only this one has a button that can be hidden and control another part. |
 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has a button that can be hidden and control another part, and has room for content in a button. Only AddButton can appear only sometimes. |
-| [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 81.9 | Both are buttons. Both have a button that can control another part, show content and be pressed. | Only this one has a button that can be hidden and carry a label, and has room for content in a button. Only AccordionTrigger has a button that can open and close. |
+| [AccordionTrigger](../mui-base-ui/base-ui-react-accordiontrigger.md) | @base-ui/react | React | 83.5 | Both are buttons. Both have a button that can control another part, show content and be pressed. | Only this one has a button that can be hidden and carry a label, and has room for content in a button. Only AccordionTrigger has a button that can open and close. |
 | [Collapsible.Trigger](../rhodist-pilot-spark-web/spark-ui-components-collapsible-trigger.md) | @spark-ui/components | React | 80.1 | Both are buttons. Both have a button that can control another part, show content and be pressed. | Only this one has a button that can be hidden and carry a label, and has room for content in a button. Only Collapsible.Trigger has a button that can open and close. |
-| [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 85.7 | Both are buttons. Both have a button that can control another part, show content and be pressed. | Only this one has a button that can be hidden and carry a label, and has room for content in a button. Only CollapsibleTrigger has a button that can open and close. |
-| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 84.0 | Both are buttons. Both have a button that can be hidden, show content and be pressed. | Only this one has a button that can control another part and carry a label, and has room for content in a button. Only ToastClose has a button that can react to focus. |
+| [CollapsibleTrigger](../mui-base-ui/base-ui-react-collapsibletrigger.md) | @base-ui/react | React | 87.2 | Both are buttons. Both have a button that can control another part, show content and be pressed. | Only this one has a button that can be hidden and carry a label, and has room for content in a button. Only CollapsibleTrigger has a button that can open and close. |
+| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 85.5 | Both are buttons. Both have a button that can be hidden, show content and be pressed. | Only this one has a button that can control another part and carry a label, and has room for content in a button. Only ToastClose has a button that can react to focus. |
 | [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both are buttons. Both have a button that can carry a label, show content and be pressed, and have room for content in a button. | Only this one has a button that can be hidden and control another part. Only PaginationPage can appear only sometimes, has a button that can respond to keys, and has room for content. |

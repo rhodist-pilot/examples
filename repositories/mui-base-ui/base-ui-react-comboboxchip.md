@@ -5,10 +5,9 @@ source: combobox/chip/ComboboxChip.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 81.52
+score: 82.48
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -17,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxChip
@@ -32,7 +31,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ComboboxChip
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ComboboxChip"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.7917, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ComboboxChip"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.7917, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -49,10 +48,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Code Quality
 
@@ -87,14 +82,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ComboboxChip: [0.93, 0.50] radius: 8, color: #1a7f37
-    CalendarGrid: [0.25, 0.22]
-    DialogClose: [0.19, 0.25]
-    ToolbarButton: [0.19, 0.33]
-    ComboboxList: [0.17, 0.40]
-    ColorClear: [0.16, 0.21]
-    ColorPicker: [0.15, 0.50]
-    ColorTrigger: [0.15, 0.19]
-    SelectDemoCustomValue: [0.15, 0.13]
+    CalendarGrid: [0.25, 0.20]
+    DialogClose: [0.19, 0.24]
+    ToolbarButton: [0.19, 0.31]
+    ComboboxList: [0.17, 0.38]
+    ColorClear: [0.16, 0.19]
+    ColorPicker: [0.15, 0.49]
+    ColorTrigger: [0.15, 0.18]
+    SelectDemoCustomValue: [0.15, 0.12]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzTabNavOperation
@@ -115,7 +115,7 @@ quadrantChart
     NzTabNavOperation: [0.93, 0.50] radius: 8, color: #1a7f37
     NzTabNavBar: [0.45, 0.52]
     NzCarousel: [0.33, 0.47]
-    FilterDropdownClear: [0.33, 0.56]
+    FilterDropdownClear: [0.33, 0.58]
     MenuClear: [0.33, 0.70]
     InnerPopup: [0.32, 0.38]
     NzPaginationSimple: [0.31, 0.45]
@@ -129,7 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzTabNavBar](ng-zorro-antd-nztabnavbar.md) | ng-zorro-antd | Angular | 75.8 | Both have a button that can be hidden and react to hover, and have a list item that can be pressed and show content. | Only NzTabNavBar can respond to keys, and has a tab that can take focus and be pressed. Not found in NzTabNavBar: what it is for. |
 | [NzCarousel](ng-zorro-antd-nzcarousel.md) | ng-zorro-antd | Angular | 73.2 | Both can take focus, have a list item that can be pressed and show content, and have a button that can be pressed. | Only this one has a button that can be hidden and react to hover. Only NzCarousel has a button that can carry a label, and has a button in a list item. Not found in NzCarousel: what it is for. |
-| [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 78.2 | Both can show content, and have a button that can be hidden, take focus and be pressed. | Only this one has a button that can react to hover, and has a list item that can be pressed and show content. Not found in FilterDropdownClear: what it is for and what it is made of. |
+| [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 79.8 | Both can show content, and have a button that can be hidden, take focus and be pressed. | Only this one has a button that can react to hover, and has a list item that can be pressed and show content. Not found in FilterDropdownClear: what it is for and what it is made of. |
 | [MenuClear](../mui-base-ui/base-ui-react-menuclear.md) | @base-ui/react | React | 87.1 | Both can show content, and have a button that can be hidden, take focus and be pressed. | Only this one has a button that can react to hover, and has a list item that can be pressed and show content. Not found in MenuClear: what it is for and what it is made of. |
 | [InnerPopup](ng-zorro-antd-innerpopup.md) | ng-zorro-antd | Angular | 67.3 | Both can react to hover, have a list item that can be pressed, have a button that can be pressed, and have a list item in a list. | Only this one has a button that can be hidden and take focus. Only InnerPopup has a button in a list item. Not found in InnerPopup: what it is for. |
 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) | ng-zorro-antd | Angular | 71.6 | Both are lists. Both can appear only sometimes, have a list item that can be pressed and show content, and have a list item in a list. | Only this one has a button that can be hidden, react to hover and take focus. Only NzPaginationSimple has a list item that can be disabled and carry a label, and has a text field that can respond to keys. |

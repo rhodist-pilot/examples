@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toast
@@ -119,7 +119,7 @@ quadrantChart
     A11yToast: [0.34, 0.21]
     Home · playground-react: [0.29, 0.13]
     Home · playground-react: [0.29, 0.09]
-    TooltipTrigger: [0.29, 0.46]
+    TooltipTrigger: [0.29, 0.48]
     Home · playground-react: [0.28, 0.03]
     NButton: [0.28, 0.43]
     XButton: [0.28, 0.43]
@@ -133,7 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [A11yToast](spark-a11ytoast.md) | spark | React | 57.5 | Both can carry a description, have a button that can be hidden and react to focus, and have a heading that can show content. | Only this one has a heading, a button and text. Only A11yToast can appear elsewhere on the page, and has a region that can react to focus and announce changes. Not found in this one: what it is for. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-page-examples-dialog-dialog-built-in-transition-2d72fe8c-home.md) | playground-react | React | 52.7 | Both have a button that can react to focus, show content and be pressed, and have a heading. | Only this one can carry a description, has a button that can be hidden, and has a heading that can show content. Only Home · playground-react can appear elsewhere on the page. Not found in either: what it is for. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-dialog-dialog-home.md) | playground-react | React | 50.5 | Both have a button that can react to focus, show content and be pressed, and have text that can show content. | Only this one can carry a description, has a button that can be hidden, and has a heading that can show content. Only Home · playground-react can appear elsewhere on the page, and has a link that can be disabled and go somewhere. Not found in either: what it is for. |
-| [TooltipTrigger](../rhodist-pilot-primitives/radix-ui-react-tooltip-tooltiptrigger.md) | @radix-ui/react-tooltip | React | 72.3 | Both can carry a description and react to hover, and have a button that can react to focus and show content. | Only this one can respond to keys, has a button that can be hidden, and has a heading that can show content. Not found in this one: what it is for. |
+| [TooltipTrigger](../rhodist-pilot-primitives/radix-ui-react-tooltip-tooltiptrigger.md) | @radix-ui/react-tooltip | React | 73.7 | Both can carry a description and react to hover, and have a button that can react to focus and show content. | Only this one can respond to keys, has a button that can be hidden, and has a heading that can show content. Not found in this one: what it is for. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | playground-react | React | 45.5 | Both can be hidden, have a button that can react to focus and be pressed, and have a heading. | Only this one can carry a description, has a button that can be hidden, and has a heading that can show content. Only Home · playground-react can appear elsewhere on the page. Not found in this one: what it is for. |
 | [NButton](../rhodist-pilot-naive-ui/naive-ui-nbutton.md) | naive-ui | Vue | 70.3 | Both can respond to keys, have a button that can react to focus and be pressed, and have text that can show content. | Only this one can carry a description and react to hover, and has a button that can be hidden. Only NButton can work in a form, has a button that can be disabled, and has an image in text. Not found in this one: what it is for. |
 | [XButton](../rhodist-pilot-naive-ui/naive-ui-xbutton.md) | naive-ui | Vue | 70.3 | Both can respond to keys, have a button that can react to focus and be pressed, and have text that can show content. | Only this one can carry a description and react to hover, and has a button that can be hidden. Only XButton can work in a form, has a button that can be disabled, and has an image in text. Not found in this one: what it is for. |

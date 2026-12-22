@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverTrigger
@@ -104,7 +104,7 @@ quadrantChart
     DateRangePickerTrigger: [0.74, 0.33]
     DialogTrigger: [0.65, 0.39]
     MenuTrigger: [0.65, 0.47]
-    DropdownMenuTrigger: [0.58, 0.60]
+    DropdownMenuTrigger: [0.58, 0.61]
     LinkPreviewTrigger: [0.55, 0.38]
     CollapsibleTrigger: [0.55, 0.39]
     NavigationMenuTrigger: [0.49, 0.47]
@@ -118,7 +118,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DateRangePickerTrigger](bits-ui-daterangepickertrigger.md) | bits-ui | Svelte | 62.8 | Both have a button that can open a popup, react to hover, control another part and open and close. | Not found in either: what it is for. |
 | [DialogTrigger](bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has a button that can react to hover. Not found in this one: what it is for. |
 | [MenuTrigger](bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has a button that can react to hover. Not found in either: what it is for. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has a button that can react to hover, and has room for content in a button and room for content. Not found in this one: what it is for. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has a button that can react to hover, and has room for content in a button and room for content. Not found in this one: what it is for. |
 | [LinkPreviewTrigger](bits-ui-linkpreviewtrigger.md) | bits-ui | Svelte | 65.6 | Both have a button that can open a popup, react to hover, control another part and open and close. | Only this one has a button that can respond to keys and be disabled. Only LinkPreviewTrigger has a button that can react to focus. Not found in either: what it is for. |
 | [CollapsibleTrigger](bits-ui-collapsibletrigger.md) | bits-ui | Svelte | 66.6 | Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a button that can open a popup and react to hover. Not found in this one: what it is for. |
 | [NavigationMenuTrigger](bits-ui-navigationmenutrigger.md) | bits-ui | Svelte | 71.3 | Both have a button that can react to hover, control another part, open and close and respond to keys. | Only this one has a button that can open a popup. Only NavigationMenuTrigger has text that can control another part and show content, and has a button that can take focus. Not found in this one: what it is for. |

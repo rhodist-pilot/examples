@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DisclosureButton
@@ -81,12 +81,12 @@ quadrantChart
     DisclosureButton: [0.93, 0.50] radius: 8, color: #1a7f37
     CollapsibleTrigger · bits-ui: [0.36, 0.19]
     AccordionTrigger: [0.30, 0.33]
-    CollapsibleTrigger · radix-ui/react-collapsible: [0.30, 0.35]
+    CollapsibleTrigger · radix-ui/react-collapsible: [0.30, 0.37]
     Disclosure: [0.28, 0.03]
     DialogTrigger: [0.26, 0.19]
-    DropdownMenuTrigger: [0.26, 0.40]
+    DropdownMenuTrigger: [0.26, 0.41]
     MenuTrigger: [0.26, 0.27]
-    NavigationMenuTrigger: [0.25, 0.30]
+    NavigationMenuTrigger: [0.25, 0.32]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -95,12 +95,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CollapsibleTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-collapsibletrigger.md) | bits-ui | Svelte | 66.6 | Both can open and close, control another part, respond to keys and be disabled. | Only CollapsibleTrigger · bits-ui can appear only sometimes, and has room for content in a button. Not found in this one: what it is for. |
 | [AccordionTrigger](../rhodist-pilot-primitives/radix-ui-react-accordion-accordiontrigger.md) | @radix-ui/react-accordion | React | 75.1 | Both can open and close, control another part, be disabled and be pressed. | Only this one can respond to keys. Not found in this one: what it is for. |
-| [CollapsibleTrigger · @radix-ui/react-collapsible](../rhodist-pilot-primitives/radix-ui-react-collapsible-collapsibletrigger.md) | @radix-ui/react-collapsible | React | 76.3 | Both can open and close, control another part, be disabled and be pressed. | Only this one can respond to keys. Not found in this one: what it is for. |
+| [CollapsibleTrigger · @radix-ui/react-collapsible](../rhodist-pilot-primitives/radix-ui-react-collapsible-collapsibletrigger.md) | @radix-ui/react-collapsible | React | 77.6 | Both can open and close, control another part, be disabled and be pressed. | Only this one can respond to keys. Not found in this one: what it is for. |
 | [Disclosure](playground-vue-disclosure.md) | playground-vue | Vue | 54.8 | Both can open and close, control another part, respond to keys and be disabled. | Not found in either: what it is for. |
 | [DialogTrigger](../rhodist-pilot-bits-ui/bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both can open and close, control another part, respond to keys and be disabled. | Only DialogTrigger can appear only sometimes, has a button that can open a popup, and has room for content in a button. Not found in this one: what it is for. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both can open and close, control another part, respond to keys and be disabled. | Only DropdownMenuTrigger can appear only sometimes, and has a button that can open a popup. Not found in this one: what it is for. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both can open and close, control another part, respond to keys and be disabled. | Only DropdownMenuTrigger can appear only sometimes, and has a button that can open a popup. Not found in this one: what it is for. |
 | [MenuTrigger](../rhodist-pilot-bits-ui/bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both can open and close, control another part, respond to keys and be disabled. | Only MenuTrigger can appear only sometimes, has a button that can open a popup, and has room for content in a button. Not found in either: what it is for. |
-| [NavigationMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenutrigger.md) | @radix-ui/react-navigation-menu | React | 73.0 | Both can open and close, control another part, respond to keys and be disabled. | Only NavigationMenuTrigger can appear elsewhere on the page and appear only sometimes, and has a button that can react to hover. Not found in either: what it is for. |
+| [NavigationMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenutrigger.md) | @radix-ui/react-navigation-menu | React | 74.3 | Both can open and close, control another part, respond to keys and be disabled. | Only NavigationMenuTrigger can appear elsewhere on the page and appear only sometimes, and has a button that can react to hover. Not found in either: what it is for. |
 
 ## What could not be checked
 

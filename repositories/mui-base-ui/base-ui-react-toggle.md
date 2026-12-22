@@ -18,7 +18,7 @@ very similar components:
   - VueSwitch
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toggle
@@ -85,10 +85,10 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Toggle · base-ui/react: [0.93, 0.50] radius: 8, color: #1a7f37
     ToggleGroup.Toggle: [0.85, 0.49]
-    Toggle · radix-ui/react-toggle: [0.82, 0.55]
+    Toggle · radix-ui/react-toggle: [0.82, 0.57]
     VueSwitch: [0.78, 0.44]
     Toggle · bits-ui: [0.67, 0.33]
-    ToastAction: [0.54, 0.52]
+    ToastAction: [0.54, 0.55]
     AlertDialog.Action: [0.51, 0.46]
     AlertDialog.Cancel: [0.51, 0.46]
     AlertDialogAction: [0.51, 0.34]
@@ -99,10 +99,10 @@ The most similar is ToggleGroup.Toggle. Further right is more similar; higher sc
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ToggleGroup.Toggle](../rhodist-pilot-spark-web/spark-ui-components-togglegroup-toggle.md) | @spark-ui/components | React | 82.0 | Both are buttons. Both can appear only sometimes, and have a button that can stay pressed, show content and be pressed. | — |
-| [Toggle · @radix-ui/react-toggle](../rhodist-pilot-primitives/radix-ui-react-toggle-toggle.md) | @radix-ui/react-toggle | React | 85.4 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one can appear only sometimes. |
+| [Toggle · @radix-ui/react-toggle](../rhodist-pilot-primitives/radix-ui-react-toggle-toggle.md) | @radix-ui/react-toggle | React | 86.8 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one can appear only sometimes. |
 | [VueSwitch](../rhodist-pilot-known-components/fixture-feature-stated-role-vueswitch.md) | @fixture/feature-stated-role | Vue | 79.2 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one can appear only sometimes. Only VueSwitch has room for content in a button. |
 | [Toggle · bits-ui](../rhodist-pilot-bits-ui/bits-ui-toggle.md) | bits-ui | Svelte | 72.7 | Both are buttons. Both can appear only sometimes, and have a button that can stay pressed, show content and be pressed. | Only Toggle · bits-ui has a button that can be disabled, and has room for content in a button and room for content. |
-| [ToastAction](base-ui-react-toastaction.md) | @base-ui/react | React | 84.0 | Both are buttons. Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has a button that can stay pressed. |
+| [ToastAction](base-ui-react-toastaction.md) | @base-ui/react | React | 85.5 | Both are buttons. Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has a button that can stay pressed. |
 | [AlertDialog.Action](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-action.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | Only this one can appear only sometimes, and has a button that can stay pressed. |
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | Only this one can appear only sometimes, and has a button that can stay pressed. |
 | [AlertDialogAction](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | Only this one can appear only sometimes, and has a button that can stay pressed. |

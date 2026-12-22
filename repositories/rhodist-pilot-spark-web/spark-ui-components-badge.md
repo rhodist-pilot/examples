@@ -22,7 +22,7 @@ very similar components:
   - BadgeItem
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Badge
@@ -99,7 +99,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Badge: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar.OnlineBadge: [0.83, 0.54]
+    Avatar.OnlineBadge: [0.83, 0.56]
     BadgeItem: [0.79, 0.48]
     Toast: [0.44, 0.48]
     Slider.Value: [0.42, 0.44]
@@ -113,7 +113,7 @@ The most similar is Avatar.OnlineBadge. Further right is more similar; higher sc
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 81.5 | Both are statuses. Both can appear only sometimes, and have a status that can carry a label and show content. | Only this one has room for content. |
+| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 82.3 | Both are statuses. Both can appear only sometimes, and have a status that can carry a label and show content. | Only this one has room for content. |
 | [BadgeItem](spark-ui-components-badgeitem.md) | @spark-ui/components | React | 78.0 | Both are statuses. Both have a status that can carry a label and show content. | Only this one can appear only sometimes, and has room for content. |
 | [Toast](../rhodist-pilot-known-components/fixture-feature-markdown-outliers-toast.md) | @fixture/feature-markdown-outliers | React | 77.5 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, has a status that can carry a label, and has room for content. Only Toast has room for content in a status. |
 | [Slider.Value](spark-ui-components-slider-value.md) | @spark-ui/components | React | 75.3 | Both are statuses. Both have a status that can show content, and have room for content. | Only this one can appear only sometimes, and has a status that can carry a label. Only Slider.Value has a status that can announce changes. |

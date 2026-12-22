@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FormItemLabel
@@ -118,7 +118,7 @@ quadrantChart
     ComboboxInternalDismissButton: [0.46, 0.70]
     PriceTag: [0.43, 0.54]
     ScrollNumber: [0.43, 0.59]
-    ComboboxPopup: [0.39, 0.49]
+    ComboboxPopup: [0.39, 0.51]
     CartBadge: [0.35, 0.43]
 ```
 
@@ -132,7 +132,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) | @base-ui/react | React | 81.8 | Both have text that can take focus, carry a label and show content. | Only this one can appear only sometimes, and has room for content in text. Only ComboboxInternalDismissButton has text that can be pressed. Not found in this one: what it is for. |
 | [PriceTag](../rhodist-pilot-known-components/fixture-installed-storefront-pricetag.md) | @fixture/installed-storefront | React | 72.3 | Both can appear only sometimes, and have text that can carry a label and show content. | Only this one has text that can take focus, and has room for content in text. Not found in this one: what it is for. |
 | [ScrollNumber](antd-scrollnumber.md) | antd | React | 75.1 | Both can appear only sometimes, and have text that can carry a label and show content. | Only this one has text that can take focus, and has room for content in text. Not found in this one: what it is for. |
-| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 69.2 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one has room for content in text. Only ComboboxPopup can react to focus, and has text that can be pressed. Not found in either: what it is for. |
+| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 70.2 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one has room for content in text. Only ComboboxPopup can react to focus, and has text that can be pressed. Not found in either: what it is for. |
 | [CartBadge](../rhodist-pilot-acme-storefront/acme-storefront-cartbadge.md) | @acme/storefront | Vue | 65.1 | Both can appear only sometimes, have text that can carry a label and show content, and have room for content in text. | Only this one has text that can take focus. Only CartBadge has text that can be hidden. Not found in this one: what it is for. |
 
 ## What could not be checked

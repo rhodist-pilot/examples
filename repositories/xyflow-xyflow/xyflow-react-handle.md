@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 12.11.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Handle
@@ -147,7 +147,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Handle: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToastClose: [0.33, 0.60]
+    ToastClose: [0.33, 0.63]
     ToastAction: [0.30, 0.54]
     ChipView: [0.29, 0.69]
     SparkCard: [0.29, 0.84]
@@ -161,7 +161,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ToastClose](../rhodist-pilot-primitives/radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 67.3 | Both can appear elsewhere on the page, be pressed and show content. | Not found in either: what it is for. |
+| [ToastClose](../rhodist-pilot-primitives/radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 68.6 | Both can appear elsewhere on the page, be pressed and show content. | Not found in either: what it is for. |
 | [ToastAction](../rhodist-pilot-primitives/radix-ui-react-toast-toastaction.md) | @radix-ui/react-toast | React | 63.2 | Both can appear elsewhere on the page, be pressed and show content. | Only ToastAction can appear only sometimes. Not found in either: what it is for. |
 | [ChipView](../rhodist-pilot-spark-ios/sparkcomponentchip-chipview.md) | SparkComponentChip | SwiftUI | 72.3 | Both can appear elsewhere on the page and be pressed. | Only this one can show content. Only ChipView can appear only sometimes, and has text in a button. Not found in this one: what it is for. |
 | [SparkCard](../rhodist-pilot-spark-ios/sparkcomponentcard-sparkcard.md) | SparkComponentCard | SwiftUI | 81.2 | Both can appear elsewhere on the page and be pressed. | Only this one can show content. Only SparkCard can appear only sometimes. Not found in either: what it is for. |

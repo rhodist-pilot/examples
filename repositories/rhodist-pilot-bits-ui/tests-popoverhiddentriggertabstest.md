@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverHiddenTriggerTabsTest
@@ -93,7 +93,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     PopoverHiddenTriggerTabsTest: [0.93, 0.50] radius: 8, color: #1a7f37
     Tab · acme/react: [0.30, 0.30]
-    TabsTab: [0.29, 0.64]
+    TabsTab: [0.29, 0.67]
     Tabs.Trigger: [0.28, 0.67]
     CatalogTab: [0.24, 0.30]
     Tab · headlessui/vue: [0.23, 0.69]
@@ -107,7 +107,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Tab · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tab.md) | @acme/react | React | 62.0 | Both have a tab that can control another part, be pressed and be selected. | This one is a main and Tab · @acme/react is a tab. Only this one has a tab list that can carry a label, has a tab panel that can be hidden, and has a tab list in a main. Only Tab · @acme/react has a tab that can take focus and show content, and has room for content in a tab. |
-| [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) | @base-ui/react | React | 82.2 | Both have a tab that can control another part, be pressed and be selected. | This one is a main and TabsTab is a tab. Only this one has a tab list that can carry a label, has a tab panel that can be hidden, and has a tab list in a main. Only TabsTab has a tab that can react to focus and show content. |
+| [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) | @base-ui/react | React | 83.7 | Both have a tab that can control another part, be pressed and be selected. | This one is a main and TabsTab is a tab. Only this one has a tab list that can carry a label, has a tab panel that can be hidden, and has a tab list in a main. Only TabsTab has a tab that can react to focus and show content. |
 | [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 83.8 | Both have a tab that can control another part, be pressed and be selected. | This one is a main and Tabs.Trigger is a tab. Only this one has a tab list that can carry a label, has a tab panel that can be hidden, and has a tab list in a main. Only Tabs.Trigger can appear only sometimes, and has a tab that can react to focus and show content. |
 | [CatalogTab](../rhodist-pilot-spark-android/spark-catalog-catalogtab.md) | spark-catalog | Jetpack Compose | 61.8 | Both have a tab that can be pressed and be selected. | This one is a main and CatalogTab is a tab. Only this one has a tab list that can carry a label, has a tab that can control another part, and has a tab panel that can be hidden. Only CatalogTab has text in a tab. |
 | [Tab · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tab.md) | @headlessui/vue | Vue | 84.9 | Both have a tab that can control another part, be pressed and be selected. | This one is a main and Tab · @headlessui/vue is a tab. Only this one has a tab list that can carry a label, has a tab panel that can be hidden, and has a tab list in a main. Only Tab · @headlessui/vue has a tab that can respond to keys, take focus and show content. |

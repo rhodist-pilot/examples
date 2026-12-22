@@ -5,10 +5,9 @@ source: tabs/tab/TabsTab.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 82.16
+score: 83.71
 findings:
   - component description
-  - composed content
   - controlled uncontrolled support
   - few runtime dependencies
   - import hygiene
@@ -20,7 +19,7 @@ very similar components:
   - Tabs.Trigger
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabsTab
@@ -35,7 +34,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title TabsTab
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["TabsTab"]{1.0000, 1.0000, 0.7619, 0.4898, 0.8572, 0.7917, 1.0000, 0.3333, 0.7500, 1.0000}
+  curve c["TabsTab"]{1.0000, 1.0000, 0.7619, 0.4898, 0.8572, 0.7917, 1.0000, 0.3333, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -53,10 +52,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -97,14 +92,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TabsTab: [0.93, 0.50] radius: 8, color: #1a7f37
-    Tabs.Trigger: [0.87, 0.53]
-    Tab · acme/react: [0.63, 0.16]
-    TabsTrigger · bits-ui: [0.61, 0.33]
-    Tab · headlessui/vue: [0.58, 0.55]
+    Tabs.Trigger: [0.87, 0.50]
+    Tab · acme/react: [0.63, 0.14]
+    TabsTrigger · bits-ui: [0.61, 0.30]
+    Tab · headlessui/vue: [0.58, 0.52]
     TabsTrigger · radix-ui/react-tabs: [0.49, 0.43]
-    CatalogTab: [0.47, 0.16]
-    Tab · spark: [0.46, 0.62]
-    SparkTab: [0.45, 0.58]
+    CatalogTab: [0.47, 0.13]
+    Tab · spark: [0.46, 0.59]
+    SparkTab: [0.45, 0.55]
 ```
 
 The most similar is Tabs.Trigger. Further right is more similar; higher scores more than this component.
@@ -115,7 +110,7 @@ The most similar is Tabs.Trigger. Further right is more similar; higher scores m
 | [Tab · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tab.md) | @acme/react | React | 62.0 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can react to focus. Only Tab · @acme/react has a tab that can take focus, and has room for content in a tab. |
 | [TabsTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabstrigger.md) | bits-ui | Svelte | 71.7 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only TabsTrigger · bits-ui has a tab that can respond to keys, take focus and be disabled. |
 | [Tab · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tab.md) | @headlessui/vue | Vue | 84.9 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can react to focus. Only Tab · @headlessui/vue has a tab that can respond to keys, take focus and be disabled. |
-| [TabsTrigger · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabstrigger.md) | @radix-ui/react-tabs | React | 78.2 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only this one has a tab. Only TabsTrigger · @radix-ui/react-tabs has a tab that can respond to keys and be disabled, and has text that can react to focus. |
+| [TabsTrigger · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabstrigger.md) | @radix-ui/react-tabs | React | 79.5 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only this one has a tab. Only TabsTrigger · @radix-ui/react-tabs has a tab that can respond to keys and be disabled, and has text that can react to focus. |
 | [CatalogTab](../rhodist-pilot-spark-android/spark-catalog-catalogtab.md) | spark-catalog | Jetpack Compose | 61.8 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has a tab that can react to focus, show content and control another part. Only CatalogTab has text in a tab. |
 | [Tab · spark](../rhodist-pilot-spark-android/spark-tab.md) | spark | Jetpack Compose | 89.1 | Both are tabs. Both can show content, and have a tab that can be pressed and be selected. | Only this one has a tab that can react to focus and control another part. Only Tab · spark has a tab that can be disabled, and has room for content in a tab. |
 | [SparkTab](../rhodist-pilot-spark-android/spark-sparktab.md) | spark | Jetpack Compose | 86.9 | Both are tabs. Both can show content, and have a tab that can be pressed and be selected. | Only this one has a tab that can react to focus, show content and control another part. Only SparkTab has a tab that can be disabled, and has room for content in a tab. |

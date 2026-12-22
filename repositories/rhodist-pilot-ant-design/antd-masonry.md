@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Masonry
@@ -74,7 +74,7 @@ Could not be checked: Accessibility.
 #### Documentation
 
 - **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, style, classNames, styles, items, itemRender, fresh. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, style. _Effort: small._
 
 #### API Design
 
@@ -112,7 +112,7 @@ quadrantChart
     Avatar · naive-ui: [0.21, 0.27]
     FileUpload.PreviewImage: [0.19, 0.64]
     NzQrcodeCanvas: [0.19, 0.20]
-    QRCodeCanvas: [0.18, 0.47]
+    QRCodeCanvas: [0.18, 0.49]
     WaAvatar: [0.18, 0.54]
     Avatar · antd: [0.17, 0.59]
     Avatar.Group: [0.17, 0.48]
@@ -126,7 +126,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Avatar · naive-ui](../rhodist-pilot-naive-ui/naive-ui-avatar.md) | naive-ui | Vue | 60.6 | Both can load something, appear only sometimes and show content. | Only Avatar · naive-ui has an image that can show an image or media, has text that can show content, and has an image in text. Not found in this one: what it is for. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can load something, appear only sometimes and show content. | Only FileUpload.PreviewImage has an image that can show an image or media and carry a label. Not found in either: what it is for. |
 | [NzQrcodeCanvas](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can load something and appear only sometimes. | Only this one can show content. Only NzQrcodeCanvas has an image that can show an image or media and carry a label. Not found in this one: what it is for. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both can load something, appear only sometimes and show content. | Only QRCodeCanvas has an image that can show an image or media, carry a label and show content. Not found in either: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can load something, appear only sometimes and show content. | Only QRCodeCanvas has an image that can show an image or media, carry a label and show content. Not found in either: what it is for. |
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both can load something, appear only sometimes and show content. | Only WaAvatar has an image that can show an image or media, carry a label and show content. Not found in this one: what it is for. |
 | [Avatar · antd](antd-avatar.md) | antd | React | 79.5 | Both can load something, appear only sometimes and show content. | Only Avatar · antd has an image that can show an image or media and carry a label, and has text that can show content. Not found in this one: what it is for. |
 | [Avatar.Group](antd-avatar-group.md) | antd | React | 73.0 | Both can load something, appear only sometimes and show content. | Only Avatar.Group has an image that can show an image or media and carry a label, and has text that can show content. Not found in either: what it is for. |

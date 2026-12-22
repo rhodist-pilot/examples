@@ -20,7 +20,7 @@ very similar components:
   - Menu.Item
 component version: 1.6.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuItem
@@ -100,9 +100,9 @@ quadrantChart
     Menu.Item: [0.80, 0.45]
     Toast · radix-ui/react-toast: [0.47, 0.39]
     NzPaginationItem: [0.35, 0.50]
-    Breadcrumb.Item: [0.34, 0.46]
-    NavigationMenuItem · base-ui/react: [0.34, 0.54]
-    NavigationMenuItem · radix-ui/react-navigation-menu: [0.34, 0.30]
+    Breadcrumb.Item: [0.34, 0.47]
+    NavigationMenuItem · base-ui/react: [0.34, 0.56]
+    NavigationMenuItem · radix-ui/react-navigation-menu: [0.34, 0.32]
     Toast · svelte-sonner: [0.31, 0.36]
     NavigationMenuItem · bits-ui: [0.30, 0.35]
 ```
@@ -114,9 +114,9 @@ The most similar is Menu.Item. Further right is more similar; higher scores more
 | [Menu.Item](../rhodist-pilot-ant-design/antd-menu-item.md) | antd | React | 74.8 | Both are list items. Both have a list item that can react to focus, respond to keys, take focus and be disabled. | Only Menu.Item has text that can show content, and has room for content in text. |
 | [Toast · @radix-ui/react-toast](../rhodist-pilot-primitives/radix-ui-react-toast-toast.md) | @radix-ui/react-toast | React | 71.5 | Both are list items. Both have a list item that can respond to keys, take focus, be pressed and show content. | Only this one has a list item that can react to focus and be disabled. Only Toast · @radix-ui/react-toast can appear elsewhere on the page, has a list item that can react to hover, and has a status that can show content. |
 | [NzPaginationItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzpaginationitem.md) | ng-zorro-antd | Angular | 77.8 | Both are list items. Both can be disabled, and have a list item that can be pressed and show content. | Only this one has a list item that can react to focus, respond to keys and take focus. Only NzPaginationItem has a list item that can carry a label, and has a button that can carry a label and be disabled. |
-| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. |
-| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
+| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. |
+| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.9 | Both are list items. Both have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
 | [Toast · svelte-sonner](../wobsoriano-svelte-sonner/svelte-sonner-toast.md) | svelte-sonner | Svelte | 69.7 | Both are list items. Both can appear only sometimes, and have a list item that can take focus and be pressed. | Only this one has a list item that can react to focus, respond to keys and be disabled. Only Toast · svelte-sonner has a list item that can announce changes, take drag and drop and react to hover. |
 | [NavigationMenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenuitem.md) | bits-ui | Svelte | 68.7 | Both are list items. Both can appear only sometimes, and have a list item that can show content. | Only this one has a list item that can react to focus, respond to keys and take focus. Only NavigationMenuItem · bits-ui has room for content in a list item and room for content. |
 

@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenuViewport
@@ -84,7 +84,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NavigationMenuViewport: [0.93, 0.50] radius: 8, color: #1a7f37
-    FocusGuard: [0.47, 0.44]
+    FocusGuard: [0.47, 0.46]
     NavigationMenuTrigger: [0.38, 0.65]
     AlertDialog.Portal: [0.35, 0.32]
     ComboboxPortal: [0.35, 0.67]
@@ -98,7 +98,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FocusGuard](base-ui-react-focusguard.md) | @base-ui/react | React | 75.0 | Both have text that can take focus, be hidden and show content. | Only this one can react to focus and appear only sometimes. Not found in this one: what it is for. |
+| [FocusGuard](base-ui-react-focusguard.md) | @base-ui/react | React | 76.0 | Both have text that can take focus, be hidden and show content. | Only this one can react to focus and appear only sometimes. Not found in this one: what it is for. |
 | [NavigationMenuTrigger](base-ui-react-navigationmenutrigger.md) | @base-ui/react | React | 87.2 | Both can appear only sometimes, and have text that can take focus, be hidden and show content. | Only this one can react to focus. Only NavigationMenuTrigger has text that can control another part. Not found in this one: what it is for. |
 | [AlertDialog.Portal](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-portal.md) | @spark-ui/components | React | 67.6 | Both can appear only sometimes, and have text that can take focus, be hidden and show content. | Only this one can react to focus. Only AlertDialog.Portal can appear elsewhere on the page, and has text that can control another part. Not found in either: what it is for. |
 | [ComboboxPortal](base-ui-react-comboboxportal.md) | @base-ui/react | React | 88.6 | Both can appear only sometimes, and have text that can take focus, be hidden and show content. | Only this one can react to focus. Only ComboboxPortal can appear elsewhere on the page, and has text that can control another part. Not found in either: what it is for. |

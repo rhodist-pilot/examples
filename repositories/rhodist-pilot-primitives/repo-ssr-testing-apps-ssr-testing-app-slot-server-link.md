@@ -5,11 +5,10 @@ source: apps/ssr-testing/app/slot/server.tsx
 framework: React
 written or installed: written
 owner: none
-score: 56.53
+score: 57.36
 findings:
   - changelog
   - component description
-  - composed content
   - edge case coverage
   - few hardcoded values
   - few runtime dependencies
@@ -29,7 +28,7 @@ very similar components:
   - TextLink
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Link
@@ -44,7 +43,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Link
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Link"]{1.0000, 0.2400, 1.0000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 1.0000, 0.7500, 1.0000}
+  curve c["Link"]{1.0000, 0.2400, 1.0000, 0.0000, 0.0000, 0.8571, 1.0000, 0.5000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -78,10 +77,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 
 - **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: next 16.2.11 (critical, GHSA-2464-fhr4-w9xw, fixed in 16.4.1); next 16.2.11 (critical, GHSA-2xp9-vwfh-vxw4, fixed in 16.3.3); next 16.2.11 (critical, GHSA-673q-mjm6-r5xr, fixed in 16.4.1); and 13 more. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -108,19 +103,19 @@ quadrantChart
     Link · repo/ssr-testing: [0.84, 0.50]
     LinkBox.Link: [0.84, 0.88]
     MenuLinkItem: [0.80, 0.97]
-    RouterLinkStub: [0.80, 0.80]
-    TextLink: [0.79, 0.95]
-    Breadcrumb.Link: [0.69, 0.88]
-    MobileLink: [0.62, 0.71]
-    LinkSlottable: [0.59, 0.48]
+    RouterLinkStub: [0.80, 0.79]
+    TextLink: [0.79, 0.94]
+    Breadcrumb.Link: [0.69, 0.87]
+    MobileLink: [0.62, 0.70]
+    LinkSlottable: [0.59, 0.47]
 ```
 
 The most similar is Link · @repo/ssr-testing. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | — |
-| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both have a link that can show content and go somewhere. | — |
+| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | — |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both have a link that can show content and go somewhere. | — |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both have a link that can show content and go somewhere. | Only MenuLinkItem can appear only sometimes. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both are links. Both have a link that can show content and go somewhere. | Only RouterLinkStub can appear only sometimes. |
 | [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both have a link that can show content and go somewhere. | Only TextLink has room for content in a link. |

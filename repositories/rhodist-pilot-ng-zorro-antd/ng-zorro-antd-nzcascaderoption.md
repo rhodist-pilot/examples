@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzCascaderOption
@@ -96,9 +96,9 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzCascaderOption: [0.93, 0.50] radius: 8, color: #1a7f37
     NzSelectItem: [0.42, 0.42]
-    FieldLabel: [0.30, 0.64]
+    FieldLabel: [0.30, 0.66]
     FormLabel: [0.30, 0.50]
-    Label: [0.30, 0.56]
+    Label: [0.30, 0.58]
     Radio: [0.30, 0.64]
     RadioButton: [0.30, 0.57]
     ResizeButton: [0.30, 0.41]
@@ -110,9 +110,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzSelectItem](ng-zorro-antd-nzselectitem.md) | ng-zorro-antd | Angular | 67.6 | Both can carry a label and appear only sometimes, and have text that can be pressed. | Not found in either: what it is for. |
-| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 80.7 | Both can show content, and have text that can be pressed. | Only this one can carry a label and appear only sometimes. Not found in this one: what it is for. |
+| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 81.8 | Both can show content, and have text that can be pressed. | Only this one can carry a label and appear only sometimes. Not found in this one: what it is for. |
 | [FormLabel](../rhodist-pilot-primitives/radix-ui-react-form-formlabel.md) | @radix-ui/react-form | React | 72.0 | Both can show content, and have text that can be pressed. | Only this one can carry a label and appear only sometimes. Not found in this one: what it is for. |
-| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 75.9 | Both can show content, and have text that can be pressed. | Only this one can carry a label and appear only sometimes. Not found in this one: what it is for. |
+| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 76.9 | Both can show content, and have text that can be pressed. | Only this one can carry a label and appear only sometimes. Not found in this one: what it is for. |
 | [Radio](../rhodist-pilot-ant-design/antd-radio.md) | antd | React | 80.8 | Both can carry a label and appear only sometimes, and have text that can be pressed. | Only Radio has text that can react to hover, and has room for content in text. Not found in either: what it is for. |
 | [RadioButton](../rhodist-pilot-ant-design/antd-radiobutton.md) | antd | React | 76.6 | Both can carry a label and appear only sometimes, and have text that can be pressed. | Only RadioButton has text that can react to hover, and has room for content in text. Not found in either: what it is for. |
 | [ResizeButton](../rhodist-pilot-naive-ui/naive-ui-resizebutton.md) | naive-ui | Vue | 66.9 | Both have text that can be pressed. | Only this one can carry a label and appear only sometimes. Not found in this one: what it is for. |

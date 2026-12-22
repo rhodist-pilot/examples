@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollAreaScrollbar
@@ -115,7 +115,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ScrollAreaScrollbar: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuTrigger: [0.32, 0.68]
+    ContextMenuTrigger: [0.32, 0.69]
     App: [0.28, 0.34]
     Checkbox: [0.28, 0.76]
     Group: [0.28, 0.68]
@@ -129,7 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ContextMenuTrigger](radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
+| [ContextMenuTrigger](radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Only Checkbox has room for content in text. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed, appear only sometimes and show content. | Only Group has room for content in text. Not found in either: what it is for. |

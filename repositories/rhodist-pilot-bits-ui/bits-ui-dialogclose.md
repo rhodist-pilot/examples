@@ -26,7 +26,7 @@ very similar components:
   - ToolbarButton
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogClose
@@ -96,7 +96,7 @@ quadrantChart
     PaginationPrevButton: [0.75, 0.51]
     AccordionTrigger: [0.74, 0.51]
     NzButton: [0.67, 0.70]
-    ComboboxChipRemove: [0.66, 0.82]
+    ComboboxChipRemove: [0.66, 0.84]
     CalendarDay: [0.66, 0.43]
     CalendarNextButton: [0.66, 0.50]
 ```
@@ -110,6 +110,6 @@ The most similar is ToolbarButton. Further right is more similar; higher scores 
 | [PaginationPrevButton](bits-ui-paginationprevbutton.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, be disabled, show content and be pressed. | Only this one has a button that can take focus. |
 | [AccordionTrigger](bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, take focus, be disabled and show content. | Only AccordionTrigger has a button that can open and close. |
 | [NzButton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbutton.md) | ng-zorro-antd | Angular | 78.8 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can respond to keys, and has room for content. Only NzButton has text in a button. |
-| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 85.7 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only this one can appear only sometimes, has a button that can be disabled, and has room for content in a button. |
+| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 87.2 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only this one can appear only sometimes, has a button that can be disabled, and has room for content in a button. |
 | [CalendarDay](bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can respond to keys. Only CalendarDay has a button that can carry a label. |
 | [CalendarNextButton](bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can respond to keys. Only CalendarNextButton has a button that can carry a label. |

@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Meter.Value
@@ -100,25 +100,25 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Meter.Value: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxIcon: [0.63, 0.65]
-    ItemIndicator: [0.63, 0.61]
-    MenuCheckboxItemIndicator: [0.63, 0.69]
-    MenuRadioItemIndicator: [0.63, 0.69]
+    ComboboxIcon: [0.63, 0.66]
+    ItemIndicator: [0.63, 0.62]
+    MenuCheckboxItemIndicator: [0.63, 0.70]
+    MenuRadioItemIndicator: [0.63, 0.70]
     MeterValue: [0.63, 0.64]
-    NavigationMenuIcon: [0.63, 0.65]
+    NavigationMenuIcon: [0.63, 0.66]
     ProgressValue: [0.63, 0.64]
-    SelectIcon: [0.63, 0.74]
+    SelectIcon: [0.63, 0.76]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
-| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
-| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in MenuCheckboxItemIndicator: what it is for and what it is made of. |
-| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in MenuRadioItemIndicator: what it is for and what it is made of. |
+| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
+| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in MenuCheckboxItemIndicator: what it is for and what it is made of. |
+| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in MenuRadioItemIndicator: what it is for and what it is made of. |
 | [MeterValue](../mui-base-ui/base-ui-react-metervalue.md) | @base-ui/react | React | 83.2 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in MeterValue: what it is for and what it is made of. |
-| [NavigationMenuIcon](../mui-base-ui/base-ui-react-navigationmenuicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in NavigationMenuIcon: what it is for and what it is made of. |
+| [NavigationMenuIcon](../mui-base-ui/base-ui-react-navigationmenuicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in NavigationMenuIcon: what it is for and what it is made of. |
 | [ProgressValue](../mui-base-ui/base-ui-react-progressvalue.md) | @base-ui/react | React | 83.2 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in ProgressValue: what it is for and what it is made of. |
-| [SelectIcon](../mui-base-ui/base-ui-react-selecticon.md) | @base-ui/react | React | 89.2 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SelectIcon: what it is for and what it is made of. |
+| [SelectIcon](../mui-base-ui/base-ui-react-selecticon.md) | @base-ui/react | React | 90.1 | Both have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SelectIcon: what it is for and what it is made of. |

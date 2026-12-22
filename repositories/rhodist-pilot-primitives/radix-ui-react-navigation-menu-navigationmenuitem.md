@@ -5,10 +5,9 @@ source: packages/react/navigation-menu/src/navigation-menu.tsx
 framework: React
 written or installed: written
 owner: none
-score: 66.01
+score: 66.94
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -24,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenuItem
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title NavigationMenuItem
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["NavigationMenuItem"]{1.0000, 0.8000, 0.0714, 0.7000, 0.5000, 0.6333, 1.0000, 0.0000, 0.3750, 1.0000}
+  curve c["NavigationMenuItem"]{1.0000, 0.8000, 0.0714, 0.7000, 0.5000, 0.6333, 1.0000, 0.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -61,15 +60,14 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 15 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
 - **Bundle size.** The raw bundle is 34892 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### Code Quality
 
@@ -105,20 +103,20 @@ quadrantChart
     NavigationMenuItem · radix-ui/react-navigation-menu: [0.93, 0.50] radius: 8, color: #1a7f37
     Breadcrumb.Item · spark-ui/components: [0.60, 0.66]
     NavigationMenuItem · base-ui/react: [0.60, 0.74]
-    Li · docs: [0.56, 0.32]
-    Li · naive-ui: [0.56, 0.61]
-    ScrollingList.Item: [0.56, 0.81]
-    NavigationMenuItem · bits-ui: [0.51, 0.55]
-    Breadcrumb.Item · antd: [0.43, 0.65]
-    InternalBreadcrumbItem: [0.43, 0.66]
+    Li · docs: [0.56, 0.31]
+    Li · naive-ui: [0.56, 0.59]
+    ScrollingList.Item: [0.56, 0.80]
+    NavigationMenuItem · bits-ui: [0.51, 0.53]
+    Breadcrumb.Item · antd: [0.43, 0.63]
+    InternalBreadcrumbItem: [0.43, 0.64]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Breadcrumb.Item · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both are list items. Both have a list item that can show content. | Only this one can appear elsewhere on the page. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both are list items. Both have a list item that can show content. | Only this one can appear elsewhere on the page. |
+| [Breadcrumb.Item · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both are list items. Both have a list item that can show content. | Only this one can appear elsewhere on the page. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both are list items. Both have a list item that can show content. | Only this one can appear elsewhere on the page. |
 | [Li · docs](../rhodist-pilot-bits-ui/docs-li.md) | docs | Svelte | 55.4 | Both are list items. Both have a list item that can show content. | Only this one can appear elsewhere on the page. Only Li · docs has room for content in a list item. |
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both are list items. Both have a list item that can show content. | Only this one can appear elsewhere on the page. Only Li · naive-ui has room for content in a list item. |
 | [ScrollingList.Item](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist-item.md) | @spark-ui/components | React | 84.9 | Both are list items. Both have a list item that can show content. | Only this one can appear elsewhere on the page. Only ScrollingList.Item has room for content in a list item. |

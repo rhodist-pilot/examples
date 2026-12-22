@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Banner
@@ -69,7 +69,7 @@ quadrantChart
     Toast: [0.51, 0.54]
     SandpackPreview · codesandbox/sandpack-react: [0.44, 0.24]
     SandpackPreview · codesandbox/sandpack-react: [0.44, 0.24]
-    Avatar.OnlineBadge: [0.42, 0.47]
+    Avatar.OnlineBadge: [0.42, 0.48]
     DemoCodeContainer: [0.42, 0.14]
     DemoCodeTabs: [0.42, 0.22]
     Chip: [0.42, 0.58]
@@ -83,7 +83,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Toast](fixture-feature-vue-imported-props-toast.md) | @fixture/feature-vue-imported-props | Vue | 86.1 | Both are statuses. Both have a button that can carry a label and be pressed, have text that can show content, and have a button in a status. | Only this one has a status that can carry a label. Only Toast has a status that can announce changes and show content, and has room for content in a status. |
 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackpreview.md) | @codesandbox/sandpack-react | React | 68.1 | Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only this one has text that can show content, and has a button in a status and text in a status. Only SandpackPreview · @codesandbox/sandpack-react has a button and room for content. Not found in SandpackPreview · @codesandbox/sandpack-react: what it is for. |
 | [SandpackPreview · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackpreview.md) | @codesandbox/sandpack-react | React | 68.1 | Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only this one has text that can show content, and has a button in a status and text in a status. Only SandpackPreview · @codesandbox/sandpack-react has a button and room for content. Not found in SandpackPreview · @codesandbox/sandpack-react: what it is for. |
-| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 81.5 | Both are statuses. Both can appear only sometimes and show content, and have a status that can carry a label. | Only this one has a button that can carry a label and be pressed, and has text that can show content. Only Avatar.OnlineBadge has a status that can show content. |
+| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 82.3 | Both are statuses. Both can appear only sometimes and show content, and have a status that can carry a label. | Only this one has a button that can carry a label and be pressed, and has text that can show content. Only Avatar.OnlineBadge has a status that can show content. |
 | [DemoCodeContainer](../rhodist-pilot-bits-ui/docs-democodecontainer.md) | docs | Svelte | 62.0 | Both can appear only sometimes, have a button that can carry a label and be pressed, and have text that can show content. | Only this one has a status that can carry a label, and has a button in a status. Only DemoCodeContainer has a button, text and room for content. Not found in DemoCodeContainer: what it is for. |
 | [DemoCodeTabs](../rhodist-pilot-bits-ui/docs-democodetabs.md) | docs | Svelte | 66.5 | Both can appear only sometimes, have a button that can carry a label and be pressed, and have text that can show content. | Only this one has a status that can carry a label, and has a button in a status. Only DemoCodeTabs has a button, text and room for content. Not found in DemoCodeTabs: what it is for. |
 | [Chip](fixture-feature-vue-indirection-chip.md) | @fixture/feature-vue-indirection | Vue | 88.2 | Both can appear only sometimes, have a button that can carry a label and be pressed, and have text that can show content. | This one is a status and Chip is text. Only this one has a status that can carry a label, and has a button in a status and text in a status. Only Chip has a button in text and room for content in text. |

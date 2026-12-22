@@ -5,16 +5,15 @@ source: scroll-area/thumb/ScrollAreaThumb.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 87.55
+score: 88.66
 findings:
-  - composed content
   - few runtime dependencies
   - input defaults
   - null tolerance
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollAreaThumb
@@ -29,7 +28,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ScrollAreaThumb
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["ScrollAreaThumb"]{1.0000, 0.8000, 1.0000, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ScrollAreaThumb"]{1.0000, 0.8000, 1.0000, 0.8572, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -42,10 +41,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -72,19 +67,19 @@ quadrantChart
     ScrollAreaThumb: [0.93, 0.50] radius: 8, color: #1a7f37
     ContextMenuTrigger: [0.27, 0.29]
     App: [0.24, 0.03]
-    Checkbox: [0.24, 0.37]
-    Group: [0.24, 0.30]
-    Transfer.List: [0.24, 0.29]
-    ScrollBar: [0.22, 0.19]
-    Mermaid: [0.21, 0.26]
-    Popup: [0.21, 0.09]
+    Checkbox: [0.24, 0.36]
+    Group: [0.24, 0.28]
+    Transfer.List: [0.24, 0.27]
+    ScrollBar: [0.22, 0.17]
+    Mermaid: [0.21, 0.24]
+    Popup: [0.21, 0.07]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed and show content. | Only ContextMenuTrigger can appear only sometimes. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed and show content. | Only ContextMenuTrigger can appear only sometimes. Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and show content. | Only App can appear only sometimes. Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed and show content. | Only Checkbox can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and show content. | Only Group can appear only sometimes, and has room for content in text. Not found in either: what it is for. |

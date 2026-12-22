@@ -5,10 +5,9 @@ source: packages/components/src/segmented-control/SegmentedControlIndicator.tsx
 framework: React
 written or installed: written
 owner: none
-score: 78.6
+score: 79.4
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -20,7 +19,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SegmentedControl.Indicator
@@ -35,7 +34,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SegmentedControl.Indicator
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SegmentedControl.Indicator"]{1.0000, 1.0000, 0.8333, 0.5625, 0.7400, 0.1667, 1.0000, 0.8819, 0.0000, 0.7500, 1.0000, 1.0000}
+  curve c["SegmentedControl.Indicator"]{1.0000, 1.0000, 0.8333, 0.5625, 0.7400, 0.1667, 1.0000, 0.8819, 0.0000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -65,10 +64,6 @@ Does not apply to this component: Internationalization.
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, overflow, boundary. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -86,14 +81,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SegmentedControl.Indicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxItemIndicator: [0.64, 0.53]
-    CssVarsDetailsMobile: [0.64, 0.26]
-    CssVarsTable: [0.64, 0.19]
-    DataAttrsTable: [0.64, 0.19]
-    DataAttrsValueContent: [0.64, 0.28]
-    EllipsisMeasure: [0.64, 0.15]
-    InputOTP.Slot: [0.64, 0.42]
-    PropsTable: [0.64, 0.21]
+    ComboboxItemIndicator: [0.64, 0.51]
+    CssVarsDetailsMobile: [0.64, 0.25]
+    CssVarsTable: [0.64, 0.17]
+    DataAttrsTable: [0.64, 0.17]
+    DataAttrsValueContent: [0.64, 0.26]
+    EllipsisMeasure: [0.64, 0.13]
+    InputOTP.Slot: [0.64, 0.41]
+    PropsTable: [0.64, 0.19]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

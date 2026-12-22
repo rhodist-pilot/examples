@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11yDivider
@@ -106,7 +106,7 @@ quadrantChart
     DropdownMenuSeparator: [0.49, 0.79]
     Menu.Separator: [0.49, 0.80]
     MenubarSeparator: [0.49, 0.75]
-    MenuSeparator: [0.49, 0.59]
+    MenuSeparator: [0.49, 0.60]
     Separator: [0.49, 0.97]
     ToolbarSeparator: [0.49, 0.93]
     Divider: [0.49, 0.97]
@@ -120,7 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropdownMenuSeparator](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuseparator.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both have a separator that can show content and run in a set direction. | This one is a region and DropdownMenuSeparator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
 | [Menu.Separator](spark-ui-components-menu-separator.md) | @spark-ui/components | React | 72.4 | Both have a separator that can show content and run in a set direction. | This one is a region and Menu.Separator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
 | [MenubarSeparator](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarseparator.md) | @radix-ui/react-menubar | React | 69.8 | Both have a separator that can show content and run in a set direction. | This one is a region and MenubarSeparator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
-| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 59.9 | Both have a separator that can show content and run in a set direction. | This one is a region and MenuSeparator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
-| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 83.3 | Both have a separator that can show content and run in a set direction. | This one is a region and Separator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
+| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 60.7 | Both have a separator that can show content and run in a set direction. | This one is a region and MenuSeparator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
+| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 84.3 | Both have a separator that can show content and run in a set direction. | This one is a region and Separator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
 | [ToolbarSeparator](../mui-base-ui/base-ui-react-toolbarseparator.md) | @base-ui/react | React | 80.3 | Both have a separator that can show content and run in a set direction. | This one is a region and ToolbarSeparator is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. |
 | [Divider](spark-ui-components-divider.md) | @spark-ui/components | React | 83.9 | Both have a separator that can show content and run in a set direction. | This one is a region and Divider is a separator. Only this one has text that can show content, and has a separator in a region and text in a region. Only Divider has room for content. |

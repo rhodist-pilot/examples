@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogBackdrop
@@ -88,7 +88,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     DialogBackdrop: [0.93, 0.50] radius: 8, color: #1a7f37
-    SelectSeparator: [0.59, 0.30]
+    SelectSeparator: [0.59, 0.31]
     BorderBeam: [0.51, 0.37]
     BorderBeamEffect: [0.51, 0.37]
     NavigationMenuIndicator: [0.51, 0.36]
@@ -102,7 +102,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [SelectSeparator](../rhodist-pilot-primitives/radix-ui-react-select-selectseparator.md) | @radix-ui/react-select | React | 70.3 | Both can appear elsewhere on the page, be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [SelectSeparator](../rhodist-pilot-primitives/radix-ui-react-select-selectseparator.md) | @radix-ui/react-select | React | 71.1 | Both can appear elsewhere on the page, be hidden and show content. | Not found in either: what it is for and what it is made of. |
 | [BorderBeam](../rhodist-pilot-ant-design/antd-borderbeam.md) | antd | React | 74.8 | Both can appear elsewhere on the page, be hidden and show content. | Only BorderBeam can appear only sometimes. Not found in either: what it is for and what it is made of. |
 | [BorderBeamEffect](../rhodist-pilot-ant-design/antd-borderbeameffect.md) | antd | React | 74.5 | Both can appear elsewhere on the page, be hidden and show content. | Only BorderBeamEffect can appear only sometimes. Not found in either: what it is for and what it is made of. |
 | [NavigationMenuIndicator](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuindicator.md) | @radix-ui/react-navigation-menu | React | 74.2 | Both can appear elsewhere on the page, be hidden and show content. | Only NavigationMenuIndicator can appear only sometimes. Not found in either: what it is for and what it is made of. |

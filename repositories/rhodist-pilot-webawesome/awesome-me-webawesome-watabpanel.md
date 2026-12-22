@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaTabPanel
@@ -92,7 +92,7 @@ quadrantChart
     TabsContent · radix-ui/react-tabs: [0.45, 0.57]
     TabsContent · bits-ui: [0.44, 0.40]
     Tabs.Content: [0.40, 0.59]
-    TabsPanel: [0.40, 0.66]
+    TabsPanel: [0.40, 0.67]
     TabPanel · acme/react: [0.30, 0.28]
     SandpackCodeEditor: [0.25, 0.38]
 ```
@@ -106,6 +106,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TabsContent · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabscontent.md) | @radix-ui/react-tabs | React | 79.6 | Both are tab panels. Both can show content, have a tab panel that can be hidden, and have room for content in a tab panel. | Only TabsContent · @radix-ui/react-tabs has a tab panel that can show content, take focus and carry a label. |
 | [TabsContent · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabscontent.md) | bits-ui | Svelte | 69.7 | Both are tab panels. Both can show content, have a tab panel that can be hidden, and have room for content in a tab panel. | Only TabsContent · bits-ui has a tab panel that can show content, take focus and carry a label. |
 | [Tabs.Content](../rhodist-pilot-spark-web/spark-ui-components-tabs-content.md) | @spark-ui/components | React | 81.0 | Both are tab panels. Both can show content, and have a tab panel that can be hidden. | Only this one has room for content in a tab panel. Only Tabs.Content has a tab panel that can show content, take focus and carry a label. |
-| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 85.0 | Both are tab panels. Both can show content, and have a tab panel that can be hidden. | Only this one has room for content in a tab panel. Only TabsPanel has a tab panel that can show content, take focus and carry a label. |
+| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 86.0 | Both are tab panels. Both can show content, and have a tab panel that can be hidden. | Only this one has room for content in a tab panel. Only TabsPanel has a tab panel that can show content, take focus and carry a label. |
 | [TabPanel · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tabpanel.md) | @acme/react | React | 62.1 | Both are tab panels. Both can show content, and have room for content in a tab panel and a tab panel. | Only this one has a tab panel that can be hidden. Only TabPanel · @acme/react can appear only sometimes, and has a tab panel that can show content and carry a label. |
 | [SandpackCodeEditor](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackcodeeditor.md) | @codesandbox/sandpack-react | React | 68.3 | Both are tab panels. Both have a tab panel. | Only this one can show content, has a tab panel that can be hidden, and has room for content in a tab panel. Only SandpackCodeEditor can appear only sometimes, and has a tab panel that can carry a label. |

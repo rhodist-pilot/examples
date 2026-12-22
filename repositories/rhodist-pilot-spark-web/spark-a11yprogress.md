@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11yProgress
@@ -105,7 +105,7 @@ quadrantChart
     A11yProgress: [0.93, 0.50] radius: 8, color: #1a7f37
     ProgressRoot: [0.62, 0.97]
     Progress · spark-ui/components: [0.62, 0.85]
-    Progress · radix-ui/react-progress: [0.51, 0.85]
+    Progress · radix-ui/react-progress: [0.51, 0.87]
     CommandLoading: [0.45, 0.63]
     WaProgressBar: [0.37, 0.75]
     WaProgressRing: [0.37, 0.73]
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) | @base-ui/react | React | 88.6 | Both have a progress bar that can describe its value in words, show content, carry a label and keep a value within limits. | This one is a region and ProgressRoot is a progress bar. Only this one has a progress bar in a region, room for content in a region and text in a region. |
 | [Progress · @spark-ui/components](spark-ui-components-progress.md) | @spark-ui/components | React | 80.5 | Both have a progress bar that can describe its value in words, show content, carry a label and keep a value within limits. | This one is a region and Progress · @spark-ui/components is a progress bar. Only this one has a progress bar in a region, room for content in a region and text in a region. Only Progress · @spark-ui/components has room for content. |
-| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both have a progress bar that can describe its value in words, show content, keep a value within limits and hold a value. | This one is a region and Progress · @radix-ui/react-progress is a progress bar. Only this one has a progress bar that can carry a label, and has a progress bar in a region and room for content in a region. |
+| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 81.7 | Both have a progress bar that can describe its value in words, show content, keep a value within limits and hold a value. | This one is a region and Progress · @radix-ui/react-progress is a progress bar. Only this one has a progress bar that can carry a label, and has a progress bar in a region and room for content in a region. |
 | [CommandLoading](../rhodist-pilot-bits-ui/bits-ui-commandloading.md) | bits-ui | Svelte | 67.6 | Both have a progress bar that can show content, carry a label, keep a value within limits and hold a value. | This one is a region and CommandLoading is a progress bar. Only this one has a progress bar that can describe its value in words, and has a progress bar in a region and room for content in a region. Only CommandLoading can appear only sometimes, and has room for content in a progress bar and room for content. |
 | [WaProgressBar](../rhodist-pilot-webawesome/awesome-me-webawesome-waprogressbar.md) | @awesome.me/webawesome | Lit | 74.5 | Both have a progress bar that can carry a label, keep a value within limits and hold a value. | This one is a region and WaProgressBar is a progress bar. Only this one has a progress bar that can describe its value in words and show content, and has a progress bar in a region. Only WaProgressBar can appear only sometimes, and has room for content in a progress bar. |
 | [WaProgressRing](../rhodist-pilot-webawesome/awesome-me-webawesome-waprogressring.md) | @awesome.me/webawesome | Lit | 73.8 | Both have a progress bar that can show content, carry a label, keep a value within limits and hold a value. | This one is a region and WaProgressRing is a progress bar. Only this one has a progress bar that can describe its value in words, and has a progress bar in a region and room for content in a region. Only WaProgressRing has a progress bar that can carry a description, and has an icon in a progress bar and room for content in a progress bar. |

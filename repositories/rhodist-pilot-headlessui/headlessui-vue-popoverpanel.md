@@ -23,7 +23,7 @@ very similar components:
   - PopoverButton
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverPanel
@@ -101,7 +101,7 @@ quadrantChart
     FocusSentinel: [0.58, 0.24]
     PopoverButton · headlessui/react: [0.58, 0.45]
     FocusTrap: [0.43, 0.51]
-    ToastClose: [0.40, 0.57]
+    ToastClose: [0.40, 0.59]
     Button: [0.39, 0.03]
     Dialog: [0.38, 0.43]
 ```
@@ -115,8 +115,8 @@ The most similar is PopoverButton · @headlessui/vue. Further right is more simi
 | [FocusSentinel](headlessui-react-focussentinel.md) | @headlessui/react | React | 64.3 | Both are buttons. Both can appear only sometimes, and have a button that can react to focus. | Only this one can be hidden and show content, and has room for content. Only FocusSentinel has a button. |
 | [PopoverButton · @headlessui/react](headlessui-react-popoverbutton.md) | @headlessui/react | React | 77.0 | Both are buttons. Both can appear only sometimes, and have a button that can react to focus. | Only this one can be hidden and show content, and has room for content. Only PopoverButton · @headlessui/react has a button. |
 | [FocusTrap](headlessui-react-focustrap.md) | @headlessui/react | React | 80.6 | Both can appear only sometimes, and have a button that can react to focus. | Only this one can be hidden and show content, and has room for content. Only FocusTrap has a button. Not found in FocusTrap: what it is for. |
-| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 84.0 | Both are buttons. Both can be hidden and show content, and have a button that can react to focus. | Only this one can appear only sometimes, and has room for content. Only ToastClose has a button that can be hidden, show content and be pressed. |
-| [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 46.4 | Both are buttons. Both can show content, and have a button that can react to focus. | Only this one can be hidden and appear only sometimes, and has room for content. Only Button has a button that can show content and be pressed. |
+| [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 85.5 | Both are buttons. Both can be hidden and show content, and have a button that can react to focus. | Only this one can appear only sometimes, and has room for content. Only ToastClose has a button that can be hidden, show content and be pressed. |
+| [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 47.7 | Both are buttons. Both can show content, and have a button that can react to focus. | Only this one can be hidden and appear only sometimes, and has room for content. Only Button has a button that can show content and be pressed. |
 | [Dialog](headlessui-react-dialog.md) | @headlessui/react | React | 75.7 | Both can appear only sometimes and show content, have a button that can react to focus, and have room for content. | Only this one can be hidden. Only Dialog can appear elsewhere on the page, and has a button. Not found in Dialog: what it is for. |
 
 ## What could not be checked

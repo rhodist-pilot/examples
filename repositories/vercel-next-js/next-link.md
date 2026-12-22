@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 16.2.11
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Link
@@ -102,7 +102,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Link · next: [0.93, 0.50] radius: 8, color: #1a7f37
-    HoverCardTrigger: [0.69, 0.39]
+    HoverCardTrigger: [0.69, 0.40]
     MobileLink: [0.67, 0.39]
     Layout: [0.67, 0.03]
     Link · naive-ui: [0.58, 0.52]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.0 | Both are links. Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has room for content in a link. Only HoverCardTrigger has a link that can react to focus. |
+| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both are links. Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has room for content in a link. Only HoverCardTrigger has a link that can react to focus. |
 | [MobileLink](../rhodist-pilot-bits-ui/docs-mobilelink.md) | docs | Svelte | 69.4 | Both are links. Both have a link that can be pressed, show content and go somewhere, and have room for content in a link. | Only this one can appear only sometimes, and has a link that can react to hover. |
 | [Layout](../rhodist-pilot-primitives/repo-ssr-testing-layout.md) | @repo/ssr-testing | React | 41.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only Layout has a heading and room for content. Not found in Layout: what it is for. |
 | [Link · naive-ui](../rhodist-pilot-naive-ui/naive-ui-link.md) | naive-ui | Vue | 76.7 | Both are links. Both have a link that can be pressed, show content and go somewhere, and have room for content in a link. | Only this one can appear only sometimes, and has a link that can react to hover. Only Link · naive-ui has a link that can carry a label, and has room for content. |

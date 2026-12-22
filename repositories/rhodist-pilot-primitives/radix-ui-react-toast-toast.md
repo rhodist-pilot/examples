@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toast
@@ -116,7 +116,7 @@ quadrantChart
     DateRangePopup: [0.39, 0.55]
     Toast · svelte-sonner: [0.37, 0.47]
     NzPaginationItem: [0.31, 0.60]
-    NavigationMenuItem: [0.30, 0.41]
+    NavigationMenuItem: [0.30, 0.42]
     Breadcrumb.Item: [0.29, 0.56]
     InternalBreadcrumbItem: [0.29, 0.57]
 ```
@@ -130,6 +130,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DateRangePopup](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-daterangepopup.md) | ng-zorro-antd | Angular | 74.3 | Both are list items. Both can take focus, have a list item that can react to hover and be pressed, and have text that can show content. | Only this one can appear elsewhere on the page, and has a list item that can respond to keys. Only DateRangePopup has a list that can show content, and has a button that can carry a label and be disabled. |
 | [Toast · svelte-sonner](../wobsoriano-svelte-sonner/svelte-sonner-toast.md) | svelte-sonner | Svelte | 69.7 | Both are list items. Both have a list item that can take focus, react to hover and be pressed. | Only this one has a list item that can respond to keys and show content, and has a status that can show content. Only Toast · svelte-sonner has a list item that can announce changes and take drag and drop, and has a button that can carry a label. |
 | [NzPaginationItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzpaginationitem.md) | ng-zorro-antd | Angular | 77.8 | Both are list items. Both can appear only sometimes, and have a list item that can be pressed and show content. | Only this one has a list item that can respond to keys, take focus and react to hover. Only NzPaginationItem has a list item that can carry a label, and has a button that can carry a label and be disabled. |
-| [NavigationMenuItem](radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both are list items. Both can appear elsewhere on the page, and have a list item that can show content. | Only this one has a list item that can respond to keys, take focus and react to hover. |
+| [NavigationMenuItem](radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.9 | Both are list items. Both can appear elsewhere on the page, and have a list item that can show content. | Only this one has a list item that can respond to keys, take focus and react to hover. |
 | [Breadcrumb.Item](../rhodist-pilot-ant-design/antd-breadcrumb-item.md) | antd | React | 75.0 | Both are list items. Both can appear only sometimes, have a list item that can show content, and have text that can show content. | Only this one has a list item that can respond to keys, take focus and react to hover. Only Breadcrumb.Item has room for content in a list item and text in a list item. |
 | [InternalBreadcrumbItem](../rhodist-pilot-ant-design/antd-internalbreadcrumbitem.md) | antd | React | 75.5 | Both are list items. Both can appear only sometimes, have a list item that can show content, and have text that can show content. | Only this one has a list item that can respond to keys, take focus and react to hover. Only InternalBreadcrumbItem has room for content in a list item and text in a list item. |

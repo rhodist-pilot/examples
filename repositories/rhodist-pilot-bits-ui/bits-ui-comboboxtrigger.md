@@ -26,7 +26,7 @@ very similar components:
   - ToastAction
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxTrigger
@@ -104,7 +104,7 @@ quadrantChart
     ComboboxTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDialogAction: [0.82, 0.48]
     AlertDialogCancel: [0.82, 0.50]
-    ToastAction: [0.75, 0.79]
+    ToastAction: [0.75, 0.81]
     BaseAction: [0.73, 0.68]
     Button · docs: [0.73, 0.55]
     Button · playground-vue: [0.73, 0.47]
@@ -118,7 +118,7 @@ The most similar is AlertDialogAction. Further right is more similar; higher sco
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialogAction](bits-ui-alertdialogaction.md) | bits-ui | Svelte | 65.6 | Both are buttons. Both can appear only sometimes, have a button that can show content and be pressed, and have room for content in a button. | — |
 | [AlertDialogCancel](bits-ui-alertdialogcancel.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, have a button that can show content and be pressed, and have room for content in a button. | — |
-| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 84.0 | Both are buttons. Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has room for content in a button and room for content. |
+| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 85.5 | Both are buttons. Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has room for content in a button and room for content. |
 | [BaseAction](../rhodist-pilot-known-components/fixture-feature-rendered-by-tag-baseaction.md) | @fixture/feature-rendered-by-tag | Vue | 77.2 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one can appear only sometimes, and has room for content. |
 | [Button · docs](docs-docs-src-lib-components-ui-button-button-button.md) | docs | Svelte | 69.7 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one can appear only sometimes, and has room for content. |
 | [Button · playground-vue](../rhodist-pilot-headlessui/playground-vue-button.md) | playground-vue | Vue | 64.8 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one can appear only sometimes, and has room for content. |

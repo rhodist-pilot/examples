@@ -28,7 +28,7 @@ very similar components:
   - Label
 component version: 0.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FormLabel
@@ -109,13 +109,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FormLabel: [0.93, 0.50] radius: 8, color: #1a7f37
-    FieldLabel: [0.79, 0.64]
-    Label: [0.79, 0.57]
+    FieldLabel: [0.79, 0.66]
+    Label: [0.79, 0.58]
     ResizeButton: [0.63, 0.42]
     ComboboxInternalDismissButton: [0.50, 0.66]
     AlertDialog.Description: [0.44, 0.52]
     AlertDialogDescription: [0.44, 0.52]
-    AvatarFallback: [0.44, 0.79]
+    AvatarFallback: [0.44, 0.80]
     CardTexts: [0.44, 0.36]
 ```
 
@@ -123,11 +123,11 @@ The most similar is FieldLabel. Further right is more similar; higher scores mor
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 80.7 | Both are text. Both have text that can be pressed and show content. | — |
-| [Label](radix-ui-react-label-label.md) | @radix-ui/react-label | React | 75.9 | Both are text. Both have text that can be pressed and show content. | — |
+| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 81.8 | Both are text. Both have text that can be pressed and show content. | — |
+| [Label](radix-ui-react-label-label.md) | @radix-ui/react-label | React | 76.9 | Both are text. Both have text that can be pressed and show content. | — |
 | [ResizeButton](../rhodist-pilot-naive-ui/naive-ui-resizebutton.md) | naive-ui | Vue | 66.9 | Both are text. Both have text that can be pressed. | Only this one has text that can show content. |
 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) | @base-ui/react | React | 81.8 | Both are text. Both have text that can be pressed and show content. | Only ComboboxInternalDismissButton has text that can take focus and carry a label. |
 | [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | Only this one has text that can be pressed. |
 | [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are text. Both have text that can show content. | Only this one has text that can be pressed. |
-| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both are text. Both have text that can show content. | Only this one has text that can be pressed. |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both are text. Both have text that can show content. | Only this one has text that can be pressed. |
 | [CardTexts](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | Only this one has text that can be pressed. |

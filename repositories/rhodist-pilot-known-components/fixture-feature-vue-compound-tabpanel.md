@@ -14,7 +14,7 @@ findings:
 very similar components: none
 component version: 1.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabPanel
@@ -62,7 +62,7 @@ quadrantChart
     TabsContent · radix-ui/react-tabs: [0.57, 0.27]
     TabsContent · bits-ui: [0.55, 0.10]
     Tabs.Content: [0.52, 0.29]
-    TabsPanel: [0.52, 0.36]
+    TabsPanel: [0.52, 0.38]
     TabPanel · acme/react: [0.45, 0.03]
     TabPanel · headlessui/react: [0.27, 0.26]
 ```
@@ -76,7 +76,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TabsContent · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabscontent.md) | @radix-ui/react-tabs | React | 79.6 | Both are tab panels. Both have a tab panel that can show content and be hidden, and have room for content in a tab panel. | Only TabsContent · @radix-ui/react-tabs can appear only sometimes, and has a tab panel that can take focus and carry a label. |
 | [TabsContent · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabscontent.md) | bits-ui | Svelte | 69.7 | Both are tab panels. Both have a tab panel that can show content and be hidden, and have room for content in a tab panel. | Only TabsContent · bits-ui can appear only sometimes, and has a tab panel that can take focus and carry a label. |
 | [Tabs.Content](../rhodist-pilot-spark-web/spark-ui-components-tabs-content.md) | @spark-ui/components | React | 81.0 | Both are tab panels. Both have a tab panel that can show content and be hidden. | Only this one has room for content in a tab panel. Only Tabs.Content can appear only sometimes, and has a tab panel that can take focus and carry a label. |
-| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 85.0 | Both are tab panels. Both have a tab panel that can show content and be hidden. | Only this one has room for content in a tab panel. Only TabsPanel can appear only sometimes, and has a tab panel that can take focus and carry a label. |
+| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 86.0 | Both are tab panels. Both have a tab panel that can show content and be hidden. | Only this one has room for content in a tab panel. Only TabsPanel can appear only sometimes, and has a tab panel that can take focus and carry a label. |
 | [TabPanel · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tabpanel.md) | @acme/react | React | 62.1 | Both are tab panels. Both have a tab panel that can show content, and have room for content in a tab panel. | Only this one has a tab panel that can be hidden. Only TabPanel · @acme/react can appear only sometimes, and has a tab panel that can carry a label. |
 | [TabPanel · @headlessui/react](../rhodist-pilot-headlessui/headlessui-react-tabpanel.md) | @headlessui/react | React | 78.9 | Both have a tab panel that can show content. | Only this one has a tab panel that can be hidden. Only TabPanel · @headlessui/react can appear only sometimes. Not found in TabPanel · @headlessui/react: what it is for and what it is made of. |
 

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toc
@@ -115,8 +115,8 @@ quadrantChart
     MenuLinkItem: [0.33, 0.94]
     RouterLinkStub: [0.33, 0.73]
     Home: [0.32, 0.33]
-    NavigationMenuLink: [0.31, 0.73]
-    Link: [0.30, 0.43]
+    NavigationMenuLink: [0.31, 0.75]
+    Link: [0.30, 0.44]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -129,5 +129,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, and has a link in a list item and a list item in a list. Only MenuLinkItem has a link. Not found in this one: what it is for. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, and has a link in a list item and a list item in a list. Only RouterLinkStub has a link. Not found in this one: what it is for. |
 | [Home](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-menu-menu-with-framer-motion-home.md) | playground-react | React | 50.3 | Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, and has a list item in a list. Only Home has a link and an icon in text. Not found in either: what it is for. |
-| [NavigationMenuLink](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenulink.md) | @radix-ui/react-navigation-menu | React | 74.3 | Both have a link that can mark the current item, show content and go somewhere. | Only this one can appear only sometimes, and has a link in a list item and a list item in a list. Only NavigationMenuLink has a link that can be pressed, and has a button that can respond to keys and show content. Not found in either: what it is for. |
-| [Link](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, and has a link in a list item and a list item in a list. Only Link has a link. Not found in this one: what it is for. |
+| [NavigationMenuLink](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenulink.md) | @radix-ui/react-navigation-menu | React | 75.6 | Both have a link that can mark the current item, show content and go somewhere. | Only this one can appear only sometimes, and has a link in a list item and a list item in a list. Only NavigationMenuLink has a link that can be pressed, and has a button that can respond to keys and show content. Not found in either: what it is for. |
+| [Link](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, and has a link in a list item and a list item in a list. Only Link has a link. Not found in this one: what it is for. |

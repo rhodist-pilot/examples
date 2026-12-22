@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ProgressValue
@@ -84,13 +84,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ProgressValue: [0.93, 0.50] radius: 8, color: #1a7f37
     CircularMeter.Value: [0.63, 0.31]
-    ComboboxIcon: [0.63, 0.51]
-    ItemIndicator: [0.63, 0.47]
-    MenuCheckboxItemIndicator: [0.63, 0.54]
-    MenuRadioItemIndicator: [0.63, 0.54]
+    ComboboxIcon: [0.63, 0.52]
+    ItemIndicator: [0.63, 0.48]
+    MenuCheckboxItemIndicator: [0.63, 0.56]
+    MenuRadioItemIndicator: [0.63, 0.56]
     Meter.Value: [0.63, 0.36]
     MeterValue: [0.63, 0.50]
-    NavigationMenuIcon: [0.63, 0.51]
+    NavigationMenuIcon: [0.63, 0.52]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -98,13 +98,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CircularMeter.Value](../rhodist-pilot-spark-web/spark-ui-components-circularmeter-value.md) | @spark-ui/components | React | 71.7 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in CircularMeter.Value: what it is for. |
-| [ComboboxIcon](base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [ItemIndicator](base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [MenuRadioItemIndicator](base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [ComboboxIcon](base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [ItemIndicator](base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [MenuRadioItemIndicator](base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
 | [Meter.Value](../rhodist-pilot-spark-web/spark-ui-components-meter-value.md) | @spark-ui/components | React | 74.8 | Both have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in Meter.Value: what it is for. |
 | [MeterValue](base-ui-react-metervalue.md) | @base-ui/react | React | 83.2 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
-| [NavigationMenuIcon](base-ui-react-navigationmenuicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
+| [NavigationMenuIcon](base-ui-react-navigationmenuicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Not found in either: what it is for and what it is made of. |
 
 ## What could not be checked
 

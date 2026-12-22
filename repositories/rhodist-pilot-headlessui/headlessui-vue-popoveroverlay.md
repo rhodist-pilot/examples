@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverOverlay
@@ -100,7 +100,7 @@ quadrantChart
     SparkChip: [0.27, 0.50]
     DialogOverlay: [0.22, 0.54]
     SparkAwarenessCard: [0.21, 0.50]
-    ScrollAreaScrollbar: [0.20, 0.54]
+    ScrollAreaScrollbar: [0.20, 0.56]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SparkChip](../rhodist-pilot-spark-ios/sparkcomponentchip-sparkchip.md) | SparkComponentChip | SwiftUI | 81.5 | Both can be hidden and be pressed. | Only this one can show content. Only SparkChip can appear only sometimes. Not found in this one: what it is for and what it is made of. |
 | [DialogOverlay](headlessui-vue-dialogoverlay.md) | @headlessui/vue | Vue | 83.7 | Both can be hidden, be pressed and show content. | Not found in either: what it is for and what it is made of. |
 | [SparkAwarenessCard](../rhodist-pilot-spark-ios/sparkcomponentcard-sparkawarenesscard.md) | SparkComponentCard | SwiftUI | 81.2 | Both can be hidden and be pressed. | Only this one can show content. Only SparkAwarenessCard can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for and what it is made of. Not found in SparkAwarenessCard: what it is for. |
-| [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) | @base-ui/react | React | 83.8 | Both can be hidden, be pressed and show content. | Only ScrollAreaScrollbar can appear only sometimes. Not found in either: what it is for and what it is made of. |
+| [ScrollAreaScrollbar](../mui-base-ui/base-ui-react-scrollareascrollbar.md) | @base-ui/react | React | 84.8 | Both can be hidden, be pressed and show content. | Only ScrollAreaScrollbar can appear only sometimes. Not found in either: what it is for and what it is made of. |
 
 ## What could not be checked
 

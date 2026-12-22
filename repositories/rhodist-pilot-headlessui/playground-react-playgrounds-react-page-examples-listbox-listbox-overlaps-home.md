@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Home
@@ -116,7 +116,7 @@ quadrantChart
     Home · playground-react: [0.35, 0.35]
     Home · playground-react: [0.35, 0.35]
     Home · playground-react: [0.35, 0.35]
-    SelectItemIndicator: [0.34, 0.80]
+    SelectItemIndicator: [0.34, 0.82]
     Home · playground-react: [0.34, 0.42]
     Checkbox: [0.31, 0.94]
     Combobox: [0.31, 0.80]
@@ -130,7 +130,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | playground-react | React | 43.3 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only Home · playground-react can hold a value and change a value. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | playground-react | React | 43.3 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only Home · playground-react can hold a value and change a value. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | playground-react | React | 43.3 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only Home · playground-react can hold a value and change a value. Not found in either: what it is for. |
-| [SelectItemIndicator](../rhodist-pilot-primitives/radix-ui-react-select-selectitemindicator.md) | @radix-ui/react-select | React | 70.3 | Both can appear elsewhere on the page, be hidden and appear only sometimes, and have text that can show content. | Only this one can be read-only, and has an icon that can draw a picture. Not found in this one: what it is for. Not found in SelectItemIndicator: what it is for and what it is made of. |
+| [SelectItemIndicator](../rhodist-pilot-primitives/radix-ui-react-select-selectitemindicator.md) | @radix-ui/react-select | React | 71.1 | Both can appear elsewhere on the page, be hidden and appear only sometimes, and have text that can show content. | Only this one can be read-only, and has an icon that can draw a picture. Not found in this one: what it is for. Not found in SelectItemIndicator: what it is for and what it is made of. |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-multiple-elements-home.md) | playground-react | React | 47.2 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only Home · playground-react has a text field that can show a hint. Not found in this one: what it is for. |
 | [Checkbox](headlessui-react-checkbox.md) | @headlessui/react | React | 78.5 | Both can be read-only, appear elsewhere on the page, be hidden and appear only sometimes. | Only this one has text that can show content, and has an icon in text. Not found in either: what it is for. |
 | [Combobox](headlessui-react-combobox.md) | @headlessui/react | React | 70.3 | Both can be read-only, appear elsewhere on the page, be hidden and appear only sometimes. | Only this one has text that can show content, and has an icon in text. Not found in either: what it is for. |

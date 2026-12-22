@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CalendarGrid
@@ -88,7 +88,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CalendarGrid: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxChip: [0.25, 0.78]
+    ComboboxChip: [0.25, 0.80]
     DateTable: [0.21, 0.54]
     DecadeTable: [0.21, 0.58]
     MonthTable: [0.21, 0.58]
@@ -102,7 +102,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md) | @base-ui/react | React | 81.5 | Both can be read-only, be disabled, take focus and show content. | Only this one can appear only sometimes, and has room for content in a grid. Only ComboboxChip can respond to keys. Not found in ComboboxChip: what it is for. |
+| [ComboboxChip](../mui-base-ui/base-ui-react-comboboxchip.md) | @base-ui/react | React | 82.5 | Both can be read-only, be disabled, take focus and show content. | Only this one can appear only sometimes, and has room for content in a grid. Only ComboboxChip can respond to keys. Not found in ComboboxChip: what it is for. |
 | [DateTable](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-datetable.md) | ng-zorro-antd | Angular | 67.2 | Both are grids. Both can be disabled, appear only sometimes and show content, and have a grid. | Only this one has a grid that can show content, be disabled and take focus. Only DateTable has a grid cell that can react to hover and carry a label, and has a column header that can carry a label. |
 | [DecadeTable](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-decadetable.md) | ng-zorro-antd | Angular | 69.5 | Both are grids. Both can be disabled, appear only sometimes and show content, and have a grid. | Only this one has a grid that can show content, be disabled and take focus. Only DecadeTable has a grid cell that can react to hover and carry a label, and has a column header that can carry a label. |
 | [MonthTable](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-monthtable.md) | ng-zorro-antd | Angular | 69.2 | Both are grids. Both can be disabled, appear only sometimes and show content, and have a grid. | Only this one has a grid that can show content, be disabled and take focus. Only MonthTable has a grid cell that can react to hover and carry a label, and has a column header that can carry a label. |

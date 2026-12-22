@@ -5,10 +5,9 @@ source: packages/react/popover/src/popover.tsx
 framework: React
 written or installed: written
 owner: none
-score: 70.37
+score: 71.31
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - few todos
@@ -31,7 +30,7 @@ very similar components:
   - Drawer.Title
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopoverTitle
@@ -46,7 +45,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title PopoverTitle
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["PopoverTitle"]{1.0000, 0.8000, 0.0714, 0.7000, 0.5000, 0.9292, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["PopoverTitle"]{1.0000, 0.8000, 0.0714, 0.7000, 0.5000, 0.9292, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -77,10 +76,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -109,23 +104,23 @@ quadrantChart
     PopoverTitle: [0.93, 0.50] radius: 8, color: #1a7f37
     AccordionHeader · base-ui/react: [0.75, 0.68]
     AccordionHeader · radix-ui/react-accordion: [0.75, 0.53]
-    AlertDialog.Title: [0.75, 0.57]
-    AlertDialogTitle: [0.75, 0.55]
-    Dialog.Title: [0.75, 0.57]
+    AlertDialog.Title: [0.75, 0.56]
+    AlertDialogTitle: [0.75, 0.53]
+    Dialog.Title: [0.75, 0.56]
     DialogTitle · base-ui/react: [0.75, 0.65]
     DialogTitle · radix-ui/react-dialog: [0.75, 0.55]
-    Drawer.Title: [0.75, 0.57]
+    Drawer.Title: [0.75, 0.56]
 ```
 
 The most similar is AccordionHeader · @base-ui/react. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 81.3 | Both are headings. Both have a heading that can show content. | — |
-| [AccordionHeader · @radix-ui/react-accordion](radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.0 | Both are headings. Both have a heading that can show content. | — |
+| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 82.3 | Both are headings. Both have a heading that can show content. | — |
+| [AccordionHeader · @radix-ui/react-accordion](radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.9 | Both are headings. Both have a heading that can show content. | — |
 | [AlertDialog.Title](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | — |
 | [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are headings. Both have a heading that can show content. | — |
 | [Dialog.Title](../rhodist-pilot-spark-web/spark-ui-components-dialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | — |
-| [DialogTitle · @base-ui/react](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 79.2 | Both are headings. Both have a heading that can show content. | — |
-| [DialogTitle · @radix-ui/react-dialog](radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 73.2 | Both are headings. Both have a heading that can show content. | — |
+| [DialogTitle · @base-ui/react](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 80.3 | Both are headings. Both have a heading that can show content. | — |
+| [DialogTitle · @radix-ui/react-dialog](radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 74.2 | Both are headings. Both have a heading that can show content. | — |
 | [Drawer.Title](../rhodist-pilot-spark-web/spark-ui-components-drawer-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | — |

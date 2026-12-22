@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Checkbox
@@ -60,7 +60,7 @@ radar-beta
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: indeterminate, classNames, styles, prefixCls, className, rootClassName, defaultChecked, checked, style, disabled, title, onChange, onClick, onMouseEnter, onMouseLeave, onKeyPress, onKeyDown, onFocus, onBlur, value, tabIndex, name, children, id, autoFocus, type, skipGroup, required. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, rootClassName, onClick, onMouseEnter, onMouseLeave, onKeyPress, onKeyDown, tabIndex, children, id, autoFocus, type, skipGroup, required. _Effort: small._
 
 #### API Design
 
@@ -105,7 +105,7 @@ quadrantChart
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
     Group: [0.59, 0.42]
     Transfer.List: [0.59, 0.41]
-    ContextMenuTrigger: [0.58, 0.42]
+    ContextMenuTrigger: [0.58, 0.43]
     Cell: [0.56, 0.24]
     Ellipsis: [0.56, 0.14]
     NPerformantEllipsis: [0.56, 0.33]
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Group](antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Group has room for content. Not found in either: what it is for. |
 | [Transfer.List](antd-transfer-list.md) | antd | React | 74.9 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Transfer.List has room for content. Not found in either: what it is for. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has room for content in text. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has room for content in text. Not found in either: what it is for. |
 | [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Cell can appear elsewhere on the page, and has room for content. Not found in this one: what it is for. |
 | [Ellipsis](../rhodist-pilot-naive-ui/naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Ellipsis can appear elsewhere on the page, and has room for content. Not found in this one: what it is for. |
 | [NPerformantEllipsis](../rhodist-pilot-naive-ui/naive-ui-nperformantellipsis.md) | naive-ui | Vue | 70.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only NPerformantEllipsis can appear elsewhere on the page, and has room for content. Not found in this one: what it is for. |

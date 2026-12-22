@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DatePickerTitle
@@ -85,10 +85,10 @@ quadrantChart
     DateRangePickerTitle: [0.52, 0.51]
     SwitcherIconCom: [0.52, 0.21]
     RadioGroup.Radio: [0.47, 0.60]
-    AvatarFallback: [0.40, 0.40]
+    AvatarFallback: [0.40, 0.42]
     BitsConfigDirectionTest: [0.40, 0.38]
-    CheckboxIndicator: [0.40, 0.61]
-    RadioIndicator: [0.40, 0.61]
+    CheckboxIndicator: [0.40, 0.63]
+    RadioIndicator: [0.40, 0.63]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -99,10 +99,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DateRangePickerTitle](material3-daterangepickertitle.md) | material3 | Jetpack Compose | 77.6 | Both are text. Both can appear only sometimes, and have text. | — |
 | [SwitcherIconCom](../rhodist-pilot-ant-design/antd-switchericoncom.md) | antd | React | 60.0 | Both are text. Both can appear only sometimes, and have text. | — |
 | [RadioGroup.Radio](../rhodist-pilot-spark-web/spark-ui-components-radiogroup-radio.md) | @spark-ui/components | React | 83.3 | Both are text. Both can appear only sometimes, and have text. | Only RadioGroup.Radio can show content, and has room for content in text. |
-| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 71.5 | Both are text. Both can appear only sometimes, and have text. | Only AvatarFallback has text that can show content. |
+| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 72.5 | Both are text. Both can appear only sometimes, and have text. | Only AvatarFallback has text that can show content. |
 | [BitsConfigDirectionTest](../rhodist-pilot-bits-ui/tests-bitsconfigdirectiontest.md) | tests | Svelte | 70.3 | Both are text. Both can appear only sometimes, and have text. | Only BitsConfigDirectionTest has text that can show content. |
-| [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md) | @base-ui/react | React | 83.8 | Both are text. Both can appear only sometimes, and have text. | Only CheckboxIndicator has text that can show content. |
-| [RadioIndicator](../mui-base-ui/base-ui-react-radioindicator.md) | @base-ui/react | React | 83.8 | Both are text. Both can appear only sometimes, and have text. | Only RadioIndicator has text that can show content. |
+| [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md) | @base-ui/react | React | 84.9 | Both are text. Both can appear only sometimes, and have text. | Only CheckboxIndicator has text that can show content. |
+| [RadioIndicator](../mui-base-ui/base-ui-react-radioindicator.md) | @base-ui/react | React | 84.9 | Both are text. Both can appear only sometimes, and have text. | Only RadioIndicator has text that can show content. |
 
 ## What could not be checked
 

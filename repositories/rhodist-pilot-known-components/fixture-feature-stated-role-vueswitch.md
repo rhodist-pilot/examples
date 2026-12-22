@@ -21,7 +21,7 @@ very similar components:
   - ToggleGroup.Toggle
 component version: 1.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # VueSwitch
@@ -78,7 +78,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     VueSwitch: [0.93, 0.50] radius: 8, color: #1a7f37
-    Toggle · radix-ui/react-toggle: [0.81, 0.60]
+    Toggle · radix-ui/react-toggle: [0.81, 0.63]
     Toggle · base-ui/react: [0.78, 0.56]
     ToggleGroup.Toggle: [0.78, 0.55]
     Toggle · bits-ui: [0.69, 0.39]
@@ -92,7 +92,7 @@ The most similar is Toggle · @radix-ui/react-toggle. Further right is more simi
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Toggle · @radix-ui/react-toggle](../rhodist-pilot-primitives/radix-ui-react-toggle-toggle.md) | @radix-ui/react-toggle | React | 85.4 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one has room for content in a button. |
+| [Toggle · @radix-ui/react-toggle](../rhodist-pilot-primitives/radix-ui-react-toggle-toggle.md) | @radix-ui/react-toggle | React | 86.8 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one has room for content in a button. |
 | [Toggle · @base-ui/react](../mui-base-ui/base-ui-react-toggle.md) | @base-ui/react | React | 82.7 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one has room for content in a button. Only Toggle · @base-ui/react can appear only sometimes. |
 | [ToggleGroup.Toggle](../rhodist-pilot-spark-web/spark-ui-components-togglegroup-toggle.md) | @spark-ui/components | React | 82.0 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one has room for content in a button. Only ToggleGroup.Toggle can appear only sometimes. |
 | [Toggle · bits-ui](../rhodist-pilot-bits-ui/bits-ui-toggle.md) | bits-ui | Svelte | 72.7 | Both are buttons. Both have a button that can stay pressed, show content and be pressed, and have room for content in a button. | Only Toggle · bits-ui can appear only sometimes, has a button that can be disabled, and has room for content. |

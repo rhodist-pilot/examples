@@ -24,7 +24,7 @@ very similar components:
   - CommandLoading
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Progress
@@ -93,7 +93,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Progress · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     CommandLoading: [0.75, 0.48]
-    Progress · radix-ui/react-progress: [0.63, 0.70]
+    Progress · radix-ui/react-progress: [0.63, 0.71]
     WaProgressBar: [0.62, 0.59]
     ProgressIcon: [0.59, 0.67]
     Progress · spark-ui/components: [0.57, 0.69]
@@ -107,7 +107,7 @@ The most similar is CommandLoading. Further right is more similar; higher scores
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CommandLoading](bits-ui-commandloading.md) | bits-ui | Svelte | 67.6 | Both are progress bars. Both have a progress bar that can show content, keep a value within limits and hold a value, and have room for content in a progress bar. | Only CommandLoading has a progress bar that can carry a label. |
-| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both are progress bars. Both have a progress bar that can show content, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has room for content in a progress bar and room for content. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words. |
+| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 81.7 | Both are progress bars. Both have a progress bar that can show content, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has room for content in a progress bar and room for content. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words. |
 | [WaProgressBar](../rhodist-pilot-webawesome/awesome-me-webawesome-waprogressbar.md) | @awesome.me/webawesome | Lit | 74.5 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value, and have room for content in a progress bar. | Only this one has a progress bar that can show content, and has room for content. Only WaProgressBar has a progress bar that can carry a label. |
 | [ProgressIcon](../rhodist-pilot-ant-design/antd-progressicon.md) | antd | React | 79.2 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value, and have room for content. | Only this one can appear only sometimes, has a progress bar that can show content, and has room for content in a progress bar. Only ProgressIcon has a progress bar that can draw a picture. |
 | [Progress · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-progress.md) | @spark-ui/components | React | 80.5 | Both are progress bars. Both have a progress bar that can show content, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has room for content in a progress bar. Only Progress · @spark-ui/components has a progress bar that can describe its value in words and carry a label. |

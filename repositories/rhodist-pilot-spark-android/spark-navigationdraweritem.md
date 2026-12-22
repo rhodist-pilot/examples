@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationDrawerItem
@@ -94,9 +94,9 @@ quadrantChart
     AccessibleIcon: [0.35, 0.31]
     AlertDialog.Description: [0.35, 0.25]
     AlertDialogDescription: [0.35, 0.25]
-    Avatar: [0.35, 0.22]
-    AvatarFallback: [0.35, 0.51]
-    AvatarRoot: [0.35, 0.37]
+    Avatar: [0.35, 0.24]
+    AvatarFallback: [0.35, 0.53]
+    AvatarRoot: [0.35, 0.38]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -108,9 +108,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AccessibleIcon](../rhodist-pilot-primitives/radix-ui-react-accessible-icon-accessibleicon.md) | @radix-ui/react-accessible-icon | React | 76.7 | Both have text that can show content. | Not found in either: what it is for. |
 | [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
 | [AlertDialogDescription](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
-| [Avatar](../rhodist-pilot-primitives/radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 71.5 | Both have text that can show content. | Not found in either: what it is for. |
-| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both have text that can show content. | Not found in this one: what it is for. |
-| [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 80.3 | Both have text that can show content. | Not found in either: what it is for. |
+| [Avatar](../rhodist-pilot-primitives/radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 72.5 | Both have text that can show content. | Not found in either: what it is for. |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both have text that can show content. | Not found in this one: what it is for. |
+| [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 81.4 | Both have text that can show content. | Not found in either: what it is for. |
 
 ## What could not be checked
 

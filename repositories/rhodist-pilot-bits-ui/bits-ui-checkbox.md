@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Checkbox
@@ -102,7 +102,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    CheckboxRoot: [0.68, 0.65]
+    CheckboxRoot: [0.68, 0.67]
     CheckboxBubbleInput: [0.65, 0.41]
     SwitchBubbleInput: [0.65, 0.42]
     CheckboxTrigger: [0.56, 0.43]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 80.8 | Both are checkboxes. Both have a checkbox that can show content, be read-only, be required and work in a form. | Only this one has a text field that can be hidden, take focus and change a value. Only CheckboxRoot has a checkbox that can react to focus and carry a label. |
+| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 82.0 | Both are checkboxes. Both have a checkbox that can show content, be read-only, be required and work in a form. | Only this one has a text field that can be hidden, take focus and change a value. Only CheckboxRoot has a checkbox that can react to focus and carry a label. |
 | [CheckboxBubbleInput](../rhodist-pilot-primitives/radix-ui-react-checkbox-checkboxbubbleinput.md) | @radix-ui/react-checkbox | React | 66.2 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Only this one has a checkbox that can show content and be read-only, and has a text field that can be hidden. Not found in CheckboxBubbleInput: what it is made of. |
 | [SwitchBubbleInput](../rhodist-pilot-primitives/radix-ui-react-switch-switchbubbleinput.md) | @radix-ui/react-switch | React | 67.0 | Both are checkboxes. Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Only this one has a checkbox that can show content and be read-only, and has a text field that can be hidden. Not found in SwitchBubbleInput: what it is made of. |
 | [CheckboxTrigger](../rhodist-pilot-primitives/radix-ui-react-checkbox-checkboxtrigger.md) | @radix-ui/react-checkbox | React | 67.3 | Both are checkboxes. Both have a checkbox that can show content, be required, respond to keys and be disabled. | Only this one has a checkbox that can be read-only and work in a form, and has a text field that can be hidden. |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Switch
@@ -101,7 +101,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Switch · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchInput: [0.69, 0.52]
-    SwitchRoot: [0.64, 0.47]
+    SwitchRoot: [0.64, 0.49]
     A11ySwitch: [0.61, 0.11]
     CheckboxBubbleInput: [0.38, 0.22]
     SwitchBubbleInput: [0.38, 0.23]
@@ -115,7 +115,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SwitchInput](spark-ui-components-switchinput.md) | @spark-ui/components | React | 84.3 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Not found in this one: what it is for. |
-| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 81.2 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only this one has text that can show content. Not found in this one: what it is for. |
+| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 82.4 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only this one has text that can show content. Not found in this one: what it is for. |
 | [A11ySwitch](spark-a11yswitch.md) | spark | React | 59.7 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only this one has a switch, text and room for content. Only A11ySwitch has a switch in a region, room for content in a region and text in a region. Not found in this one: what it is for. |
 | [CheckboxBubbleInput](../rhodist-pilot-primitives/radix-ui-react-checkbox-checkboxbubbleinput.md) | @radix-ui/react-checkbox | React | 66.2 | Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in this one: what it is for. Not found in CheckboxBubbleInput: what it is made of. |
 | [SwitchBubbleInput](../rhodist-pilot-primitives/radix-ui-react-switch-switchbubbleinput.md) | @radix-ui/react-switch | React | 67.0 | Both have a checkbox that can be required, work in a form, be hidden and be disabled. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in this one: what it is for. Not found in SwitchBubbleInput: what it is made of. |

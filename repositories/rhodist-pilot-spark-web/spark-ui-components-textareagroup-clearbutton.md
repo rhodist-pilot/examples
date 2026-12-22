@@ -23,7 +23,7 @@ very similar components:
   - InputGroup.ClearButton
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TextareaGroup.ClearButton
@@ -102,7 +102,7 @@ quadrantChart
     InputGroup.ClearButton: [0.86, 0.63]
     NzAlert: [0.61, 0.63]
     CopyBtn: [0.59, 0.39]
-    ComboboxClear: [0.57, 0.72]
+    ComboboxClear: [0.57, 0.75]
     NzButton: [0.52, 0.57]
     Dropdown.Trigger: [0.52, 0.60]
     ButtonNestedSlottable: [0.51, 0.16]
@@ -116,7 +116,7 @@ The most similar is Combobox.ClearButton. Further right is more similar; higher 
 | [InputGroup.ClearButton](spark-ui-components-inputgroup-clearbutton.md) | @spark-ui/components | React | 82.4 | Both are buttons. Both have a button that can take focus and be pressed, have text that can show content, and have an icon in a button. | — |
 | [NzAlert](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzalert.md) | ng-zorro-antd | Angular | 82.3 | Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has an icon that can show content and draw a picture, and has an icon in a button. Only NzAlert has text. Not found in NzAlert: what it is for. |
 | [CopyBtn](../rhodist-pilot-ant-design/antd-copybtn.md) | antd | React | 68.1 | Both are buttons. Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has an icon that can show content, and has an icon in a button and text in a button. Only CopyBtn has a button that can carry a label, and has room for content in text and text. |
-| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 87.9 | Both are buttons. Both can appear only sometimes, and have a button that can take focus and be pressed. | Only this one has text that can show content, and has an icon in a button and text in a button. Only ComboboxClear has a button that can show content. |
+| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 89.5 | Both are buttons. Both can appear only sometimes, and have a button that can take focus and be pressed. | Only this one has text that can show content, and has an icon in a button and text in a button. Only ComboboxClear has a button that can show content. |
 | [NzButton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbutton.md) | ng-zorro-antd | Angular | 78.8 | Both are buttons. Both can appear only sometimes, have a button that can take focus and be pressed, and have text in a button. | Only this one has text that can show content, has an icon that can show content, and has an icon in a button. Only NzButton has a button that can be disabled and show content, and has room for content in a button. |
 | [Dropdown.Trigger](spark-ui-components-dropdown-trigger.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both can appear only sometimes, have a button that can be pressed, have text that can show content, and have an icon in a button. | Only this one has a button that can take focus. Only Dropdown.Trigger has a button that can be disabled, and has room for content in text and text. |
 | [ButtonNestedSlottable](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonnestedslottable.md) | @repo/ssr-testing | React | 54.3 | Both are buttons. Both have a button that can be pressed, have text that can show content, and have text in a button. | Only this one can appear only sometimes, has a button that can take focus, and has an icon in a button. |

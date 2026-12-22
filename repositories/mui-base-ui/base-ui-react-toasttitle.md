@@ -23,7 +23,7 @@ very similar components:
   - Drawer.Title
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToastTitle
@@ -91,13 +91,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ToastTitle: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionHeader · base-ui/react: [0.75, 0.53]
-    AccordionHeader · radix-ui/react-accordion: [0.75, 0.37]
+    AccordionHeader · base-ui/react: [0.75, 0.55]
+    AccordionHeader · radix-ui/react-accordion: [0.75, 0.39]
     AlertDialog.Title: [0.75, 0.42]
     AlertDialogTitle: [0.75, 0.40]
     Dialog.Title: [0.75, 0.42]
-    DialogTitle · base-ui/react: [0.75, 0.49]
-    DialogTitle · radix-ui/react-dialog: [0.75, 0.40]
+    DialogTitle · base-ui/react: [0.75, 0.51]
+    DialogTitle · radix-ui/react-dialog: [0.75, 0.41]
     Drawer.Title: [0.75, 0.42]
 ```
 
@@ -105,13 +105,13 @@ The most similar is AccordionHeader · @base-ui/react. Further right is more sim
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AccordionHeader · @base-ui/react](base-ui-react-accordionheader.md) | @base-ui/react | React | 81.3 | Both are headings. Both have a heading that can show content. | — |
-| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.0 | Both are headings. Both have a heading that can show content. | — |
+| [AccordionHeader · @base-ui/react](base-ui-react-accordionheader.md) | @base-ui/react | React | 82.3 | Both are headings. Both have a heading that can show content. | — |
+| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.9 | Both are headings. Both have a heading that can show content. | — |
 | [AlertDialog.Title](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | — |
 | [AlertDialogTitle](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are headings. Both have a heading that can show content. | — |
 | [Dialog.Title](../rhodist-pilot-spark-web/spark-ui-components-dialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | — |
-| [DialogTitle · @base-ui/react](base-ui-react-dialogtitle.md) | @base-ui/react | React | 79.2 | Both are headings. Both have a heading that can show content. | — |
-| [DialogTitle · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 73.2 | Both are headings. Both have a heading that can show content. | — |
+| [DialogTitle · @base-ui/react](base-ui-react-dialogtitle.md) | @base-ui/react | React | 80.3 | Both are headings. Both have a heading that can show content. | — |
+| [DialogTitle · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 74.2 | Both are headings. Both have a heading that can show content. | — |
 | [Drawer.Title](../rhodist-pilot-spark-web/spark-ui-components-drawer-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | — |
 
 ## What could not be checked

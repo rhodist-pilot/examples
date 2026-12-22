@@ -5,10 +5,9 @@ source: packages/components/src/breadcrumb/BreadcrumbItem.tsx
 framework: React
 written or installed: written
 owner: none
-score: 75.44
+score: 76.34
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -21,7 +20,7 @@ very similar components:
   - NavigationMenuItem
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Breadcrumb.Item
@@ -36,7 +35,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Breadcrumb.Item
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Breadcrumb.Item"]{1.0000, 0.8333, 0.5625, 0.7000, 0.1667, 1.0000, 0.8819, 0.0000, 0.7500, 1.0000, 1.0000}
+  curve c["Breadcrumb.Item"]{1.0000, 0.8333, 0.5625, 0.7000, 0.1667, 1.0000, 0.8819, 0.0000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -65,10 +64,6 @@ Does not apply to this component: Accessibility, Internationalization.
 
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -101,24 +96,24 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Breadcrumb.Item · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
     NavigationMenuItem · base-ui/react: [0.76, 0.58]
-    Li · docs: [0.71, 0.17]
-    Li · naive-ui: [0.71, 0.45]
-    ScrollingList.Item: [0.71, 0.66]
-    NavigationMenuItem · bits-ui: [0.64, 0.39]
+    Li · docs: [0.71, 0.15]
+    Li · naive-ui: [0.71, 0.43]
+    ScrollingList.Item: [0.71, 0.64]
+    NavigationMenuItem · bits-ui: [0.64, 0.37]
     NavigationMenuItem · radix-ui/react-navigation-menu: [0.60, 0.34]
-    Breadcrumb.Item · antd: [0.50, 0.49]
-    InternalBreadcrumbItem: [0.50, 0.50]
+    Breadcrumb.Item · antd: [0.50, 0.48]
+    InternalBreadcrumbItem: [0.50, 0.49]
 ```
 
 The most similar is NavigationMenuItem · @base-ui/react. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both are list items. Both have a list item that can show content. | — |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both are list items. Both have a list item that can show content. | — |
 | [Li · docs](../rhodist-pilot-bits-ui/docs-li.md) | docs | Svelte | 55.4 | Both are list items. Both have a list item that can show content. | Only Li · docs has room for content in a list item. |
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both are list items. Both have a list item that can show content. | Only Li · naive-ui has room for content in a list item. |
 | [ScrollingList.Item](spark-ui-components-scrollinglist-item.md) | @spark-ui/components | React | 84.9 | Both are list items. Both have a list item that can show content. | Only ScrollingList.Item has room for content in a list item. |
 | [NavigationMenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenuitem.md) | bits-ui | Svelte | 68.7 | Both are list items. Both have a list item that can show content. | Only NavigationMenuItem · bits-ui can appear only sometimes, and has room for content in a list item and room for content. |
-| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both are list items. Both have a list item that can show content. | Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
+| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.9 | Both are list items. Both have a list item that can show content. | Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
 | [Breadcrumb.Item · antd](../rhodist-pilot-ant-design/antd-breadcrumb-item.md) | antd | React | 75.0 | Both are list items. Both have a list item that can show content. | Only Breadcrumb.Item · antd has text that can show content, and has room for content in a list item and text in a list item. |
 | [InternalBreadcrumbItem](../rhodist-pilot-ant-design/antd-internalbreadcrumbitem.md) | antd | React | 75.5 | Both are list items. Both have a list item that can show content. | Only InternalBreadcrumbItem has text that can show content, and has room for content in a list item and text in a list item. |

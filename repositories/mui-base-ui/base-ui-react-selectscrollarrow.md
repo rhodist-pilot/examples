@@ -5,10 +5,9 @@ source: select/scroll-arrow/SelectScrollArrow.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 70.47
+score: 71.44
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input documentation
@@ -18,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectScrollArrow
@@ -33,7 +32,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SelectScrollArrow
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SelectScrollArrow"]{1.0000, 1.0000, 0.5000, 0.0000, 0.8572, 0.8042, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["SelectScrollArrow"]{1.0000, 1.0000, 0.5000, 0.0000, 0.8572, 0.8042, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -55,10 +54,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### API Design
 
 - **Typed inputs.** Add types to every public input. Untyped: render, className, style, direction, keepMounted. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Code Quality
 
@@ -95,14 +90,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectScrollArrow: [0.93, 0.50] radius: 8, color: #1a7f37
-    SelectScrollDownArrow: [0.29, 0.77]
-    SelectScrollUpArrow: [0.29, 0.77]
-    SelectScrollDownButton: [0.24, 0.49]
-    SelectScrollUpButton: [0.24, 0.49]
-    Countdown: [0.23, 0.53]
-    NzMessage: [0.23, 0.54]
-    NzMessageContainer: [0.23, 0.43]
-    Statistic: [0.23, 0.69]
+    SelectScrollDownArrow: [0.29, 0.75]
+    SelectScrollUpArrow: [0.29, 0.75]
+    SelectScrollDownButton: [0.24, 0.47]
+    SelectScrollUpButton: [0.24, 0.47]
+    Countdown: [0.23, 0.51]
+    NzMessage: [0.23, 0.53]
+    NzMessageContainer: [0.23, 0.42]
+    Statistic: [0.23, 0.67]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

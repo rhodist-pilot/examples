@@ -5,10 +5,9 @@ source: packages/components/src/form-field/FormField.tsx
 framework: React
 written or installed: written
 owner: none
-score: 81.86
+score: 82.76
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -20,7 +19,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FormField
@@ -35,7 +34,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title FormField
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["FormField"]{1.0000, 0.9286, 0.7500, 0.7000, 0.1667, 1.0000, 0.8819, 0.5000, 0.7500, 1.0000, 1.0000}
+  curve c["FormField"]{1.0000, 0.9286, 0.7500, 0.7000, 0.1667, 1.0000, 0.8819, 0.5000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -58,10 +57,6 @@ Does not apply to this component: Accessibility, Internationalization.
 
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Documentation
 
@@ -115,14 +110,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FormField: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.06, 0.34]
-    Accordion: [0.06, 0.51]
-    Accordion.Item: [0.06, 0.46]
-    AccordionDemoCustomItem: [0.06, 0.08]
-    AccordionItem · base-ui/react: [0.06, 0.48]
-    AccordionItem · radix-ui/react-accordion: [0.06, 0.43]
-    AccordionRoot: [0.06, 0.48]
-    Affix: [0.06, 0.23]
+    A: [0.06, 0.33]
+    Accordion: [0.06, 0.49]
+    Accordion.Item: [0.06, 0.44]
+    AccordionDemoCustomItem: [0.06, 0.06]
+    AccordionItem · base-ui/react: [0.06, 0.49]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.41]
+    AccordionRoot: [0.06, 0.46]
+    Affix: [0.06, 0.22]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -133,7 +128,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Accordion](spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
-| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |

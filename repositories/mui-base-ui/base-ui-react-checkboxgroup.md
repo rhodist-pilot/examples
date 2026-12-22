@@ -5,10 +5,9 @@ source: checkbox-group/CheckboxGroup.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 79.48
+score: 80.95
 findings:
   - component description
-  - composed content
   - empty state handling
   - error containment
   - few runtime dependencies
@@ -29,7 +28,7 @@ very similar components:
   - SliderRoot
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CheckboxGroup
@@ -44,7 +43,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title CheckboxGroup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["CheckboxGroup"]{1.0000, 1.0000, 0.8750, 0.5079, 0.8572, 0.8917, 1.0000, 0.0000, 0.1111, 0.7500, 1.0000}
+  curve c["CheckboxGroup"]{1.0000, 1.0000, 0.8750, 0.5079, 0.8572, 0.8917, 1.0000, 0.0000, 0.1111, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -68,10 +67,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Performance
 
@@ -105,14 +100,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CheckboxGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuFilterGroup: [0.84, 0.49]
-    MenuGroupPlain: [0.84, 0.37]
-    SelectGroup: [0.84, 0.56]
-    SliderRoot: [0.84, 0.54]
-    Slider: [0.81, 0.56]
-    BadgeGroup: [0.79, 0.48]
-    ChipGroup: [0.79, 0.61]
-    Dropdown.Group: [0.79, 0.50]
+    MenuFilterGroup: [0.84, 0.47]
+    MenuGroupPlain: [0.84, 0.36]
+    SelectGroup: [0.84, 0.55]
+    SliderRoot: [0.84, 0.51]
+    Slider: [0.81, 0.54]
+    BadgeGroup: [0.79, 0.46]
+    ChipGroup: [0.79, 0.59]
+    Dropdown.Group: [0.79, 0.48]
 ```
 
 The most similar is MenuFilterGroup. Further right is more similar; higher scores more than this component.
@@ -120,8 +115,8 @@ The most similar is MenuFilterGroup. Further right is more similar; higher score
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [MenuFilterGroup](base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both are groups. Both have a group that can carry a label and show content. | — |
-| [MenuGroupPlain](base-ui-react-menugroupplain.md) | @base-ui/react | React | 71.6 | Both are groups. Both have a group that can carry a label and show content. | — |
-| [SelectGroup](base-ui-react-selectgroup.md) | @base-ui/react | React | 82.8 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [MenuGroupPlain](base-ui-react-menugroupplain.md) | @base-ui/react | React | 72.6 | Both are groups. Both have a group that can carry a label and show content. | — |
+| [SelectGroup](base-ui-react-selectgroup.md) | @base-ui/react | React | 83.8 | Both are groups. Both have a group that can carry a label and show content. | — |
 | [SliderRoot](base-ui-react-sliderroot.md) | @base-ui/react | React | 81.7 | Both are groups. Both have a group that can carry a label and show content. | — |
 | [Slider](../rhodist-pilot-spark-web/spark-ui-components-slider.md) | @spark-ui/components | React | 83.2 | Both are groups. Both have a group that can carry a label and show content. | Only Slider has room for content. |
 | [BadgeGroup](../rhodist-pilot-known-components/fixture-feature-react-wrapper-badgegroup.md) | @fixture/feature-react-wrapper | React | 78.5 | Both are groups. Both have a group that can carry a label and show content. | Only BadgeGroup has room for content in a group. |

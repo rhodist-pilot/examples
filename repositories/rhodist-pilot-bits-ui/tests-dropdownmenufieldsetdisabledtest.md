@@ -25,7 +25,7 @@ very similar components:
   - SelectFieldsetDisabledTest
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DropdownMenuFieldsetDisabledTest
@@ -99,9 +99,9 @@ quadrantChart
     DropdownMenuFieldsetDisabledTest: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxFieldsetDisabledTest: [0.84, 0.51]
     SelectFieldsetDisabledTest: [0.84, 0.51]
-    FieldsetRoot: [0.47, 0.72]
+    FieldsetRoot: [0.47, 0.73]
     MenuFilterRadioGroup: [0.47, 0.65]
-    MenuRadioGroupPlain: [0.47, 0.64]
+    MenuRadioGroupPlain: [0.47, 0.67]
     CustomStepper: [0.46, 0.50]
     Input.OTP: [0.31, 0.43]
     DateFieldInput: [0.28, 0.49]
@@ -113,9 +113,9 @@ The most similar is ComboboxFieldsetDisabledTest. Further right is more similar;
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ComboboxFieldsetDisabledTest](tests-comboboxfieldsetdisabledtest.md) | tests | Svelte | 70.8 | Both are groups. Both have a group that can be disabled, and have text that can show content. | — |
 | [SelectFieldsetDisabledTest](tests-selectfieldsetdisabledtest.md) | tests | Svelte | 70.8 | Both are groups. Both have a group that can be disabled, and have text that can show content. | — |
-| [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md) | @base-ui/react | React | 83.2 | Both are groups. Both can show content, and have a group that can be disabled. | Only this one has text that can show content. Only FieldsetRoot has a group that can carry a label and show content. |
+| [FieldsetRoot](../mui-base-ui/base-ui-react-fieldsetroot.md) | @base-ui/react | React | 84.2 | Both are groups. Both can show content, and have a group that can be disabled. | Only this one has text that can show content. Only FieldsetRoot has a group that can carry a label and show content. |
 | [MenuFilterRadioGroup](../mui-base-ui/base-ui-react-menufilterradiogroup.md) | @base-ui/react | React | 79.0 | Both are groups. Both can show content, and have a group that can be disabled. | Only this one has text that can show content. Only MenuFilterRadioGroup has a group that can carry a label and show content. |
-| [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) | @base-ui/react | React | 78.8 | Both are groups. Both can show content, and have a group that can be disabled. | Only this one has text that can show content. Only MenuRadioGroupPlain has a group that can carry a label and show content. |
+| [MenuRadioGroupPlain](../mui-base-ui/base-ui-react-menuradiogroupplain.md) | @base-ui/react | React | 80.4 | Both are groups. Both can show content, and have a group that can be disabled. | Only this one has text that can show content. Only MenuRadioGroupPlain has a group that can carry a label and show content. |
 | [CustomStepper](../rhodist-pilot-spark-android/spark-catalog-customstepper.md) | spark-catalog | Jetpack Compose | 70.4 | Both can be disabled, and have text that can show content. | Not found in CustomStepper: what it is for. |
 | [Input.OTP](../rhodist-pilot-ant-design/antd-input-otp.md) | antd | React | 66.3 | Both are groups. Both have text that can show content, and have a group. | Only this one has a group that can be disabled, and has text. Only Input.OTP can appear only sometimes, has text that can be hidden, and has text in a group. |
 | [DateFieldInput](bits-ui-datefieldinput.md) | bits-ui | Svelte | 69.8 | Both are groups. Both can show content, and have a group that can be disabled. | Only this one has text that can show content. Only DateFieldInput has a group that can carry a description, has a text field that can be hidden, and has a checkbox that can be hidden. |

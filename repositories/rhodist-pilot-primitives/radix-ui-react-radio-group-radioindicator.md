@@ -5,10 +5,9 @@ source: packages/react/radio-group/src/radio.tsx
 framework: React
 written or installed: written
 owner: none
-score: 63.59
+score: 64.53
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few hardcoded values
   - few runtime dependencies
@@ -26,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.5.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RadioIndicator
@@ -41,7 +40,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title RadioIndicator
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["RadioIndicator"]{0.2743, 0.8000, 0.2143, 0.8200, 0.5715, 0.9864, 1.0000, 0.5000, 0.7500, 1.0000}
+  curve c["RadioIndicator"]{0.2743, 0.8000, 0.2143, 0.8200, 0.5715, 0.9864, 1.0000, 0.5000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -72,10 +71,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Performance
 
 - **Runtime dependencies.** The component declares 9 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -112,14 +107,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RadioIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Description: [0.51, 0.66]
-    AlertDialogDescription: [0.51, 0.66]
+    AlertDialog.Description: [0.51, 0.65]
+    AlertDialogDescription: [0.51, 0.65]
     Avatar: [0.51, 0.63]
     AvatarFallback: [0.51, 0.93]
     AvatarRoot: [0.51, 0.78]
-    BadgeUIView: [0.51, 0.74]
-    BitsConfigTest: [0.51, 0.59]
-    CardContent: [0.51, 0.50]
+    BadgeUIView: [0.51, 0.73]
+    BitsConfigTest: [0.51, 0.57]
+    CardContent: [0.51, 0.48]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -128,9 +123,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
 | [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have text that can show content. | Not found in this one: what it is for. |
-| [Avatar](radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 71.5 | Both have text that can show content. | Not found in either: what it is for. |
-| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both have text that can show content. | Not found in this one: what it is for. |
-| [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 80.3 | Both have text that can show content. | Not found in either: what it is for. |
+| [Avatar](radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 72.5 | Both have text that can show content. | Not found in either: what it is for. |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both have text that can show content. | Not found in this one: what it is for. |
+| [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 81.4 | Both have text that can show content. | Not found in either: what it is for. |
 | [BadgeUIView](../rhodist-pilot-spark-ios/spark-badgeuiview.md) | Spark | UIKit | 78.2 | Both have text that can show content. | Not found in either: what it is for. |
 | [BitsConfigTest](../rhodist-pilot-bits-ui/tests-bitsconfigtest.md) | tests | Svelte | 69.0 | Both have text that can show content. | Not found in either: what it is for. |
 | [CardContent](../rhodist-pilot-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md) | spark-catalog | Jetpack Compose | 63.3 | Both have text that can show content. | Not found in either: what it is for. |

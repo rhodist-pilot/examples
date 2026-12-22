@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Slider.Control
@@ -109,7 +109,7 @@ quadrantChart
     AlertDialogTest: [0.19, 0.56]
     Banner: [0.19, 0.35]
     BaseAction: [0.19, 0.58]
-    Button: [0.19, 0.74]
+    Button: [0.19, 0.77]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -123,4 +123,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialogTest](../rhodist-pilot-bits-ui/tests-alertdialogtest.md) | tests | Svelte | 76.0 | Both can be pressed and show content. | Only AlertDialogTest has text in a main and a button in a main. Not found in this one: what it is for. |
 | [Banner](../rhodist-pilot-known-components/acmebanner-banner.md) | AcmeBanner | SwiftUI | 63.1 | Both can be pressed and show content. | Not found in either: what it is for. |
 | [BaseAction](../rhodist-pilot-known-components/fixture-feature-rendered-by-tag-baseaction.md) | @fixture/feature-rendered-by-tag | Vue | 77.2 | Both can be pressed and show content. | Only BaseAction has room for content in a button. Not found in this one: what it is for. |
-| [Button](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both can be pressed and show content. | Not found in this one: what it is for. |
+| [Button](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both can be pressed and show content. | Not found in this one: what it is for. |

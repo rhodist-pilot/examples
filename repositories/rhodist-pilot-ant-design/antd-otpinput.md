@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # OTPInput
@@ -106,13 +106,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     OTPInput: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxItemIndicator: [0.56, 0.71]
-    SegmentedControl.Indicator: [0.56, 0.68]
+    SegmentedControl.Indicator: [0.56, 0.69]
     SelectItemIndicator: [0.56, 0.71]
     ProgressTracker.StepIndicator: [0.53, 0.65]
-    ComboboxIcon: [0.50, 0.76]
-    ItemIndicator: [0.50, 0.72]
-    MenuCheckboxItemIndicator: [0.50, 0.80]
-    MenuRadioItemIndicator: [0.50, 0.80]
+    ComboboxIcon: [0.50, 0.78]
+    ItemIndicator: [0.50, 0.74]
+    MenuCheckboxItemIndicator: [0.50, 0.82]
+    MenuRadioItemIndicator: [0.50, 0.82]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -120,13 +120,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ComboboxItemIndicator](../mui-base-ui/base-ui-react-comboboxitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in ComboboxItemIndicator: what it is for and what it is made of. |
-| [SegmentedControl.Indicator](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 78.6 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |
+| [SegmentedControl.Indicator](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 79.4 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |
 | [SelectItemIndicator](../mui-base-ui/base-ui-react-selectitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SelectItemIndicator: what it is for and what it is made of. |
 | [ProgressTracker.StepIndicator](../rhodist-pilot-spark-web/spark-ui-components-progresstracker-stepindicator.md) | @spark-ui/components | React | 76.9 | Both can appear only sometimes, and have text that can be hidden and show content. | Only ProgressTracker.StepIndicator has an icon that can draw a picture. Not found in this one: what it is for. Not found in ProgressTracker.StepIndicator: what it is for and what it is made of. |
-| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
-| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
-| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in MenuCheckboxItemIndicator: what it is for and what it is made of. |
-| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in MenuRadioItemIndicator: what it is for and what it is made of. |
+| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
+| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in MenuCheckboxItemIndicator: what it is for and what it is made of. |
+| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. Not found in MenuRadioItemIndicator: what it is for and what it is made of. |
 
 ## What could not be checked
 

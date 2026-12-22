@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabPanel
@@ -96,7 +96,7 @@ quadrantChart
     Tabs.Content: [0.57, 0.46]
     TabsContent · bits-ui: [0.57, 0.27]
     TabsContent · radix-ui/react-tabs: [0.57, 0.43]
-    TabsPanel: [0.57, 0.52]
+    TabsPanel: [0.57, 0.54]
     TabPane: [0.55, 0.35]
     SandpackCodeEditor · codesandbox/sandpack-react: [0.24, 0.24]
     SandpackCodeEditor · codesandbox/sandpack-react: [0.24, 0.24]
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Tabs.Content](../rhodist-pilot-spark-web/spark-ui-components-tabs-content.md) | @spark-ui/components | React | 81.0 | Both can appear only sometimes, and have a tab panel that can take focus, be hidden and carry a label. | Only Tabs.Content has a tab panel that can show content. Not found in this one: what it is for and what it is made of. |
 | [TabsContent · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabscontent.md) | bits-ui | Svelte | 69.7 | Both can appear only sometimes, and have a tab panel that can take focus, be hidden and carry a label. | Only TabsContent · bits-ui has a tab panel that can show content. Not found in this one: what it is for and what it is made of. |
 | [TabsContent · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabscontent.md) | @radix-ui/react-tabs | React | 79.6 | Both can appear only sometimes, and have a tab panel that can take focus, be hidden and carry a label. | Only TabsContent · @radix-ui/react-tabs has a tab panel that can show content. Not found in this one: what it is for and what it is made of. |
-| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 85.0 | Both can appear only sometimes, and have a tab panel that can take focus, be hidden and carry a label. | Only TabsPanel has a tab panel that can show content. Not found in this one: what it is for and what it is made of. |
+| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 86.0 | Both can appear only sometimes, and have a tab panel that can take focus, be hidden and carry a label. | Only TabsPanel has a tab panel that can show content. Not found in this one: what it is for and what it is made of. |
 | [TabPane](../react-component-tabs/rc-component-tabs-tabpane.md) | @rc-component/tabs | React | 74.5 | Both can show content, and have a tab panel that can take focus, be hidden and carry a label. | Only this one can appear only sometimes. Only TabPane has a tab panel that can show content. Not found in this one: what it is for and what it is made of. |
 | [SandpackCodeEditor · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackcodeeditor.md) | @codesandbox/sandpack-react | React | 68.3 | Both can appear only sometimes, and have a tab panel that can carry a label. | Only this one can show content, and has a tab panel that can take focus and be hidden. Not found in this one: what it is for and what it is made of. |
 | [SandpackCodeEditor · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackcodeeditor.md) | @codesandbox/sandpack-react | React | 68.3 | Both can appear only sometimes, and have a tab panel that can carry a label. | Only this one can show content, and has a tab panel that can take focus and be hidden. Not found in this one: what it is for and what it is made of. |

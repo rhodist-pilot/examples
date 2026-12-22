@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # AppearExample
@@ -119,6 +119,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialogCancel](../rhodist-pilot-bits-ui/bits-ui-alertdialogcancel.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Only AlertDialogCancel has room for content in a button. Not found in this one: what it is for. |
 | [ComboboxTrigger](../rhodist-pilot-bits-ui/bits-ui-comboboxtrigger.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Only ComboboxTrigger has room for content in a button. Not found in this one: what it is for. |
 | [CommandGridDemo](../rhodist-pilot-bits-ui/docs-commandgriddemo.md) | docs | Svelte | 57.1 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text and room for content. Not found in either: what it is for. |
-| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 84.0 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text and room for content. Not found in this one: what it is for. |
+| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 85.5 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text and room for content. Not found in this one: what it is for. |
 | [ComboboxForceMountTest](../rhodist-pilot-bits-ui/tests-comboboxforcemounttest.md) | tests | Svelte | 70.8 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has a button, text and room for content. Only ComboboxForceMountTest has text in a main, a button in a main and a main. Not found in this one: what it is for. |
 | [ComboboxTest](../rhodist-pilot-bits-ui/tests-comboboxtest.md) | tests | Svelte | 71.1 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has a button, text and room for content. Only ComboboxTest has text in a main, a button in a main and a main. Not found in this one: what it is for. |

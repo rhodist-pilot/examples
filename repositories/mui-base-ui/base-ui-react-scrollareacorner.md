@@ -5,16 +5,15 @@ source: scroll-area/corner/ScrollAreaCorner.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 89.15
+score: 90.11
 findings:
-  - composed content
   - few runtime dependencies
   - input defaults
   - null tolerance
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollAreaCorner
@@ -29,7 +28,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ScrollAreaCorner
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ScrollAreaCorner"]{1.0000, 1.0000, 0.8000, 1.0000, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ScrollAreaCorner"]{1.0000, 1.0000, 0.8000, 1.0000, 0.8572, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -42,10 +41,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -70,14 +65,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ScrollAreaCorner: [0.93, 0.50] radius: 8, color: #1a7f37
-    Affix: [0.52, 0.34]
-    Anchor: [0.52, 0.23]
-    CalendarHeading: [0.52, 0.10]
-    CommandGroup: [0.52, 0.20]
-    CommandSeparator: [0.52, 0.18]
+    Affix: [0.52, 0.32]
+    Anchor: [0.52, 0.21]
+    CalendarHeading: [0.52, 0.09]
+    CommandGroup: [0.52, 0.18]
+    CommandSeparator: [0.52, 0.16]
     DateRangeFieldDemo: [0.52, 0.03]
     DateRangePickerDemo: [0.52, 0.03]
-    Folder: [0.52, 0.09]
+    Folder: [0.52, 0.07]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

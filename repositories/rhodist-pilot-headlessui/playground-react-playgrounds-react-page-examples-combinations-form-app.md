@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # App
@@ -129,7 +129,7 @@ quadrantChart
     App: [0.93, 0.50] radius: 8, color: #1a7f37
     Home · playground-react: [0.45, 0.48]
     Home · playground-react: [0.45, 0.45]
-    Form · next: [0.31, 0.76]
+    Form · next: [0.31, 0.78]
     Form · base-ui/react: [0.30, 0.97]
     Form · naive-ui: [0.30, 0.70]
     Home · playground-react: [0.29, 0.51]
@@ -143,7 +143,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) | playground-react | React | 48.9 | Both are forms. Both can be read-only and appear elsewhere on the page, have a form that can submit a form, and have text that can show content. | Only this one has a link that can open somewhere else and go somewhere, and has a link in a group. Only Home · playground-react has an icon that can be pressed, and has room for content in a form. |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md) | playground-react | React | 47.3 | Both are forms. Both can be read-only and appear elsewhere on the page, have a form that can submit a form, and have text that can show content. | Only this one has a link that can open somewhere else and go somewhere, and has a link in a group. Only Home · playground-react has an icon that can be pressed, and has room for content in a form. |
-| [Form · next](../vercel-next-js/next-form.md) | next | React | 66.1 | Both are forms. Both can appear only sometimes and show content, and have a form that can submit a form. | Only this one can be read-only, and has a link that can open somewhere else and go somewhere. Only Form · next has a form that can show content. |
+| [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both are forms. Both can appear only sometimes and show content, and have a form that can submit a form. | Only this one can be read-only, and has a link that can open somewhere else and go somewhere. Only Form · next has a form that can show content. |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one can be read-only, and has a link that can open somewhere else and go somewhere. Only Form · @base-ui/react has a form that can show content. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one can be read-only, and has a link that can open somewhere else and go somewhere. Only Form · naive-ui has a form that can show content, and has room for content in a form. |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-radio-group-radio-group-home.md) | playground-react | React | 51.3 | Both can be read-only and appear elsewhere on the page, have a link that can go somewhere, and have text that can show content. | Only this one has a form that can submit a form, has a link that can open somewhere else, and has a link in a group. Only Home · playground-react has a heading in text, a group and a link. Not found in Home · playground-react: what it is for. |

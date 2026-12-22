@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.4.4
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RefDrawerPopup
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzAlert](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzalert.md) | ng-zorro-antd | Angular | 82.3 | Both can take focus, be pressed, appear only sometimes and show content. | Only NzAlert has text that can show content. Not found in either: what it is for. |
-| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 87.9 | Both can take focus, be pressed, appear only sometimes and show content. | Only ComboboxClear has a button that can show content. Not found in this one: what it is for. |
+| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 89.5 | Both can take focus, be pressed, appear only sometimes and show content. | Only ComboboxClear has a button that can show content. Not found in this one: what it is for. |
 | [NzModalContainer](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmodalcontainer.md) | ng-zorro-antd | Angular | 76.1 | Both can take focus, be pressed, appear only sometimes and show content. | Only NzModalContainer can appear elsewhere on the page. Not found in this one: what it is for. |
 | [Combobox.ClearButton](../rhodist-pilot-spark-web/spark-ui-components-combobox-clearbutton.md) | @spark-ui/components | React | 81.4 | Both can take focus, be pressed, appear only sometimes and show content. | Only Combobox.ClearButton has text that can show content, and has an icon that can show content and draw a picture. Not found in this one: what it is for. |
 | [InputGroup.ClearButton](../rhodist-pilot-spark-web/spark-ui-components-inputgroup-clearbutton.md) | @spark-ui/components | React | 82.4 | Both can take focus, be pressed, appear only sometimes and show content. | Only InputGroup.ClearButton has text that can show content, and has an icon that can show content and draw a picture. Not found in this one: what it is for. |

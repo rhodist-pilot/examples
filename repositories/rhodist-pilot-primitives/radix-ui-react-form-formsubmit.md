@@ -5,10 +5,9 @@ source: packages/react/form/src/form.tsx
 framework: React
 written or installed: written
 owner: none
-score: 73.7
+score: 74.54
 findings:
   - component description
-  - composed content
   - edge case coverage
   - error containment
   - few runtime dependencies
@@ -34,7 +33,7 @@ very similar components:
   - Button · playground-react
 component version: 0.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FormSubmit
@@ -49,7 +48,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title FormSubmit
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["FormSubmit"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7000, 0.7857, 0.7550, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["FormSubmit"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7000, 0.7857, 0.7550, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -77,10 +76,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Code Quality
 
@@ -115,14 +110,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FormSubmit: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Action: [0.80, 0.61]
-    AlertDialog.Cancel: [0.80, 0.61]
-    AlertDialogAction: [0.80, 0.49]
-    AlertDialogCancel: [0.80, 0.49]
-    Button · base-ui/react: [0.80, 0.72]
-    Button · playground-react: [0.80, 0.26]
-    Button · repo/ssr-testing: [0.80, 0.28]
-    Button · repo/ssr-testing: [0.80, 0.28]
+    AlertDialog.Action: [0.80, 0.60]
+    AlertDialog.Cancel: [0.80, 0.60]
+    AlertDialogAction: [0.80, 0.48]
+    AlertDialogCancel: [0.80, 0.48]
+    Button · base-ui/react: [0.80, 0.73]
+    Button · playground-react: [0.80, 0.24]
+    Button · repo/ssr-testing: [0.80, 0.29]
+    Button · repo/ssr-testing: [0.80, 0.29]
 ```
 
 The most similar is AlertDialog.Action. Further right is more similar; higher scores more than this component.
@@ -133,7 +128,7 @@ The most similar is AlertDialog.Action. Further right is more similar; higher sc
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [Button · playground-react](../rhodist-pilot-headlessui/playground-react-button.md) | playground-react | React | 59.1 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |

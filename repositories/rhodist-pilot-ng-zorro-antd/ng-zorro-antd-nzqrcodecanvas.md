@@ -31,7 +31,7 @@ very similar components:
   - WaAvatar
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzQrcodeCanvas
@@ -121,7 +121,7 @@ quadrantChart
     NzQrcodeCanvas: [0.93, 0.50] radius: 8, color: #1a7f37
     WaAvatar: [0.76, 0.84]
     FileUpload.PreviewImage: [0.67, 0.94]
-    QRCodeCanvas: [0.64, 0.77]
+    QRCodeCanvas: [0.64, 0.79]
     RatingStar: [0.57, 0.97]
     NzAvatar: [0.56, 0.78]
     NzListItemMetaAvatar: [0.56, 0.70]
@@ -135,7 +135,7 @@ The most similar is WaAvatar. Further right is more similar; higher scores more 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both are images. Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only WaAvatar has an image that can show content, and has room for content. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only FileUpload.PreviewImage can show content. Not found in FileUpload.PreviewImage: what it is for. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only QRCodeCanvas has an image that can show content. Not found in QRCodeCanvas: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only QRCodeCanvas has an image that can show content. Not found in QRCodeCanvas: what it is for. |
 | [RatingStar](../rhodist-pilot-spark-android/spark-ratingstar.md) | spark | Jetpack Compose | 85.3 | Both are images. Both can appear only sometimes, and have an image that can show an image or media and carry a label. | Only this one has an image that can load something. |
 | [NzAvatar](ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only NzAvatar has text that can show content, and has room for content. Not found in NzAvatar: what it is for. |
 | [NzListItemMetaAvatar](ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only NzListItemMetaAvatar has text that can show content, and has room for content. Not found in NzListItemMetaAvatar: what it is for. |

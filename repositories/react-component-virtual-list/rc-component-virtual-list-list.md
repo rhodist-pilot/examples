@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.6.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # List
@@ -121,7 +121,7 @@ quadrantChart
     Scrollbar: [0.26, 0.31]
     VirtualList: [0.26, 0.41]
     XScrollbar: [0.26, 0.31]
-    ContextMenuTrigger: [0.21, 0.55]
+    ContextMenuTrigger: [0.21, 0.56]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -135,7 +135,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Scrollbar](../rhodist-pilot-naive-ui/naive-ui-scrollbar.md) | naive-ui | Vue | 60.6 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only Scrollbar can be hidden. Not found in either: what it is for. |
 | [VirtualList](../rhodist-pilot-naive-ui/naive-ui-virtuallist.md) | naive-ui | Vue | 67.2 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only VirtualList can be hidden. Not found in either: what it is for. |
 | [XScrollbar](../rhodist-pilot-naive-ui/naive-ui-xscrollbar.md) | naive-ui | Vue | 60.6 | Both can scroll, react to hover, be pressed and appear only sometimes. | Only XScrollbar can be hidden. Not found in either: what it is for. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one can scroll. Only ContextMenuTrigger has text that can show content. Not found in either: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one can scroll. Only ContextMenuTrigger has text that can show content. Not found in either: what it is for. |
 
 ## What could not be checked
 

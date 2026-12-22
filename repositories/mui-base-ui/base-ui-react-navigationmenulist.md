@@ -5,10 +5,9 @@ source: navigation-menu/list/NavigationMenuList.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 79.39
+score: 80.49
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -17,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenuList
@@ -32,7 +31,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title NavigationMenuList
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["NavigationMenuList"]{1.0000, 0.8000, 0.5714, 0.8572, 0.8417, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["NavigationMenuList"]{1.0000, 0.8000, 0.5714, 0.8572, 0.8417, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -49,10 +48,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -86,14 +81,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NavigationMenuList · base-ui/react: [0.93, 0.50] radius: 8, color: #1a7f37
-    ScrollingList.Items: [0.61, 0.50]
-    NavigationMenuList · radix-ui/react-navigation-menu: [0.31, 0.28]
-    Legend: [0.31, 0.41]
-    Accordion: [0.30, 0.38]
-    Calendar: [0.30, 0.33]
-    RangeCalendar: [0.30, 0.33]
-    List: [0.30, 0.37]
-    NavigationMenuList · bits-ui: [0.29, 0.25]
+    ScrollingList.Items: [0.61, 0.48]
+    NavigationMenuList · radix-ui/react-navigation-menu: [0.31, 0.27]
+    Legend: [0.31, 0.39]
+    Accordion: [0.30, 0.36]
+    Calendar: [0.30, 0.31]
+    RangeCalendar: [0.30, 0.32]
+    List: [0.30, 0.35]
+    NavigationMenuList · bits-ui: [0.29, 0.23]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -101,7 +96,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ScrollingList.Items](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist-items.md) | @spark-ui/components | React | 79.3 | Both have a list that can respond to keys and show content. | Only this one can appear only sometimes. Only ScrollingList.Items has room for content in a list. Not found in this one: what it is for. |
-| [NavigationMenuList · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenulist.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both can appear only sometimes, and have a list that can show content. | Only this one has a list that can respond to keys. Only NavigationMenuList · @radix-ui/react-navigation-menu can appear elsewhere on the page. Not found in either: what it is for. |
+| [NavigationMenuList · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenulist.md) | @radix-ui/react-navigation-menu | React | 66.9 | Both can appear only sometimes, and have a list that can show content. | Only this one has a list that can respond to keys. Only NavigationMenuList · @radix-ui/react-navigation-menu can appear elsewhere on the page. Not found in either: what it is for. |
 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) | @vendor/chart-kit | React | 73.9 | Both have a list that can show content. | Only this one can appear only sometimes, and has a list that can respond to keys. Not found in this one: what it is for. |
 | [Accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordion.md) | @radix-ui/react-accordion | React | 72.0 | Both can respond to keys, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Calendar](../rhodist-pilot-bits-ui/bits-ui-calendar.md) | bits-ui | Svelte | 69.0 | Both can respond to keys, appear only sometimes and show content. | Only Calendar has room for content. Not found in either: what it is for. |

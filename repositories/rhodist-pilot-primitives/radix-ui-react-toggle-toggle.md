@@ -5,10 +5,9 @@ source: packages/react/toggle/src/toggle.tsx
 framework: React
 written or installed: written
 owner: none
-score: 85.44
+score: 86.78
 findings:
   - component description
-  - composed content
   - edge case coverage
   - input defaults
   - null tolerance
@@ -22,7 +21,7 @@ very similar components:
   - VueSwitch
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toggle
@@ -37,7 +36,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Toggle
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Toggle"]{1.0000, 1.0000, 0.8571, 0.3571, 0.7692, 1.0000, 1.0000, 1.0000, 0.6667, 0.7500, 1.0000}
+  curve c["Toggle"]{1.0000, 1.0000, 0.8571, 0.3571, 0.7692, 1.0000, 1.0000, 1.0000, 0.6667, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -57,10 +56,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Testing
 
@@ -91,14 +86,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Toggle · radix-ui/react-toggle: [0.93, 0.50] radius: 8, color: #1a7f37
-    Toggle · base-ui/react: [0.82, 0.45]
-    ToggleGroup.Toggle: [0.82, 0.44]
-    VueSwitch: [0.81, 0.40]
-    Toggle · bits-ui: [0.65, 0.29]
-    AlertDialog.Action: [0.52, 0.42]
-    AlertDialog.Cancel: [0.52, 0.42]
-    AlertDialogAction: [0.52, 0.30]
-    AlertDialogCancel: [0.52, 0.30]
+    Toggle · base-ui/react: [0.82, 0.43]
+    ToggleGroup.Toggle: [0.82, 0.42]
+    VueSwitch: [0.81, 0.37]
+    Toggle · bits-ui: [0.65, 0.27]
+    AlertDialog.Action: [0.52, 0.40]
+    AlertDialog.Cancel: [0.52, 0.40]
+    AlertDialogAction: [0.52, 0.28]
+    AlertDialogCancel: [0.52, 0.28]
 ```
 
 The most similar is Toggle · @base-ui/react. Further right is more similar; higher scores more than this component.

@@ -5,10 +5,9 @@ source: toast/root/ToastRoot.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 76.39
+score: 77.35
 findings:
   - component description
-  - composed content
   - error containment
   - few runtime dependencies
   - import hygiene
@@ -21,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToastRoot
@@ -36,7 +35,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ToastRoot
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ToastRoot"]{0.6667, 1.0000, 0.8000, 0.5714, 0.8572, 0.6306, 1.0000, 0.1250, 0.7500, 1.0000}
+  curve c["ToastRoot"]{0.6667, 1.0000, 0.8000, 0.5714, 0.8572, 0.6306, 1.0000, 0.1250, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -70,10 +69,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 - **Semantic elements.** Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -104,13 +99,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ToastRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    Toast: [0.22, 0.47]
-    NzTabNavBar: [0.21, 0.49]
-    WaRadioGroup: [0.19, 0.47]
-    AlertDialog.Content: [0.18, 0.52]
-    Dialog.Content: [0.18, 0.59]
+    Toast: [0.22, 0.46]
+    NzTabNavBar: [0.21, 0.47]
+    WaRadioGroup: [0.19, 0.45]
+    AlertDialog.Content: [0.18, 0.50]
+    Dialog.Content: [0.18, 0.57]
     DialogPopup: [0.18, 0.50]
-    Drawer.Content: [0.18, 0.58]
+    Drawer.Content: [0.18, 0.56]
     DrawerPopup: [0.18, 0.46]
 ```
 
@@ -123,9 +118,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [WaRadioGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-waradiogroup.md) | @awesome.me/webawesome | Lit | 74.4 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover and take focus. Only WaRadioGroup has a radio group that can run in a set direction, and has text in a radio group and room for content in a radio group. Not found in this one: what it is for. |
 | [AlertDialog.Content](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-content.md) | @spark-ui/components | React | 77.4 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover, take focus and be pressed. Not found in this one: what it is for. |
 | [Dialog.Content](../rhodist-pilot-spark-web/spark-ui-components-dialog-content.md) | @spark-ui/components | React | 81.6 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover, take focus and be pressed. Not found in this one: what it is for. |
-| [DialogPopup](base-ui-react-dialogpopup.md) | @base-ui/react | React | 76.4 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover, take focus and be pressed. Not found in either: what it is for. |
+| [DialogPopup](base-ui-react-dialogpopup.md) | @base-ui/react | React | 77.3 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover, take focus and be pressed. Not found in either: what it is for. |
 | [Drawer.Content](../rhodist-pilot-spark-web/spark-ui-components-drawer-content.md) | @spark-ui/components | React | 81.0 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover, take focus and be pressed. Not found in this one: what it is for. |
-| [DrawerPopup](base-ui-react-drawerpopup.md) | @base-ui/react | React | 73.8 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover, take focus and be pressed. Not found in either: what it is for. |
+| [DrawerPopup](base-ui-react-drawerpopup.md) | @base-ui/react | React | 74.7 | Both can carry a description, respond to keys, be hidden and carry a label. | Only this one can react to hover, take focus and be pressed. Not found in either: what it is for. |
 
 ## What could not be checked
 

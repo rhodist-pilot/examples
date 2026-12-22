@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ColorPicker
@@ -74,7 +74,7 @@ Does not apply to this component: Accessibility.
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: mode, value, defaultValue, children, open, disabled, placement, trigger, format, defaultFormat, allowClear, presets, arrow, panelRender, showText, size, classNames, styles, rootClassName, disabledAlpha, onOpenChange, onFormatChange, onChange, onClear, onChangeComplete, disabledFormat, autoAdjustOverflow, getPopupContainer, destroyOnHidden, destroyTooltipOnHide, \_InternalPanelDoNotUseOrYouWillBeFired, style, className, prefixCls. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: rootClassName, autoAdjustOverflow, getPopupContainer, \_InternalPanelDoNotUseOrYouWillBeFired, style, className, prefixCls. _Effort: small._
 
 #### Code Quality
 

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11yStepper
@@ -100,7 +100,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     A11yStepper: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yInputOTP: [0.43, 0.45]
-    NumberFieldRoot: [0.42, 0.94]
+    NumberFieldRoot: [0.42, 0.96]
     A11yTextarea: [0.40, 0.50]
     A11yInput: [0.36, 0.45]
     NumberFieldInput: [0.36, 0.78]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [A11yInputOTP](spark-a11yinputotp.md) | spark | React | 59.7 | Both are regions. Both have a text field that can react to pasting, be marked invalid, ask for a kind of keyboard and suggest entries. | Only this one has a number field that can be hidden, react to focus and take focus. Only A11yInputOTP has a text field that can react to copying, and has a group that can be pressed and carry a description. |
-| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 88.6 | Both have a number field that can be hidden, react to focus, take focus and work in a form. | This one is a region and NumberFieldRoot is a number field. Only this one has a text field that can react to pasting, carry a label and be required. Not found in NumberFieldRoot: what it is made of. |
+| [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 89.9 | Both have a number field that can be hidden, react to focus, take focus and work in a form. | This one is a region and NumberFieldRoot is a number field. Only this one has a text field that can react to pasting, carry a label and be required. Not found in NumberFieldRoot: what it is made of. |
 | [A11yTextarea](spark-a11ytextarea.md) | spark | React | 62.4 | Both are regions. Both have a text field that can be required, be marked invalid, respond to keys and be read-only. | Only this one has a number field that can be hidden, react to focus and take focus. Only A11yTextarea has a text field that can work in a form, carry a description and show content. |
 | [A11yInput](spark-a11yinput.md) | spark | React | 59.7 | Both are regions. Both have a text field that can be required, be marked invalid, respond to keys and be read-only. | Only this one has a number field that can be hidden, react to focus and take focus. Only A11yInput has a text field that can work in a form and carry a description, and has a button that can announce changes. |
 | [NumberFieldInput](../mui-base-ui/base-ui-react-numberfieldinput.md) | @base-ui/react | React | 79.4 | Both have a text field that can react to pasting, carry a label, be required and be marked invalid. | This one is a region and NumberFieldInput is a text field. Only this one has a number field that can be hidden, react to focus and take focus. |

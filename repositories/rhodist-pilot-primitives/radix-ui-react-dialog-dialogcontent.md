@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogContent
@@ -120,7 +120,7 @@ quadrantChart
     Command: [0.23, 0.42]
     SliderThumb: [0.23, 0.31]
     SelectContent: [0.20, 0.44]
-    FocusScope: [0.20, 0.40]
+    FocusScope: [0.20, 0.43]
     BottomSheet: [0.19, 0.56]
     ConfiguredBottomSheet: [0.19, 0.05]
 ```
@@ -134,6 +134,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 73.1 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one has a dialog that can show content. Only Command has room for content in an application, text in an application and room for content in text. Not found in this one: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one has a dialog that can show content. Only SliderThumb has room for content in text. Not found in either: what it is for. |
 | [SelectContent](radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both can respond to keys, take focus, appear only sometimes and show content. | Only SelectContent can appear elsewhere on the page. Not found in this one: what it is for. |
-| [FocusScope](radix-ui-react-focus-scope-focusscope.md) | @radix-ui/react-focus-scope | React | 72.2 | Both can respond to keys, take focus and show content. | Only this one can appear only sometimes. Not found in either: what it is for. |
+| [FocusScope](radix-ui-react-focus-scope-focusscope.md) | @radix-ui/react-focus-scope | React | 73.7 | Both can respond to keys, take focus and show content. | Only this one can appear only sometimes. Not found in either: what it is for. |
 | [BottomSheet](../rhodist-pilot-spark-android/spark-bottomsheet.md) | spark | Jetpack Compose | 81.3 | Both can appear only sometimes, and have a dialog that can show content. | Only this one can respond to keys and take focus. Only BottomSheet can appear elsewhere on the page, and has room for content in a dialog. Not found in this one: what it is for. |
 | [ConfiguredBottomSheet](../rhodist-pilot-spark-android/spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-configuredbottomsheet.md) | spark-catalog | Jetpack Compose | 51.1 | Both can appear only sometimes, and have a dialog that can show content. | Only this one can respond to keys and take focus. Only ConfiguredBottomSheet can appear elsewhere on the page, and has room for content in a dialog. Not found in this one: what it is for. |

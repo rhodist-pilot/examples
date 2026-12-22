@@ -5,10 +5,9 @@ source: packages/react/select/src/select.tsx
 framework: React
 written or installed: written
 owner: none
-score: 71.48
+score: 72.83
 findings:
   - component description
-  - composed content
   - controlled uncontrolled support
   - edge case coverage
   - few runtime dependencies
@@ -26,7 +25,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectItem
@@ -41,7 +40,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SelectItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SelectItem"]{1.0000, 1.0000, 0.7222, 0.0714, 0.8308, 0.5000, 0.5667, 1.0000, 0.3333, 0.3750, 1.0000}
+  curve c["SelectItem"]{1.0000, 1.0000, 0.7222, 0.0714, 0.8308, 0.5000, 0.5667, 1.0000, 0.3333, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -63,11 +62,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 
 - **Missing optional inputs.** Add defensive access for the 2 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 20 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -84,6 +78,10 @@ Does not apply to this component: Internationalization, Versioning & Stability.
   - `select.tsx:1235`: Using a spread operator here creates a new object unnecessarily.
   - `select.tsx:1547`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `select.tsx:1547`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### API Design
 
@@ -110,14 +108,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectItem · radix-ui/react-select: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxOption: [0.72, 0.60]
-    ListboxOption: [0.72, 0.65]
-    SelectItem · base-ui/react: [0.67, 0.70]
-    SelectItem · bits-ui: [0.47, 0.53]
-    WaOption: [0.47, 0.54]
-    CommandItem: [0.38, 0.46]
-    CommandLinkItem: [0.38, 0.46]
-    Select.Item: [0.34, 0.64]
+    ComboboxOption: [0.72, 0.57]
+    ListboxOption: [0.72, 0.62]
+    SelectItem · base-ui/react: [0.67, 0.68]
+    SelectItem · bits-ui: [0.47, 0.50]
+    WaOption: [0.47, 0.52]
+    CommandItem: [0.38, 0.44]
+    CommandLinkItem: [0.38, 0.44]
+    Select.Item: [0.34, 0.62]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzCronExpressionPreview
@@ -121,10 +121,10 @@ quadrantChart
     List.Item: [0.44, 0.60]
     FixedWidgets: [0.40, 0.59]
     NavigationMenuItem · bits-ui: [0.36, 0.52]
-    Breadcrumb.Item: [0.30, 0.64]
+    Breadcrumb.Item: [0.30, 0.65]
     Li · docs: [0.30, 0.30]
     Li · naive-ui: [0.30, 0.59]
-    NavigationMenuItem · base-ui/react: [0.30, 0.72]
+    NavigationMenuItem · base-ui/react: [0.30, 0.74]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -135,7 +135,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [List.Item](../rhodist-pilot-ant-design/antd-list-item.md) | antd | React | 73.0 | Both can appear only sometimes, have a list item that can show content, and have a list item in a list and a list. | Only this one can be pressed. Only List.Item has room for content. Not found in either: what it is for. |
 | [FixedWidgets](ng-zorro-antd-fixedwidgets.md) | ng-zorro-antd | Angular | 72.7 | Both can be pressed, have a list item that can show content, and have a list item in a list and a list. | Only this one can appear only sometimes. Only FixedWidgets has an icon that can draw a picture, and has an icon in an image and an image. Not found in either: what it is for. |
 | [NavigationMenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenuitem.md) | bits-ui | Svelte | 68.7 | Both can appear only sometimes, and have a list item that can show content. | Only this one can be pressed, and has a list item in a list and a list. Only NavigationMenuItem · bits-ui has a list item and room for content. Not found in this one: what it is for. |
-| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both have a list item that can show content. | Only this one can be pressed and appear only sometimes, and has a list item in a list. Only Breadcrumb.Item has a list item. Not found in this one: what it is for. |
+| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both have a list item that can show content. | Only this one can be pressed and appear only sometimes, and has a list item in a list. Only Breadcrumb.Item has a list item. Not found in this one: what it is for. |
 | [Li · docs](../rhodist-pilot-bits-ui/docs-li.md) | docs | Svelte | 55.4 | Both have a list item that can show content. | Only this one can be pressed and appear only sometimes, and has a list item in a list. Only Li · docs has a list item. Not found in this one: what it is for. |
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both have a list item that can show content. | Only this one can be pressed and appear only sometimes, and has a list item in a list. Only Li · naive-ui has a list item. Not found in this one: what it is for. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both have a list item that can show content. | Only this one can be pressed and appear only sometimes, and has a list item in a list. Only NavigationMenuItem · @base-ui/react has a list item. Not found in this one: what it is for. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both have a list item that can show content. | Only this one can be pressed and appear only sometimes, and has a list item in a list. Only NavigationMenuItem · @base-ui/react has a list item. Not found in this one: what it is for. |

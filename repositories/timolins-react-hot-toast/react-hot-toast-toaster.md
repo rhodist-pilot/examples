@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toaster
@@ -104,7 +104,7 @@ quadrantChart
     Statistic: [0.24, 0.76]
     StatisticTimer: [0.24, 0.61]
     NzSubmenuNoneInlineChild: [0.24, 0.67]
-    SelectScrollArrow: [0.23, 0.57]
+    SelectScrollArrow: [0.23, 0.58]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -118,7 +118,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Statistic](../rhodist-pilot-ant-design/antd-statistic.md) | antd | React | 81.9 | Both can react to hover, appear only sometimes and show content. | Only Statistic has text that can show content, and has a list item in a list. Not found in either: what it is for. |
 | [StatisticTimer](../rhodist-pilot-ant-design/antd-statistictimer.md) | antd | React | 73.3 | Both can react to hover, appear only sometimes and show content. | Only StatisticTimer has text that can show content, and has a list item in a list. Not found in either: what it is for. |
 | [NzSubmenuNoneInlineChild](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzsubmenunoneinlinechild.md) | ng-zorro-antd | Angular | 76.4 | Both can react to hover and show content. | Only this one can appear only sometimes. Not found in either: what it is for. |
-| [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) | @base-ui/react | React | 70.5 | Both can react to hover, appear only sometimes and show content. | Only SelectScrollArrow can be hidden. Not found in this one: what it is for. Not found in SelectScrollArrow: what it is for and what it is made of. |
+| [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) | @base-ui/react | React | 71.4 | Both can react to hover, appear only sometimes and show content. | Only SelectScrollArrow can be hidden. Not found in this one: what it is for. Not found in SelectScrollArrow: what it is for and what it is made of. |
 
 ## What could not be checked
 

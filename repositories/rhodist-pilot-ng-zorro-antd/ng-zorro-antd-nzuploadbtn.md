@@ -31,7 +31,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzUploadBtn
@@ -114,7 +114,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzUploadBtn: [0.93, 0.50] radius: 8, color: #1a7f37
     FileUpload.Dropzone: [0.41, 0.67]
-    ComboboxChipRemove: [0.39, 0.77]
+    ComboboxChipRemove: [0.39, 0.80]
     DialogClose: [0.39, 0.45]
     ToolbarButton: [0.39, 0.53]
     AccordionTrigger: [0.37, 0.46]
@@ -128,7 +128,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [FileUpload.Dropzone](../rhodist-pilot-spark-web/spark-ui-components-fileupload-dropzone.md) | @spark-ui/components | React | 79.4 | Both are buttons. Both have a button that can take drag and drop, respond to keys, take focus and show content. | Only this one has a file field that can take chosen kinds of file, take several choices and change a value. Only FileUpload.Dropzone has a button that can be marked invalid, be required and carry a description. |
-| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 85.7 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only this one has a button that can take drag and drop, and has a file field that can take chosen kinds of file and take several choices. |
+| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 87.2 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only this one has a button that can take drag and drop, and has a file field that can take chosen kinds of file and take several choices. |
 | [DialogClose](../rhodist-pilot-bits-ui/bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only this one has a button that can take drag and drop, and has a file field that can take chosen kinds of file and take several choices. Only DialogClose can appear only sometimes, has a button that can be disabled, and has room for content. |
 | [ToolbarButton](../rhodist-pilot-bits-ui/bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only this one has a button that can take drag and drop, and has a file field that can take chosen kinds of file and take several choices. Only ToolbarButton can appear only sometimes, has a button that can be disabled, and has room for content. |
 | [AccordionTrigger](../rhodist-pilot-bits-ui/bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only this one has a button that can take drag and drop, and has a file field that can take chosen kinds of file and take several choices. Only AccordionTrigger can appear only sometimes, and has a button that can open and close and be disabled. |

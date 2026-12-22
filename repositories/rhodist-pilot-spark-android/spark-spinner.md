@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Spinner
@@ -83,7 +83,7 @@ quadrantChart
     LinearProgressIndicator · material3: [0.29, 0.45]
     LinearProgressIndicator · spark: [0.29, 0.50]
     LinearProgressIndicatorIndeterminate: [0.29, 0.50]
-    Progress: [0.29, 0.37]
+    Progress: [0.29, 0.38]
     Progressbar: [0.29, 0.49]
     ProgressbarIndeterminate: [0.29, 0.49]
 ```
@@ -97,7 +97,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [LinearProgressIndicator · material3](../compose-material3/material3-linearprogressindicator.md) | material3 | Jetpack Compose | 85.5 | Both are progress bars. Both have a progress bar. | — |
 | [LinearProgressIndicator · spark](spark-linearprogressindicator.md) | spark | Jetpack Compose | 88.6 | Both are progress bars. Both have a progress bar. | Only LinearProgressIndicator · spark can appear only sometimes, and has a progress bar that can hold a value. |
 | [LinearProgressIndicatorIndeterminate](spark-linearprogressindicatorindeterminate.md) | spark | Jetpack Compose | 88.6 | Both are progress bars. Both have a progress bar. | Only LinearProgressIndicatorIndeterminate can appear only sometimes, and has a progress bar that can hold a value. |
-| [Progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both are progress bars. Both have a progress bar. | Only Progress has a progress bar that can describe its value in words, show content and keep a value within limits. |
+| [Progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 81.7 | Both are progress bars. Both have a progress bar. | Only Progress has a progress bar that can describe its value in words, show content and keep a value within limits. |
 | [Progressbar](spark-progressbar.md) | spark | Jetpack Compose | 87.8 | Both are progress bars. Both have a progress bar. | Only Progressbar can appear only sometimes, and has a progress bar that can hold a value. |
 | [ProgressbarIndeterminate](spark-progressbarindeterminate.md) | spark | Jetpack Compose | 87.8 | Both are progress bars. Both have a progress bar. | Only ProgressbarIndeterminate can appear only sometimes, and has a progress bar that can hold a value. |
 

@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TypedSegmented
@@ -97,7 +97,7 @@ quadrantChart
     TypedSegmented: [0.93, 0.50] radius: 8, color: #1a7f37
     Rating: [0.40, 0.49]
     WaRadioGroup: [0.37, 0.46]
-    RadioGroup: [0.37, 0.56]
+    RadioGroup: [0.37, 0.58]
     BodyRadio: [0.33, 0.24]
     Radio: [0.33, 0.37]
     RadioButton: [0.33, 0.39]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Rating](../rhodist-pilot-spark-web/spark-ui-components-rating.md) | @spark-ui/components | React | 76.6 | Both are radio groups. Both have a radio button that can respond to keys, change a value and be on or off, and have a radio group that can carry a label. | Only this one has a radio group that can take focus and run in a set direction, and has a radio button that can react to focus. Only Rating has a radio group that can react to hover and be marked invalid, and has a radio button that can react to hover. |
 | [WaRadioGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-waradiogroup.md) | @awesome.me/webawesome | Lit | 74.4 | Both are radio groups. Both can respond to keys, have a radio group that can run in a set direction and carry a label, and have text that can be pressed. | Only this one has a radio group that can take focus, and has a radio button that can respond to keys and react to focus. Only WaRadioGroup has a radio group that can be pressed, respond to keys and carry a description. |
-| [RadioGroup](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 80.4 | Both are radio groups. Both can react to focus, be disabled and take focus, and have a radio group that can run in a set direction. | Only this one has a radio button that can respond to keys and work in a form, and has a radio group that can carry a label. Only RadioGroup has a radio group that can be disabled and be required. |
+| [RadioGroup](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 81.8 | Both are radio groups. Both can react to focus, be disabled and take focus, and have a radio group that can run in a set direction. | Only this one has a radio button that can respond to keys and work in a form, and has a radio group that can carry a label. Only RadioGroup has a radio group that can be disabled and be required. |
 | [BodyRadio](../rhodist-pilot-naive-ui/naive-ui-bodyradio.md) | naive-ui | Vue | 61.4 | Both have a radio button that can react to focus, work in a form, be disabled and change a value. | This one is a radio group and BodyRadio is a radio button. Only this one has a radio group that can take focus and run in a set direction, and has a radio button that can respond to keys. Only BodyRadio can appear only sometimes, has a radio button that can hold a value, and has text. |
 | [Radio](../rhodist-pilot-naive-ui/naive-ui-radio.md) | naive-ui | Vue | 69.1 | Both have a radio button that can react to focus, work in a form, be disabled and change a value. | This one is a radio group and Radio is a radio button. Only this one has a radio group that can take focus and run in a set direction, and has a radio button that can respond to keys. Only Radio can appear only sometimes, has a radio button that can hold a value, and has text. |
 | [RadioButton](../rhodist-pilot-naive-ui/naive-ui-radiobutton.md) | naive-ui | Vue | 70.2 | Both have a radio button that can react to focus, work in a form, be disabled and change a value. | This one is a radio group and RadioButton is a radio button. Only this one has a radio group that can take focus and run in a set direction, and has a radio button that can respond to keys. Only RadioButton can appear only sometimes, has a radio button that can hold a value, and has text. |

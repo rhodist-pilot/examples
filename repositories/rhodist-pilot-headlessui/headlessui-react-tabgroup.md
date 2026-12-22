@@ -25,7 +25,7 @@ very similar components:
   - PopoverButton
 component version: 2.2.10
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabGroup
@@ -123,7 +123,7 @@ The most similar is FocusSentinel. Further right is more similar; higher scores 
 | [PopoverButton · @headlessui/vue](headlessui-vue-popoverbutton.md) | @headlessui/vue | Vue | 79.9 | Both are buttons. Both can appear only sometimes and show content, and have a button that can react to focus. | Only PopoverButton · @headlessui/vue can be hidden. Not found in PopoverButton · @headlessui/vue: what it is made of. |
 | [FocusTrap](headlessui-react-focustrap.md) | @headlessui/react | React | 80.6 | Both can appear only sometimes, and have a button that can react to focus. | Only this one can show content. Not found in FocusTrap: what it is for. |
 | [PopoverPanel · @headlessui/vue](headlessui-vue-popoverpanel.md) | @headlessui/vue | Vue | 79.9 | Both are buttons. Both can appear only sometimes and show content, and have a button that can react to focus. | Only this one has a button. Only PopoverPanel · @headlessui/vue can be hidden, and has room for content. |
-| [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 46.4 | Both are buttons. Both can show content, and have a button that can react to focus. | Only this one can appear only sometimes. Only Button has a button that can show content and be pressed. |
+| [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 47.7 | Both are buttons. Both can show content, and have a button that can react to focus. | Only this one can appear only sometimes. Only Button has a button that can show content and be pressed. |
 | [PopoverPanel · @headlessui/react](headlessui-react-popoverpanel.md) | @headlessui/react | React | 78.1 | Both can appear only sometimes and show content, and have a button that can react to focus. | Only PopoverPanel · @headlessui/react can appear elsewhere on the page. Not found in PopoverPanel · @headlessui/react: what it is for. |
 | [Dialog](headlessui-react-dialog.md) | @headlessui/react | React | 75.7 | Both can appear only sometimes and show content, and have a button that can react to focus. | Only Dialog can appear elsewhere on the page, and has room for content. Not found in Dialog: what it is for. |
 

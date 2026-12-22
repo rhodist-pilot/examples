@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 1.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CheckboxTrigger
@@ -110,7 +110,7 @@ quadrantChart
     CheckboxBubbleInput: [0.59, 0.48]
     SwitchBubbleInput: [0.59, 0.49]
     Tag.CheckableTagGroup: [0.59, 0.69]
-    CheckboxRoot: [0.58, 0.73]
+    CheckboxRoot: [0.58, 0.75]
     Checkbox · material3: [0.58, 0.77]
     Checkbox · spark: [0.58, 0.92]
     SparkCheckbox: [0.58, 0.74]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CheckboxBubbleInput](radix-ui-react-checkbox-checkboxbubbleinput.md) | @radix-ui/react-checkbox | React | 66.2 | Both are checkboxes. Both have a checkbox that can be required, be disabled, hold a value and be pressed. | Only this one has a checkbox that can show content and respond to keys. Only CheckboxBubbleInput has a checkbox that can work in a form, be hidden and take focus. Not found in CheckboxBubbleInput: what it is made of. |
 | [SwitchBubbleInput](radix-ui-react-switch-switchbubbleinput.md) | @radix-ui/react-switch | React | 67.0 | Both are checkboxes. Both have a checkbox that can be required, be disabled, hold a value and be pressed. | Only this one has a checkbox that can show content and respond to keys. Only SwitchBubbleInput has a checkbox that can work in a form, be hidden and take focus. Not found in SwitchBubbleInput: what it is made of. |
 | [Tag.CheckableTagGroup](../rhodist-pilot-ant-design/antd-tag-checkabletaggroup.md) | antd | React | 78.7 | Both are checkboxes. Both have a checkbox that can show content, respond to keys, be disabled and be pressed. | Only this one has a checkbox that can be required and hold a value. Only Tag.CheckableTagGroup has a checkbox that can take focus, has text that can show content, and has text in a checkbox. |
-| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 80.8 | Both are checkboxes. Both have a checkbox that can show content, be required, respond to keys and be disabled. | Only CheckboxRoot has a checkbox that can react to focus, be read-only and work in a form. |
+| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 82.0 | Both are checkboxes. Both have a checkbox that can show content, be required, respond to keys and be disabled. | Only CheckboxRoot has a checkbox that can react to focus, be read-only and work in a form. |
 | [Checkbox · material3](../compose-material3/material3-checkbox.md) | material3 | Jetpack Compose | 83.6 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | Only this one has a checkbox that can show content, be required and respond to keys. |
 | [Checkbox · spark](../rhodist-pilot-spark-android/spark-checkbox.md) | spark | Jetpack Compose | 92.6 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | Only this one has a checkbox that can show content, be required and respond to keys. |
 | [SparkCheckbox](../rhodist-pilot-spark-android/spark-sparkcheckbox.md) | spark | Jetpack Compose | 81.6 | Both are checkboxes. Both have a checkbox that can be disabled, be pressed, change a value and be on or off. | Only this one has a checkbox that can show content, be required and respond to keys. |

@@ -5,10 +5,9 @@ source: combobox/input-group/ComboboxInputGroup.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 82.8
+score: 83.76
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -16,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxInputGroup
@@ -31,7 +30,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ComboboxInputGroup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ComboboxInputGroup"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ComboboxInputGroup"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.9167, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -48,10 +47,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -79,12 +74,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ComboboxInputGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuGroup: [0.49, 0.30]
-    ContextMenuRadioGroup: [0.49, 0.30]
-    DropdownMenuGroup: [0.49, 0.32]
-    DropdownMenuRadioGroup: [0.49, 0.32]
-    MenubarGroup: [0.49, 0.28]
-    MenubarRadioGroup: [0.49, 0.28]
+    ContextMenuGroup: [0.49, 0.28]
+    ContextMenuRadioGroup: [0.49, 0.28]
+    DropdownMenuGroup: [0.49, 0.30]
+    DropdownMenuRadioGroup: [0.49, 0.30]
+    MenubarGroup: [0.49, 0.27]
+    MenubarRadioGroup: [0.49, 0.27]
     MenuGroup: [0.49, 0.12]
     MenuRadioGroup: [0.49, 0.03]
 ```
@@ -99,7 +94,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropdownMenuRadioGroup](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuradiogroup.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both are groups. Both have a group that can show content. | Only this one has a group that can be pressed. |
 | [MenubarGroup](../rhodist-pilot-primitives/radix-ui-react-menubar-menubargroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | Only this one has a group that can be pressed. |
 | [MenubarRadioGroup](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarradiogroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | Only this one has a group that can be pressed. |
-| [MenuGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 59.9 | Both are groups. Both have a group that can show content. | Only this one has a group that can be pressed. |
+| [MenuGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 60.7 | Both are groups. Both have a group that can show content. | Only this one has a group that can be pressed. |
 | [MenuRadioGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menuradiogroup.md) | @radix-ui/react-menu | React | 51.9 | Both are groups. Both have a group that can show content. | Only this one has a group that can be pressed. |
 
 ## What could not be checked

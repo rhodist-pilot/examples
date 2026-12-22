@@ -5,10 +5,9 @@ source: select/list/SelectList.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 80.95
+score: 82.19
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - focus management
   - form integration
@@ -17,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectList
@@ -32,7 +31,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SelectList
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SelectList"]{0.9048, 1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 0.6000, 1.0000}
+  curve c["SelectList"]{0.9048, 1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 0.8000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -50,14 +49,13 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+
+#### Composition & Integration
+
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
 #### Performance
 
@@ -82,14 +80,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectList: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxOptions: [0.42, 0.47]
-    ListboxOptions: [0.40, 0.52]
-    SelectPopup: [0.32, 0.38]
-    SelectContent: [0.32, 0.39]
-    CommandList: [0.30, 0.20]
-    RefOptionList · rc-component/select: [0.28, 0.26]
-    RefOptionList · rc-component/tree-select: [0.28, 0.36]
-    Carousel: [0.18, 0.14]
+    ComboboxOptions: [0.42, 0.45]
+    ListboxOptions: [0.40, 0.50]
+    SelectPopup: [0.32, 0.36]
+    SelectContent: [0.32, 0.37]
+    CommandList: [0.30, 0.18]
+    RefOptionList · rc-component/select: [0.28, 0.24]
+    RefOptionList · rc-component/tree-select: [0.28, 0.34]
+    Carousel: [0.18, 0.12]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

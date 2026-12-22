@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaBreadcrumb
@@ -96,7 +96,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     WaBreadcrumb: [0.93, 0.50] radius: 8, color: #1a7f37
     NavigationMenu · bits-ui: [0.58, 0.49]
-    NavigationMenu · radix-ui/react-navigation-menu: [0.53, 0.56]
+    NavigationMenu · radix-ui/react-navigation-menu: [0.53, 0.59]
     DismissibleNavigationDrawer: [0.39, 0.64]
     ModalNavigationDrawer: [0.39, 0.64]
     NavigationRail: [0.39, 0.75]
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NavigationMenu · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenu.md) | bits-ui | Svelte | 72.4 | Both are navigations. Both have a navigation that can carry a label and show content, and have room for content in a navigation. | Only this one has text that can be hidden and show content, and has room for content in text. Only NavigationMenu · bits-ui can appear only sometimes, and has room for content. |
-| [NavigationMenu · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 76.9 | Both are navigations. Both have a navigation that can carry a label and show content. | Only this one has text that can be hidden and show content, and has room for content in a navigation. Only NavigationMenu · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
+| [NavigationMenu · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 78.2 | Both are navigations. Both have a navigation that can carry a label and show content. | Only this one has text that can be hidden and show content, and has room for content in a navigation. Only NavigationMenu · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
 | [DismissibleNavigationDrawer](../rhodist-pilot-spark-android/spark-dismissiblenavigationdrawer.md) | spark | Jetpack Compose | 81.4 | Both are navigations. Both have a navigation that can show content, and have room for content in a navigation. | Only this one has a navigation that can carry a label, and has text that can be hidden and show content. |
 | [ModalNavigationDrawer](../rhodist-pilot-spark-android/spark-modalnavigationdrawer.md) | spark | Jetpack Compose | 81.4 | Both are navigations. Both have a navigation that can show content, and have room for content in a navigation. | Only this one has a navigation that can carry a label, and has text that can be hidden and show content. |
 | [NavigationRail](../rhodist-pilot-spark-android/spark-navigationrail.md) | spark | Jetpack Compose | 88.2 | Both are navigations. Both have a navigation that can show content, and have room for content in a navigation. | Only this one has a navigation that can carry a label, and has text that can be hidden and show content. |

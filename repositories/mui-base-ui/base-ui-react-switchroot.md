@@ -5,10 +5,9 @@ source: switch/root/SwitchRoot.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 81.21
+score: 82.44
 findings:
   - component description
-  - composed content
   - few inputs
   - few runtime dependencies
   - form integration
@@ -22,7 +21,7 @@ very similar components:
   - SwitchInput
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SwitchRoot
@@ -37,7 +36,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SwitchRoot
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SwitchRoot"]{0.9286, 1.0000, 0.8188, 0.5378, 0.8572, 0.7792, 1.0000, 0.3529, 0.6000, 1.0000}
+  curve c["SwitchRoot"]{0.9286, 1.0000, 0.8188, 0.5378, 0.8572, 0.7792, 1.0000, 0.3529, 0.8000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -56,11 +55,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: aria-labelledby. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
-
 #### Code Quality
 
 - **Complexity.** The most complex function has a cyclomatic complexity of 21. Extract conditions into named helpers, or decompose the function. _Effort: medium._
@@ -69,6 +63,10 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
   - `SwitchRoot.mjs:36`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `SwitchRoot.mjs:48`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
   - `SwitchRoot.mjs:51`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+
+#### Composition & Integration
+
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
 #### API Design
 
@@ -105,14 +103,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SwitchRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    SwitchInput: [0.80, 0.55]
-    Switch · spark-ui/components: [0.64, 0.53]
-    A11ySwitch: [0.58, 0.14]
-    Switch · headlessui/vue: [0.54, 0.53]
-    Switch · bits-ui: [0.52, 0.36]
-    SwitchTrigger: [0.48, 0.25]
-    Switch · naive-ui: [0.43, 0.26]
-    Toggle: [0.41, 0.75]
+    SwitchInput: [0.80, 0.53]
+    Switch · spark-ui/components: [0.64, 0.51]
+    A11ySwitch: [0.58, 0.12]
+    Switch · headlessui/vue: [0.54, 0.51]
+    Switch · bits-ui: [0.52, 0.34]
+    SwitchTrigger: [0.48, 0.23]
+    Switch · naive-ui: [0.43, 0.24]
+    Toggle: [0.41, 0.73]
 ```
 
 The most similar is SwitchInput. Further right is more similar; higher scores more than this component.

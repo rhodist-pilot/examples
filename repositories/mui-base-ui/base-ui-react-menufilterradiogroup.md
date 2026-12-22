@@ -17,7 +17,7 @@ very similar components:
   - MenuRadioGroupPlain
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuFilterRadioGroup
@@ -77,12 +77,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenuFilterRadioGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    FieldsetRoot: [0.86, 0.57]
-    MenuRadioGroupPlain: [0.86, 0.50]
-    CheckboxGroup: [0.62, 0.51]
+    FieldsetRoot: [0.86, 0.59]
+    MenuRadioGroupPlain: [0.86, 0.52]
+    CheckboxGroup: [0.62, 0.53]
     MenuFilterGroup: [0.62, 0.50]
-    MenuGroupPlain: [0.62, 0.38]
-    SelectGroup: [0.62, 0.56]
+    MenuGroupPlain: [0.62, 0.39]
+    SelectGroup: [0.62, 0.58]
     SliderRoot: [0.62, 0.55]
     Slider: [0.59, 0.57]
 ```
@@ -91,12 +91,12 @@ The most similar is FieldsetRoot. Further right is more similar; higher scores m
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FieldsetRoot](base-ui-react-fieldsetroot.md) | @base-ui/react | React | 83.2 | Both are groups. Both have a group that can be disabled, carry a label and show content. | — |
-| [MenuRadioGroupPlain](base-ui-react-menuradiogroupplain.md) | @base-ui/react | React | 78.8 | Both are groups. Both have a group that can be disabled, carry a label and show content. | — |
-| [CheckboxGroup](base-ui-react-checkboxgroup.md) | @base-ui/react | React | 79.5 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
+| [FieldsetRoot](base-ui-react-fieldsetroot.md) | @base-ui/react | React | 84.2 | Both are groups. Both have a group that can be disabled, carry a label and show content. | — |
+| [MenuRadioGroupPlain](base-ui-react-menuradiogroupplain.md) | @base-ui/react | React | 80.4 | Both are groups. Both have a group that can be disabled, carry a label and show content. | — |
+| [CheckboxGroup](base-ui-react-checkboxgroup.md) | @base-ui/react | React | 81.0 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
 | [MenuFilterGroup](base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
-| [MenuGroupPlain](base-ui-react-menugroupplain.md) | @base-ui/react | React | 71.6 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
-| [SelectGroup](base-ui-react-selectgroup.md) | @base-ui/react | React | 82.8 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
+| [MenuGroupPlain](base-ui-react-menugroupplain.md) | @base-ui/react | React | 72.6 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
+| [SelectGroup](base-ui-react-selectgroup.md) | @base-ui/react | React | 83.8 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
 | [SliderRoot](base-ui-react-sliderroot.md) | @base-ui/react | React | 81.7 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. |
 | [Slider](../rhodist-pilot-spark-web/spark-ui-components-slider.md) | @spark-ui/components | React | 83.2 | Both are groups. Both have a group that can carry a label and show content. | Only this one has a group that can be disabled. Only Slider has room for content. |
 

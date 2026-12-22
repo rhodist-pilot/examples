@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Progress
@@ -79,7 +79,7 @@ radar-beta
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, classNames, styles, type, percent, format, status, showInfo, strokeWidth, strokeLinecap, strokeColor, trailColor, railColor, width, success, style, gapDegree, gapPlacement, gapPosition, size, steps, percentPosition, children, rounding. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, width, style, children. _Effort: small._
 
 #### Accessibility
 
@@ -112,7 +112,7 @@ quadrantChart
     ProgressIcon: [0.52, 0.48]
     Progress · antd: [0.51, 0.28]
     WaProgressRing: [0.46, 0.39]
-    Progress · radix-ui/react-progress: [0.45, 0.51]
+    Progress · radix-ui/react-progress: [0.45, 0.52]
     ProgressRoot: [0.44, 0.63]
 ```
 
@@ -126,7 +126,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ProgressIcon](antd-progressicon.md) | antd | React | 79.2 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value. | Only this one has text that can carry a label and show content, and has text in a progress bar. Only ProgressIcon has a progress bar that can draw a picture, and has room for content. |
 | [Progress · antd](antd-components-spin-indicator-progress-progress.md) | antd | React | 67.3 | Both are progress bars. Both can appear only sometimes, and have a progress bar that can keep a value within limits and hold a value. | Only this one has text that can carry a label and show content, and has text in a progress bar. Only Progress · antd has a progress bar that can draw a picture, and has a progress bar in text and text. |
 | [WaProgressRing](../rhodist-pilot-webawesome/awesome-me-webawesome-waprogressring.md) | @awesome.me/webawesome | Lit | 73.8 | Both are progress bars. Both can carry a label, have a progress bar that can keep a value within limits and hold a value, and have room for content in a progress bar. | Only this one has text that can carry a label and show content, and has text in a progress bar. Only WaProgressRing has a progress bar that can carry a description, show content and carry a label. |
-| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both are progress bars. Both can show content, and have a progress bar that can keep a value within limits and hold a value. | Only this one has text that can carry a label and show content, and has text in a progress bar. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words and show content. |
+| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 81.7 | Both are progress bars. Both can show content, and have a progress bar that can keep a value within limits and hold a value. | Only this one has text that can carry a label and show content, and has text in a progress bar. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words and show content. |
 | [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) | @base-ui/react | React | 88.6 | Both are progress bars. Both can carry a label, and have a progress bar that can keep a value within limits and hold a value. | Only this one has text that can carry a label and show content, and has text in a progress bar. Only ProgressRoot has a progress bar that can describe its value in words, show content and carry a label. |
 
 ## What could not be checked

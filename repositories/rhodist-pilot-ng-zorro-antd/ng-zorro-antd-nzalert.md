@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzAlert
@@ -98,7 +98,7 @@ quadrantChart
     NzInputWrapper: [0.50, 0.38]
     TabsTest: [0.49, 0.30]
     CopyBtn: [0.48, 0.26]
-    ComboboxClear: [0.44, 0.59]
+    ComboboxClear: [0.44, 0.62]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -112,4 +112,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) | ng-zorro-antd | Angular | 75.1 | Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has text in a button and a button. Only NzInputWrapper has a button that can show content, and has a button in text and room for content in a button. Not found in either: what it is for. |
 | [TabsTest](../rhodist-pilot-bits-ui/tests-tabstest.md) | tests | Svelte | 70.3 | Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has text in a button, a button and text. Only TabsTest has a button that can show content, and has text in a main and a button in a main. Not found in this one: what it is for. |
 | [CopyBtn](../rhodist-pilot-ant-design/antd-copybtn.md) | antd | React | 68.1 | Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has text in a button. Only CopyBtn has a button that can carry a label, and has room for content in text and room for content. Not found in this one: what it is for. |
-| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 87.9 | Both can appear only sometimes, and have a button that can take focus and be pressed. | Only this one has text that can show content, and has text in a button. Only ComboboxClear has a button that can show content. Not found in this one: what it is for. |
+| [ComboboxClear](../mui-base-ui/base-ui-react-comboboxclear.md) | @base-ui/react | React | 89.5 | Both can appear only sometimes, and have a button that can take focus and be pressed. | Only this one has text that can show content, and has text in a button. Only ComboboxClear has a button that can show content. Not found in this one: what it is for. |

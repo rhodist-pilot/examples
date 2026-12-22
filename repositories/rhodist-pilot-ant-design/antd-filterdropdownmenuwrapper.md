@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FilterDropdownMenuWrapper
@@ -82,7 +82,7 @@ quadrantChart
     FilterDropdownMenuWrapper: [0.93, 0.50] radius: 8, color: #1a7f37
     CdkTree: [0.26, 0.82]
     ScrollingList.Items: [0.26, 0.67]
-    NavigationMenuList: [0.23, 0.67]
+    NavigationMenuList: [0.23, 0.69]
     TableBodyCellRenderer: [0.23, 0.40]
     Accordion: [0.17, 0.55]
     Calendar: [0.17, 0.50]
@@ -96,7 +96,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CdkTree](../angular-components/angular-cdk-cdktree.md) | @angular/cdk | Angular | 88.0 | Both can respond to keys and show content. | Not found in this one: what it is for. |
 | [ScrollingList.Items](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist-items.md) | @spark-ui/components | React | 79.3 | Both can respond to keys and show content. | Only ScrollingList.Items has room for content in a list. Not found in this one: what it is for. |
-| [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 79.4 | Both can respond to keys and show content. | Only NavigationMenuList can appear only sometimes. Not found in either: what it is for. |
+| [NavigationMenuList](../mui-base-ui/base-ui-react-navigationmenulist.md) | @base-ui/react | React | 80.5 | Both can respond to keys and show content. | Only NavigationMenuList can appear only sometimes. Not found in either: what it is for. |
 | [TableBodyCellRenderer](../rhodist-pilot-spark-web/spark-ui-components-tablebodycellrenderer.md) | @spark-ui/components | React | 63.1 | Both can respond to keys and show content. | Only TableBodyCellRenderer can appear only sometimes, and has text in a cell. Not found in this one: what it is for. |
 | [Accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordion.md) | @radix-ui/react-accordion | React | 72.0 | Both can respond to keys and show content. | Only Accordion can appear only sometimes. Not found in either: what it is for. |
 | [Calendar](../rhodist-pilot-bits-ui/bits-ui-calendar.md) | bits-ui | Svelte | 69.0 | Both can respond to keys and show content. | Only Calendar can appear only sometimes. Not found in either: what it is for. |

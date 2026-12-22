@@ -25,7 +25,7 @@ very similar components:
   - NzQrcodeCanvas
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaAvatar
@@ -97,7 +97,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     WaAvatar: [0.93, 0.50] radius: 8, color: #1a7f37
     NzQrcodeCanvas: [0.76, 0.16]
-    QRCodeCanvas: [0.65, 0.43]
+    QRCodeCanvas: [0.65, 0.45]
     FileUpload.PreviewImage: [0.61, 0.60]
     NzAvatar: [0.57, 0.44]
     NzListItemMetaAvatar: [0.57, 0.36]
@@ -111,7 +111,7 @@ The most similar is NzQrcodeCanvas. Further right is more similar; higher scores
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzQrcodeCanvas](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both are images. Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content, and has room for content. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both have an image that can load something, show an image or media, carry a label and show content. | Only this one has room for content. Not found in QRCodeCanvas: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both have an image that can load something, show an image or media, carry a label and show content. | Only this one has room for content. Not found in QRCodeCanvas: what it is for. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content, and has room for content. Not found in FileUpload.PreviewImage: what it is for. |
 | [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only NzAvatar has text that can show content. Not found in NzAvatar: what it is for. |
 | [NzListItemMetaAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only NzListItemMetaAvatar has text that can show content. Not found in NzListItemMetaAvatar: what it is for. |

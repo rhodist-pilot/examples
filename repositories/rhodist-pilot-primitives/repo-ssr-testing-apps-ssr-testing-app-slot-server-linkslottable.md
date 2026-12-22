@@ -26,7 +26,7 @@ very similar components:
   - LinkSlottable · @repo/ssr-testing
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # LinkSlottable
@@ -110,9 +110,9 @@ quadrantChart
     LinkSlottable · repo/ssr-testing: [0.81, 0.50]
     SidebarSponsor: [0.70, 0.57]
     SidebarSponsorMobile: [0.70, 0.57]
-    Link · repo/ssr-testing: [0.59, 0.52]
-    Link · repo/ssr-testing: [0.59, 0.52]
-    LinkBox.Link: [0.59, 0.89]
+    Link · repo/ssr-testing: [0.59, 0.53]
+    Link · repo/ssr-testing: [0.59, 0.53]
+    LinkBox.Link: [0.59, 0.91]
     TextLink: [0.58, 0.97]
     MenuLinkItem: [0.57, 0.97]
 ```
@@ -124,8 +124,8 @@ The most similar is LinkSlottable · @repo/ssr-testing. Further right is more si
 | [LinkSlottable · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-linkslottable.md) | @repo/ssr-testing | React | 55.5 | Both are links. Both can show content, have a link that can go somewhere, and have text in a link. | — |
 | [SidebarSponsor](../rhodist-pilot-bits-ui/docs-sidebarsponsor.md) | docs | Svelte | 59.9 | Both are links. Both have a link that can go somewhere, and have text in a link. | Only this one can show content. Only SidebarSponsor has an icon that can draw a picture, and has a heading in a link and an icon in a link. |
 | [SidebarSponsorMobile](../rhodist-pilot-bits-ui/docs-sidebarsponsormobile.md) | docs | Svelte | 59.9 | Both are links. Both have a link that can go somewhere, and have text in a link. | Only this one can show content. Only SidebarSponsorMobile has an icon that can draw a picture, and has a heading in a link and an icon in a link. |
-| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
-| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
-| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only LinkBox.Link has a link that can show content. |
+| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
+| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only Link · @repo/ssr-testing has a link that can show content. |
+| [LinkBox.Link](../rhodist-pilot-spark-web/spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only LinkBox.Link has a link that can show content. |
 | [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only TextLink has a link that can show content, and has room for content in a link. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both can show content, and have a link that can go somewhere. | Only this one has text in a link. Only MenuLinkItem can appear only sometimes, and has a link that can show content. |

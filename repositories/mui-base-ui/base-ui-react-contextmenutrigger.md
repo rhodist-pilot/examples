@@ -5,9 +5,8 @@ source: context-menu/trigger/ContextMenuTrigger.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 85.1
+score: 86.21
 findings:
-  - composed content
   - error containment
   - few runtime dependencies
   - import hygiene
@@ -18,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ContextMenuTrigger
@@ -33,7 +32,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ContextMenuTrigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["ContextMenuTrigger"]{1.0000, 0.8000, 1.0000, 0.8572, 0.7917, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ContextMenuTrigger"]{1.0000, 0.8000, 1.0000, 0.8572, 0.7917, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -48,10 +47,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
 - **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
 - **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Code Quality
 
@@ -80,14 +75,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ContextMenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Action: [0.19, 0.42]
-    AlertDialog.Cancel: [0.19, 0.42]
-    AlertDialogAction: [0.19, 0.30]
-    AlertDialogCancel: [0.19, 0.30]
-    AlertDialogTest: [0.19, 0.35]
-    Banner: [0.19, 0.13]
-    BaseAction: [0.19, 0.37]
-    Button: [0.19, 0.53]
+    AlertDialog.Action: [0.19, 0.40]
+    AlertDialog.Cancel: [0.19, 0.40]
+    AlertDialogAction: [0.19, 0.29]
+    AlertDialogCancel: [0.19, 0.29]
+    AlertDialogTest: [0.19, 0.33]
+    Banner: [0.19, 0.12]
+    BaseAction: [0.19, 0.35]
+    Button: [0.19, 0.54]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -101,7 +96,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialogTest](../rhodist-pilot-bits-ui/tests-alertdialogtest.md) | tests | Svelte | 76.0 | Both can be pressed and show content. | Only AlertDialogTest has text in a main and a button in a main. Not found in this one: what it is for. |
 | [Banner](../rhodist-pilot-known-components/acmebanner-banner.md) | AcmeBanner | SwiftUI | 63.1 | Both can be pressed and show content. | Not found in either: what it is for. |
 | [BaseAction](../rhodist-pilot-known-components/fixture-feature-rendered-by-tag-baseaction.md) | @fixture/feature-rendered-by-tag | Vue | 77.2 | Both can be pressed and show content. | Only BaseAction has room for content in a button. Not found in this one: what it is for. |
-| [Button](base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both can be pressed and show content. | Not found in this one: what it is for. |
+| [Button](base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both can be pressed and show content. | Not found in this one: what it is for. |
 
 ## What could not be checked
 

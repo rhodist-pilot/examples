@@ -5,10 +5,9 @@ source: scroll-area/scrollbar/ScrollAreaScrollbar.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 83.83
+score: 84.79
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -17,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ScrollAreaScrollbar
@@ -32,7 +31,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ScrollAreaScrollbar
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ScrollAreaScrollbar"]{1.0000, 1.0000, 0.8800, 0.5714, 0.8572, 0.6667, 1.0000, 0.4000, 0.7500, 1.0000}
+  curve c["ScrollAreaScrollbar"]{1.0000, 1.0000, 0.8800, 0.5714, 0.8572, 0.6667, 1.0000, 0.4000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -59,10 +58,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
   - `ScrollAreaScrollbar.mjs:25`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `ScrollAreaScrollbar.mjs:28`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -88,14 +83,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ScrollAreaScrollbar: [0.93, 0.50] radius: 8, color: #1a7f37
-    FocusSentinel: [0.35, 0.34]
-    TabGroup: [0.35, 0.42]
-    SparkChip: [0.34, 0.46]
-    ButtonUIView: [0.27, 0.39]
-    SliderHandleUIControlDeprecated: [0.27, 0.36]
-    SparkAwarenessCard: [0.27, 0.46]
-    Icon: [0.24, 0.43]
-    A11ySkeleton: [0.23, 0.06]
+    FocusSentinel: [0.35, 0.33]
+    TabGroup: [0.35, 0.40]
+    SparkChip: [0.34, 0.45]
+    ButtonUIView: [0.27, 0.37]
+    SliderHandleUIControlDeprecated: [0.27, 0.34]
+    SparkAwarenessCard: [0.27, 0.44]
+    Icon: [0.24, 0.41]
+    A11ySkeleton: [0.23, 0.05]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

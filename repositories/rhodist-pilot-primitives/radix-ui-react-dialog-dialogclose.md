@@ -5,10 +5,9 @@ source: packages/react/dialog/src/dialog.tsx
 framework: React
 written or installed: written
 owner: none
-score: 74.51
+score: 75.86
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - few todos
@@ -32,7 +31,7 @@ very similar components:
   - Button · playground-react
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogClose
@@ -47,7 +46,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title DialogClose
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["DialogClose"]{1.0000, 1.0000, 0.8000, 0.0714, 0.8000, 0.5000, 0.8414, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["DialogClose"]{1.0000, 1.0000, 0.8000, 0.0714, 0.8000, 0.5000, 0.8414, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -72,10 +71,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### Performance
 
 - **Runtime dependencies.** The component declares 15 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -114,12 +109,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     DialogClose: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Action: [0.80, 0.60]
-    AlertDialog.Cancel: [0.80, 0.60]
-    AlertDialogAction: [0.80, 0.48]
-    AlertDialogCancel: [0.80, 0.48]
+    AlertDialog.Action: [0.80, 0.58]
+    AlertDialog.Cancel: [0.80, 0.58]
+    AlertDialogAction: [0.80, 0.46]
+    AlertDialogCancel: [0.80, 0.46]
     Button · base-ui/react: [0.80, 0.71]
-    Button · playground-react: [0.80, 0.24]
+    Button · playground-react: [0.80, 0.22]
     Button · repo/ssr-testing: [0.80, 0.27]
     Button · repo/ssr-testing: [0.80, 0.27]
 ```
@@ -132,7 +127,7 @@ The most similar is AlertDialog.Action. Further right is more similar; higher sc
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogAction](radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogCancel](radix-ui-react-alert-dialog-alertdialogcancel.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @base-ui/react](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [Button · playground-react](../rhodist-pilot-headlessui/playground-react-button.md) | playground-react | React | 59.1 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |

@@ -25,7 +25,7 @@ very similar components:
   - RouterLinkStub
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TextLink
@@ -109,9 +109,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TextLink: [0.93, 0.50] radius: 8, color: #1a7f37
-    Link · repo/ssr-testing: [0.79, 0.05]
-    Link · repo/ssr-testing: [0.79, 0.05]
-    LinkBox.Link: [0.79, 0.43]
+    Link · repo/ssr-testing: [0.79, 0.06]
+    Link · repo/ssr-testing: [0.79, 0.06]
+    LinkBox.Link: [0.79, 0.44]
     MenuLinkItem: [0.75, 0.56]
     RouterLinkStub: [0.75, 0.35]
     Breadcrumb.Link: [0.74, 0.43]
@@ -123,9 +123,9 @@ The most similar is Link · @repo/ssr-testing. Further right is more similar; hi
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. |
-| [LinkBox.Link](spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. |
+| [LinkBox.Link](spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. Only MenuLinkItem can appear only sometimes. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both are links. Both have a link that can show content and go somewhere. | Only this one has room for content in a link. Only RouterLinkStub can appear only sometimes. |
 | [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | @spark-ui/components | React | 79.4 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | — |

@@ -5,10 +5,9 @@ source: filter-dropdown/empty/FilterDropdownEmpty.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 69.49
+score: 70.45
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input documentation
@@ -24,7 +23,7 @@ very similar components:
   - WaRandomContent
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FilterDropdownEmpty
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title FilterDropdownEmpty
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["FilterDropdownEmpty"]{0.8333, 1.0000, 0.5000, 0.0000, 0.8572, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["FilterDropdownEmpty"]{0.8333, 1.0000, 0.5000, 0.0000, 0.8572, 0.9167, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -61,10 +60,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### API Design
 
 - **Typed inputs.** Add types to every public input. Untyped: render, className, style. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Accessibility
 
@@ -102,14 +97,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FilterDropdownEmpty: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxEmpty: [0.85, 0.78]
-    ComboboxStatus: [0.85, 0.78]
-    MenuEmpty: [0.85, 0.78]
-    SliderValue: [0.85, 0.73]
-    Slider.Value: [0.83, 0.60]
-    WaRandomContent: [0.83, 0.52]
-    Toast · fixture/feature-vue-imported-props: [0.51, 0.78]
-    Toast · fixture/feature-markdown-outliers: [0.44, 0.63]
+    ComboboxEmpty: [0.85, 0.77]
+    ComboboxStatus: [0.85, 0.77]
+    MenuEmpty: [0.85, 0.77]
+    SliderValue: [0.85, 0.71]
+    Slider.Value: [0.83, 0.58]
+    WaRandomContent: [0.83, 0.50]
+    Toast · fixture/feature-vue-imported-props: [0.51, 0.76]
+    Toast · fixture/feature-markdown-outliers: [0.44, 0.62]
 ```
 
 The most similar is ComboboxEmpty. Further right is more similar; higher scores more than this component.

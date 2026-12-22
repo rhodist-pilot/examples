@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Hr
@@ -76,8 +76,8 @@ quadrantChart
     Hr · docs: [0.29, 0.22]
     Menu.Separator: [0.29, 0.52]
     MenubarSeparator: [0.29, 0.47]
-    MenuSeparator: [0.29, 0.31]
-    Separator: [0.29, 0.70]
+    MenuSeparator: [0.29, 0.32]
+    Separator: [0.29, 0.71]
     ToolbarSeparator: [0.29, 0.65]
 ```
 
@@ -90,8 +90,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Hr · docs](../rhodist-pilot-bits-ui/docs-hr.md) | docs | Svelte | 54.5 | Both are separators. Both have a separator. | — |
 | [Menu.Separator](../rhodist-pilot-spark-web/spark-ui-components-menu-separator.md) | @spark-ui/components | React | 72.4 | Both are separators. Both have a separator. | Only Menu.Separator has a separator that can show content and run in a set direction. |
 | [MenubarSeparator](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarseparator.md) | @radix-ui/react-menubar | React | 69.8 | Both are separators. Both have a separator. | Only MenubarSeparator has a separator that can show content and run in a set direction. |
-| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 59.9 | Both are separators. Both have a separator. | Only MenuSeparator has a separator that can show content and run in a set direction. |
-| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 83.3 | Both are separators. Both have a separator. | Only Separator has a separator that can show content and run in a set direction. |
+| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 60.7 | Both are separators. Both have a separator. | Only MenuSeparator has a separator that can show content and run in a set direction. |
+| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 84.3 | Both are separators. Both have a separator. | Only Separator has a separator that can show content and run in a set direction. |
 | [ToolbarSeparator](../mui-base-ui/base-ui-react-toolbarseparator.md) | @base-ui/react | React | 80.3 | Both are separators. Both have a separator. | Only ToolbarSeparator has a separator that can show content and run in a set direction. |
 
 ## What could not be checked

@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toast
@@ -83,11 +83,11 @@ quadrantChart
     Toast: [0.93, 0.50] radius: 8, color: #1a7f37
     WaBadge: [0.62, 0.47]
     BadgeItem: [0.47, 0.51]
-    Avatar.OnlineBadge: [0.45, 0.57]
+    Avatar.OnlineBadge: [0.45, 0.58]
     Badge: [0.44, 0.52]
     ComboboxEmpty: [0.44, 0.65]
     ComboboxStatus: [0.44, 0.65]
-    FilterDropdownEmpty: [0.44, 0.37]
+    FilterDropdownEmpty: [0.44, 0.38]
     MenuEmpty: [0.44, 0.65]
 ```
 
@@ -97,11 +97,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [WaBadge](../rhodist-pilot-webawesome/awesome-me-webawesome-wabadge.md) | @awesome.me/webawesome | Lit | 75.9 | Both are statuses. Both have a status that can show content, and have room for content in a status. | Only WaBadge has text that can show content, and has room for content in text. |
 | [BadgeItem](../rhodist-pilot-spark-web/spark-ui-components-badgeitem.md) | @spark-ui/components | React | 78.0 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only BadgeItem has a status that can carry a label. |
-| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 81.5 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only Avatar.OnlineBadge can appear only sometimes, and has a status that can carry a label. |
+| [Avatar.OnlineBadge](../rhodist-pilot-spark-web/spark-ui-components-avatar-onlinebadge.md) | @spark-ui/components | React | 82.3 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only Avatar.OnlineBadge can appear only sometimes, and has a status that can carry a label. |
 | [Badge](../rhodist-pilot-spark-web/spark-ui-components-badge.md) | @spark-ui/components | React | 78.9 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only Badge can appear only sometimes, has a status that can carry a label, and has room for content. |
 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only ComboboxEmpty has a status that can announce changes. |
 | [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only ComboboxStatus has a status that can announce changes. |
-| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 69.5 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only FilterDropdownEmpty has a status that can announce changes. |
+| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 70.5 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only FilterDropdownEmpty has a status that can announce changes. |
 | [MenuEmpty](../mui-base-ui/base-ui-react-menuempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has room for content in a status. Only MenuEmpty has a status that can announce changes. |
 
 ## What could not be checked

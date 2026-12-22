@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaDetails
@@ -100,7 +100,7 @@ quadrantChart
     AccordionTrigger: [0.38, 0.32]
     DialogTrigger: [0.35, 0.31]
     MenuTrigger: [0.35, 0.39]
-    DropdownMenuTrigger: [0.34, 0.51]
+    DropdownMenuTrigger: [0.34, 0.53]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -114,4 +114,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AccordionTrigger](../rhodist-pilot-bits-ui/bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both have a button that can open and close, respond to keys, take focus and be disabled. | This one is a group and AccordionTrigger is a button. Only this one has a region that can carry a label and show content, and has a button that can control another part. Only AccordionTrigger can appear only sometimes, and has room for content. |
 | [DialogTrigger](../rhodist-pilot-bits-ui/bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both have a button that can control another part, open and close, respond to keys and be disabled. | This one is a group and DialogTrigger is a button. Only this one has a region that can carry a label and show content, and has a button that can take focus. Only DialogTrigger can appear only sometimes, has a button that can open a popup, and has room for content. |
 | [MenuTrigger](../rhodist-pilot-bits-ui/bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a region that can carry a label and show content, and has a button that can take focus. Only MenuTrigger can appear only sometimes, and has a button that can open a popup. Not found in MenuTrigger: what it is for. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both have a button that can control another part, open and close, respond to keys and be disabled. | This one is a group and DropdownMenuTrigger is a button. Only this one has a region that can carry a label and show content, and has a button that can take focus. Only DropdownMenuTrigger can appear only sometimes, and has a button that can open a popup. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both have a button that can control another part, open and close, respond to keys and be disabled. | This one is a group and DropdownMenuTrigger is a button. Only this one has a region that can carry a label and show content, and has a button that can take focus. Only DropdownMenuTrigger can appear only sometimes, and has a button that can open a popup. |

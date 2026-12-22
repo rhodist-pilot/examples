@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Page
@@ -122,7 +122,7 @@ quadrantChart
     MobileNav: [0.48, 0.64]
     LayoutChrome: [0.42, 0.64]
     SiteHeader: [0.42, 0.74]
-    HoverCardTrigger: [0.41, 0.90]
+    HoverCardTrigger: [0.41, 0.92]
     RootLayout: [0.36, 0.69]
     MobileLink: [0.35, 0.91]
 ```
@@ -136,6 +136,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [MobileNav](../rhodist-pilot-bits-ui/docs-mobilenav.md) | docs | Svelte | 53.5 | Both have a link that can be pressed, show content and go somewhere, and have a heading that can show content. | Only this one has a link that can react to hover, and has a heading in a list item and a link in a list item. Only MobileNav has an icon that can draw a picture, and has a link. Not found in MobileNav: what it is for. |
 | [LayoutChrome](playground-react-layoutchrome.md) | playground-react | React | 53.0 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a heading that can show content, and has a heading in a list item and a link in a list item. Only LayoutChrome has a main that can show content, and has room for content in a main and a link in a region. Not found in LayoutChrome: what it is for. |
 | [SiteHeader](../rhodist-pilot-bits-ui/docs-siteheader.md) | docs | Svelte | 59.2 | Both have a link that can be pressed, show content and go somewhere, and have a heading that can show content. | This one is text and SiteHeader is a region. Only this one has a link that can react to hover, and has a heading in a list item and a link in a list item. Only SiteHeader has text that can show content, and has a link in a region and a heading in a region. |
-| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.0 | Both have a link that can react to hover, be pressed, show content and go somewhere. | This one is text and HoverCardTrigger is a link. Only this one has a heading that can show content, and has a heading in a list item and a link in a list item. Only HoverCardTrigger has a link that can react to focus. |
+| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | This one is text and HoverCardTrigger is a link. Only this one has a heading that can show content, and has a heading in a list item and a link in a list item. Only HoverCardTrigger has a link that can react to focus. |
 | [RootLayout](playground-react-rootlayout.md) | playground-react | React | 56.3 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a heading that can show content, and has a heading in a list item and a link in a list item. Only RootLayout can work in a form, has a main that can show content, and has room for content in a main. Not found in RootLayout: what it is for. |
 | [MobileLink](../rhodist-pilot-bits-ui/docs-mobilelink.md) | docs | Svelte | 69.4 | Both have a link that can be pressed, show content and go somewhere, and have room for content in a link. | This one is text and MobileLink is a link. Only this one has a link that can react to hover, has a heading that can show content, and has a heading in a list item. |

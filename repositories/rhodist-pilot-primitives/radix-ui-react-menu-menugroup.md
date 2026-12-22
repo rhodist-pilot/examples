@@ -5,10 +5,9 @@ source: packages/react/menu/src/menu.tsx
 framework: React
 written or installed: written
 owner: none
-score: 59.86
+score: 60.69
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - few todos
@@ -33,7 +32,7 @@ very similar components:
   - NumberFieldGroup
 component version: 2.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuGroup
@@ -48,7 +47,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title MenuGroup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MenuGroup"]{1.0000, 1.0000, 0.8000, 0.0714, 0.0000, 0.5000, 0.5667, 1.0000, 0.0000, 0.3750, 1.0000}
+  curve c["MenuGroup"]{1.0000, 1.0000, 0.8000, 0.0714, 0.0000, 0.5000, 0.5667, 1.0000, 0.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -75,11 +74,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 - **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 17 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -90,6 +84,10 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 - **Complexity.** The most complex function has a cyclomatic complexity of 31. Extract conditions into named helpers, or decompose the function. _Effort: medium._
 - **File size.** The component is 1082 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
 - **Deferred work.** Resolve or file issues for the TODO/FIXME/HACK comment. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### API Design
 
@@ -121,13 +119,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenuGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuGroup: [0.75, 0.68]
-    ContextMenuRadioGroup: [0.75, 0.68]
-    DropdownMenuGroup: [0.75, 0.70]
-    DropdownMenuRadioGroup: [0.75, 0.70]
-    MenubarGroup: [0.75, 0.67]
-    MenubarRadioGroup: [0.75, 0.67]
-    MenuRadioGroup: [0.75, 0.37]
+    ContextMenuGroup: [0.75, 0.67]
+    ContextMenuRadioGroup: [0.75, 0.67]
+    DropdownMenuGroup: [0.75, 0.69]
+    DropdownMenuRadioGroup: [0.75, 0.69]
+    MenubarGroup: [0.75, 0.65]
+    MenubarRadioGroup: [0.75, 0.65]
+    MenuRadioGroup: [0.75, 0.35]
     NumberFieldGroup: [0.75, 0.90]
 ```
 
@@ -142,4 +140,4 @@ The most similar is ContextMenuGroup. Further right is more similar; higher scor
 | [MenubarGroup](radix-ui-react-menubar-menubargroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | — |
 | [MenubarRadioGroup](radix-ui-react-menubar-menubarradiogroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | — |
 | [MenuRadioGroup](radix-ui-react-menu-menuradiogroup.md) | @radix-ui/react-menu | React | 51.9 | Both are groups. Both have a group that can show content. | — |
-| [NumberFieldGroup](../mui-base-ui/base-ui-react-numberfieldgroup.md) | @base-ui/react | React | 83.7 | Both are groups. Both have a group that can show content. | — |
+| [NumberFieldGroup](../mui-base-ui/base-ui-react-numberfieldgroup.md) | @base-ui/react | React | 84.6 | Both are groups. Both have a group that can show content. | — |

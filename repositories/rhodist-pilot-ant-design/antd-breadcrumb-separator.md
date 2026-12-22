@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Breadcrumb.Separator
@@ -77,10 +77,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Breadcrumb.Separator: [0.93, 0.50] radius: 8, color: #1a7f37
-    Breadcrumb.Item: [0.23, 0.42]
+    Breadcrumb.Item: [0.23, 0.43]
     Li · docs: [0.23, 0.08]
     Li · naive-ui: [0.23, 0.37]
-    NavigationMenuItem · base-ui/react: [0.23, 0.50]
+    NavigationMenuItem · base-ui/react: [0.23, 0.52]
     ScrollingList.Item: [0.23, 0.57]
     List.Item: [0.21, 0.38]
     NavigationMenuItem · bits-ui: [0.21, 0.31]
@@ -91,10 +91,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Not found in this one: what it is for and what it is made of. |
+| [Breadcrumb.Item](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Not found in this one: what it is for and what it is made of. |
 | [Li · docs](../rhodist-pilot-bits-ui/docs-li.md) | docs | Svelte | 55.4 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Not found in this one: what it is for and what it is made of. |
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Not found in this one: what it is for and what it is made of. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Not found in this one: what it is for and what it is made of. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Not found in this one: what it is for and what it is made of. |
 | [ScrollingList.Item](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist-item.md) | @spark-ui/components | React | 84.9 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Not found in this one: what it is for and what it is made of. |
 | [List.Item](antd-list-item.md) | antd | React | 73.0 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Only List.Item can appear only sometimes. Not found in this one: what it is for and what it is made of. Not found in List.Item: what it is for. |
 | [NavigationMenuItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenuitem.md) | bits-ui | Svelte | 68.7 | Both have a list item that can show content. | Only this one has a list item that can be hidden. Only NavigationMenuItem · bits-ui can appear only sometimes. Not found in this one: what it is for and what it is made of. |

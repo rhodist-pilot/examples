@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuTrigger
@@ -94,12 +94,12 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     MenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     DialogTrigger: [0.74, 0.42]
-    DropdownMenuTrigger: [0.67, 0.63]
+    DropdownMenuTrigger: [0.67, 0.64]
     DatePickerTrigger: [0.65, 0.36]
     DateRangePickerTrigger: [0.65, 0.36]
     PopoverTrigger · bits-ui: [0.65, 0.53]
     CollapsibleTrigger: [0.62, 0.42]
-    PopoverTrigger · radix-ui/react-popover: [0.51, 0.56]
+    PopoverTrigger · radix-ui/react-popover: [0.51, 0.58]
     AlertDialogTrigger: [0.50, 0.53]
 ```
 
@@ -108,10 +108,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [DialogTrigger](bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Not found in this one: what it is for. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has room for content in a button and room for content. Not found in this one: what it is for. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has room for content in a button and room for content. Not found in this one: what it is for. |
 | [DatePickerTrigger](bits-ui-datepickertrigger.md) | bits-ui | Svelte | 62.8 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only DatePickerTrigger has a button that can react to hover. Not found in either: what it is for. |
 | [DateRangePickerTrigger](bits-ui-daterangepickertrigger.md) | bits-ui | Svelte | 62.8 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only DateRangePickerTrigger has a button that can react to hover. Not found in either: what it is for. |
 | [PopoverTrigger · bits-ui](bits-ui-popovertrigger.md) | bits-ui | Svelte | 73.0 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only PopoverTrigger · bits-ui has a button that can react to hover. Not found in either: what it is for. |
 | [CollapsibleTrigger](bits-ui-collapsibletrigger.md) | bits-ui | Svelte | 66.6 | Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a button that can open a popup. Not found in this one: what it is for. |
-| [PopoverTrigger · @radix-ui/react-popover](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 74.9 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can respond to keys and be disabled, and has room for content in a button. Not found in this one: what it is for. |
+| [PopoverTrigger · @radix-ui/react-popover](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 76.2 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can respond to keys and be disabled, and has room for content in a button. Not found in this one: what it is for. |
 | [AlertDialogTrigger](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one can appear only sometimes, and has a button that can respond to keys and be disabled. Not found in this one: what it is for. |

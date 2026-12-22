@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toggle
@@ -91,7 +91,7 @@ quadrantChart
     VueSwitch: [0.69, 0.61]
     Toggle · base-ui/react: [0.67, 0.67]
     ToggleGroup.Toggle: [0.67, 0.66]
-    Toggle · radix-ui/react-toggle: [0.65, 0.71]
+    Toggle · radix-ui/react-toggle: [0.65, 0.73]
     ToggleGroupItem: [0.61, 0.48]
     ToolbarGroupItem: [0.61, 0.48]
     ChipDashed: [0.58, 0.78]
@@ -105,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [VueSwitch](../rhodist-pilot-known-components/fixture-feature-stated-role-vueswitch.md) | @fixture/feature-stated-role | Vue | 79.2 | Both are buttons. Both have a button that can stay pressed, show content and be pressed, and have room for content in a button. | Only this one can appear only sometimes, has a button that can be disabled, and has room for content. |
 | [Toggle · @base-ui/react](../mui-base-ui/base-ui-react-toggle.md) | @base-ui/react | React | 82.7 | Both are buttons. Both can appear only sometimes, and have a button that can stay pressed, show content and be pressed. | Only this one has a button that can be disabled, and has room for content in a button and room for content. |
 | [ToggleGroup.Toggle](../rhodist-pilot-spark-web/spark-ui-components-togglegroup-toggle.md) | @spark-ui/components | React | 82.0 | Both are buttons. Both can appear only sometimes, and have a button that can stay pressed, show content and be pressed. | Only this one has a button that can be disabled, and has room for content in a button and room for content. |
-| [Toggle · @radix-ui/react-toggle](../rhodist-pilot-primitives/radix-ui-react-toggle-toggle.md) | @radix-ui/react-toggle | React | 85.4 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one can appear only sometimes, has a button that can be disabled, and has room for content in a button. |
+| [Toggle · @radix-ui/react-toggle](../rhodist-pilot-primitives/radix-ui-react-toggle-toggle.md) | @radix-ui/react-toggle | React | 86.8 | Both are buttons. Both have a button that can stay pressed, show content and be pressed. | Only this one can appear only sometimes, has a button that can be disabled, and has room for content in a button. |
 | [ToggleGroupItem](bits-ui-togglegroupitem.md) | bits-ui | Svelte | 71.7 | Both are buttons. Both have a button that can stay pressed, be disabled, show content and be pressed. | Only ToggleGroupItem has a button that can be on or off, respond to keys and take focus. |
 | [ToolbarGroupItem](bits-ui-toolbargroupitem.md) | bits-ui | Svelte | 71.7 | Both are buttons. Both have a button that can stay pressed, be disabled, show content and be pressed. | Only ToolbarGroupItem has a button that can be on or off, respond to keys and take focus. |
 | [ChipDashed](../rhodist-pilot-spark-android/spark-chipdashed.md) | spark | Jetpack Compose | 89.4 | Both are buttons. Both have a button that can be disabled, show content and be pressed, and have room for content in a button. | Only this one can appear only sometimes, has a button that can stay pressed, and has room for content. |

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Descriptions
@@ -94,7 +94,7 @@ quadrantChart
     CdkFooterRow: [0.45, 0.67]
     CdkHeaderRow: [0.45, 0.67]
     CdkRow: [0.45, 0.67]
-    ComboboxRow: [0.45, 0.80]
+    ComboboxRow: [0.45, 0.81]
     TableRow: [0.45, 0.32]
     Tr · docs: [0.45, 0.32]
     Tr · naive-ui: [0.45, 0.60]
@@ -108,7 +108,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CdkFooterRow](../angular-components/angular-cdk-cdkfooterrow.md) | @angular/cdk | Angular | 76.2 | Both have a row that can show content. | This one is a table and CdkFooterRow is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. |
 | [CdkHeaderRow](../angular-components/angular-cdk-cdkheaderrow.md) | @angular/cdk | Angular | 76.2 | Both have a row that can show content. | This one is a table and CdkHeaderRow is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. |
 | [CdkRow](../angular-components/angular-cdk-cdkrow.md) | @angular/cdk | Angular | 76.2 | Both have a row that can show content. | This one is a table and CdkRow is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. |
-| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 84.0 | Both have a row that can show content. | This one is a table and ComboboxRow is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. |
+| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 85.0 | Both have a row that can show content. | This one is a table and ComboboxRow is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. |
 | [TableRow](../rhodist-pilot-bits-ui/docs-tablerow.md) | docs | Svelte | 55.4 | Both have a row that can show content. | This one is a table and TableRow is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. Only TableRow has room for content in a row. |
 | [Tr · docs](../rhodist-pilot-bits-ui/docs-tr.md) | docs | Svelte | 55.4 | Both have a row that can show content. | This one is a table and Tr · docs is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. Only Tr · docs has room for content in a row. |
 | [Tr · naive-ui](naive-ui-tr.md) | naive-ui | Vue | 72.4 | Both have a row that can show content. | This one is a table and Tr · naive-ui is a row. Only this one has a cell in a row, a row group in a table and a row in a row group. Only Tr · naive-ui has room for content in a row. |

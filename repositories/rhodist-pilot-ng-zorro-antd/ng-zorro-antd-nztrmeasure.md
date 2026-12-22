@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzTrMeasure
@@ -104,7 +104,7 @@ quadrantChart
     CdkFooterRow: [0.22, 0.68]
     CdkHeaderRow: [0.22, 0.68]
     CdkRow: [0.22, 0.68]
-    ComboboxRow: [0.22, 0.81]
+    ComboboxRow: [0.22, 0.82]
     TableRow: [0.21, 0.33]
     Tr · docs: [0.21, 0.33]
     Tr · naive-ui: [0.21, 0.61]
@@ -118,7 +118,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CdkFooterRow](../angular-components/angular-cdk-cdkfooterrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row. | Only this one has a cell in a row. Only CdkFooterRow has a row that can show content. |
 | [CdkHeaderRow](../angular-components/angular-cdk-cdkheaderrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row. | Only this one has a cell in a row. Only CdkHeaderRow has a row that can show content. |
 | [CdkRow](../angular-components/angular-cdk-cdkrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row. | Only this one has a cell in a row. Only CdkRow has a row that can show content. |
-| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 84.0 | Both are rows. Both have a row. | Only this one has a cell in a row. Only ComboboxRow has a row that can show content. |
+| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 85.0 | Both are rows. Both have a row. | Only this one has a cell in a row. Only ComboboxRow has a row that can show content. |
 | [TableRow](../rhodist-pilot-bits-ui/docs-tablerow.md) | docs | Svelte | 55.4 | Both are rows. Both have a row. | Only this one has a cell in a row. Only TableRow has a row that can show content, and has room for content in a row. |
 | [Tr · docs](../rhodist-pilot-bits-ui/docs-tr.md) | docs | Svelte | 55.4 | Both are rows. Both have a row. | Only this one has a cell in a row. Only Tr · docs has a row that can show content, and has room for content in a row. |
 | [Tr · naive-ui](../rhodist-pilot-naive-ui/naive-ui-tr.md) | naive-ui | Vue | 72.4 | Both are rows. Both have a row. | Only this one has a cell in a row. Only Tr · naive-ui has a row that can show content, and has room for content in a row. |

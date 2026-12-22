@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Layout.Sider
@@ -106,28 +106,28 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Layout.Sider: [0.93, 0.50] radius: 8, color: #1a7f37
-    FieldLabel: [0.38, 0.68]
+    FieldLabel: [0.38, 0.70]
     FormLabel: [0.38, 0.54]
-    Label: [0.38, 0.61]
+    Label: [0.38, 0.62]
     NzSelectItem: [0.35, 0.47]
     LayoutSider: [0.34, 0.52]
     NzCascaderOption: [0.27, 0.54]
     SidebarNav: [0.27, 0.35]
-    ContextMenuTrigger: [0.26, 0.59]
+    ContextMenuTrigger: [0.26, 0.61]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 80.7 | Both have text that can be pressed and show content. | This one is a complementary and FieldLabel is text. Only this one can appear only sometimes, and has room for content in a complementary and text in a complementary. |
+| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 81.8 | Both have text that can be pressed and show content. | This one is a complementary and FieldLabel is text. Only this one can appear only sometimes, and has room for content in a complementary and text in a complementary. |
 | [FormLabel](../rhodist-pilot-primitives/radix-ui-react-form-formlabel.md) | @radix-ui/react-form | React | 72.0 | Both have text that can be pressed and show content. | This one is a complementary and FormLabel is text. Only this one can appear only sometimes, and has room for content in a complementary and text in a complementary. |
-| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 75.9 | Both have text that can be pressed and show content. | This one is a complementary and Label is text. Only this one can appear only sometimes, and has room for content in a complementary and text in a complementary. |
+| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 76.9 | Both have text that can be pressed and show content. | This one is a complementary and Label is text. Only this one can appear only sometimes, and has room for content in a complementary and text in a complementary. |
 | [NzSelectItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzselectitem.md) | ng-zorro-antd | Angular | 67.6 | Both can appear only sometimes, and have text that can be pressed and show content. | Only this one has room for content in a complementary. Only NzSelectItem can carry a label. Not found in NzSelectItem: what it is for. |
 | [LayoutSider](../rhodist-pilot-naive-ui/naive-ui-layoutsider.md) | naive-ui | Vue | 70.6 | Both are complementaries. Both have text that can be pressed and show content, and have room for content in a complementary and a complementary. | Only LayoutSider can scroll, and has text that can be disabled and carry a label. |
 | [NzCascaderOption](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcascaderoption.md) | ng-zorro-antd | Angular | 72.3 | Both can appear only sometimes and show content, and have text that can be pressed. | Only this one has room for content in a complementary. Only NzCascaderOption can carry a label. Not found in NzCascaderOption: what it is for. |
 | [SidebarNav](../rhodist-pilot-bits-ui/docs-sidebarnav.md) | docs | Svelte | 60.7 | Both are complementaries. Both can appear only sometimes, have text that can show content, and have a complementary. | Only this one has text that can be pressed, and has room for content in a complementary and text in a complementary. Only SidebarNav has a link that can open somewhere else and go somewhere, and has a heading in a navigation. |
-| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 75.1 | Both can appear only sometimes, and have text that can be pressed and show content. | Only this one has room for content in a complementary, text in a complementary and a complementary. Only ContextMenuTrigger has text that can react to hover. Not found in ContextMenuTrigger: what it is for. |
+| [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can appear only sometimes, and have text that can be pressed and show content. | Only this one has room for content in a complementary, text in a complementary and a complementary. Only ContextMenuTrigger has text that can react to hover. Not found in ContextMenuTrigger: what it is for. |
 
 ## What could not be checked
 

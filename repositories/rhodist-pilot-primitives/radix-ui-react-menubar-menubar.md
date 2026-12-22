@@ -5,10 +5,9 @@ source: packages/react/menubar/src/menubar.tsx
 framework: React
 written or installed: written
 owner: none
-score: 77.06
+score: 78.4
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -23,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Menubar
@@ -38,7 +37,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Menubar
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Menubar"]{1.0000, 1.0000, 0.8857, 0.0714, 0.7692, 0.5000, 0.8681, 1.0000, 0.3333, 0.7500, 1.0000}
+  curve c["Menubar"]{1.0000, 1.0000, 0.8857, 0.0714, 0.7692, 0.5000, 0.8681, 1.0000, 0.3333, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -63,10 +62,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### Performance
 
 - **Runtime dependencies.** The component declares 10 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Testing
 
@@ -101,14 +96,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Menubar · radix-ui/react-menubar: [0.93, 0.50] radius: 8, color: #1a7f37
-    Menubar · bits-ui: [0.43, 0.41]
-    RovingFocusGroup: [0.22, 0.14]
-    ToggleGroup: [0.21, 0.48]
-    ToolbarToggleGroup: [0.21, 0.42]
-    ComboboxPopup: [0.19, 0.37]
+    Menubar · bits-ui: [0.43, 0.38]
+    RovingFocusGroup: [0.22, 0.11]
+    ToggleGroup: [0.21, 0.46]
+    ToolbarToggleGroup: [0.21, 0.40]
+    ComboboxPopup: [0.19, 0.36]
     FilterDropdownList: [0.18, 0.34]
-    MenuFilterList: [0.18, 0.55]
-    ContextMenuContent: [0.17, 0.39]
+    MenuFilterList: [0.18, 0.53]
+    ContextMenuContent: [0.17, 0.37]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -119,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) | @radix-ui/react-roving-focus | React | 55.2 | Both can react to focus, take focus, be pressed and show content. | Not found in RovingFocusGroup: what it is for. |
 | [ToggleGroup](radix-ui-react-toggle-group-togglegroup.md) | @radix-ui/react-toggle-group | React | 76.0 | Both can react to focus, take focus, be pressed and show content. | This one is a menu bar and ToggleGroup is a toolbar. Only ToggleGroup can appear only sometimes. |
 | [ToolbarToggleGroup](radix-ui-react-toolbar-toolbartogglegroup.md) | @radix-ui/react-toolbar | React | 72.4 | Both can react to focus, take focus, be pressed and show content. | This one is a menu bar and ToolbarToggleGroup is a toolbar. Only ToolbarToggleGroup can appear only sometimes. |
-| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 69.2 | Both can react to focus, take focus, be pressed and show content. | Only ComboboxPopup can appear only sometimes, and has text that can carry a label. Not found in ComboboxPopup: what it is for. |
-| [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) | @base-ui/react | React | 67.5 | Both can react to focus, take focus, be pressed and show content. | Only FilterDropdownList can react to hover. Not found in FilterDropdownList: what it is for. |
+| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 70.2 | Both can react to focus, take focus, be pressed and show content. | Only ComboboxPopup can appear only sometimes, and has text that can carry a label. Not found in ComboboxPopup: what it is for. |
+| [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) | @base-ui/react | React | 68.6 | Both can react to focus, take focus, be pressed and show content. | Only FilterDropdownList can react to hover. Not found in FilterDropdownList: what it is for. |
 | [MenuFilterList](../mui-base-ui/base-ui-react-menufilterlist.md) | @base-ui/react | React | 80.1 | Both can react to focus, take focus, be pressed and show content. | This one is a menu bar and MenuFilterList is a menu. Only MenuFilterList can react to hover. |
 | [ContextMenuContent](radix-ui-react-context-menu-contextmenucontent.md) | @radix-ui/react-context-menu | React | 70.7 | Both can react to focus, take focus, be pressed and show content. | Only ContextMenuContent can respond to keys and appear only sometimes. Not found in ContextMenuContent: what it is for. |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabsDemo
@@ -102,7 +102,7 @@ quadrantChart
     TabsDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     Error: [0.11, 0.58]
     ExpandedFullScreenSearchBar: [0.10, 0.91]
-    ComboboxPopup: [0.09, 0.69]
+    ComboboxPopup: [0.09, 0.71]
     SwitchUIView: [0.09, 0.58]
     Toast: [0.09, 0.79]
     Menu.SubmenuTrigger: [0.09, 0.87]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Error](../vercel-next-js/next-error.md) | next | React | 62.3 | Both have a heading. | Only Error can work in a form and appear only sometimes, and has a heading that can show content. Not found in either: what it is for. |
 | [ExpandedFullScreenSearchBar](../compose-material3/material3-expandedfullscreensearchbar.md) | material3 | Jetpack Compose | 81.9 | Both have a separator. | Only ExpandedFullScreenSearchBar can react to focus and appear elsewhere on the page, and has room for content. Not found in either: what it is for. |
-| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 69.2 | Both have text. | Only ComboboxPopup has text that can take focus, carry a label and be pressed. Not found in either: what it is for. |
+| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 70.2 | Both have text. | Only ComboboxPopup has text that can take focus, carry a label and be pressed. Not found in either: what it is for. |
 | [SwitchUIView](../rhodist-pilot-spark-ios/spark-switchuiview.md) | Spark | UIKit | 62.2 | Both have text. | Only SwitchUIView can take drag and drop and describe its value in words, and has an image that can show an image or media. Not found in either: what it is for. |
 | [Toast](../rhodist-pilot-spark-web/spark-ui-components-toast.md) | @spark-ui/components | React | 74.8 | Both have a heading and text. | Only Toast has a button that can be hidden and react to focus, and has a heading that can show content. Not found in either: what it is for. |
 | [Menu.SubmenuTrigger](../rhodist-pilot-spark-web/spark-ui-components-menu-submenutrigger.md) | @spark-ui/components | React | 80.0 | Both have text. | Only Menu.SubmenuTrigger can control another part, react to focus and respond to keys. Not found in either: what it is for. |

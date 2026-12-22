@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CommandList
@@ -103,8 +103,8 @@ quadrantChart
     ListboxOptions: [0.35, 0.82]
     RefOptionList · rc-component/tree-select: [0.31, 0.67]
     RefOptionList · rc-component/select: [0.31, 0.57]
-    SelectList: [0.30, 0.80]
-    ComboboxGroup: [0.26, 0.75]
+    SelectList: [0.30, 0.82]
+    ComboboxGroup: [0.26, 0.77]
     SelectContent · rc-component/select: [0.26, 0.74]
 ```
 
@@ -117,6 +117,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ListboxOptions](../rhodist-pilot-headlessui/headlessui-vue-listboxoptions.md) | @headlessui/vue | Vue | 82.1 | Both are list boxes. Both have a list box that can carry a label and show content. | Only this one can appear only sometimes, and has room for content in a list box and room for content. Only ListboxOptions has a list box that can track an active item, run in a set direction and respond to keys. |
 | [RefOptionList · @rc-component/tree-select](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) | @rc-component/tree-select | React | 72.7 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one has a list box that can carry a label, and has room for content in a list box. Only RefOptionList · @rc-component/tree-select has text that can announce changes and show content, and has a list box that can be pressed. |
 | [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both are list boxes. Both can carry a label and appear only sometimes, and have a list box that can show content. | Only RefOptionList · @rc-component/select can be selected, has a list box that can be pressed, and has a group that can carry a label. |
-| [SelectList](../mui-base-ui/base-ui-react-selectlist.md) | @base-ui/react | React | 81.0 | Both are list boxes. Both have a list box that can show content. | Only this one can appear only sometimes, has a list box that can carry a label, and has room for content in a list box. Only SelectList has a list box that can be read-only, scroll and take several choices. |
-| [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) | @base-ui/react | React | 78.0 | Both can carry a label, appear only sometimes and show content. | Only this one has room for content in a list box. Not found in ComboboxGroup: what it is for. |
+| [SelectList](../mui-base-ui/base-ui-react-selectlist.md) | @base-ui/react | React | 82.2 | Both are list boxes. Both have a list box that can show content. | Only this one can appear only sometimes, has a list box that can carry a label, and has room for content in a list box. Only SelectList has a list box that can be read-only, scroll and take several choices. |
+| [ComboboxGroup](../mui-base-ui/base-ui-react-comboboxgroup.md) | @base-ui/react | React | 79.0 | Both can carry a label, appear only sometimes and show content. | Only this one has room for content in a list box. Not found in ComboboxGroup: what it is for. |
 | [SelectContent · @rc-component/select](../react-component-select/rc-component-select-selectcontent.md) | @rc-component/select | React | 77.4 | Both can carry a label, appear only sometimes and show content. | Not found in SelectContent · @rc-component/select: what it is for. |

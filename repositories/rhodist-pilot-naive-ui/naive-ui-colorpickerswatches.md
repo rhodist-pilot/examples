@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ColorPickerSwatches
@@ -89,7 +89,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ColorPickerSwatches: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxChipRemove: [0.25, 0.95]
+    ComboboxChipRemove: [0.25, 0.97]
     SliderThumb: [0.23, 0.63]
     TableBodyRowRenderer: [0.23, 0.39]
     CollapsePanel: [0.22, 0.70]
@@ -103,7 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 85.7 | Both can respond to keys, take focus and be pressed. | Only this one can appear only sometimes. Only ComboboxChipRemove has a button that can show content. Not found in this one: what it is for. |
+| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 87.2 | Both can respond to keys, take focus and be pressed. | Only this one can appear only sometimes. Only ComboboxChipRemove has a button that can show content. Not found in this one: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus and appear only sometimes. | Only this one can be pressed. Only SliderThumb has text that can show content, and has room for content in text. Not found in either: what it is for. |
 | [TableBodyRowRenderer](../rhodist-pilot-spark-web/spark-ui-components-tablebodyrowrenderer.md) | @spark-ui/components | React | 52.3 | Both can respond to keys, take focus, be pressed and appear only sometimes. | Only TableBodyRowRenderer has a cell that can show content, has text that can show content, and has text in a cell. Not found in this one: what it is for. |
 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) | @rc-component/collapse | React | 70.7 | Both can respond to keys, take focus, be pressed and appear only sometimes. | Only CollapsePanel has text that can show content. Not found in either: what it is for. |

@@ -18,7 +18,7 @@ very similar components:
   - Breadcrumb · @spark-ui/components
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Breadcrumb
@@ -69,11 +69,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Breadcrumb · naive-ui: [0.93, 0.50] radius: 8, color: #1a7f37
-    Breadcrumb · spark-ui/components: [0.82, 0.52]
+    Breadcrumb · spark-ui/components: [0.82, 0.54]
     Pagination: [0.52, 0.60]
     ProgressTracker: [0.52, 0.66]
     NavigationMenu · bits-ui: [0.44, 0.44]
-    NavigationMenu · radix-ui/react-navigation-menu: [0.43, 0.52]
+    NavigationMenu · radix-ui/react-navigation-menu: [0.43, 0.54]
     WaStepper: [0.43, 0.50]
     WaBreadcrumb: [0.37, 0.45]
     Breadcrumb · antd: [0.35, 0.56]
@@ -83,11 +83,11 @@ The most similar is Breadcrumb · @spark-ui/components. Further right is more si
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Breadcrumb · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb.md) | @spark-ui/components | React | 77.4 | Both are navigations. Both have a navigation that can carry a label, have a list that can show content, and have a list in a navigation. | Only this one has room for content in a list. |
+| [Breadcrumb · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb.md) | @spark-ui/components | React | 78.2 | Both are navigations. Both have a navigation that can carry a label, have a list that can show content, and have a list in a navigation. | Only this one has room for content in a list. |
 | [Pagination](../rhodist-pilot-spark-web/spark-ui-components-pagination.md) | @spark-ui/components | React | 82.1 | Both are navigations. Both have a list that can show content, and have a list in a navigation, room for content in a list and a navigation. | Only this one has a navigation that can carry a label. |
 | [ProgressTracker](../rhodist-pilot-spark-web/spark-ui-components-progresstracker.md) | @spark-ui/components | React | 85.7 | Both are navigations. Both have a list that can show content, and have a list in a navigation, room for content in a list and a navigation. | Only this one has a navigation that can carry a label. |
 | [NavigationMenu · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenu.md) | bits-ui | Svelte | 72.4 | Both are navigations. Both can show content, and have a navigation that can carry a label. | Only this one has a list that can show content, and has a list in a navigation and room for content in a list. Only NavigationMenu · bits-ui can appear only sometimes, has a navigation that can show content, and has room for content in a navigation. |
-| [NavigationMenu · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 76.9 | Both are navigations. Both can show content, and have a navigation that can carry a label. | Only this one has a list that can show content, and has a list in a navigation and room for content in a list. Only NavigationMenu · @radix-ui/react-navigation-menu can appear elsewhere on the page, and has a navigation that can show content. |
+| [NavigationMenu · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 78.2 | Both are navigations. Both can show content, and have a navigation that can carry a label. | Only this one has a list that can show content, and has a list in a navigation and room for content in a list. Only NavigationMenu · @radix-ui/react-navigation-menu can appear elsewhere on the page, and has a navigation that can show content. |
 | [WaStepper](../rhodist-pilot-webawesome/awesome-me-webawesome-wastepper.md) | @awesome.me/webawesome | Lit | 75.9 | Both are navigations. Both have a navigation that can carry a label, have a list that can show content, and have a list in a navigation and room for content in a list. | Only WaStepper has a navigation that can be pressed, and has a group that can be pressed and carry a label. |
 | [WaBreadcrumb](../rhodist-pilot-webawesome/awesome-me-webawesome-wabreadcrumb.md) | @awesome.me/webawesome | Lit | 73.0 | Both are navigations. Both can show content, and have a navigation that can carry a label. | Only this one has a list that can show content, and has a list in a navigation and room for content in a list. Only WaBreadcrumb has a navigation that can show content, and has text that can be hidden and show content. |
 | [Breadcrumb · antd](../rhodist-pilot-ant-design/antd-breadcrumb.md) | antd | React | 79.8 | Both are navigations. Both have a list that can show content, and have a list in a navigation, room for content in a list and a navigation. | Only this one has a navigation that can carry a label. Only Breadcrumb · antd has a list item that can show content, has text that can show content, and has room for content in a list item. |

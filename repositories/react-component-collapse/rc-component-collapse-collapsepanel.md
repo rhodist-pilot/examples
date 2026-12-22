@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CollapsePanel
@@ -94,8 +94,8 @@ quadrantChart
     CollapsePanel: [0.93, 0.50] radius: 8, color: #1a7f37
     SliderThumb: [0.44, 0.43]
     RovingFocusGroupItem: [0.41, 0.42]
-    ToolbarButton: [0.41, 0.58]
-    ToolbarLink: [0.35, 0.58]
+    ToolbarButton: [0.41, 0.59]
+    ToolbarLink: [0.35, 0.59]
     ToggleGroupItem: [0.33, 0.59]
     ToolbarToggleItem: [0.33, 0.53]
     ListItem: [0.29, 0.42]
@@ -108,8 +108,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have text that can respond to keys, take focus and show content. | Only this one has text that can be pressed. Not found in either: what it is for. |
 | [RovingFocusGroupItem](../rhodist-pilot-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only RovingFocusGroupItem has text that can react to focus. Not found in either: what it is for. |
-| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToolbarButton has text that can react to focus. Not found in this one: what it is for. |
-| [ToolbarLink](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 75.5 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToolbarLink has text that can react to focus, and has a link that can go somewhere. Not found in this one: what it is for. |
+| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToolbarButton has text that can react to focus. Not found in this one: what it is for. |
+| [ToolbarLink](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToolbarLink has text that can react to focus, and has a link that can go somewhere. Not found in this one: what it is for. |
 | [ToggleGroupItem](../rhodist-pilot-primitives/radix-ui-react-toggle-group-togglegroupitem.md) | @radix-ui/react-toggle-group | React | 76.3 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToggleGroupItem has a button that can stay pressed, and has text that can react to focus. Not found in either: what it is for. |
 | [ToolbarToggleItem](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) | @radix-ui/react-toolbar | React | 72.4 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToolbarToggleItem has a button that can stay pressed, and has text that can react to focus. Not found in this one: what it is for. |
 | [ListItem](../rhodist-pilot-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.6 | Both have text that can respond to keys, take focus, be pressed and show content. | Only ListItem has a link that can carry a label and open somewhere else, and has text that can carry a label. Not found in either: what it is for. |

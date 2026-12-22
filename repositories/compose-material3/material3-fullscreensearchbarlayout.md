@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FullScreenSearchBarLayout
@@ -93,11 +93,11 @@ quadrantChart
     DockedSearchBar: [0.56, 0.71]
     Composite: [0.51, 0.79]
     Field: [0.51, 0.61]
-    FloatingOverlay: [0.51, 0.88]
+    FloatingOverlay: [0.51, 0.90]
     FormFieldsProvider: [0.51, 0.45]
-    NavigationMenuSub: [0.51, 0.58]
+    NavigationMenuSub: [0.51, 0.61]
     PortalGroup: [0.51, 0.59]
-    SelectLabel: [0.51, 0.50]
+    SelectLabel: [0.51, 0.51]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -107,11 +107,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DockedSearchBar](material3-dockedsearchbar.md) | material3 | Jetpack Compose | 79.6 | Both can appear elsewhere on the page and show content, and have a separator and room for content. | Not found in this one: what it is for. |
 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) | @floating-ui/react | React | 84.0 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in Composite: what it is for and what it is made of. |
 | [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 73.2 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in Field: what it is for and what it is made of. |
-| [FloatingOverlay](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) | @floating-ui/react | React | 89.3 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in FloatingOverlay: what it is for and what it is made of. |
+| [FloatingOverlay](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) | @floating-ui/react | React | 90.4 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in FloatingOverlay: what it is for and what it is made of. |
 | [FormFieldsProvider](../rhodist-pilot-headlessui/headlessui-react-formfieldsprovider.md) | @headlessui/react | React | 63.8 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in FormFieldsProvider: what it is for and what it is made of. |
-| [NavigationMenuSub](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenusub.md) | @radix-ui/react-navigation-menu | React | 71.8 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in NavigationMenuSub: what it is for and what it is made of. |
+| [NavigationMenuSub](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenusub.md) | @radix-ui/react-navigation-menu | React | 73.3 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in NavigationMenuSub: what it is for and what it is made of. |
 | [PortalGroup](../rhodist-pilot-headlessui/headlessui-react-portalgroup.md) | @headlessui/react | React | 71.9 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in PortalGroup: what it is for and what it is made of. |
-| [SelectLabel](../rhodist-pilot-primitives/radix-ui-react-select-selectlabel.md) | @radix-ui/react-select | React | 66.5 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in SelectLabel: what it is for and what it is made of. |
+| [SelectLabel](../rhodist-pilot-primitives/radix-ui-react-select-selectlabel.md) | @radix-ui/react-select | React | 67.5 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for. Not found in SelectLabel: what it is for and what it is made of. |
 
 ## What could not be checked
 

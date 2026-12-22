@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabNavList
@@ -106,7 +106,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TabNavList: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabsList · radix-ui/react-tabs: [0.40, 0.67]
+    TabsList · radix-ui/react-tabs: [0.40, 0.68]
     TabsList · bits-ui: [0.39, 0.43]
     TabList · headlessui/vue: [0.39, 0.75]
     TabList · acme/react: [0.38, 0.39]
@@ -120,7 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 78.8 | Both are tab lists. Both can be pressed and show content, and have a tab list that can run in a set direction. | Only this one has a tab list that can respond to keys, has a button that can carry a label, and has a button in a tab list. Only TabsList · @radix-ui/react-tabs can react to focus and take focus, and has a tab list that can show content. |
+| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 79.6 | Both are tab lists. Both can be pressed and show content, and have a tab list that can run in a set direction. | Only this one has a tab list that can respond to keys, has a button that can carry a label, and has a button in a tab list. Only TabsList · @radix-ui/react-tabs can react to focus and take focus, and has a tab list that can show content. |
 | [TabsList · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabslist.md) | bits-ui | Svelte | 64.5 | Both are tab lists. Both can appear only sometimes and show content, and have a tab list that can run in a set direction. | Only this one has a tab list that can respond to keys, and has a button that can carry a label and show content. Only TabsList · bits-ui has a tab list that can show content, and has room for content. |
 | [TabList · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tablist.md) | @headlessui/vue | Vue | 83.6 | Both are tab lists. Both can show content, and have a tab list that can run in a set direction. | Only this one has a tab list that can respond to keys, and has a button that can carry a label and show content. Only TabList · @headlessui/vue has a tab list that can show content. |
 | [TabList · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tablist.md) | @acme/react | React | 62.1 | Both are tab lists. Both can carry a label and show content, and have a tab list that can respond to keys. | Only this one has a tab list that can run in a set direction, and has a button that can carry a label and show content. Only TabList · @acme/react has a tab list that can carry a label and show content. |

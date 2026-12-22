@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A
@@ -101,7 +101,7 @@ quadrantChart
     Menu.LinkItem: [0.59, 0.84]
     Anchor.Link: [0.58, 0.72]
     Breadcrumb.Link: [0.58, 0.76]
-    Link: [0.56, 0.38]
+    Link: [0.56, 0.40]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -115,4 +115,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Menu.LinkItem](../rhodist-pilot-spark-web/spark-ui-components-menu-linkitem.md) | @spark-ui/components | React | 84.1 | Both are links. Both can show content, and have a link that can open somewhere else and go somewhere. | Only this one has a link that can show content, and has room for content in a link. Only Menu.LinkItem has text that can show content, and has an icon in a link and text in a link. |
 | [Anchor.Link](../rhodist-pilot-ant-design/antd-anchor-link.md) | antd | React | 76.5 | Both are links. Both have a link that can open somewhere else, show content and go somewhere. | Only this one has room for content in a link. Only Anchor.Link can appear only sometimes, and has a link that can carry a label and be pressed. |
 | [Breadcrumb.Link](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-link.md) | @spark-ui/components | React | 79.4 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a link that can open somewhere else. |
-| [Link](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can open somewhere else, and has room for content in a link. |
+| [Link](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can open somewhere else, and has room for content in a link. |

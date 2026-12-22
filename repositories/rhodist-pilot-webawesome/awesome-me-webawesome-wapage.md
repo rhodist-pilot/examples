@@ -32,7 +32,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaPage
@@ -127,7 +127,7 @@ quadrantChart
     Breadcrumb.Link: [0.46, 0.76]
     TextLink: [0.45, 0.83]
     Anchor.Link: [0.42, 0.71]
-    HoverCardTrigger: [0.41, 0.59]
+    HoverCardTrigger: [0.41, 0.60]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -141,4 +141,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Breadcrumb.Link](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-link.md) | @spark-ui/components | React | 79.4 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a navigation that can work in a form, and has a link that can be pressed. |
 | [TextLink](../rhodist-pilot-spark-web/spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a navigation that can work in a form and show content, and has a link that can be pressed. |
 | [Anchor.Link](../rhodist-pilot-ant-design/antd-anchor-link.md) | antd | React | 76.5 | Both are links. Both have a link that can be pressed, show content and go somewhere. | Only this one has a navigation that can work in a form and show content, and has room for content in a link. Only Anchor.Link can appear only sometimes, and has a link that can carry a label and open somewhere else. |
-| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.0 | Both are links. Both have a link that can be pressed, show content and go somewhere. | Only this one has a navigation that can work in a form and show content, and has room for content in a link. Only HoverCardTrigger can appear only sometimes, and has a link that can react to focus and react to hover. |
+| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both are links. Both have a link that can be pressed, show content and go somewhere. | Only this one has a navigation that can work in a form and show content, and has room for content in a link. Only HoverCardTrigger can appear only sometimes, and has a link that can react to focus and react to hover. |

@@ -5,10 +5,9 @@ source: field/error/FieldError.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 76.97
+score: 78.07
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -18,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FieldError
@@ -33,7 +32,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title FieldError
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["FieldError"]{1.0000, 0.8000, 0.4571, 0.8572, 0.7792, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["FieldError"]{1.0000, 0.8000, 0.4571, 0.8572, 0.7792, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -51,10 +50,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: id. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Code Quality
 
@@ -82,14 +77,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FieldError: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yRadioGroup: [0.32, 0.13]
-    Accordion: [0.32, 0.25]
-    AccordionContent: [0.32, 0.35]
-    AccordionDemoTransitions: [0.32, 0.12]
-    AccordionItem: [0.32, 0.36]
-    AccordionMountAnimationTest: [0.32, 0.42]
-    AccordionMultiTest: [0.32, 0.44]
-    AccordionSingleForceMountTest: [0.32, 0.42]
+    A11yRadioGroup: [0.32, 0.11]
+    Accordion: [0.32, 0.24]
+    AccordionContent: [0.32, 0.33]
+    AccordionDemoTransitions: [0.32, 0.10]
+    AccordionItem: [0.32, 0.34]
+    AccordionMountAnimationTest: [0.32, 0.40]
+    AccordionMultiTest: [0.32, 0.42]
+    AccordionSingleForceMountTest: [0.32, 0.40]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

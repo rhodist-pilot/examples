@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SparkAwarenessCard
@@ -88,7 +88,7 @@ quadrantChart
     FocusSentinel: [0.46, 0.39]
     TabGroup: [0.46, 0.46]
     SliderHandleUIControlDeprecated: [0.46, 0.40]
-    ToastClose: [0.42, 0.27]
+    ToastClose: [0.42, 0.29]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -102,4 +102,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FocusSentinel](../rhodist-pilot-headlessui/headlessui-vue-focussentinel.md) | @headlessui/vue | Vue | 74.4 | Both can be hidden and appear only sometimes, and have a button that can be pressed. | Only this one can appear elsewhere on the page. Only FocusSentinel can show content. Not found in this one: what it is for. Not found in FocusSentinel: what it is made of. |
 | [TabGroup](../rhodist-pilot-headlessui/headlessui-vue-tabgroup.md) | @headlessui/vue | Vue | 78.8 | Both can be hidden and appear only sometimes, and have a button that can be pressed. | Only this one can appear elsewhere on the page. Only TabGroup can show content. Not found in this one: what it is for. Not found in TabGroup: what it is made of. |
 | [SliderHandleUIControlDeprecated](spark-sliderhandleuicontroldeprecated.md) | Spark | UIKit | 75.4 | Both can be hidden, and have a button that can be pressed. | Only this one can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for. |
-| [ToastClose](../rhodist-pilot-primitives/radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 67.3 | Both can appear elsewhere on the page, and have a button that can be pressed. | Only this one can be hidden and appear only sometimes. Only ToastClose has a button that can show content. Not found in either: what it is for. |
+| [ToastClose](../rhodist-pilot-primitives/radix-ui-react-toast-toastclose.md) | @radix-ui/react-toast | React | 68.6 | Both can appear elsewhere on the page, and have a button that can be pressed. | Only this one can be hidden and appear only sometimes. Only ToastClose has a button that can show content. Not found in either: what it is for. |

@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Home
@@ -101,13 +101,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Home: [0.93, 0.50] radius: 8, color: #1a7f37
     FooterCol: [0.69, 0.65]
-    AccordionHeader · base-ui/react: [0.66, 0.90]
-    AccordionHeader · radix-ui/react-accordion: [0.66, 0.75]
+    AccordionHeader · base-ui/react: [0.66, 0.92]
+    AccordionHeader · radix-ui/react-accordion: [0.66, 0.76]
     AlertDialog.Title: [0.66, 0.79]
     AlertDialogTitle: [0.66, 0.77]
     Dialog.Title: [0.66, 0.79]
-    DialogTitle · base-ui/react: [0.66, 0.87]
-    DialogTitle · radix-ui/react-dialog: [0.66, 0.77]
+    DialogTitle · base-ui/react: [0.66, 0.89]
+    DialogTitle · radix-ui/react-dialog: [0.66, 0.79]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -115,10 +115,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [FooterCol](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-footercol.md) | ng-zorro-antd | Angular | 66.3 | Both are headings. Both have a heading that can show content, and have room for content. | Only this one can appear only sometimes. |
-| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 81.3 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
-| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.0 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
+| [AccordionHeader · @base-ui/react](../mui-base-ui/base-ui-react-accordionheader.md) | @base-ui/react | React | 82.3 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
+| [AccordionHeader · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionheader.md) | @radix-ui/react-accordion | React | 72.9 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
 | [AlertDialog.Title](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
 | [AlertDialogTitle](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtitle.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
 | [Dialog.Title](../rhodist-pilot-spark-web/spark-ui-components-dialog-title.md) | @spark-ui/components | React | 74.6 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
-| [DialogTitle · @base-ui/react](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 79.2 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
-| [DialogTitle · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 73.2 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
+| [DialogTitle · @base-ui/react](../mui-base-ui/base-ui-react-dialogtitle.md) | @base-ui/react | React | 80.3 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |
+| [DialogTitle · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtitle.md) | @radix-ui/react-dialog | React | 74.2 | Both are headings. Both have a heading that can show content. | Only this one can appear only sometimes, and has room for content. |

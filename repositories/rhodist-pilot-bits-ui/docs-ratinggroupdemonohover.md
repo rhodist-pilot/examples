@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RatingGroupDemoNoHover
@@ -113,7 +113,7 @@ quadrantChart
     Card: [0.49, 0.97]
     NzCard: [0.49, 0.79]
     AccordionDemo: [0.49, 0.50]
-    AvatarFallback: [0.49, 0.79]
+    AvatarFallback: [0.49, 0.81]
     BackgroundColorPreview: [0.49, 0.42]
 ```
 
@@ -127,5 +127,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Card](../rhodist-pilot-ant-design/antd-card.md) | antd | React | 84.0 | Both can appear only sometimes, have text that can show content, and have a heading. | Only Card has text in a list item, a list item in a list and a list. Not found in either: what it is for. |
 | [NzCard](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcard.md) | ng-zorro-antd | Angular | 71.5 | Both can appear only sometimes, have text that can show content, and have a heading. | Only NzCard has text in a list item, a list item in a list and a list. Not found in either: what it is for. |
 | [AccordionDemo](docs-accordiondemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text that can show content. | Only this one has a heading. Not found in either: what it is for. |
-| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 71.5 | Both can appear only sometimes, and have text that can show content. | Only this one has a heading. Not found in this one: what it is for. |
+| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 72.5 | Both can appear only sometimes, and have text that can show content. | Only this one has a heading. Not found in this one: what it is for. |
 | [BackgroundColorPreview](../rhodist-pilot-spark-web/spark-backgroundcolorpreview.md) | spark | React | 49.4 | Both can appear only sometimes, and have text that can show content. | Only this one has a heading. Not found in either: what it is for. |

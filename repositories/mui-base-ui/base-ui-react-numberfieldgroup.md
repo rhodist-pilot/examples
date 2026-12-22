@@ -5,10 +5,9 @@ source: number-field/group/NumberFieldGroup.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 83.65
+score: 84.62
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - null tolerance
@@ -23,7 +22,7 @@ very similar components:
   - MenuRadioGroup
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NumberFieldGroup
@@ -38,7 +37,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title NumberFieldGroup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["NumberFieldGroup"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["NumberFieldGroup"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -55,10 +54,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -83,12 +78,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NumberFieldGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuGroup: [0.75, 0.28]
-    ContextMenuRadioGroup: [0.75, 0.28]
-    DropdownMenuGroup: [0.75, 0.30]
-    DropdownMenuRadioGroup: [0.75, 0.30]
-    MenubarGroup: [0.75, 0.27]
-    MenubarRadioGroup: [0.75, 0.27]
+    ContextMenuGroup: [0.75, 0.27]
+    ContextMenuRadioGroup: [0.75, 0.27]
+    DropdownMenuGroup: [0.75, 0.29]
+    DropdownMenuRadioGroup: [0.75, 0.29]
+    MenubarGroup: [0.75, 0.25]
+    MenubarRadioGroup: [0.75, 0.25]
     MenuGroup: [0.75, 0.10]
     MenuRadioGroup: [0.75, 0.03]
 ```
@@ -103,7 +98,7 @@ The most similar is ContextMenuGroup. Further right is more similar; higher scor
 | [DropdownMenuRadioGroup](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuradiogroup.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both are groups. Both have a group that can show content. | — |
 | [MenubarGroup](../rhodist-pilot-primitives/radix-ui-react-menubar-menubargroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | — |
 | [MenubarRadioGroup](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarradiogroup.md) | @radix-ui/react-menubar | React | 69.8 | Both are groups. Both have a group that can show content. | — |
-| [MenuGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 59.9 | Both are groups. Both have a group that can show content. | — |
+| [MenuGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menugroup.md) | @radix-ui/react-menu | React | 60.7 | Both are groups. Both have a group that can show content. | — |
 | [MenuRadioGroup](../rhodist-pilot-primitives/radix-ui-react-menu-menuradiogroup.md) | @radix-ui/react-menu | React | 51.9 | Both are groups. Both have a group that can show content. | — |
 
 ## What could not be checked

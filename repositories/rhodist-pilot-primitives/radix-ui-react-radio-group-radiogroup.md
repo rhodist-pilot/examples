@@ -5,10 +5,9 @@ source: packages/react/radio-group/src/radio-group.tsx
 framework: React
 written or installed: written
 owner: none
-score: 80.42
+score: 81.76
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few inputs
   - few runtime dependencies
@@ -22,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.5.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RadioGroup
@@ -37,7 +36,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title RadioGroup
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RadioGroup"]{1.0000, 1.0000, 0.8857, 0.0714, 0.8615, 0.5715, 1.0000, 1.0000, 0.4545, 0.7500, 1.0000}
+  curve c["RadioGroup"]{1.0000, 1.0000, 0.8857, 0.0714, 0.8615, 0.5715, 1.0000, 1.0000, 0.4545, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -62,10 +61,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### Performance
 
 - **Runtime dependencies.** The component declares 9 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Testing
 
@@ -93,14 +88,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RadioGroup · radix-ui/react-radio-group: [0.93, 0.50] radius: 8, color: #1a7f37
-    RadioGroup · bits-ui: [0.40, 0.39]
-    TypedSegmented: [0.37, 0.44]
-    SegmentedControl: [0.35, 0.61]
-    WaRadioGroup: [0.35, 0.40]
-    RadioGroup · headlessui/vue: [0.32, 0.53]
-    Rating: [0.27, 0.44]
-    NzSegmented: [0.26, 0.41]
-    ToggleGroup: [0.24, 0.43]
+    RadioGroup · bits-ui: [0.40, 0.37]
+    TypedSegmented: [0.37, 0.42]
+    SegmentedControl: [0.35, 0.59]
+    WaRadioGroup: [0.35, 0.38]
+    RadioGroup · headlessui/vue: [0.32, 0.51]
+    Rating: [0.27, 0.41]
+    NzSegmented: [0.26, 0.39]
+    ToggleGroup: [0.24, 0.40]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

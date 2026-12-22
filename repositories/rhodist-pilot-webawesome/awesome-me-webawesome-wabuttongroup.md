@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaButtonGroup
@@ -85,13 +85,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    FilterDropdownList: [0.17, 0.37]
+    FilterDropdownList: [0.17, 0.39]
     MenuFilterList: [0.17, 0.58]
     WaToastItem: [0.17, 0.46]
     Tooltip: [0.17, 0.48]
     PopoverButton: [0.16, 0.58]
     TabGroup: [0.16, 0.58]
-    HoverCardTrigger: [0.15, 0.40]
+    HoverCardTrigger: [0.15, 0.41]
     FocusSentinel: [0.15, 0.32]
 ```
 
@@ -99,11 +99,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) | @base-ui/react | React | 67.5 | Both can react to focus, react to hover and show content. | Only FilterDropdownList can take focus and be pressed. Not found in either: what it is for. |
+| [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) | @base-ui/react | React | 68.6 | Both can react to focus, react to hover and show content. | Only FilterDropdownList can take focus and be pressed. Not found in either: what it is for. |
 | [MenuFilterList](../mui-base-ui/base-ui-react-menufilterlist.md) | @base-ui/react | React | 80.1 | Both can react to focus, react to hover and show content. | Only MenuFilterList can take focus and be pressed. Not found in this one: what it is for. |
 | [WaToastItem](awesome-me-webawesome-watoastitem.md) | @awesome.me/webawesome | Lit | 72.6 | Both can react to focus, react to hover and show content. | Only WaToastItem has a button that can carry a label and be pressed. Not found in either: what it is for. |
 | [Tooltip](../rhodist-pilot-acme-design-system/acme-react-tooltip.md) | @acme/react | React | 73.7 | Both can react to focus, react to hover and show content. | Only Tooltip can appear only sometimes, has text that can carry a description, and has a tooltip in text. Not found in this one: what it is for. |
 | [PopoverButton](../rhodist-pilot-headlessui/headlessui-vue-popoverbutton.md) | @headlessui/vue | Vue | 79.9 | Both can react to focus and show content. | Only this one can react to hover. Only PopoverButton can be hidden and appear only sometimes. Not found in this one: what it is for. Not found in PopoverButton: what it is made of. |
 | [TabGroup](../rhodist-pilot-headlessui/headlessui-react-tabgroup.md) | @headlessui/react | React | 80.0 | Both can react to focus and show content. | Only this one can react to hover. Only TabGroup can appear only sometimes. Not found in this one: what it is for. |
-| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.0 | Both can react to focus, react to hover and show content. | Only HoverCardTrigger can appear only sometimes, and has a link that can be pressed and go somewhere. Not found in this one: what it is for. |
+| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both can react to focus, react to hover and show content. | Only HoverCardTrigger can appear only sometimes, and has a link that can be pressed and go somewhere. Not found in this one: what it is for. |
 | [FocusSentinel](../rhodist-pilot-headlessui/headlessui-react-focussentinel.md) | @headlessui/react | React | 64.3 | Both can react to focus. | Only this one can react to hover and show content. Only FocusSentinel can appear only sometimes. Not found in this one: what it is for. |

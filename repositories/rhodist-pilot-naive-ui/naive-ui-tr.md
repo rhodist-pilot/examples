@@ -18,7 +18,7 @@ very similar components:
   - Tr · docs
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Tr
@@ -71,7 +71,7 @@ quadrantChart
     CdkFooterRow: [0.74, 0.56]
     CdkHeaderRow: [0.74, 0.56]
     CdkRow: [0.74, 0.56]
-    ComboboxRow: [0.74, 0.69]
+    ComboboxRow: [0.74, 0.71]
     CalendarGridRow: [0.72, 0.30]
     Descriptions: [0.45, 0.40]
 ```
@@ -85,7 +85,7 @@ The most similar is TableRow. Further right is more similar; higher scores more 
 | [CdkFooterRow](../angular-components/angular-cdk-cdkfooterrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | Only this one has room for content in a row. |
 | [CdkHeaderRow](../angular-components/angular-cdk-cdkheaderrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | Only this one has room for content in a row. |
 | [CdkRow](../angular-components/angular-cdk-cdkrow.md) | @angular/cdk | Angular | 76.2 | Both are rows. Both have a row that can show content. | Only this one has room for content in a row. |
-| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 84.0 | Both are rows. Both have a row that can show content. | Only this one has room for content in a row. |
+| [ComboboxRow](../mui-base-ui/base-ui-react-comboboxrow.md) | @base-ui/react | React | 85.0 | Both are rows. Both have a row that can show content. | Only this one has room for content in a row. |
 | [CalendarGridRow](../rhodist-pilot-bits-ui/bits-ui-calendargridrow.md) | bits-ui | Svelte | 60.2 | Both are rows. Both have a row that can show content, and have room for content in a row. | Only CalendarGridRow can appear only sometimes, and has room for content. |
 | [Descriptions](naive-ui-descriptions.md) | naive-ui | Vue | 66.3 | Both have a row that can show content. | This one is a row and Descriptions is a table. Only this one has room for content in a row. Only Descriptions has a cell in a row, a row group in a table and a row in a row group. |
 

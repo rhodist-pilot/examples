@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Row
@@ -105,12 +105,12 @@ quadrantChart
     Row: [0.93, 0.50] radius: 8, color: #1a7f37
     Descriptions: [0.48, 0.65]
     AccordionDemo: [0.45, 0.20]
-    AvatarFallback: [0.45, 0.49]
+    AvatarFallback: [0.45, 0.50]
     BackgroundColorPreview: [0.45, 0.12]
     BitsConfigDirectionTest: [0.45, 0.46]
     Cell · rc-component/table: [0.45, 0.43]
     Cell · antd: [0.45, 0.54]
-    CheckboxIndicator: [0.45, 0.69]
+    CheckboxIndicator: [0.45, 0.71]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -119,12 +119,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Descriptions](antd-descriptions.md) | antd | React | 81.7 | Both can appear only sometimes, have text that can show content, and have text in a row and a row. | This one is a row and Descriptions is a table. Only Descriptions has a row group in a table and a row in a row group. |
 | [AccordionDemo](../rhodist-pilot-bits-ui/docs-accordiondemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text that can show content. | Only this one has text in a row and a row. Only AccordionDemo has text. Not found in AccordionDemo: what it is for. |
-| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 71.5 | Both can appear only sometimes, and have text that can show content. | This one is a row and AvatarFallback is text. Only this one has text in a row. |
+| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 72.5 | Both can appear only sometimes, and have text that can show content. | This one is a row and AvatarFallback is text. Only this one has text in a row. |
 | [BackgroundColorPreview](../rhodist-pilot-spark-web/spark-backgroundcolorpreview.md) | spark | React | 49.4 | Both can appear only sometimes, and have text that can show content. | Only this one has text in a row and a row. Only BackgroundColorPreview has text. Not found in BackgroundColorPreview: what it is for. |
 | [BitsConfigDirectionTest](../rhodist-pilot-bits-ui/tests-bitsconfigdirectiontest.md) | tests | Svelte | 70.3 | Both can appear only sometimes, and have text that can show content. | This one is a row and BitsConfigDirectionTest is text. Only this one has text in a row. |
 | [Cell · @rc-component/table](../react-component-table/rc-component-table-cell.md) | @rc-component/table | React | 68.0 | Both can appear only sometimes, and have text that can show content. | Only this one has text in a row and a row. Only Cell · @rc-component/table has text. Not found in Cell · @rc-component/table: what it is for. |
 | [Cell · antd](antd-cell.md) | antd | React | 74.8 | Both can appear only sometimes, and have text that can show content. | Only this one has text in a row and a row. Only Cell · antd has text. Not found in Cell · antd: what it is for. |
-| [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md) | @base-ui/react | React | 83.8 | Both can appear only sometimes, and have text that can show content. | This one is a row and CheckboxIndicator is text. Only this one has text in a row. |
+| [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md) | @base-ui/react | React | 84.9 | Both can appear only sometimes, and have text that can show content. | This one is a row and CheckboxIndicator is text. Only this one has text in a row. |
 
 ## What could not be checked
 

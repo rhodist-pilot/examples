@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TooltipPopup
@@ -98,8 +98,8 @@ quadrantChart
     BasicTooltipBox · material3: [0.28, 0.62]
     BasicTooltipBoxAndroid: [0.28, 0.69]
     Label: [0.28, 0.65]
-    NavigationMenu: [0.21, 0.51]
-    SelectGroup: [0.21, 0.40]
+    NavigationMenu: [0.21, 0.53]
+    SelectGroup: [0.21, 0.41]
     Toast: [0.19, 0.66]
 ```
 
@@ -112,8 +112,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [BasicTooltipBox · material3](material3-basictooltipbox.md) | material3 | Jetpack Compose | 83.7 | Both can announce changes, appear elsewhere on the page, carry a label and show content. | Only BasicTooltipBox · material3 can appear only sometimes. Not found in either: what it is for. |
 | [BasicTooltipBoxAndroid](../compose-foundation/foundation-basictooltipboxandroid.md) | foundation | Jetpack Compose | 87.9 | Both can announce changes, appear elsewhere on the page, carry a label and show content. | Only BasicTooltipBoxAndroid can appear only sometimes. Not found in either: what it is for. |
 | [Label](material3-label.md) | material3 | Jetpack Compose | 85.5 | Both can announce changes, appear elsewhere on the page, carry a label and show content. | Only Label can appear only sometimes. Not found in either: what it is for. |
-| [NavigationMenu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 76.9 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can announce changes. Not found in this one: what it is for. |
-| [SelectGroup](../rhodist-pilot-primitives/radix-ui-react-select-selectgroup.md) | @radix-ui/react-select | React | 70.3 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can announce changes. Not found in this one: what it is for. |
+| [NavigationMenu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 78.2 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can announce changes. Not found in this one: what it is for. |
+| [SelectGroup](../rhodist-pilot-primitives/radix-ui-react-select-selectgroup.md) | @radix-ui/react-select | React | 71.1 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can announce changes. Not found in this one: what it is for. |
 | [Toast](../rhodist-pilot-known-components/fixture-feature-vue-imported-props-toast.md) | @fixture/feature-vue-imported-props | Vue | 86.1 | Both can announce changes, carry a label and show content. | Only this one can appear elsewhere on the page. Only Toast has a button that can be pressed, and has a button in a status and text in a status. Not found in this one: what it is for. |
 
 ## What could not be checked

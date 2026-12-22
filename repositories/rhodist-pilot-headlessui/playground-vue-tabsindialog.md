@@ -24,7 +24,7 @@ very similar components:
   - SimpleTabs
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabsInDialog

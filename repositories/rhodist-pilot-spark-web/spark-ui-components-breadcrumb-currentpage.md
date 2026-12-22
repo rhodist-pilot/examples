@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Breadcrumb.CurrentPage
@@ -103,9 +103,9 @@ quadrantChart
     TextLink: [0.52, 0.59]
     Breadcrumb.Link: [0.50, 0.52]
     MobileLink: [0.49, 0.35]
-    Link · repo/ssr-testing: [0.47, 0.13]
-    Link · repo/ssr-testing: [0.47, 0.13]
-    LinkBox.Link: [0.47, 0.51]
+    Link · repo/ssr-testing: [0.47, 0.15]
+    Link · repo/ssr-testing: [0.47, 0.15]
+    LinkBox.Link: [0.47, 0.53]
     A: [0.47, 0.25]
 ```
 
@@ -117,7 +117,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TextLink](spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a link that can mark the current item and be disabled. |
 | [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | @spark-ui/components | React | 79.4 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a link that can mark the current item and be disabled. |
 | [MobileLink](../rhodist-pilot-bits-ui/docs-mobilelink.md) | docs | Svelte | 69.4 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a link that can mark the current item and be disabled. Only MobileLink has a link that can be pressed. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item and be disabled, and has room for content in a link. |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item and be disabled, and has room for content in a link. |
-| [LinkBox.Link](spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 79.2 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item and be disabled, and has room for content in a link. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item and be disabled, and has room for content in a link. |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item and be disabled, and has room for content in a link. |
+| [LinkBox.Link](spark-ui-components-linkbox-link.md) | @spark-ui/components | React | 80.0 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can mark the current item and be disabled, and has room for content in a link. |
 | [A](../rhodist-pilot-bits-ui/docs-a.md) | docs | Svelte | 63.6 | Both are links. Both have a link that can show content and go somewhere, and have room for content in a link. | Only this one has a link that can mark the current item and be disabled. Only A has a link that can open somewhere else. |

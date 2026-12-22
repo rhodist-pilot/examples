@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ProgressIcon
@@ -89,7 +89,7 @@ quadrantChart
     Indicator: [0.58, 0.20]
     Looper: [0.58, 0.18]
     WaProgressBar: [0.55, 0.42]
-    Progress · radix-ui/react-progress: [0.53, 0.53]
+    Progress · radix-ui/react-progress: [0.53, 0.54]
     CommandLoading: [0.52, 0.31]
     Progress · antd: [0.52, 0.52]
 ```
@@ -103,7 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Indicator](antd-indicator.md) | antd | React | 61.0 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value. | Only this one has a progress bar and room for content. Only Indicator can appear only sometimes, and has a progress bar in text. Not found in Indicator: what it is for. |
 | [Looper](antd-looper.md) | antd | React | 60.2 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value. | Only this one has a progress bar and room for content. Only Looper can appear only sometimes, and has a progress bar in text. Not found in Looper: what it is for. |
 | [WaProgressBar](../rhodist-pilot-webawesome/awesome-me-webawesome-waprogressbar.md) | @awesome.me/webawesome | Lit | 74.5 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value. | Only this one has a progress bar that can draw a picture, and has room for content. Only WaProgressBar can appear only sometimes, has a progress bar that can carry a label, and has room for content in a progress bar. |
-| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value. | Only this one has a progress bar that can draw a picture, and has room for content. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words and show content. |
+| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 81.7 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value. | Only this one has a progress bar that can draw a picture, and has room for content. Only Progress · @radix-ui/react-progress has a progress bar that can describe its value in words and show content. |
 | [CommandLoading](../rhodist-pilot-bits-ui/bits-ui-commandloading.md) | bits-ui | Svelte | 67.6 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value, and have room for content. | Only this one has a progress bar that can draw a picture. Only CommandLoading has a progress bar that can show content and carry a label, and has room for content in a progress bar. |
 | [Progress · antd](antd-components-progress-progress-progress.md) | antd | React | 80.5 | Both are progress bars. Both have a progress bar that can keep a value within limits and hold a value. | Only this one has a progress bar that can draw a picture, and has room for content. Only Progress · antd has text that can carry a label and show content, and has text in a progress bar. |
 

@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectScrollDownArrow
@@ -76,7 +76,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectScrollDownArrow: [0.93, 0.50] radius: 8, color: #1a7f37
-    SelectScrollArrow: [0.29, 0.23]
+    SelectScrollArrow: [0.29, 0.25]
     SelectScrollUpArrow: [0.29, 0.50]
     SelectScrollDownButton: [0.24, 0.22]
     SelectScrollUpButton: [0.24, 0.22]
@@ -90,7 +90,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [SelectScrollArrow](base-ui-react-selectscrollarrow.md) | @base-ui/react | React | 70.5 | Both can react to hover, be hidden, appear only sometimes and show content. | Not found in either: what it is for and what it is made of. |
+| [SelectScrollArrow](base-ui-react-selectscrollarrow.md) | @base-ui/react | React | 71.4 | Both can react to hover, be hidden, appear only sometimes and show content. | Not found in either: what it is for and what it is made of. |
 | [SelectScrollUpArrow](base-ui-react-selectscrolluparrow.md) | @base-ui/react | React | 86.6 | Both can react to hover, be hidden, appear only sometimes and show content. | Not found in either: what it is for and what it is made of. |
 | [SelectScrollDownButton](../rhodist-pilot-bits-ui/bits-ui-selectscrolldownbutton.md) | bits-ui | Svelte | 69.8 | Both can react to hover, be hidden, appear only sometimes and show content. | Only SelectScrollDownButton can be pressed. Not found in this one: what it is for and what it is made of. Not found in SelectScrollDownButton: what it is for. |
 | [SelectScrollUpButton](../rhodist-pilot-bits-ui/bits-ui-selectscrollupbutton.md) | bits-ui | Svelte | 69.8 | Both can react to hover, be hidden, appear only sometimes and show content. | Only SelectScrollUpButton can be pressed. Not found in this one: what it is for and what it is made of. Not found in SelectScrollUpButton: what it is for. |

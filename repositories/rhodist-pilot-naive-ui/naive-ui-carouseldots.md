@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CarouselDots
@@ -104,8 +104,8 @@ quadrantChart
     CarouselDots: [0.93, 0.50] radius: 8, color: #1a7f37
     Carousel: [0.60, 0.40]
     TabNavList: [0.36, 0.55]
-    ComboboxChipRemove: [0.29, 0.84]
-    TabsList: [0.28, 0.72]
+    ComboboxChipRemove: [0.29, 0.86]
+    TabsList: [0.28, 0.74]
     BaseSelect: [0.25, 0.47]
     Cascader: [0.25, 0.58]
     GenericTreeSelect: [0.25, 0.55]
@@ -118,8 +118,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Carousel](naive-ui-carousel.md) | naive-ui | Vue | 59.2 | Both have a button that can be selected, react to hover, respond to keys and take focus. | This one is a tab list and Carousel is a list box. Only Carousel can appear only sometimes, has an icon that can draw a picture, and has an icon in a button. |
 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) | @rc-component/tabs | React | 68.5 | Both are tab lists. Both can respond to keys, have a button that can be pressed, and have a button in a tab list and a tab list. | Only this one has a button that can be selected, react to hover and respond to keys. Only TabNavList has a tab list that can respond to keys and run in a set direction, and has a button that can carry a label. |
-| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 85.7 | Both have a button that can respond to keys, take focus and be pressed. | This one is a tab list and ComboboxChipRemove is a button. Only this one has a button that can be selected and react to hover, and has a button in a tab list. Only ComboboxChipRemove has a button that can show content. |
-| [TabsList](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 78.8 | Both are tab lists. Both can take focus and be pressed, and have a tab list. | Only this one has a button that can be selected, react to hover and respond to keys. Only TabsList can react to focus, and has a tab list that can run in a set direction and show content. |
+| [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 87.2 | Both have a button that can respond to keys, take focus and be pressed. | This one is a tab list and ComboboxChipRemove is a button. Only this one has a button that can be selected and react to hover, and has a button in a tab list. Only ComboboxChipRemove has a button that can show content. |
+| [TabsList](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 79.6 | Both are tab lists. Both can take focus and be pressed, and have a tab list. | Only this one has a button that can be selected, react to hover and respond to keys. Only TabsList can react to focus, and has a tab list that can run in a set direction and show content. |
 | [BaseSelect](../react-component-select/rc-component-select-baseselect.md) | @rc-component/select | React | 63.6 | Both have a button that can respond to keys, take focus and be pressed. | Only this one has a button that can be selected and react to hover. Only BaseSelect can appear only sometimes, and has a button that can carry a label and show content. Not found in BaseSelect: what it is for. |
 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) | @rc-component/cascader | React | 70.3 | Both have a button that can respond to keys, take focus and be pressed. | Only this one has a button that can be selected and react to hover. Only Cascader can appear only sometimes, and has a button that can carry a label and show content. Not found in Cascader: what it is for. |
 | [GenericTreeSelect](../react-component-tree-select/rc-component-tree-select-generictreeselect.md) | @rc-component/tree-select | React | 68.5 | Both have a button that can respond to keys, take focus and be pressed. | Only this one has a button that can be selected and react to hover. Only GenericTreeSelect can appear only sometimes, and has a button that can carry a label and show content. Not found in GenericTreeSelect: what it is for. |

@@ -5,11 +5,10 @@ source: packages/react/popper/src/popper.tsx
 framework: React
 written or installed: written
 owner: none
-score: 73.04
+score: 74.64
 findings:
   - accessibility tests
   - component description
-  - composed content
   - edge case coverage
   - few inputs
   - few runtime dependencies
@@ -25,7 +24,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # PopperContent
@@ -40,7 +39,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title PopperContent
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["PopperContent"]{1.0000, 0.9214, 0.0714, 0.5385, 0.5000, 0.8875, 1.0000, 0.8462, 0.7500, 1.0000}
+  curve c["PopperContent"]{1.0000, 0.9214, 0.0714, 0.5385, 0.5000, 0.8875, 1.0000, 0.8462, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -68,10 +67,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Resilience & Error Handling
 
@@ -115,14 +110,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PopperContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.06, 0.49]
-    Accordion: [0.06, 0.66]
-    Accordion.Item: [0.06, 0.60]
-    AccordionDemoCustomItem: [0.06, 0.23]
-    AccordionItem · base-ui/react: [0.06, 0.62]
-    AccordionItem · radix-ui/react-accordion: [0.06, 0.57]
-    AccordionRoot: [0.06, 0.63]
-    Affix: [0.06, 0.38]
+    A: [0.06, 0.46]
+    Accordion: [0.06, 0.63]
+    Accordion.Item: [0.06, 0.58]
+    AccordionDemoCustomItem: [0.06, 0.20]
+    AccordionItem · base-ui/react: [0.06, 0.63]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.55]
+    AccordionRoot: [0.06, 0.60]
+    Affix: [0.06, 0.35]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -133,7 +128,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
-| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11ySlider
@@ -101,10 +101,10 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     A11ySlider: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yCheckbox: [0.43, 0.37]
-    CheckboxGroup: [0.41, 0.78]
+    CheckboxGroup: [0.41, 0.81]
     MenuFilterGroup: [0.41, 0.77]
-    MenuGroupPlain: [0.41, 0.65]
-    SelectGroup: [0.41, 0.84]
+    MenuGroupPlain: [0.41, 0.67]
+    SelectGroup: [0.41, 0.85]
     SliderRoot: [0.41, 0.82]
     Slider: [0.41, 0.84]
     BadgeGroup: [0.41, 0.77]
@@ -115,10 +115,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [A11yCheckbox](spark-a11ycheckbox.md) | spark | React | 54.6 | Both are regions. Both have a group that can carry a label and show content, and have a region. | Only this one can be pressed, and has a form in a region and a group in a form. Only A11yCheckbox has a group that can carry a description, and has a group in a region and text in a group. |
-| [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 79.5 | Both have a group that can carry a label and show content. | This one is a region and CheckboxGroup is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
+| [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 81.0 | Both have a group that can carry a label and show content. | This one is a region and CheckboxGroup is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
 | [MenuFilterGroup](../mui-base-ui/base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both have a group that can carry a label and show content. | This one is a region and MenuFilterGroup is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
-| [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md) | @base-ui/react | React | 71.6 | Both have a group that can carry a label and show content. | This one is a region and MenuGroupPlain is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
-| [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) | @base-ui/react | React | 82.8 | Both have a group that can carry a label and show content. | This one is a region and SelectGroup is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
+| [MenuGroupPlain](../mui-base-ui/base-ui-react-menugroupplain.md) | @base-ui/react | React | 72.6 | Both have a group that can carry a label and show content. | This one is a region and MenuGroupPlain is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
+| [SelectGroup](../mui-base-ui/base-ui-react-selectgroup.md) | @base-ui/react | React | 83.8 | Both have a group that can carry a label and show content. | This one is a region and SelectGroup is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
 | [SliderRoot](../mui-base-ui/base-ui-react-sliderroot.md) | @base-ui/react | React | 81.7 | Both have a group that can carry a label and show content. | This one is a region and SliderRoot is a group. Only this one can be pressed, and has a form in a region and a group in a form. |
 | [Slider](spark-ui-components-slider.md) | @spark-ui/components | React | 83.2 | Both have a group that can carry a label and show content. | This one is a region and Slider is a group. Only this one can be pressed, and has a form in a region and a group in a form. Only Slider has room for content. |
 | [BadgeGroup](../rhodist-pilot-known-components/fixture-feature-react-wrapper-badgegroup.md) | @fixture/feature-react-wrapper | React | 78.5 | Both have a group that can carry a label and show content. | This one is a region and BadgeGroup is a group. Only this one can be pressed, and has a form in a region and a group in a form. Only BadgeGroup has room for content in a group. |

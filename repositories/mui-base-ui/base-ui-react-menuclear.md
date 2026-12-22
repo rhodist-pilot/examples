@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuClear
@@ -77,13 +77,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenuClear: [0.93, 0.50] radius: 8, color: #1a7f37
-    FilterDropdownClear: [0.70, 0.35]
+    FilterDropdownClear: [0.70, 0.38]
     Combobox.SelectedItems: [0.50, 0.31]
-    ComboboxClear: [0.43, 0.51]
+    ComboboxClear: [0.43, 0.54]
     NzInputWrapper: [0.39, 0.30]
     TabsTest: [0.39, 0.22]
     NzModalFooter: [0.38, 0.37]
-    ToastClose: [0.38, 0.45]
+    ToastClose: [0.38, 0.47]
     DateHeader: [0.36, 0.25]
 ```
 
@@ -91,13 +91,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FilterDropdownClear](base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 78.2 | Both have a button that can be hidden, take focus, show content and be pressed. | Not found in either: what it is for and what it is made of. |
+| [FilterDropdownClear](base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 79.8 | Both have a button that can be hidden, take focus, show content and be pressed. | Not found in either: what it is for and what it is made of. |
 | [Combobox.SelectedItems](../rhodist-pilot-spark-web/spark-ui-components-combobox-selecteditems.md) | @spark-ui/components | React | 75.5 | Both can show content, and have a button that can be hidden, take focus and be pressed. | Only this one has a button that can show content. Only Combobox.SelectedItems can appear only sometimes, has text that can show content, and has an icon that can show content. Not found in this one: what it is for and what it is made of. Not found in Combobox.SelectedItems: what it is for. |
-| [ComboboxClear](base-ui-react-comboboxclear.md) | @base-ui/react | React | 87.9 | Both have a button that can take focus, show content and be pressed. | Only this one has a button that can be hidden. Only ComboboxClear can appear only sometimes. Not found in this one: what it is for and what it is made of. |
+| [ComboboxClear](base-ui-react-comboboxclear.md) | @base-ui/react | React | 89.5 | Both have a button that can take focus, show content and be pressed. | Only this one has a button that can be hidden. Only ComboboxClear can appear only sometimes. Not found in this one: what it is for and what it is made of. |
 | [NzInputWrapper](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputwrapper.md) | ng-zorro-antd | Angular | 75.1 | Both have a button that can take focus, show content and be pressed. | Only this one has a button that can be hidden. Only NzInputWrapper can appear only sometimes, and has text that can show content. Not found in this one: what it is for and what it is made of. Not found in NzInputWrapper: what it is for. |
 | [TabsTest](../rhodist-pilot-bits-ui/tests-tabstest.md) | tests | Svelte | 70.3 | Both have a button that can take focus, show content and be pressed. | Only this one has a button that can be hidden. Only TabsTest can appear only sometimes, and has text that can show content. Not found in this one: what it is for and what it is made of. |
 | [NzModalFooter](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmodalfooter.md) | ng-zorro-antd | Angular | 79.5 | Both have a button that can be hidden, show content and be pressed. | Only this one has a button that can take focus. Only NzModalFooter can appear only sometimes, and has a button that can be disabled. Not found in this one: what it is for and what it is made of. Not found in NzModalFooter: what it is for. |
-| [ToastClose](base-ui-react-toastclose.md) | @base-ui/react | React | 84.0 | Both have a button that can be hidden, show content and be pressed. | Only this one has a button that can take focus. Only ToastClose has a button that can react to focus. Not found in this one: what it is for and what it is made of. |
+| [ToastClose](base-ui-react-toastclose.md) | @base-ui/react | React | 85.5 | Both have a button that can be hidden, show content and be pressed. | Only this one has a button that can take focus. Only ToastClose has a button that can react to focus. Not found in this one: what it is for and what it is made of. |
 | [DateHeader](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-dateheader.md) | ng-zorro-antd | Angular | 72.0 | Both have a button that can take focus, show content and be pressed. | Only this one has a button that can be hidden. Only DateHeader has a button that can carry a label. Not found in this one: what it is for and what it is made of. Not found in DateHeader: what it is for. |
 
 ## What could not be checked

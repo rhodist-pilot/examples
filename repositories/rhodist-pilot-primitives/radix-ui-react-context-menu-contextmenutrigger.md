@@ -5,10 +5,9 @@ source: packages/react/context-menu/src/context-menu.tsx
 framework: React
 written or installed: written
 owner: none
-score: 75.08
+score: 76.01
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - import hygiene
@@ -25,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ContextMenuTrigger
@@ -40,7 +39,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ContextMenuTrigger
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ContextMenuTrigger"]{1.0000, 0.9000, 0.0714, 0.7400, 0.7857, 0.8642, 1.0000, 0.5000, 0.3750, 1.0000}
+  curve c["ContextMenuTrigger"]{1.0000, 0.9000, 0.0714, 0.7400, 0.7857, 0.8642, 1.0000, 0.5000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -58,14 +57,13 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### Testing
 
@@ -105,14 +103,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ContextMenuTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    Checkbox: [0.58, 0.58]
-    Group: [0.57, 0.50]
-    Transfer.List: [0.57, 0.50]
-    Cell: [0.54, 0.32]
-    Ellipsis: [0.54, 0.22]
-    NPerformantEllipsis: [0.54, 0.42]
-    Radio: [0.46, 0.59]
-    RadioButton: [0.46, 0.53]
+    Checkbox: [0.58, 0.57]
+    Group: [0.57, 0.49]
+    Transfer.List: [0.57, 0.48]
+    Cell: [0.54, 0.30]
+    Ellipsis: [0.54, 0.21]
+    NPerformantEllipsis: [0.54, 0.40]
+    Radio: [0.46, 0.58]
+    RadioButton: [0.46, 0.51]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

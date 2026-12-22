@@ -5,10 +5,9 @@ source: packages/react/select/src/select.tsx
 framework: React
 written or installed: written
 owner: none
-score: 73.89
+score: 74.96
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - few todos
@@ -26,7 +25,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectTrigger
@@ -41,7 +40,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SelectTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SelectTrigger"]{1.0000, 1.0000, 0.9000, 0.0714, 0.8308, 0.5000, 0.5667, 1.0000, 0.5000, 0.3000, 1.0000}
+  curve c["SelectTrigger"]{1.0000, 1.0000, 0.9000, 0.0714, 0.8308, 0.5000, 0.5667, 1.0000, 0.5000, 0.5000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -61,7 +60,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 
 #### Composition & Integration
 
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 - **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 - **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
@@ -111,14 +109,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectTrigger · radix-ui/react-select: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxInput: [0.62, 0.54]
-    SelectTrigger · bits-ui: [0.60, 0.34]
-    SelectTrigger · base-ui/react: [0.56, 0.63]
-    CommandInput: [0.53, 0.43]
-    SelectBubbleInput: [0.51, 0.46]
-    Select.Items: [0.47, 0.54]
-    Dropdown: [0.38, 0.58]
-    ComboboxVirtualized: [0.36, 0.19]
+    ComboboxInput: [0.62, 0.52]
+    SelectTrigger · bits-ui: [0.60, 0.33]
+    SelectTrigger · base-ui/react: [0.56, 0.61]
+    CommandInput: [0.53, 0.41]
+    SelectBubbleInput: [0.51, 0.44]
+    Select.Items: [0.47, 0.52]
+    Dropdown: [0.38, 0.56]
+    ComboboxVirtualized: [0.36, 0.17]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

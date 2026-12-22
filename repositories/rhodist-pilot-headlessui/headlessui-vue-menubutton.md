@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuButton
@@ -99,11 +99,11 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     MenuButton: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDialogTrigger: [0.32, 0.32]
-    DialogTrigger · radix-ui/react-dialog: [0.32, 0.34]
+    DialogTrigger · radix-ui/react-dialog: [0.32, 0.36]
     DialogTrigger · bits-ui: [0.31, 0.20]
-    DropdownMenuTrigger: [0.31, 0.41]
+    DropdownMenuTrigger: [0.31, 0.42]
     MenuTrigger: [0.31, 0.28]
-    PopoverTrigger: [0.31, 0.34]
+    PopoverTrigger: [0.31, 0.36]
     DatePickerTrigger: [0.25, 0.14]
     DateRangePickerTrigger: [0.25, 0.14]
 ```
@@ -113,11 +113,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialogTrigger](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both can open a popup, open and close, control another part and be pressed. | Only this one can respond to keys. Not found in this one: what it is for. |
-| [DialogTrigger · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 74.5 | Both can open a popup, open and close, control another part and be pressed. | Only this one can respond to keys. Not found in this one: what it is for. |
+| [DialogTrigger · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 75.9 | Both can open a popup, open and close, control another part and be pressed. | Only this one can respond to keys. Not found in this one: what it is for. |
 | [DialogTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both can open a popup, open and close, control another part and respond to keys. | Only DialogTrigger · bits-ui can appear only sometimes, has a button that can be disabled, and has room for content in a button. Not found in this one: what it is for. |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both can open a popup, open and close, control another part and respond to keys. | Only DropdownMenuTrigger can appear only sometimes, and has a button that can be disabled. Not found in this one: what it is for. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both can open a popup, open and close, control another part and respond to keys. | Only DropdownMenuTrigger can appear only sometimes, and has a button that can be disabled. Not found in this one: what it is for. |
 | [MenuTrigger](../rhodist-pilot-bits-ui/bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both can open a popup, open and close, control another part and respond to keys. | Only MenuTrigger can appear only sometimes, has a button that can be disabled, and has room for content in a button. Not found in either: what it is for. |
-| [PopoverTrigger](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 74.9 | Both can open a popup, open and close, control another part and be pressed. | Only this one can respond to keys. Only PopoverTrigger can appear only sometimes. Not found in this one: what it is for. |
+| [PopoverTrigger](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 76.2 | Both can open a popup, open and close, control another part and be pressed. | Only this one can respond to keys. Only PopoverTrigger can appear only sometimes. Not found in this one: what it is for. |
 | [DatePickerTrigger](../rhodist-pilot-bits-ui/bits-ui-datepickertrigger.md) | bits-ui | Svelte | 62.8 | Both can open a popup, open and close, control another part and respond to keys. | Only DatePickerTrigger can appear only sometimes, and has a button that can react to hover and be disabled. Not found in either: what it is for. |
 | [DateRangePickerTrigger](../rhodist-pilot-bits-ui/bits-ui-daterangepickertrigger.md) | bits-ui | Svelte | 62.8 | Both can open a popup, open and close, control another part and respond to keys. | Only DateRangePickerTrigger can appear only sometimes, and has a button that can react to hover and be disabled. Not found in either: what it is for. |
 

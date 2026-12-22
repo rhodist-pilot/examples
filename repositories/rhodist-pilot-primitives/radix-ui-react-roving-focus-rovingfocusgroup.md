@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # RovingFocusGroup
@@ -121,25 +121,25 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RovingFocusGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    Menubar: [0.22, 0.86]
-    Button: [0.22, 0.35]
+    Menubar: [0.22, 0.89]
+    Button: [0.22, 0.37]
     Page: [0.22, 0.39]
     ToggleGroup: [0.21, 0.85]
     ToolbarToggleGroup: [0.21, 0.79]
     NzTextEdit: [0.20, 0.74]
     RovingFocusGroupItem: [0.19, 0.67]
-    ToolbarButton: [0.19, 0.84]
+    ToolbarButton: [0.19, 0.85]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Menubar](radix-ui-react-menubar-menubar.md) | @radix-ui/react-menubar | React | 77.1 | Both can react to focus, take focus, be pressed and show content. | Not found in this one: what it is for. |
-| [Button](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 46.4 | Both can react to focus, be pressed and show content. | Only this one can take focus. Not found in this one: what it is for. |
+| [Menubar](radix-ui-react-menubar-menubar.md) | @radix-ui/react-menubar | React | 78.4 | Both can react to focus, take focus, be pressed and show content. | Not found in this one: what it is for. |
+| [Button](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 47.7 | Both can react to focus, be pressed and show content. | Only this one can take focus. Not found in this one: what it is for. |
 | [Page](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | @repo/ssr-testing | React | 48.9 | Both can react to focus, be pressed and show content. | Only this one can take focus. Not found in either: what it is for. |
 | [ToggleGroup](radix-ui-react-toggle-group-togglegroup.md) | @radix-ui/react-toggle-group | React | 76.0 | Both can react to focus, take focus, be pressed and show content. | Only ToggleGroup can appear only sometimes. Not found in this one: what it is for. |
 | [ToolbarToggleGroup](radix-ui-react-toolbar-toolbartogglegroup.md) | @radix-ui/react-toolbar | React | 72.4 | Both can react to focus, take focus, be pressed and show content. | Only ToolbarToggleGroup can appear only sometimes. Not found in this one: what it is for. |
 | [NzTextEdit](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztextedit.md) | ng-zorro-antd | Angular | 69.7 | Both can react to focus and be pressed. | Only this one can take focus and show content. Only NzTextEdit can appear only sometimes. Not found in this one: what it is for. |
 | [RovingFocusGroupItem](radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both can react to focus, take focus, be pressed and show content. | Only RovingFocusGroupItem can appear only sometimes, has text that can respond to keys, and has room for content in text. Not found in either: what it is for. |
-| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both can react to focus, take focus, be pressed and show content. | Only ToolbarButton can appear only sometimes, has text that can respond to keys, and has a button in text. Not found in this one: what it is for. |
+| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both can react to focus, take focus, be pressed and show content. | Only ToolbarButton can appear only sometimes, has text that can respond to keys, and has a button in text. Not found in this one: what it is for. |

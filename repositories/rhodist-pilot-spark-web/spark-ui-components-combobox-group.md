@@ -27,7 +27,7 @@ very similar components:
   - SelectGroup
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Combobox.Group
@@ -103,7 +103,7 @@ quadrantChart
     BadgeGroup: [0.80, 0.47]
     ChipGroup: [0.80, 0.60]
     Dropdown.Group: [0.80, 0.49]
-    CheckboxGroup · base-ui/react: [0.75, 0.49]
+    CheckboxGroup · base-ui/react: [0.75, 0.51]
 ```
 
 The most similar is CheckboxGroup · bits-ui. Further right is more similar; higher scores more than this component.
@@ -117,4 +117,4 @@ The most similar is CheckboxGroup · bits-ui. Further right is more similar; hig
 | [BadgeGroup](../rhodist-pilot-known-components/fixture-feature-react-wrapper-badgegroup.md) | @fixture/feature-react-wrapper | React | 78.5 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | Only this one can appear only sometimes. |
 | [ChipGroup](../rhodist-pilot-known-components/fixture-feature-vue-indirection-chipgroup.md) | @fixture/feature-vue-indirection | Vue | 86.3 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | Only this one can appear only sometimes. |
 | [Dropdown.Group](spark-ui-components-dropdown-group.md) | @spark-ui/components | React | 79.8 | Both are groups. Both have a group that can carry a label and show content, and have room for content in a group. | Only this one can appear only sometimes. |
-| [CheckboxGroup · @base-ui/react](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 79.5 | Both are groups. Both have a group that can carry a label and show content. | Only this one can appear only sometimes, and has room for content in a group. |
+| [CheckboxGroup · @base-ui/react](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 81.0 | Both are groups. Both have a group that can carry a label and show content. | Only this one can appear only sometimes, and has room for content in a group. |

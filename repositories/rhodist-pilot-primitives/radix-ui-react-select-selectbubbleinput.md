@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectBubbleInput
@@ -111,7 +111,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SelectBubbleInput: [0.93, 0.50] radius: 8, color: #1a7f37
     Select.Items: [0.57, 0.58]
-    SelectTrigger · radix-ui/react-select: [0.51, 0.54]
+    SelectTrigger · radix-ui/react-select: [0.51, 0.56]
     ComboboxInput: [0.43, 0.58]
     Home: [0.40, 0.06]
     SelectTrigger · base-ui/react: [0.38, 0.67]
@@ -125,7 +125,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Select.Items](../rhodist-pilot-spark-web/spark-ui-components-select-items.md) | @spark-ui/components | React | 76.4 | Both are combo boxes. Both have a combo box that can work in a form, be required, be disabled and show content. | Only this one has a combo box that can be hidden and take focus, and has an option that can hold a value. Only Select.Items has a combo box that can carry a label. Not found in this one: what it is made of. |
-| [SelectTrigger · @radix-ui/react-select](radix-ui-react-select-selecttrigger.md) | @radix-ui/react-select | React | 73.9 | Both are combo boxes. Both have a combo box that can be required, suggest entries, be disabled and show content. | Only this one has a combo box that can be hidden and work in a form, and has an option that can hold a value. Only SelectTrigger · @radix-ui/react-select has a combo box that can be pressed, respond to keys and control another part. Not found in this one: what it is made of. |
+| [SelectTrigger · @radix-ui/react-select](radix-ui-react-select-selecttrigger.md) | @radix-ui/react-select | React | 75.0 | Both are combo boxes. Both have a combo box that can be required, suggest entries, be disabled and show content. | Only this one has a combo box that can be hidden and work in a form, and has an option that can hold a value. Only SelectTrigger · @radix-ui/react-select has a combo box that can be pressed, respond to keys and control another part. Not found in this one: what it is made of. |
 | [ComboboxInput](../rhodist-pilot-headlessui/headlessui-vue-comboboxinput.md) | @headlessui/vue | Vue | 76.1 | Both are combo boxes. Both have a combo box that can take focus, suggest entries, be disabled and show content. | Only this one has a combo box that can be hidden, work in a form and be required. Only ComboboxInput has a combo box that can track an active item, react to focus and respond to keys. Not found in this one: what it is made of. |
 | [Home](../rhodist-pilot-headlessui/playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.7 | Both are combo boxes. Both can appear elsewhere on the page, have an option that can hold a value, and have a combo box that can change a value and hold a value. | Only this one has a combo box that can work in a form, be required and take focus. Only Home can be read-only, has text that can show content, and has an icon that can draw a picture. Not found in this one: what it is made of. |
 | [SelectTrigger · @base-ui/react](../mui-base-ui/base-ui-react-selecttrigger.md) | @base-ui/react | React | 81.6 | Both are combo boxes. Both have a combo box that can be required, take focus, show content and change a value. | Only this one has a combo box that can be hidden and work in a form, and has an option that can hold a value. Only SelectTrigger · @base-ui/react has a combo box that can be read-only, open a popup and be pressed. Not found in this one: what it is made of. |

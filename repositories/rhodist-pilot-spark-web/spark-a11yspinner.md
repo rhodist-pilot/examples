@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11ySpinner
@@ -103,7 +103,7 @@ quadrantChart
     A11ySkeleton: [0.50, 0.50]
     Spinner: [0.49, 0.79]
     AccordionDemo: [0.45, 0.44]
-    AvatarFallback: [0.45, 0.73]
+    AvatarFallback: [0.45, 0.75]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -117,4 +117,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [A11ySkeleton](spark-a11yskeleton.md) | spark | React | 57.5 | Both are regions. Both can appear only sometimes, have text that can show content, and have a region. | Only this one has a status in a region and text in a status. Only A11ySkeleton can be hidden, and has text in a region. |
 | [Spinner](spark-ui-components-spinner.md) | @spark-ui/components | React | 74.7 | Both can appear only sometimes, have text that can show content, and have text in a status and a status. | This one is a region and Spinner is a status. Only this one has a status in a region. |
 | [AccordionDemo](../rhodist-pilot-bits-ui/docs-accordiondemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text that can show content. | Only this one has a status in a region, text in a status and a region. Only AccordionDemo has text. Not found in AccordionDemo: what it is for. |
-| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 71.5 | Both can appear only sometimes, and have text that can show content. | This one is a region and AvatarFallback is text. Only this one has a status in a region and text in a status. |
+| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 72.5 | Both can appear only sometimes, and have text that can show content. | This one is a region and AvatarFallback is text. Only this one has a status in a region and text in a status. |

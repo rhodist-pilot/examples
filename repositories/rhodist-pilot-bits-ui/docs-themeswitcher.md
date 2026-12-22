@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ThemeSwitcher
@@ -100,7 +100,7 @@ quadrantChart
     ThemeSwitcher: [0.93, 0.50] radius: 8, color: #1a7f37
     AppearExample: [0.64, 0.31]
     CommandGridDemo: [0.60, 0.38]
-    ToastAction: [0.60, 0.83]
+    ToastAction: [0.60, 0.86]
     AlertDialogAction: [0.58, 0.52]
     AlertDialogCancel: [0.58, 0.54]
     ComboboxTrigger: [0.58, 0.54]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AppearExample](../rhodist-pilot-headlessui/playground-react-appearexample.md) | playground-react | React | 52.7 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only AppearExample has room for content. Not found in either: what it is for. |
 | [CommandGridDemo](docs-commandgriddemo.md) | docs | Svelte | 57.1 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Not found in either: what it is for. |
-| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 84.0 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Not found in this one: what it is for. |
+| [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 85.5 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Not found in this one: what it is for. |
 | [AlertDialogAction](bits-ui-alertdialogaction.md) | bits-ui | Svelte | 65.6 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Only AlertDialogAction has room for content in a button and room for content. Not found in this one: what it is for. |
 | [AlertDialogCancel](bits-ui-alertdialogcancel.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Only AlertDialogCancel has room for content in a button and room for content. Not found in this one: what it is for. |
 | [ComboboxTrigger](bits-ui-comboboxtrigger.md) | bits-ui | Svelte | 66.6 | Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has text. Only ComboboxTrigger has room for content in a button and room for content. Not found in this one: what it is for. |

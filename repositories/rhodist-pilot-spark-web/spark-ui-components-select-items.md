@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Select.Items
@@ -100,7 +100,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Select.Items: [0.93, 0.50] radius: 8, color: #1a7f37
     SelectBubbleInput: [0.57, 0.42]
-    SelectTrigger · radix-ui/react-select: [0.47, 0.46]
+    SelectTrigger · radix-ui/react-select: [0.47, 0.48]
     CalendarMonthSelect: [0.45, 0.31]
     CalendarYearSelect: [0.45, 0.31]
     SelectTrigger · base-ui/react: [0.44, 0.59]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SelectBubbleInput](../rhodist-pilot-primitives/radix-ui-react-select-selectbubbleinput.md) | @radix-ui/react-select | React | 71.4 | Both are combo boxes. Both have a combo box that can work in a form, be required, be disabled and show content. | Only this one has a combo box that can carry a label. Only SelectBubbleInput has a combo box that can be hidden and take focus, and has an option that can hold a value. Not found in SelectBubbleInput: what it is made of. |
-| [SelectTrigger · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selecttrigger.md) | @radix-ui/react-select | React | 73.9 | Both are combo boxes. Both have a combo box that can be required, be disabled, show content and change a value. | Only this one has a combo box that can work in a form and carry a label, and has room for content in a combo box. Only SelectTrigger · @radix-ui/react-select has a combo box that can be pressed, respond to keys and suggest entries. |
+| [SelectTrigger · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selecttrigger.md) | @radix-ui/react-select | React | 75.0 | Both are combo boxes. Both have a combo box that can be required, be disabled, show content and change a value. | Only this one has a combo box that can work in a form and carry a label, and has room for content in a combo box. Only SelectTrigger · @radix-ui/react-select has a combo box that can be pressed, respond to keys and suggest entries. |
 | [CalendarMonthSelect](../rhodist-pilot-bits-ui/bits-ui-calendarmonthselect.md) | bits-ui | Svelte | 65.0 | Both are combo boxes. Both have a combo box that can carry a label, show content, change a value and hold a value. | Only this one has a combo box that can work in a form, be required and be disabled. Only CalendarMonthSelect has an option that can hold a value, be selected and show content. |
 | [CalendarYearSelect](../rhodist-pilot-bits-ui/bits-ui-calendaryearselect.md) | bits-ui | Svelte | 65.0 | Both are combo boxes. Both have a combo box that can carry a label, show content, change a value and hold a value. | Only this one has a combo box that can work in a form, be required and be disabled. Only CalendarYearSelect has an option that can hold a value, be selected and show content. |
 | [SelectTrigger · @base-ui/react](../mui-base-ui/base-ui-react-selecttrigger.md) | @base-ui/react | React | 81.6 | Both are combo boxes. Both have a combo box that can be required, carry a label, show content and change a value. | Only this one has a combo box that can work in a form and be disabled, and has room for content in a combo box. Only SelectTrigger · @base-ui/react has a combo box that can be read-only, open a popup and be pressed. |

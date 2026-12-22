@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaRelativeTime
@@ -90,10 +90,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaRelativeTime: [0.93, 0.50] radius: 8, color: #1a7f37
-    AvatarFallback: [0.71, 0.47]
+    AvatarFallback: [0.71, 0.49]
     BitsConfigDirectionTest: [0.71, 0.45]
-    CheckboxIndicator: [0.71, 0.68]
-    RadioIndicator: [0.71, 0.68]
+    CheckboxIndicator: [0.71, 0.70]
+    RadioIndicator: [0.71, 0.70]
     Time: [0.71, 0.45]
     WaFormatDate: [0.71, 0.49]
     Divider.Content: [0.67, 0.62]
@@ -104,10 +104,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 71.5 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
+| [AvatarFallback](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarfallback.md) | @radix-ui/react-avatar | React | 72.5 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
 | [BitsConfigDirectionTest](../rhodist-pilot-bits-ui/tests-bitsconfigdirectiontest.md) | tests | Svelte | 70.3 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
-| [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md) | @base-ui/react | React | 83.8 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
-| [RadioIndicator](../mui-base-ui/base-ui-react-radioindicator.md) | @base-ui/react | React | 83.8 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
+| [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md) | @base-ui/react | React | 84.9 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
+| [RadioIndicator](../mui-base-ui/base-ui-react-radioindicator.md) | @base-ui/react | React | 84.9 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
 | [Time](../rhodist-pilot-naive-ui/naive-ui-time.md) | naive-ui | Vue | 70.1 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
 | [WaFormatDate](awesome-me-webawesome-waformatdate.md) | @awesome.me/webawesome | Lit | 72.6 | Both are text. Both can appear only sometimes, and have text that can show content. | — |
 | [Divider.Content](../rhodist-pilot-spark-web/spark-ui-components-divider-content.md) | @spark-ui/components | React | 80.1 | Both are text. Both can appear only sometimes, and have text that can show content. | Only Divider.Content has room for content in text. |

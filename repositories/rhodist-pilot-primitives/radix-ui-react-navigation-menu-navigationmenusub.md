@@ -5,10 +5,9 @@ source: packages/react/navigation-menu/src/navigation-menu.tsx
 framework: React
 written or installed: written
 owner: none
-score: 71.79
+score: 73.32
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -24,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.4.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenuSub
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title NavigationMenuSub
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["NavigationMenuSub"]{1.0000, 0.8810, 0.1531, 0.7692, 0.5000, 0.6333, 1.0000, 1.0000, 0.5714, 0.3750, 1.0000}
+  curve c["NavigationMenuSub"]{1.0000, 0.8810, 0.1531, 0.7692, 0.5000, 0.6333, 1.0000, 1.0000, 0.5714, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -57,11 +56,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: value, defaultValue, onValueChange, orientation, \_\_scopeNavigationMenu. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 15 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -70,6 +64,10 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### Code Quality
 
@@ -104,14 +102,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NavigationMenuSub: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogContent: [0.51, 0.47]
-    AlertDialogFlowRow: [0.51, 0.34]
-    AlertDialogImpl: [0.51, 0.35]
-    Composite: [0.51, 0.70]
-    ContextMenuArea: [0.51, 0.77]
-    DatePickerDialog: [0.51, 0.49]
-    DockedSearchBar: [0.51, 0.63]
-    Field: [0.51, 0.52]
+    AlertDialogContent: [0.51, 0.45]
+    AlertDialogFlowRow: [0.51, 0.32]
+    AlertDialogImpl: [0.51, 0.32]
+    Composite: [0.51, 0.68]
+    ContextMenuArea: [0.51, 0.75]
+    DatePickerDialog: [0.51, 0.47]
+    DockedSearchBar: [0.51, 0.61]
+    Field: [0.51, 0.50]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

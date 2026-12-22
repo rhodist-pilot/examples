@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToggleGroup
@@ -100,12 +100,12 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ToggleGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     ToolbarToggleGroup: [0.65, 0.44]
-    Toolbar · radix-ui/react-toolbar: [0.47, 0.56]
+    Toolbar · radix-ui/react-toolbar: [0.47, 0.57]
     Toolbar · bits-ui: [0.38, 0.41]
     Table.BulkBar: [0.33, 0.57]
-    RadioGroup: [0.24, 0.57]
-    ComboboxPopup: [0.21, 0.39]
-    Menubar: [0.21, 0.52]
+    RadioGroup: [0.24, 0.60]
+    ComboboxPopup: [0.21, 0.40]
+    Menubar: [0.21, 0.54]
     RovingFocusGroup: [0.21, 0.15]
 ```
 
@@ -114,10 +114,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ToolbarToggleGroup](radix-ui-react-toolbar-toolbartogglegroup.md) | @radix-ui/react-toolbar | React | 72.4 | Both are toolbars. Both can react to focus and take focus, have a toolbar that can show content, and have a radio group that can show content. | — |
-| [Toolbar · @radix-ui/react-toolbar](radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 79.4 | Both are toolbars. Both can react to focus, take focus and be pressed, and have a toolbar that can show content. | Only this one can appear only sometimes. Only Toolbar · @radix-ui/react-toolbar has a toolbar that can run in a set direction. |
+| [Toolbar · @radix-ui/react-toolbar](radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 80.2 | Both are toolbars. Both can react to focus, take focus and be pressed, and have a toolbar that can show content. | Only this one can appear only sometimes. Only Toolbar · @radix-ui/react-toolbar has a toolbar that can run in a set direction. |
 | [Toolbar · bits-ui](../rhodist-pilot-bits-ui/bits-ui-toolbar.md) | bits-ui | Svelte | 70.9 | Both are toolbars. Both can appear only sometimes, and have a toolbar that can show content. | Only this one can react to focus and take focus, and has a radio group that can show content. Only Toolbar · bits-ui has room for content. |
 | [Table.BulkBar](../rhodist-pilot-spark-web/spark-ui-components-table-bulkbar.md) | @spark-ui/components | React | 80.3 | Both are toolbars. Both have a toolbar that can show content. | Only this one can react to focus and take focus, and has a radio group that can show content. Only Table.BulkBar has a toolbar that can carry a label. |
-| [RadioGroup](radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 80.4 | Both can react to focus, take focus and be pressed, and have a radio group that can show content. | This one is a toolbar and RadioGroup is a radio group. Only this one can appear only sometimes. Only RadioGroup has a radio group that can be disabled, run in a set direction and be required. |
-| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 69.2 | Both can react to focus, take focus, be pressed and appear only sometimes. | Only ComboboxPopup has text that can carry a label. Not found in ComboboxPopup: what it is for. |
-| [Menubar](radix-ui-react-menubar-menubar.md) | @radix-ui/react-menubar | React | 77.1 | Both can react to focus, take focus, be pressed and show content. | This one is a toolbar and Menubar is a menu bar. Only this one can appear only sometimes. |
+| [RadioGroup](radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 81.8 | Both can react to focus, take focus and be pressed, and have a radio group that can show content. | This one is a toolbar and RadioGroup is a radio group. Only this one can appear only sometimes. Only RadioGroup has a radio group that can be disabled, run in a set direction and be required. |
+| [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 70.2 | Both can react to focus, take focus, be pressed and appear only sometimes. | Only ComboboxPopup has text that can carry a label. Not found in ComboboxPopup: what it is for. |
+| [Menubar](radix-ui-react-menubar-menubar.md) | @radix-ui/react-menubar | React | 78.4 | Both can react to focus, take focus, be pressed and show content. | This one is a toolbar and Menubar is a menu bar. Only this one can appear only sometimes. |
 | [RovingFocusGroup](radix-ui-react-roving-focus-rovingfocusgroup.md) | @radix-ui/react-roving-focus | React | 55.2 | Both can react to focus, take focus, be pressed and show content. | Only this one can appear only sometimes. Not found in RovingFocusGroup: what it is for. |

@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaRadioGroup
@@ -110,7 +110,7 @@ quadrantChart
     RadioGroup · headlessui/vue: [0.52, 0.63]
     SegmentedControl: [0.47, 0.71]
     TypedSegmented: [0.37, 0.54]
-    RadioGroup · radix-ui/react-radio-group: [0.35, 0.60]
+    RadioGroup · radix-ui/react-radio-group: [0.35, 0.62]
     NzSegmented: [0.33, 0.51]
     Rating: [0.30, 0.54]
     RadioGroup · bits-ui: [0.27, 0.49]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RadioGroup · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-radiogroup.md) | @headlessui/vue | Vue | 82.3 | Both are radio groups. Both have a radio group that can respond to keys, carry a description, show content and carry a label. | Only this one has a radio group that can be pressed and run in a set direction, and has text that can be pressed. |
 | [SegmentedControl](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol.md) | @spark-ui/components | React | 87.0 | Both are radio groups. Both have a radio group that can respond to keys, carry a description, show content and carry a label. | Only this one has a radio group that can be pressed and run in a set direction, and has text that can be pressed. Only SegmentedControl has a radio group that can be marked invalid and be required. |
 | [TypedSegmented](../react-component-segmented/rc-component-segmented-typedsegmented.md) | @rc-component/segmented | React | 76.9 | Both are radio groups. Both can respond to keys, have a radio group that can run in a set direction and carry a label, and have text that can be pressed. | Only this one has a radio group that can be pressed, respond to keys and carry a description. Only TypedSegmented has a radio group that can take focus, and has a radio button that can respond to keys and react to focus. |
-| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 80.4 | Both are radio groups. Both can be pressed, and have a radio group that can run in a set direction and show content. | Only this one has a radio group that can respond to keys, carry a description and carry a label. Only RadioGroup · @radix-ui/react-radio-group can react to focus, and has a radio group that can be disabled and be required. |
+| [RadioGroup · @radix-ui/react-radio-group](../rhodist-pilot-primitives/radix-ui-react-radio-group-radiogroup.md) | @radix-ui/react-radio-group | React | 81.8 | Both are radio groups. Both can be pressed, and have a radio group that can run in a set direction and show content. | Only this one has a radio group that can respond to keys, carry a description and carry a label. Only RadioGroup · @radix-ui/react-radio-group can react to focus, and has a radio group that can be disabled and be required. |
 | [NzSegmented](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzsegmented.md) | ng-zorro-antd | Angular | 75.1 | Both are radio groups. Both have a radio group that can carry a label, have text that can show content, and have room for content in a radio group. | Only this one has a radio group that can be pressed, run in a set direction and respond to keys. Only NzSegmented can appear only sometimes, and has a radio group that can take focus. |
 | [Rating](../rhodist-pilot-spark-web/spark-ui-components-rating.md) | @spark-ui/components | React | 76.6 | Both are radio groups. Both can respond to keys, have a radio group that can carry a description and carry a label, and have text that can show content. | Only this one has a radio group that can be pressed, run in a set direction and respond to keys. Only Rating has a radio group that can react to hover and be marked invalid, and has a radio button that can react to hover. |
 | [RadioGroup · bits-ui](../rhodist-pilot-bits-ui/bits-ui-radiogroup.md) | bits-ui | Svelte | 73.8 | Both are radio groups. Both can be hidden, have a radio group that can show content, and have room for content in a radio group. | Only this one has a radio group that can be pressed, run in a set direction and respond to keys. Only RadioGroup · bits-ui has a radio group that can be read-only, be disabled and be required. |

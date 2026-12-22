@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenuLink
@@ -97,7 +97,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NavigationMenuLink: [0.93, 0.50] radius: 8, color: #1a7f37
-    HoverCardTrigger: [0.58, 0.45]
+    HoverCardTrigger: [0.58, 0.46]
     RouterLink: [0.57, 0.63]
     ToolbarLink: [0.57, 0.38]
     Link · next: [0.54, 0.56]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.0 | Both are links. Both have a link that can react to focus, react to hover, be pressed and show content. | Only this one has a link that can respond to keys, mark the current item and take focus. |
+| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both are links. Both have a link that can react to focus, react to hover, be pressed and show content. | Only this one has a link that can respond to keys, mark the current item and take focus. |
 | [RouterLink](../vuejs-router/vue-router-routerlink.md) | vue-router | Vue | 79.7 | Both are links. Both have a link that can mark the current item, be pressed, show content and go somewhere. | Only this one has a link that can react to focus, respond to keys and react to hover. |
 | [ToolbarLink](bits-ui-toolbarlink.md) | bits-ui | Svelte | 64.7 | Both are links. Both have a link that can respond to keys, take focus, show content and go somewhere. | Only this one has a link that can react to focus, react to hover and mark the current item. |
 | [Link · next](../vercel-next-js/next-link.md) | next | React | 75.7 | Both are links. Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a link that can react to focus, respond to keys and mark the current item. |

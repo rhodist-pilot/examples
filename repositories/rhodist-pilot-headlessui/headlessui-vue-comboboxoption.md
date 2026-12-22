@@ -26,7 +26,7 @@ very similar components:
   - ListboxOption
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxOption
@@ -125,7 +125,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ComboboxOption: [0.93, 0.50] radius: 8, color: #1a7f37
     ListboxOption: [0.89, 0.55]
-    SelectItem · radix-ui/react-select: [0.72, 0.40]
+    SelectItem · radix-ui/react-select: [0.72, 0.43]
     SelectItem · base-ui/react: [0.65, 0.60]
     SelectItem · bits-ui: [0.56, 0.43]
     WaOption: [0.55, 0.45]
@@ -139,7 +139,7 @@ The most similar is ListboxOption. Further right is more similar; higher scores 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ListboxOption](headlessui-vue-listboxoption.md) | @headlessui/vue | Vue | 80.2 | Both are options. Both have an option that can react to focus, take focus, be pressed and react to hover. | — |
-| [SelectItem · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selectitem.md) | @radix-ui/react-select | React | 71.5 | Both are options. Both have an option that can react to focus, take focus, be pressed and react to hover. | Only SelectItem · @radix-ui/react-select can appear elsewhere on the page, and has an option that can carry a label and respond to keys. |
+| [SelectItem · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selectitem.md) | @radix-ui/react-select | React | 72.8 | Both are options. Both have an option that can react to focus, take focus, be pressed and react to hover. | Only SelectItem · @radix-ui/react-select can appear elsewhere on the page, and has an option that can carry a label and respond to keys. |
 | [SelectItem · @base-ui/react](../mui-base-ui/base-ui-react-selectitem.md) | @base-ui/react | React | 83.4 | Both are options. Both have an option that can take focus, be pressed, react to hover and be selected. | Only this one has an option that can react to focus and be disabled. Only SelectItem · @base-ui/react has an option that can respond to keys. |
 | [SelectItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-selectitem.md) | bits-ui | Svelte | 73.1 | Both are options. Both have an option that can be pressed, react to hover, be selected and show content. | Only this one has an option that can react to focus, take focus and be disabled. Only SelectItem · bits-ui can appear only sometimes, and has room for content in an option and room for content. |
 | [WaOption](../rhodist-pilot-webawesome/awesome-me-webawesome-waoption.md) | @awesome.me/webawesome | Lit | 74.0 | Both are options. Both have an option that can react to hover, be disabled, be selected and show content. | Only this one has an option that can react to focus, take focus and be pressed. Only WaOption can appear only sometimes, has text that can be hidden, and has room for content in an option. |

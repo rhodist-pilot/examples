@@ -24,7 +24,7 @@ very similar components:
   - TabList
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabsList
@@ -90,12 +90,12 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     TabsList · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     TabList · headlessui/vue: [0.77, 0.82]
-    TabsList · radix-ui/react-tabs: [0.55, 0.74]
+    TabsList · radix-ui/react-tabs: [0.55, 0.75]
     TabList · fixture/feature-vue-compound: [0.41, 0.97]
     TabNavList: [0.39, 0.57]
     TabList · acme/react: [0.38, 0.46]
     Separator · bits-ui: [0.32, 0.52]
-    Separator · radix-ui/react-separator: [0.29, 0.87]
+    Separator · radix-ui/react-separator: [0.29, 0.89]
     ToolbarSeparator: [0.29, 0.63]
 ```
 
@@ -104,10 +104,10 @@ The most similar is TabList · @headlessui/vue. Further right is more similar; h
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [TabList · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tablist.md) | @headlessui/vue | Vue | 83.6 | Both are tab lists. Both have a tab list that can run in a set direction and show content. | Only this one can appear only sometimes, and has room for content in a tab list and room for content. |
-| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 78.8 | Both are tab lists. Both have a tab list that can run in a set direction and show content. | Only this one can appear only sometimes, and has room for content in a tab list. Only TabsList · @radix-ui/react-tabs can react to focus, take focus and be pressed. |
+| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 79.6 | Both are tab lists. Both have a tab list that can run in a set direction and show content. | Only this one can appear only sometimes, and has room for content in a tab list. Only TabsList · @radix-ui/react-tabs can react to focus, take focus and be pressed. |
 | [TabList · @fixture/feature-vue-compound](../rhodist-pilot-known-components/fixture-feature-vue-compound-tablist.md) | @fixture/feature-vue-compound | Vue | 93.8 | Both are tab lists. Both have a tab list that can show content, and have room for content in a tab list. | Only this one can appear only sometimes, has a tab list that can run in a set direction, and has room for content. Only TabList · @fixture/feature-vue-compound has a tab list that can carry a label. |
 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) | @rc-component/tabs | React | 68.5 | Both are tab lists. Both can appear only sometimes and show content, and have a tab list that can run in a set direction. | Only this one has a tab list that can show content, and has room for content. Only TabNavList has a tab list that can respond to keys, and has a button that can carry a label and show content. |
 | [TabList · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tablist.md) | @acme/react | React | 62.1 | Both are tab lists. Both have a tab list that can show content, and have room for content in a tab list. | Only this one can appear only sometimes, has a tab list that can run in a set direction, and has room for content. Only TabList · @acme/react has a tab list that can respond to keys and carry a label. |
 | [Separator · bits-ui](bits-ui-separator.md) | bits-ui | Svelte | 65.5 | Both can run in a set direction, appear only sometimes and show content, and have room for content. | Only Separator · bits-ui can be hidden. Not found in Separator · bits-ui: what it is for. |
-| [Separator · @radix-ui/react-separator](../rhodist-pilot-primitives/radix-ui-react-separator-separator.md) | @radix-ui/react-separator | React | 86.9 | Both can run in a set direction and show content. | Only this one can appear only sometimes, and has room for content in a tab list. Not found in Separator · @radix-ui/react-separator: what it is for. |
+| [Separator · @radix-ui/react-separator](../rhodist-pilot-primitives/radix-ui-react-separator-separator.md) | @radix-ui/react-separator | React | 87.8 | Both can run in a set direction and show content. | Only this one can appear only sometimes, and has room for content in a tab list. Not found in Separator · @radix-ui/react-separator: what it is for. |
 | [ToolbarSeparator](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarseparator.md) | @radix-ui/react-toolbar | React | 72.4 | Both can run in a set direction and show content. | Only this one can appear only sometimes, and has room for content in a tab list. Not found in ToolbarSeparator: what it is for. |

@@ -5,17 +5,16 @@ source: select/arrow/SelectArrow.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 83.65
+score: 84.62
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - null tolerance
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SelectArrow
@@ -30,7 +29,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title SelectArrow
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["SelectArrow"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["SelectArrow"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -47,10 +46,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -75,14 +70,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectArrow: [0.93, 0.50] radius: 8, color: #1a7f37
-    Affix: [0.52, 0.43]
-    Anchor: [0.52, 0.32]
-    CalendarHeading: [0.52, 0.19]
-    CommandGroup: [0.52, 0.29]
-    CommandSeparator: [0.52, 0.27]
-    DateRangeFieldDemo: [0.52, 0.10]
-    DateRangePickerDemo: [0.52, 0.09]
-    Folder: [0.52, 0.18]
+    Affix: [0.52, 0.41]
+    Anchor: [0.52, 0.31]
+    CalendarHeading: [0.52, 0.18]
+    CommandGroup: [0.52, 0.27]
+    CommandSeparator: [0.52, 0.25]
+    DateRangeFieldDemo: [0.52, 0.08]
+    DateRangePickerDemo: [0.52, 0.07]
+    Folder: [0.52, 0.16]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

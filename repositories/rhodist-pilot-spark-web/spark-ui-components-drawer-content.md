@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Drawer.Content
@@ -105,7 +105,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Drawer.Content: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverPopup: [0.50, 0.48]
+    PopoverPopup: [0.50, 0.49]
     Dialog.Content: [0.47, 0.51]
     BottomSheetScaffold: [0.31, 0.52]
     MenuFilterPopup: [0.31, 0.51]
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 79.6 | Both are dialogs. Both can carry a description, respond to keys and carry a label, and have a dialog that can show content. | Only this one can be hidden. |
+| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 80.6 | Both are dialogs. Both can carry a description, respond to keys and carry a label, and have a dialog that can show content. | Only this one can be hidden. |
 | [Dialog.Content](spark-ui-components-dialog-content.md) | @spark-ui/components | React | 81.6 | Both are dialogs. Both can carry a description, respond to keys and be hidden, and have a dialog that can show content. | — |
 | [BottomSheetScaffold](../rhodist-pilot-spark-android/spark-bottomsheetscaffold.md) | spark | Jetpack Compose | 82.1 | Both are dialogs. Both can carry a label, and have a dialog that can show content. | Only this one can carry a description, respond to keys and be hidden. Only BottomSheetScaffold can appear only sometimes, and has room for content in a dialog. |
 | [MenuFilterPopup](../mui-base-ui/base-ui-react-menufilterpopup.md) | @base-ui/react | React | 81.4 | Both are dialogs. Both can respond to keys and carry a label, and have a dialog that can show content. | Only this one can carry a description and be hidden. Only MenuFilterPopup can run in a set direction and react to focus. |

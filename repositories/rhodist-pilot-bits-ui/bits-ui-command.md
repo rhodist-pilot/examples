@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Command
@@ -101,7 +101,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Command: [0.93, 0.50] radius: 8, color: #1a7f37
-    FocusScope: [0.27, 0.48]
+    FocusScope: [0.27, 0.51]
     NzSlider: [0.26, 0.31]
     CollapsePanel: [0.25, 0.46]
     PopoverContent: [0.24, 0.57]
@@ -115,7 +115,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FocusScope](../rhodist-pilot-primitives/radix-ui-react-focus-scope-focusscope.md) | @radix-ui/react-focus-scope | React | 72.2 | Both can respond to keys, take focus and show content. | Only this one can appear only sometimes, and has room for content in an application and text in an application. Not found in FocusScope: what it is for. |
+| [FocusScope](../rhodist-pilot-primitives/radix-ui-react-focus-scope-focusscope.md) | @radix-ui/react-focus-scope | React | 73.7 | Both can respond to keys, take focus and show content. | Only this one can appear only sometimes, and has room for content in an application and text in an application. Not found in FocusScope: what it is for. |
 | [NzSlider](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzslider.md) | ng-zorro-antd | Angular | 61.6 | Both can respond to keys, take focus and appear only sometimes, and have text that can show content. | Only this one has an application that can show content. Only NzSlider can react to hover. Not found in NzSlider: what it is for. |
 | [CollapsePanel](../react-component-collapse/rc-component-collapse-collapsepanel.md) | @rc-component/collapse | React | 70.7 | Both can respond to keys, take focus and appear only sometimes, and have text that can show content. | Only CollapsePanel has text that can respond to keys, take focus and be pressed. Not found in CollapsePanel: what it is for. |
 | [PopoverContent](../rhodist-pilot-primitives/radix-ui-react-popover-popovercontent.md) | @radix-ui/react-popover | React | 77.3 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | Only this one has room for content in an application, text in an application and room for content in text. Only PopoverContent has a dialog that can show content. Not found in PopoverContent: what it is for. |

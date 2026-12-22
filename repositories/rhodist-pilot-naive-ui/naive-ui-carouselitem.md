@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CarouselItem
@@ -72,7 +72,7 @@ quadrantChart
     ComboboxOption: [0.37, 0.52]
     ListboxOption: [0.37, 0.56]
     SelectItem · bits-ui: [0.35, 0.45]
-    SelectItem · radix-ui/react-select: [0.34, 0.42]
+    SelectItem · radix-ui/react-select: [0.34, 0.44]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -86,7 +86,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ComboboxOption](../rhodist-pilot-headlessui/headlessui-vue-comboboxoption.md) | @headlessui/vue | Vue | 77.3 | Both are options. Both have an option that can take focus and show content. | Only this one has an option that can be hidden, and has room for content in an option. Only ComboboxOption has an option that can react to focus, be pressed and react to hover. |
 | [ListboxOption](../rhodist-pilot-headlessui/headlessui-vue-listboxoption.md) | @headlessui/vue | Vue | 80.2 | Both are options. Both have an option that can take focus and show content. | Only this one has an option that can be hidden, and has room for content in an option. Only ListboxOption has an option that can react to focus, be pressed and react to hover. |
 | [SelectItem · bits-ui](../rhodist-pilot-bits-ui/bits-ui-selectitem.md) | bits-ui | Svelte | 73.1 | Both are options. Both have an option that can show content, and have room for content in an option. | Only this one has an option that can be hidden and take focus. Only SelectItem · bits-ui has an option that can be pressed, react to hover and be selected. |
-| [SelectItem · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selectitem.md) | @radix-ui/react-select | React | 71.5 | Both are options. Both have an option that can take focus and show content. | Only this one has an option that can be hidden, and has room for content in an option. Only SelectItem · @radix-ui/react-select has an option that can carry a label, respond to keys and react to focus. |
+| [SelectItem · @radix-ui/react-select](../rhodist-pilot-primitives/radix-ui-react-select-selectitem.md) | @radix-ui/react-select | React | 72.8 | Both are options. Both have an option that can take focus and show content. | Only this one has an option that can be hidden, and has room for content in an option. Only SelectItem · @radix-ui/react-select has an option that can carry a label, respond to keys and react to focus. |
 
 ## What could not be checked
 

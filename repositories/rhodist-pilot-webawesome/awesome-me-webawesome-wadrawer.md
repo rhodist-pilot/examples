@@ -27,7 +27,7 @@ very similar components:
   - WaDialog
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaDrawer

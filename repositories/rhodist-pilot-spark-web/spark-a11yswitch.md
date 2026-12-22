@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # A11ySwitch
@@ -103,11 +103,11 @@ quadrantChart
     A11ySwitch: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchInput: [0.61, 0.91]
     Switch: [0.61, 0.89]
-    SwitchRoot: [0.58, 0.86]
+    SwitchRoot: [0.58, 0.88]
     CheckboxBubbleInput: [0.38, 0.61]
     SwitchBubbleInput: [0.38, 0.62]
     FileUploadFilesConfigurationView: [0.31, 0.88]
-    CheckboxRoot: [0.31, 0.85]
+    CheckboxRoot: [0.31, 0.87]
     A11yTextarea: [0.31, 0.54]
 ```
 
@@ -117,9 +117,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SwitchInput](spark-ui-components-switchinput.md) | @spark-ui/components | React | 84.3 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | This one is a region and SwitchInput is a switch. Only this one has a switch in a region, room for content in a region and text in a region. Only SwitchInput has text. |
 | [Switch](spark-ui-components-switch.md) | @spark-ui/components | React | 82.9 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | Only this one has a switch in a region, room for content in a region and text in a region. Only Switch has a switch, text and room for content. Not found in Switch: what it is for. |
-| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 81.2 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | This one is a region and SwitchRoot is a switch. Only this one has text that can show content, and has a switch in a region and room for content in a region. |
+| [SwitchRoot](../mui-base-ui/base-ui-react-switchroot.md) | @base-ui/react | React | 82.4 | Both have a switch that can be read-only, react to focus and be required, and have a checkbox that can react to focus. | This one is a region and SwitchRoot is a switch. Only this one has text that can show content, and has a switch in a region and room for content in a region. |
 | [CheckboxBubbleInput](../rhodist-pilot-primitives/radix-ui-react-checkbox-checkboxbubbleinput.md) | @radix-ui/react-checkbox | React | 66.2 | Both have a checkbox that can be required, work in a form, be hidden and be disabled. | This one is a region and CheckboxBubbleInput is a checkbox. Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in CheckboxBubbleInput: what it is made of. |
 | [SwitchBubbleInput](../rhodist-pilot-primitives/radix-ui-react-switch-switchbubbleinput.md) | @radix-ui/react-switch | React | 67.0 | Both have a checkbox that can be required, work in a form, be hidden and be disabled. | This one is a region and SwitchBubbleInput is a checkbox. Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Not found in SwitchBubbleInput: what it is made of. |
 | [FileUploadFilesConfigurationView](../rhodist-pilot-spark-ios/sparkdemo-fileuploadfilesconfigurationview.md) | SparkDemo | SwiftUI | 82.3 | Both are regions. Both can hold a value, have a switch that can change a value and be on or off, and have a switch in a region. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Only FileUploadFilesConfigurationView has a number field that can move in steps, keep a value within limits and change a value. |
-| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 80.8 | Both have a checkbox that can react to focus, be required, work in a form and be hidden. | This one is a region and CheckboxRoot is a checkbox. Only this one has a switch that can be read-only, react to focus and be required. Only CheckboxRoot has a checkbox that can show content, be read-only and carry a label. |
+| [CheckboxRoot](../mui-base-ui/base-ui-react-checkboxroot.md) | @base-ui/react | React | 82.0 | Both have a checkbox that can react to focus, be required, work in a form and be hidden. | This one is a region and CheckboxRoot is a checkbox. Only this one has a switch that can be read-only, react to focus and be required. Only CheckboxRoot has a checkbox that can show content, be read-only and carry a label. |
 | [A11yTextarea](spark-a11ytextarea.md) | spark | React | 62.4 | Both are regions. Both can be required, be read-only, work in a form and hold a value. | Only this one has a switch that can be read-only and react to focus, and has a checkbox that can react to focus. Only A11yTextarea has a text field that can be required, carry a description and be marked invalid. |

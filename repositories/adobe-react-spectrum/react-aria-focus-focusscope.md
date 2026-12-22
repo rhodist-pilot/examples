@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 3.20.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FocusScope
@@ -91,8 +91,8 @@ quadrantChart
     CircularMeter.Value: [0.47, 0.25]
     Meter.Value: [0.47, 0.30]
     Progress.Value: [0.47, 0.25]
-    ComboboxIcon: [0.45, 0.44]
-    ItemIndicator: [0.45, 0.40]
+    ComboboxIcon: [0.45, 0.46]
+    ItemIndicator: [0.45, 0.42]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -105,8 +105,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CircularMeter.Value](../rhodist-pilot-spark-web/spark-ui-components-circularmeter-value.md) | @spark-ui/components | React | 71.7 | Both can show content, have text that can be hidden, and have room for content. | Only CircularMeter.Value has text that can show content. Not found in either: what it is for. |
 | [Meter.Value](../rhodist-pilot-spark-web/spark-ui-components-meter-value.md) | @spark-ui/components | React | 74.8 | Both can show content, have text that can be hidden, and have room for content. | Only Meter.Value has text that can show content. Not found in either: what it is for. |
 | [Progress.Value](../rhodist-pilot-spark-web/spark-ui-components-progress-value.md) | @spark-ui/components | React | 71.7 | Both can show content, have text that can be hidden, and have room for content. | Only Progress.Value has text that can show content. Not found in either: what it is for. |
-| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both can show content, and have text that can be hidden. | Only ComboboxIcon has text that can show content. Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
-| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both can show content, and have text that can be hidden. | Only ItemIndicator has text that can show content. Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
+| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both can show content, and have text that can be hidden. | Only ComboboxIcon has text that can show content. Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |
+| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both can show content, and have text that can be hidden. | Only ItemIndicator has text that can show content. Not found in this one: what it is for. Not found in ItemIndicator: what it is for and what it is made of. |
 
 ## What could not be checked
 

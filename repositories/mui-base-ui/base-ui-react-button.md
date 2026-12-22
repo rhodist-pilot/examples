@@ -5,10 +5,9 @@ source: button/Button.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 86.99
+score: 88.54
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - input documentation
@@ -24,7 +23,7 @@ very similar components:
   - Dialog.Close
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Button
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Button
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Button"]{1.0000, 1.0000, 0.9167, 0.4762, 0.8572, 1.0000, 1.0000, 0.5000, 0.7500, 1.0000}
+  curve c["Button"]{1.0000, 1.0000, 0.9167, 0.4762, 0.8572, 1.0000, 1.0000, 0.5000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -57,10 +56,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Resilience & Error Handling
 
 - **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Performance
 
@@ -86,14 +81,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Button · base-ui/react: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Action: [0.80, 0.39]
-    AlertDialog.Cancel: [0.80, 0.39]
-    AlertDialogAction: [0.80, 0.27]
-    AlertDialogCancel: [0.80, 0.27]
+    AlertDialog.Action: [0.80, 0.37]
+    AlertDialog.Cancel: [0.80, 0.37]
+    AlertDialogAction: [0.80, 0.25]
+    AlertDialogCancel: [0.80, 0.25]
     Button · playground-react: [0.80, 0.03]
     Button · repo/ssr-testing: [0.80, 0.06]
     Button · repo/ssr-testing: [0.80, 0.06]
-    Dialog.Close: [0.80, 0.39]
+    Dialog.Close: [0.80, 0.37]
 ```
 
 The most similar is AlertDialog.Action. Further right is more similar; higher scores more than this component.
@@ -105,8 +100,8 @@ The most similar is AlertDialog.Action. Further right is more similar; higher sc
 | [AlertDialogAction](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [AlertDialogCancel](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [Button · playground-react](../rhodist-pilot-headlessui/playground-react-button.md) | playground-react | React | 59.1 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
-| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 60.7 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
+| [Button · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-button.md) | @repo/ssr-testing | React | 62.0 | Both are buttons. Both have a button that can show content and be pressed. | — |
 | [Dialog.Close](../rhodist-pilot-spark-web/spark-ui-components-dialog-close.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button that can show content and be pressed. | — |
 
 ## What could not be checked

@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # QRCode
@@ -66,7 +66,7 @@ Does not apply to this component: Accessibility, Internationalization.
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: type, className, rootClassName, prefixCls, icon, iconSize, bordered, errorLevel, status, onRefresh, statusRender, classNames, styles, value, size, color, style, bgColor, marginSize, boostLevel. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: className, rootClassName, prefixCls, onRefresh, style. _Effort: small._
 
 #### Testing
 
@@ -93,7 +93,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     QRCode: [0.93, 0.50] radius: 8, color: #1a7f37
-    QRCodeCanvas: [0.48, 0.32]
+    QRCodeCanvas: [0.48, 0.33]
     WaAvatar: [0.47, 0.39]
     FileUpload.PreviewImage: [0.46, 0.48]
     NzQrcodeCanvas: [0.45, 0.04]
@@ -107,7 +107,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both have an image that can load something, show an image or media, carry a label and show content. | Only this one can go somewhere, and has an image that can draw a picture. Not found in either: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both have an image that can load something, show an image or media, carry a label and show content. | Only this one can go somewhere, and has an image that can draw a picture. Not found in either: what it is for. |
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both have an image that can load something, show an image or media, carry a label and show content. | Only this one can go somewhere, and has an image that can draw a picture. Only WaAvatar has room for content. Not found in this one: what it is for. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one can go somewhere, and has an image that can show content and draw a picture. Not found in either: what it is for. |
 | [NzQrcodeCanvas](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one can go somewhere, and has an image that can show content and draw a picture. Not found in this one: what it is for. |

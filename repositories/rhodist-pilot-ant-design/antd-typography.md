@@ -19,7 +19,7 @@ very similar components:
   - InternalTypography
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Typography
@@ -58,7 +58,7 @@ Does not apply to this component: Accessibility, Internationalization.
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: component, id, prefixCls, className, rootClassName, style, classNames, styles, children, aria-label, direction. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: component, id, prefixCls, className, rootClassName, style, children, aria-label, direction. _Effort: small._
 
 #### Testing
 

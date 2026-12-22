@@ -24,7 +24,7 @@ very similar components:
   - TabsPanel
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Tabs.Content
@@ -101,7 +101,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Tabs.Content: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabsPanel: [0.88, 0.57]
+    TabsPanel: [0.88, 0.58]
     TabsContent · radix-ui/react-tabs: [0.84, 0.48]
     TabsContent · bits-ui: [0.83, 0.31]
     TabPane: [0.82, 0.39]
@@ -115,7 +115,7 @@ The most similar is TabsPanel. Further right is more similar; higher scores more
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 85.0 | Both are tab panels. Both have a tab panel that can show content, take focus, be hidden and carry a label. | — |
+| [TabsPanel](../mui-base-ui/base-ui-react-tabspanel.md) | @base-ui/react | React | 86.0 | Both are tab panels. Both have a tab panel that can show content, take focus, be hidden and carry a label. | — |
 | [TabsContent · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabscontent.md) | @radix-ui/react-tabs | React | 79.6 | Both are tab panels. Both have a tab panel that can show content, take focus, be hidden and carry a label. | Only TabsContent · @radix-ui/react-tabs has room for content in a tab panel. |
 | [TabsContent · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabscontent.md) | bits-ui | Svelte | 69.7 | Both are tab panels. Both have a tab panel that can show content, take focus, be hidden and carry a label. | Only TabsContent · bits-ui has room for content in a tab panel and room for content. |
 | [TabPane](../react-component-tabs/rc-component-tabs-tabpane.md) | @rc-component/tabs | React | 74.5 | Both are tab panels. Both have a tab panel that can show content, take focus, be hidden and carry a label. | Only this one can appear only sometimes. Only TabPane has room for content in a tab panel. |

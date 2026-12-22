@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Home
@@ -125,4 +125,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only AlertDialog.Cancel has a button. Not found in this one: what it is for. |
 | [AlertDialogAction](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only AlertDialogAction has a button. Not found in this one: what it is for. |
 | [AlertDialogCancel](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogcancel.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only AlertDialogCancel has a button. Not found in this one: what it is for. |
-| [Button](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only Button has a button. Not found in this one: what it is for. |
+| [Button](../mui-base-ui/base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only Button has a button. Not found in this one: what it is for. |

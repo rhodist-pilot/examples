@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToolbarSeparator
@@ -95,8 +95,8 @@ quadrantChart
     DropdownMenuSeparator: [0.32, 0.49]
     Menu.Separator: [0.32, 0.50]
     MenubarSeparator: [0.32, 0.46]
-    MenuSeparator: [0.32, 0.29]
-    Separator: [0.32, 0.68]
+    MenuSeparator: [0.32, 0.30]
+    Separator: [0.32, 0.70]
     TabList: [0.32, 0.69]
 ```
 
@@ -109,6 +109,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropdownMenuSeparator](radix-ui-react-dropdown-menu-dropdownmenuseparator.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both can run in a set direction and show content. | Not found in this one: what it is for. |
 | [Menu.Separator](../rhodist-pilot-spark-web/spark-ui-components-menu-separator.md) | @spark-ui/components | React | 72.4 | Both can run in a set direction and show content. | Not found in this one: what it is for. |
 | [MenubarSeparator](radix-ui-react-menubar-menubarseparator.md) | @radix-ui/react-menubar | React | 69.8 | Both can run in a set direction and show content. | Not found in this one: what it is for. |
-| [MenuSeparator](radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 59.9 | Both can run in a set direction and show content. | Not found in this one: what it is for. |
-| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 83.3 | Both can run in a set direction and show content. | Not found in this one: what it is for. |
+| [MenuSeparator](radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 60.7 | Both can run in a set direction and show content. | Not found in this one: what it is for. |
+| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 84.3 | Both can run in a set direction and show content. | Not found in this one: what it is for. |
 | [TabList](../rhodist-pilot-headlessui/headlessui-vue-tablist.md) | @headlessui/vue | Vue | 83.6 | Both can run in a set direction and show content. | Not found in this one: what it is for. |

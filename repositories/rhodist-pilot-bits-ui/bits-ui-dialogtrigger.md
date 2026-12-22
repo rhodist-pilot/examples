@@ -25,7 +25,7 @@ very similar components:
   - DropdownMenuTrigger
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogTrigger
@@ -90,10 +90,10 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     DialogTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropdownMenuTrigger: [0.82, 0.70]
+    DropdownMenuTrigger: [0.82, 0.72]
     CollapsibleTrigger: [0.77, 0.50]
     MenuTrigger: [0.74, 0.58]
-    PopoverTrigger · radix-ui/react-popover: [0.66, 0.64]
+    PopoverTrigger · radix-ui/react-popover: [0.66, 0.66]
     DatePickerTrigger: [0.65, 0.44]
     DateRangePickerTrigger: [0.65, 0.44]
     PopoverTrigger · bits-ui: [0.65, 0.61]
@@ -104,10 +104,10 @@ The most similar is DropdownMenuTrigger. Further right is more similar; higher s
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 78.9 | Both are buttons. Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has room for content in a button and room for content. |
+| [DropdownMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenutrigger.md) | @radix-ui/react-dropdown-menu | React | 79.7 | Both are buttons. Both have a button that can open a popup, control another part, open and close and respond to keys. | Only this one has room for content in a button and room for content. |
 | [CollapsibleTrigger](bits-ui-collapsibletrigger.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can control another part, open and close, respond to keys and be disabled. | Only this one has a button that can open a popup. |
 | [MenuTrigger](bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Not found in MenuTrigger: what it is for. |
-| [PopoverTrigger · @radix-ui/react-popover](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 74.9 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can respond to keys and be disabled, and has room for content in a button. |
+| [PopoverTrigger · @radix-ui/react-popover](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 76.2 | Both are buttons. Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can respond to keys and be disabled, and has room for content in a button. |
 | [DatePickerTrigger](bits-ui-datepickertrigger.md) | bits-ui | Svelte | 62.8 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only DatePickerTrigger has a button that can react to hover. Not found in DatePickerTrigger: what it is for. |
 | [DateRangePickerTrigger](bits-ui-daterangepickertrigger.md) | bits-ui | Svelte | 62.8 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only DateRangePickerTrigger has a button that can react to hover. Not found in DateRangePickerTrigger: what it is for. |
 | [PopoverTrigger · bits-ui](bits-ui-popovertrigger.md) | bits-ui | Svelte | 73.0 | Both have a button that can open a popup, control another part, open and close and respond to keys. | Only PopoverTrigger · bits-ui has a button that can react to hover. Not found in PopoverTrigger · bits-ui: what it is for. |

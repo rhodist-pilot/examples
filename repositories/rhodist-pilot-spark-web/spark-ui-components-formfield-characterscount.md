@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # FormField.CharactersCount
@@ -100,7 +100,7 @@ quadrantChart
     WaCounter: [0.49, 0.46]
     DatePickerHeadline: [0.45, 0.66]
     CartBadge: [0.42, 0.24]
-    FocusGuard: [0.41, 0.40]
+    FocusGuard: [0.41, 0.42]
     PriceTag: [0.39, 0.03]
     SingleNumber: [0.39, 0.42]
     SlotMachineNumber: [0.39, 0.28]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [WaCounter](../rhodist-pilot-webawesome/awesome-me-webawesome-wacounter.md) | @awesome.me/webawesome | Lit | 78.2 | Both are text. Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has text that can announce changes. Only WaCounter has room for content. |
 | [DatePickerHeadline](../compose-material3/material3-datepickerheadline.md) | material3 | Jetpack Compose | 90.4 | Both are text. Both have text that can announce changes and show content. | Only this one can appear only sometimes, and has text that can be hidden. Only DatePickerHeadline has text that can set how many lines it shows and carry a label. |
 | [CartBadge](../rhodist-pilot-acme-storefront/acme-storefront-cartbadge.md) | @acme/storefront | Vue | 65.1 | Both are text. Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has text that can announce changes. Only CartBadge has text that can carry a label, and has room for content in text. |
-| [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) | @base-ui/react | React | 75.0 | Both are text. Both have text that can be hidden and show content. | Only this one can appear only sometimes, and has text that can announce changes. Only FocusGuard has text that can take focus. |
+| [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) | @base-ui/react | React | 76.0 | Both are text. Both have text that can be hidden and show content. | Only this one can appear only sometimes, and has text that can announce changes. Only FocusGuard has text that can take focus. |
 | [PriceTag](../rhodist-pilot-acme-storefront/acme-storefront-pricetag.md) | @acme/storefront | Vue | 50.8 | Both are text. Both can appear only sometimes, and have text that can show content. | Only this one has text that can announce changes and be hidden. |
 | [SingleNumber](../rhodist-pilot-ant-design/antd-singlenumber.md) | antd | React | 75.9 | Both are text. Both can appear only sometimes, and have text that can show content. | Only this one has text that can announce changes and be hidden. |
 | [SlotMachineNumber](../rhodist-pilot-naive-ui/naive-ui-slotmachinenumber.md) | naive-ui | Vue | 67.2 | Both are text. Both can appear only sometimes, and have text that can show content. | Only this one has text that can announce changes and be hidden. |

@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 22.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CdkDialogContainer
@@ -85,8 +85,8 @@ quadrantChart
     CheckboxGroup: [0.15, 0.71]
     A11yCheckbox: [0.15, 0.23]
     Drawer: [0.13, 0.41]
-    NavigationMenu: [0.13, 0.60]
-    SelectGroup: [0.13, 0.49]
+    NavigationMenu: [0.13, 0.62]
+    SelectGroup: [0.13, 0.50]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -99,8 +99,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CheckboxGroup](../rhodist-pilot-spark-web/spark-ui-components-checkboxgroup.md) | @spark-ui/components | React | 83.2 | Both can carry a description, carry a label and show content. | Only this one can hold focus until dismissed, appear elsewhere on the page and take focus. Only CheckboxGroup has room for content in a group. Not found in this one: what it is for. |
 | [A11yCheckbox](../rhodist-pilot-spark-web/spark-a11ycheckbox.md) | spark | React | 54.6 | Both can carry a description, carry a label and show content. | Only this one can hold focus until dismissed, appear elsewhere on the page and take focus. Only A11yCheckbox has a group in a region, text in a group and text in a region. Not found in this one: what it is for. |
 | [Drawer](../rhodist-pilot-naive-ui/naive-ui-drawer.md) | naive-ui | Vue | 65.7 | Both can hold focus until dismissed, appear elsewhere on the page, take focus and show content. | Only this one can carry a description and carry a label. Only Drawer can scroll, react to focus and react to hover. Not found in this one: what it is for. |
-| [NavigationMenu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 76.9 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed, carry a description and take focus. Not found in this one: what it is for. |
-| [SelectGroup](../rhodist-pilot-primitives/radix-ui-react-select-selectgroup.md) | @radix-ui/react-select | React | 70.3 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed, carry a description and take focus. Not found in this one: what it is for. |
+| [NavigationMenu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 78.2 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed, carry a description and take focus. Not found in this one: what it is for. |
+| [SelectGroup](../rhodist-pilot-primitives/radix-ui-react-select-selectgroup.md) | @radix-ui/react-select | React | 71.1 | Both can appear elsewhere on the page, carry a label and show content. | Only this one can hold focus until dismissed, carry a description and take focus. Not found in this one: what it is for. |
 
 ## What could not be checked
 

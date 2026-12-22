@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.5.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Indent
@@ -86,10 +86,10 @@ quadrantChart
     SparkUIDivider: [0.59, 0.70]
     FocusScope: [0.58, 0.80]
     CircularMeter.Value: [0.44, 0.54]
-    ComboboxIcon: [0.44, 0.74]
-    ItemIndicator: [0.44, 0.70]
-    MenuCheckboxItemIndicator: [0.44, 0.78]
-    MenuRadioItemIndicator: [0.44, 0.78]
+    ComboboxIcon: [0.44, 0.76]
+    ItemIndicator: [0.44, 0.72]
+    MenuCheckboxItemIndicator: [0.44, 0.80]
+    MenuRadioItemIndicator: [0.44, 0.80]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -100,10 +100,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SparkUIDivider](../rhodist-pilot-spark-ios/spark-sparkuidivider.md) | Spark | UIKit | 81.3 | Both have text that can be hidden. | Not found in this one: what it is for and what it is made of. Not found in SparkUIDivider: what it is for. |
 | [FocusScope](../adobe-react-spectrum/react-aria-focus-focusscope.md) | @react-aria/focus | React | 87.0 | Both have text that can be hidden. | Only FocusScope can show content. Not found in this one: what it is for and what it is made of. Not found in FocusScope: what it is for. |
 | [CircularMeter.Value](../rhodist-pilot-spark-web/spark-ui-components-circularmeter-value.md) | @spark-ui/components | React | 71.7 | Both have text that can be hidden. | Only CircularMeter.Value has text that can show content. Not found in this one: what it is for and what it is made of. Not found in CircularMeter.Value: what it is for. |
-| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 83.7 | Both have text that can be hidden. | Only ComboboxIcon has text that can show content. Not found in either: what it is for and what it is made of. |
-| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 81.2 | Both have text that can be hidden. | Only ItemIndicator has text that can show content. Not found in either: what it is for and what it is made of. |
-| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden. | Only MenuCheckboxItemIndicator has text that can show content. Not found in either: what it is for and what it is made of. |
-| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 85.9 | Both have text that can be hidden. | Only MenuRadioItemIndicator has text that can show content. Not found in either: what it is for and what it is made of. |
+| [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden. | Only ComboboxIcon has text that can show content. Not found in either: what it is for and what it is made of. |
+| [ItemIndicator](../mui-base-ui/base-ui-react-itemindicator.md) | @base-ui/react | React | 82.1 | Both have text that can be hidden. | Only ItemIndicator has text that can show content. Not found in either: what it is for and what it is made of. |
+| [MenuCheckboxItemIndicator](../mui-base-ui/base-ui-react-menucheckboxitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden. | Only MenuCheckboxItemIndicator has text that can show content. Not found in either: what it is for and what it is made of. |
+| [MenuRadioItemIndicator](../mui-base-ui/base-ui-react-menuradioitemindicator.md) | @base-ui/react | React | 86.9 | Both have text that can be hidden. | Only MenuRadioItemIndicator has text that can show content. Not found in either: what it is for and what it is made of. |
 
 ## What could not be checked
 

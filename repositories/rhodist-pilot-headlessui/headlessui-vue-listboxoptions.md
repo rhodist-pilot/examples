@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ListboxOptions
@@ -102,7 +102,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ListboxOptions: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxOptions: [0.44, 0.45]
-    SelectList: [0.40, 0.48]
+    SelectList: [0.40, 0.50]
     SelectContent: [0.37, 0.37]
     CommandList: [0.35, 0.18]
     Listbox: [0.29, 0.03]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ComboboxOptions](headlessui-vue-comboboxoptions.md) | @headlessui/vue | Vue | 79.3 | Both are list boxes. Both have a list box that can take several choices, carry a label and show content. | Only this one has a list box that can track an active item, run in a set direction and respond to keys. Only ComboboxOptions can appear only sometimes, has a list box that can be pressed, and has room for content in a list box. |
-| [SelectList](../mui-base-ui/base-ui-react-selectlist.md) | @base-ui/react | React | 81.0 | Both are list boxes. Both have a list box that can take several choices and show content. | Only this one has a list box that can track an active item, run in a set direction and respond to keys. Only SelectList has a list box that can be read-only and scroll. |
+| [SelectList](../mui-base-ui/base-ui-react-selectlist.md) | @base-ui/react | React | 82.2 | Both are list boxes. Both have a list box that can take several choices and show content. | Only this one has a list box that can track an active item, run in a set direction and respond to keys. Only SelectList has a list box that can be read-only and scroll. |
 | [SelectContent](../rhodist-pilot-primitives/radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both are list boxes. Both can respond to keys and take focus, and have a list box that can show content. | Only this one has a list box that can track an active item, run in a set direction and take several choices. Only SelectContent can appear elsewhere on the page and appear only sometimes, and has room for content. |
 | [CommandList](../rhodist-pilot-bits-ui/bits-ui-commandlist.md) | bits-ui | Svelte | 62.7 | Both are list boxes. Both have a list box that can carry a label and show content. | Only this one has a list box that can track an active item, run in a set direction and respond to keys. Only CommandList can appear only sometimes, and has room for content in a list box and room for content. |
 | [Listbox](playground-vue-listbox.md) | playground-vue | Vue | 54.1 | Both have a list box that can track an active item, run in a set direction, respond to keys and take focus. | Only Listbox has an option that can react to focus, take focus and be pressed. Not found in Listbox: what it is for. |

@@ -5,11 +5,10 @@ source: packages/react/toast/src/toast.tsx
 framework: React
 written or installed: written
 owner: none
-score: 66
+score: 66.8
 findings:
   - accessibility tests
   - component description
-  - composed content
   - edge case coverage
   - empty state handling
   - error containment
@@ -29,7 +28,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToastViewport
@@ -44,7 +43,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ToastViewport
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ToastViewport"]{0.8000, 1.0000, 0.9333, 0.2619, 0.4000, 0.5000, 0.6245, 1.0000, 0.0000, 0.3334, 0.3750, 1.0000}
+  curve c["ToastViewport"]{0.8000, 1.0000, 0.9333, 0.2619, 0.4000, 0.5000, 0.6245, 1.0000, 0.0000, 0.3334, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -72,11 +71,6 @@ Does not apply to this component: Versioning & Stability.
 - **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
 - **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Testing
 
 - **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
@@ -94,6 +88,10 @@ Does not apply to this component: Versioning & Stability.
 - **File size.** The component is 797 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
 - **Lint violations.** Fix this error. This does not affect the score. _Effort: medium._
   - `toast.tsx:314`: Expected expression to be used
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### Accessibility
 
@@ -122,20 +120,20 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ToastViewport: [0.93, 0.50] radius: 8, color: #1a7f37
     NavigationMenuList: [0.35, 0.50]
-    PortalDemo: [0.28, 0.43]
-    A11ySpinner: [0.27, 0.36]
-    A11yRatingDisplay: [0.26, 0.44]
-    A11yProgressTracker: [0.26, 0.40]
-    A11ySkeleton: [0.26, 0.36]
-    Conversations: [0.26, 0.66]
-    A11yIcon: [0.26, 0.36]
+    PortalDemo: [0.28, 0.41]
+    A11ySpinner: [0.27, 0.35]
+    A11yRatingDisplay: [0.26, 0.43]
+    A11yProgressTracker: [0.26, 0.38]
+    A11ySkeleton: [0.26, 0.35]
+    Conversations: [0.26, 0.64]
+    A11yIcon: [0.26, 0.35]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NavigationMenuList](radix-ui-react-navigation-menu-navigationmenulist.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both can appear elsewhere on the page and appear only sometimes, and have a list that can show content. | Only this one has a list that can take focus, and has text that can show content. Not found in NavigationMenuList: what it is for. |
+| [NavigationMenuList](radix-ui-react-navigation-menu-navigationmenulist.md) | @radix-ui/react-navigation-menu | React | 66.9 | Both can appear elsewhere on the page and appear only sometimes, and have a list that can show content. | Only this one has a list that can take focus, and has text that can show content. Not found in NavigationMenuList: what it is for. |
 | [PortalDemo](../rhodist-pilot-bits-ui/docs-portaldemo.md) | docs | Svelte | 61.5 | Both are regions. Both can appear elsewhere on the page and appear only sometimes. | Only this one has a list that can take focus and show content, and has text that can show content. Only PortalDemo has a region. |
 | [A11ySpinner](../rhodist-pilot-spark-web/spark-a11yspinner.md) | spark | React | 57.5 | Both are regions. Both can appear only sometimes, and have text that can show content. | Only this one can appear elsewhere on the page, and has a list that can take focus and show content. Only A11ySpinner has a status in a region, text in a status and a region. |
 | [A11yRatingDisplay](../rhodist-pilot-spark-web/spark-a11yratingdisplay.md) | spark | React | 62.5 | Both are regions. Both can appear only sometimes, and have text that can show content. | Only this one can appear elsewhere on the page, and has a list that can take focus and show content. Only A11yRatingDisplay has an icon in a region, room for content in a region and text in a region. |

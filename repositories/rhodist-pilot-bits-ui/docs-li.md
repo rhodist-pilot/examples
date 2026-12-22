@@ -25,7 +25,7 @@ very similar components:
   - ScrollingList.Item
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Li
@@ -94,10 +94,10 @@ quadrantChart
     Li · docs: [0.93, 0.50] radius: 8, color: #1a7f37
     Li · naive-ui: [0.76, 0.78]
     ScrollingList.Item: [0.76, 0.97]
-    Breadcrumb.Item · spark-ui/components: [0.71, 0.83]
-    NavigationMenuItem · base-ui/react: [0.71, 0.91]
+    Breadcrumb.Item · spark-ui/components: [0.71, 0.85]
+    NavigationMenuItem · base-ui/react: [0.71, 0.93]
     NavigationMenuItem · bits-ui: [0.68, 0.72]
-    NavigationMenuItem · radix-ui/react-navigation-menu: [0.56, 0.68]
+    NavigationMenuItem · radix-ui/react-navigation-menu: [0.56, 0.69]
     Breadcrumb.Item · antd: [0.53, 0.83]
     InternalBreadcrumbItem: [0.53, 0.84]
 ```
@@ -108,9 +108,9 @@ The most similar is Li · naive-ui. Further right is more similar; higher scores
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Li · naive-ui](../rhodist-pilot-naive-ui/naive-ui-li.md) | naive-ui | Vue | 72.4 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | — |
 | [ScrollingList.Item](../rhodist-pilot-spark-web/spark-ui-components-scrollinglist-item.md) | @spark-ui/components | React | 84.9 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | — |
-| [Breadcrumb.Item · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 75.4 | Both are list items. Both have a list item that can show content. | Only this one has room for content in a list item. |
-| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 80.3 | Both are list items. Both have a list item that can show content. | Only this one has room for content in a list item. |
+| [Breadcrumb.Item · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-item.md) | @spark-ui/components | React | 76.3 | Both are list items. Both have a list item that can show content. | Only this one has room for content in a list item. |
+| [NavigationMenuItem · @base-ui/react](../mui-base-ui/base-ui-react-navigationmenuitem.md) | @base-ui/react | React | 81.4 | Both are list items. Both have a list item that can show content. | Only this one has room for content in a list item. |
 | [NavigationMenuItem · bits-ui](bits-ui-navigationmenuitem.md) | bits-ui | Svelte | 68.7 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only NavigationMenuItem · bits-ui can appear only sometimes, and has room for content. |
-| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.0 | Both are list items. Both have a list item that can show content. | Only this one has room for content in a list item. Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
+| [NavigationMenuItem · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenuitem.md) | @radix-ui/react-navigation-menu | React | 66.9 | Both are list items. Both have a list item that can show content. | Only this one has room for content in a list item. Only NavigationMenuItem · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
 | [Breadcrumb.Item · antd](../rhodist-pilot-ant-design/antd-breadcrumb-item.md) | antd | React | 75.0 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only Breadcrumb.Item · antd can appear only sometimes, has text that can show content, and has text in a list item. |
 | [InternalBreadcrumbItem](../rhodist-pilot-ant-design/antd-internalbreadcrumbitem.md) | antd | React | 75.5 | Both are list items. Both have a list item that can show content, and have room for content in a list item. | Only InternalBreadcrumbItem can appear only sometimes, has text that can show content, and has text in a list item. |

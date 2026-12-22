@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DataAttrsTable
@@ -129,7 +129,7 @@ quadrantChart
     DataAttrsValueContent: [0.66, 0.59]
     PropsTypeContent: [0.66, 0.59]
     ComboboxItemIndicator: [0.64, 0.84]
-    SegmentedControl.Indicator: [0.64, 0.81]
+    SegmentedControl.Indicator: [0.64, 0.83]
     SelectItemIndicator: [0.64, 0.84]
     PropsTable: [0.63, 0.52]
     CssVarsDetailsMobile: [0.61, 0.57]
@@ -143,7 +143,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DataAttrsValueContent](docs-dataattrsvaluecontent.md) | docs | Svelte | 65.1 | Both can appear only sometimes, have text that can be hidden and show content, and have room for content in text. | Not found in either: what it is for. |
 | [PropsTypeContent](docs-propstypecontent.md) | docs | Svelte | 65.1 | Both can appear only sometimes, have text that can be hidden and show content, and have room for content in text. | Not found in either: what it is for. |
 | [ComboboxItemIndicator](../mui-base-ui/base-ui-react-comboboxitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in ComboboxItemIndicator: what it is for and what it is made of. |
-| [SegmentedControl.Indicator](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 78.6 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |
+| [SegmentedControl.Indicator](../rhodist-pilot-spark-web/spark-ui-components-segmentedcontrol-indicator.md) | @spark-ui/components | React | 79.4 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SegmentedControl.Indicator: what it is for and what it is made of. |
 | [SelectItemIndicator](../mui-base-ui/base-ui-react-selectitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SelectItemIndicator: what it is for and what it is made of. |
 | [PropsTable](docs-propstable.md) | docs | Svelte | 60.9 | Both can appear only sometimes, have text that can be hidden and show content, and have room for content in text. | Not found in either: what it is for. |
 | [CssVarsDetailsMobile](docs-cssvarsdetailsmobile.md) | docs | Svelte | 64.3 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has room for content in text. Not found in either: what it is for. |

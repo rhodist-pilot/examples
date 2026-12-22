@@ -281,7 +281,6 @@
 | [ScrollingListImplementation](spark-scrollinglistimplementation.md) | `spark` | 66.1 | 13 |
 | [Card](spark-documentation-helpers-card-index-card.md) | `spark` | 66.9 | 13 |
 | [TableSelectionCheckbox](spark-ui-components-tableselectioncheckbox.md) | `@spark-ui/components` | 67.2 | 11 |
-| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `@spark-ui/components` | 67.3 | 16 |
 | [DialogForm](spark-dialogform.md) | `spark` | 67.5 | 14 |
 | [DrawerForm](spark-drawerform.md) | `spark` | 67.5 | 14 |
 | [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | `@spark-ui/components` | 67.6 | 12 |
@@ -291,18 +290,19 @@
 | [Progress.Track](spark-ui-components-progress-track.md) | `@spark-ui/components` | 67.6 | 12 |
 | [ComboboxWithinDialog](spark-comboboxwithindialog.md) | `spark` | 67.9 | 14 |
 | [DropdownWithinDialog](spark-dropdownwithindialog.md) | `spark` | 68.0 | 14 |
+| [VisuallyHidden](spark-ui-components-visuallyhidden.md) | `@spark-ui/components` | 68.2 | 15 |
 | [DropdownWithAdjacentButtons](spark-dropdownwithadjacentbuttons.md) | `spark` | 68.5 | 14 |
 | [ProgressIndicator](spark-ui-components-progressindicator.md) | `@spark-ui/components` | 69.7 | 12 |
 | [Combobox.Trigger](spark-ui-components-combobox-trigger.md) | `@spark-ui/components` | 70.4 | 13 |
 | [RatingDisplayStar](spark-ui-components-ratingdisplaystar.md) | `@spark-ui/components` | 70.5 | 13 |
 | [Carousel.PagePicker](spark-ui-components-carousel-pagepicker.md) | `@spark-ui/components` | 70.9 | 11 |
-| [Kbd](spark-ui-components-kbd.md) | `@spark-ui/components` | 71.1 | 11 |
 | [DropdownGroupProvider](spark-ui-components-dropdowngroupprovider.md) | `@spark-ui/components` | 71.2 | 11 |
 | [SelectGroupProvider](spark-ui-components-selectgroupprovider.md) | `@spark-ui/components` | 71.2 | 11 |
 | [CircularMeter.Track](spark-ui-components-circularmeter-track.md) | `@spark-ui/components` | 71.7 | 11 |
 | [CircularMeter.Value](spark-ui-components-circularmeter-value.md) | `@spark-ui/components` | 71.7 | 11 |
 | [Progress.Value](spark-ui-components-progress-value.md) | `@spark-ui/components` | 71.7 | 11 |
 | [ComboboxGroupProvider](spark-ui-components-comboboxgroupprovider.md) | `@spark-ui/components` | 71.7 | 11 |
+| [Kbd](spark-ui-components-kbd.md) | `@spark-ui/components` | 72.0 | 10 |
 | [Menu.Separator](spark-ui-components-menu-separator.md) | `@spark-ui/components` | 72.4 | 12 |
 | [Slider.Control](spark-ui-components-slider-control.md) | `@spark-ui/components` | 72.4 | 11 |
 | [Slider.Indicator](spark-ui-components-slider-indicator.md) | `@spark-ui/components` | 72.4 | 11 |
@@ -339,10 +339,8 @@
 | [Menu.Group](spark-ui-components-menu-group.md) | `@spark-ui/components` | 75.3 | 11 |
 | [Slider.Value](spark-ui-components-slider-value.md) | `@spark-ui/components` | 75.3 | 11 |
 | [Stepper.Input](spark-ui-components-stepper-input.md) | `@spark-ui/components` | 75.3 | 11 |
-| [Breadcrumb.Item](spark-ui-components-breadcrumb-item.md) | `@spark-ui/components` | 75.4 | 10 |
 | [Chip.LeadingIcon](spark-ui-components-chip-leadingicon.md) | `@spark-ui/components` | 75.4 | 10 |
 | [Chip.TrailingIcon](spark-ui-components-chip-trailingicon.md) | `@spark-ui/components` | 75.4 | 10 |
-| [Drawer.Footer](spark-ui-components-drawer-footer.md) | `@spark-ui/components` | 75.4 | 10 |
 | [Dropdown.Divider](spark-ui-components-dropdown-divider.md) | `@spark-ui/components` | 75.4 | 10 |
 | [FormField.AlertMessage](spark-ui-components-formfield-alertmessage.md) | `@spark-ui/components` | 75.4 | 10 |
 | [FormField.Description](spark-ui-components-formfield-description.md) | `@spark-ui/components` | 75.4 | 10 |
@@ -350,7 +348,6 @@
 | [FormField.HelperMessage](spark-ui-components-formfield-helpermessage.md) | `@spark-ui/components` | 75.4 | 10 |
 | [FormField.RequiredIndicator](spark-ui-components-formfield-requiredindicator.md) | `@spark-ui/components` | 75.4 | 10 |
 | [FormField.SuccessMessage](spark-ui-components-formfield-successmessage.md) | `@spark-ui/components` | 75.4 | 10 |
-| [FormFieldMessage](spark-ui-components-formfieldmessage.md) | `@spark-ui/components` | 75.4 | 10 |
 | [Label](spark-ui-components-label.md) | `@spark-ui/components` | 75.4 | 10 |
 | [CheckboxInput](spark-ui-components-checkboxinput.md) | `@spark-ui/components` | 75.5 | 13 |
 | [Carousel.Controls](spark-ui-components-carousel-controls.md) | `@spark-ui/components` | 75.5 | 10 |
@@ -361,12 +358,13 @@
 | [ProgressTracker.StepLabel](spark-ui-components-progresstracker-steplabel.md) | `@spark-ui/components` | 76.1 | 10 |
 | [Slot](spark-ui-components-slot.md) | `@spark-ui/components` | 76.1 | 10 |
 | [Dropdown.ItemText](spark-ui-components-dropdown-itemtext.md) | `@spark-ui/components` | 76.1 | 10 |
-| [Tag](spark-ui-components-tag.md) | `@spark-ui/components` | 76.2 | 12 |
+| [Breadcrumb.Item](spark-ui-components-breadcrumb-item.md) | `@spark-ui/components` | 76.3 | 9 |
+| [Drawer.Footer](spark-ui-components-drawer-footer.md) | `@spark-ui/components` | 76.3 | 9 |
+| [FormFieldMessage](spark-ui-components-formfieldmessage.md) | `@spark-ui/components` | 76.3 | 9 |
 | [Select.Items](spark-ui-components-select-items.md) | `@spark-ui/components` | 76.4 | 11 |
 | [Dialog](spark-ui-components-dialog.md) | `@spark-ui/components` | 76.5 | 14 |
 | [Rating](spark-ui-components-rating.md) | `@spark-ui/components` | 76.6 | 19 |
 | [LinkBox.Raised](spark-ui-components-linkbox-raised.md) | `@spark-ui/components` | 76.6 | 10 |
-| [LinkBox](spark-ui-components-linkbox.md) | `@spark-ui/components` | 76.6 | 11 |
 | [Dropdown.Items](spark-ui-components-dropdown-items.md) | `@spark-ui/components` | 76.7 | 10 |
 | [FormField.StateMessage](spark-ui-components-formfield-statemessage.md) | `@spark-ui/components` | 76.7 | 10 |
 | [Select.Trigger](spark-ui-components-select-trigger.md) | `@spark-ui/components` | 76.7 | 10 |
@@ -377,11 +375,11 @@
 | [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md) | `@spark-ui/components` | 76.9 | 10 |
 | [InputGroup.TrailingIcon](spark-ui-components-inputgroup-trailingicon.md) | `@spark-ui/components` | 76.9 | 10 |
 | [RadioLabel](spark-ui-components-radiolabel.md) | `@spark-ui/components` | 77.0 | 10 |
+| [Tag](spark-ui-components-tag.md) | `@spark-ui/components` | 77.1 | 11 |
 | [Slider.Thumb](spark-ui-components-slider-thumb.md) | `@spark-ui/components` | 77.2 | 10 |
 | [SegmentedGauge](spark-ui-components-segmentedgauge.md) | `@spark-ui/components` | 77.2 | 15 |
 | [RadioInput](spark-ui-components-radioinput.md) | `@spark-ui/components` | 77.2 | 11 |
 | [AlertDialog.Content](spark-ui-components-alertdialog-content.md) | `@spark-ui/components` | 77.4 | 11 |
-| [Breadcrumb](spark-ui-components-breadcrumb.md) | `@spark-ui/components` | 77.4 | 11 |
 | [Popover.CloseButton](spark-ui-components-popover-closebutton.md) | `@spark-ui/components` | 77.4 | 11 |
 | [SelectProvider](spark-ui-components-selectprovider.md) | `@spark-ui/components` | 77.4 | 14 |
 | [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | `@spark-ui/components` | 77.4 | 9 |
@@ -401,6 +399,7 @@
 | [CheckboxLabel](spark-ui-components-checkboxlabel.md) | `@spark-ui/components` | 77.5 | 10 |
 | [DropdownProvider](spark-ui-components-dropdownprovider.md) | `@spark-ui/components` | 77.5 | 13 |
 | [RatingDisplay.Count](spark-ui-components-ratingdisplay-count.md) | `@spark-ui/components` | 77.5 | 11 |
+| [LinkBox](spark-ui-components-linkbox.md) | `@spark-ui/components` | 77.5 | 10 |
 | [TextareaGroup.LeadingIcon](spark-ui-components-textareagroup-leadingicon.md) | `@spark-ui/components` | 77.6 | 9 |
 | [TextareaGroup.TrailingIcon](spark-ui-components-textareagroup-trailingicon.md) | `@spark-ui/components` | 77.6 | 9 |
 | [Chip](spark-ui-components-chip.md) | `@spark-ui/components` | 77.7 | 13 |
@@ -411,6 +410,7 @@
 | [SegmentedGauge.Track](spark-ui-components-segmentedgauge-track.md) | `@spark-ui/components` | 78.0 | 9 |
 | [BadgeItem](spark-ui-components-badgeitem.md) | `@spark-ui/components` | 78.0 | 12 |
 | [SwitchLabel](spark-ui-components-switchlabel.md) | `@spark-ui/components` | 78.1 | 10 |
+| [Breadcrumb](spark-ui-components-breadcrumb.md) | `@spark-ui/components` | 78.2 | 10 |
 | [Menu.Positioner](spark-ui-components-menu-positioner.md) | `@spark-ui/components` | 78.2 | 11 |
 | [ScrollingList.NextButton](spark-ui-components-scrollinglist-nextbutton.md) | `@spark-ui/components` | 78.2 | 12 |
 | [ScrollingList.PrevButton](spark-ui-components-scrollinglist-prevbutton.md) | `@spark-ui/components` | 78.2 | 12 |
@@ -418,7 +418,6 @@
 | [Breadcrumb.CurrentPage](spark-ui-components-breadcrumb-currentpage.md) | `@spark-ui/components` | 78.4 | 11 |
 | [AlertDialog.Body](spark-ui-components-alertdialog-body.md) | `@spark-ui/components` | 78.6 | 10 |
 | [Dialog.Body](spark-ui-components-dialog-body.md) | `@spark-ui/components` | 78.6 | 10 |
-| [SegmentedControl.Indicator](spark-ui-components-segmentedcontrol-indicator.md) | `@spark-ui/components` | 78.6 | 10 |
 | [ToastProvider](spark-ui-components-toastprovider.md) | `@spark-ui/components` | 78.6 | 12 |
 | [Collapsible.Content](spark-ui-components-collapsible-content.md) | `@spark-ui/components` | 78.7 | 12 |
 | [Badge](spark-ui-components-badge.md) | `@spark-ui/components` | 78.9 | 10 |
@@ -426,7 +425,6 @@
 | [DropdownItemProvider](spark-ui-components-dropdownitemprovider.md) | `@spark-ui/components` | 79.0 | 10 |
 | [Dropdown.Item](spark-ui-components-dropdown-item.md) | `@spark-ui/components` | 79.1 | 10 |
 | [FormField.Label](spark-ui-components-formfield-label.md) | `@spark-ui/components` | 79.2 | 10 |
-| [LinkBox.Link](spark-ui-components-linkbox-link.md) | `@spark-ui/components` | 79.2 | 11 |
 | [Drawer.Body](spark-ui-components-drawer-body.md) | `@spark-ui/components` | 79.2 | 10 |
 | [InputOTP.Separator](spark-ui-components-inputotp-separator.md) | `@spark-ui/components` | 79.2 | 10 |
 | [Accordion.Item](spark-ui-components-accordion-item.md) | `@spark-ui/components` | 79.3 | 10 |
@@ -438,6 +436,7 @@
 | [ScrollingList.Items](spark-ui-components-scrollinglist-items.md) | `@spark-ui/components` | 79.3 | 11 |
 | [FormField.Control](spark-ui-components-formfield-control.md) | `@spark-ui/components` | 79.4 | 9 |
 | [Breadcrumb.Link](spark-ui-components-breadcrumb-link.md) | `@spark-ui/components` | 79.4 | 11 |
+| [SegmentedControl.Indicator](spark-ui-components-segmentedcontrol-indicator.md) | `@spark-ui/components` | 79.4 | 9 |
 | [FileUpload.Dropzone](spark-ui-components-fileupload-dropzone.md) | `@spark-ui/components` | 79.4 | 12 |
 | [InputAddon](spark-ui-components-inputaddon.md) | `@spark-ui/components` | 79.4 | 9 |
 | [InputIcon](spark-ui-components-inputicon.md) | `@spark-ui/components` | 79.4 | 10 |
@@ -456,6 +455,7 @@
 | [Select.Item](spark-ui-components-select-item.md) | `@spark-ui/components` | 80.0 | 10 |
 | [Select.Placeholder](spark-ui-components-select-placeholder.md) | `@spark-ui/components` | 80.0 | 10 |
 | [FileUpload.RejectedFile](spark-ui-components-fileupload-rejectedfile.md) | `@spark-ui/components` | 80.0 | 14 |
+| [LinkBox.Link](spark-ui-components-linkbox-link.md) | `@spark-ui/components` | 80.0 | 10 |
 | [Menu.GroupLabel](spark-ui-components-menu-grouplabel.md) | `@spark-ui/components` | 80.0 | 10 |
 | [Menu.Item](spark-ui-components-menu-item.md) | `@spark-ui/components` | 80.0 | 10 |
 | [Menu.Popup](spark-ui-components-menu-popup.md) | `@spark-ui/components` | 80.0 | 10 |
@@ -515,7 +515,6 @@
 | [Stepper.IncrementButton](spark-ui-components-stepper-incrementbutton.md) | `@spark-ui/components` | 81.3 | 11 |
 | [Avatar.Image](spark-ui-components-avatar-image.md) | `@spark-ui/components` | 81.4 | 12 |
 | [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | `@spark-ui/components` | 81.4 | 11 |
-| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | `@spark-ui/components` | 81.5 | 10 |
 | [Carousel](spark-ui-components-carousel.md) | `@spark-ui/components` | 81.5 | 13 |
 | [Skeleton](spark-ui-components-skeleton.md) | `@spark-ui/components` | 81.6 | 10 |
 | [Skeleton.Circle](spark-ui-components-skeleton-circle.md) | `@spark-ui/components` | 81.6 | 9 |
@@ -523,7 +522,6 @@
 | [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | `@spark-ui/components` | 81.7 | 10 |
 | [Select.Value](spark-ui-components-select-value.md) | `@spark-ui/components` | 81.7 | 9 |
 | [ToggleGroup](spark-ui-components-togglegroup.md) | `@spark-ui/components` | 81.8 | 10 |
-| [FormField](spark-ui-components-formfield.md) | `@spark-ui/components` | 81.9 | 10 |
 | [DialogProvider](spark-ui-components-dialogprovider.md) | `@spark-ui/components` | 81.9 | 9 |
 | [DrawerProvider](spark-ui-components-drawerprovider.md) | `@spark-ui/components` | 81.9 | 9 |
 | [ToggleGroup.Toggle](spark-ui-components-togglegroup-toggle.md) | `@spark-ui/components` | 82.0 | 10 |
@@ -536,6 +534,7 @@
 | [ScrollingList.SkipButton](spark-ui-components-scrollinglist-skipbutton.md) | `@spark-ui/components` | 82.2 | 9 |
 | [Breadcrumb.Separator](spark-ui-components-breadcrumb-separator.md) | `@spark-ui/components` | 82.2 | 10 |
 | [InputOTP](spark-ui-components-inputotp.md) | `@spark-ui/components` | 82.3 | 16 |
+| [Avatar.OnlineBadge](spark-ui-components-avatar-onlinebadge.md) | `@spark-ui/components` | 82.3 | 9 |
 | [Avatar.Action](spark-ui-components-avatar-action.md) | `@spark-ui/components` | 82.3 | 11 |
 | [SegmentedGauge.Segment](spark-ui-components-segmentedgauge-segment.md) | `@spark-ui/components` | 82.3 | 10 |
 | [FileUpload.PreviewImage](spark-ui-components-fileupload-previewimage.md) | `@spark-ui/components` | 82.4 | 11 |
@@ -545,6 +544,7 @@
 | [RadioGroup](spark-ui-components-radiogroup.md) | `@spark-ui/components` | 82.6 | 13 |
 | [Stepper](spark-ui-components-stepper.md) | `@spark-ui/components` | 82.7 | 11 |
 | [Tabs](spark-ui-components-tabs.md) | `@spark-ui/components` | 82.7 | 11 |
+| [FormField](spark-ui-components-formfield.md) | `@spark-ui/components` | 82.8 | 9 |
 | [IconButton](spark-ui-components-iconbutton.md) | `@spark-ui/components` | 82.8 | 12 |
 | [Chip.ClearButton](spark-ui-components-chip-clearbutton.md) | `@spark-ui/components` | 82.8 | 11 |
 | [Pagination.FirstPageTrigger](spark-ui-components-pagination-firstpagetrigger.md) | `@spark-ui/components` | 82.9 | 11 |

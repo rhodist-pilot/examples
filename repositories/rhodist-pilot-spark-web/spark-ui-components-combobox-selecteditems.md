@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Combobox.SelectedItems
@@ -110,7 +110,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Combobox.SelectedItems: [0.93, 0.50] radius: 8, color: #1a7f37
-    FilterDropdownClear: [0.50, 0.55]
+    FilterDropdownClear: [0.50, 0.57]
     MenuClear: [0.50, 0.69]
     NzAlert: [0.40, 0.61]
     Combobox.ClearButton: [0.40, 0.60]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 78.2 | Both can show content, and have a button that can be hidden, take focus and be pressed. | Only this one can appear only sometimes, has text that can show content, and has an icon that can show content. Only FilterDropdownClear has a button that can show content. Not found in this one: what it is for. Not found in FilterDropdownClear: what it is for and what it is made of. |
+| [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 79.8 | Both can show content, and have a button that can be hidden, take focus and be pressed. | Only this one can appear only sometimes, has text that can show content, and has an icon that can show content. Only FilterDropdownClear has a button that can show content. Not found in this one: what it is for. Not found in FilterDropdownClear: what it is for and what it is made of. |
 | [MenuClear](../mui-base-ui/base-ui-react-menuclear.md) | @base-ui/react | React | 87.1 | Both can show content, and have a button that can be hidden, take focus and be pressed. | Only this one can appear only sometimes, has text that can show content, and has an icon that can show content. Only MenuClear has a button that can show content. Not found in this one: what it is for. Not found in MenuClear: what it is for and what it is made of. |
 | [NzAlert](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzalert.md) | ng-zorro-antd | Angular | 82.3 | Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has a button that can be hidden, and has an icon that can show content and draw a picture. Only NzAlert has text in a button and a button. Not found in either: what it is for. |
 | [Combobox.ClearButton](spark-ui-components-combobox-clearbutton.md) | @spark-ui/components | React | 81.4 | Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has a button that can be hidden, and has text. Only Combobox.ClearButton has an icon in a button, text in a button and a button. Not found in this one: what it is for. |

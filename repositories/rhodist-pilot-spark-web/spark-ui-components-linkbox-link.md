@@ -5,10 +5,9 @@ source: packages/components/src/link-box/LinkBoxLink.tsx
 framework: React
 written or installed: written
 owner: none
-score: 79.2
+score: 80.01
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -26,7 +25,7 @@ very similar components:
   - TextLink
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # LinkBox.Link
@@ -41,7 +40,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title LinkBox.Link
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["LinkBox.Link"]{1.0000, 1.0000, 0.8333, 0.5000, 0.7000, 0.1667, 1.0000, 0.8819, 0.3333, 0.7500, 1.0000, 1.0000}
+  curve c["LinkBox.Link"]{1.0000, 1.0000, 0.8333, 0.5000, 0.7000, 0.1667, 1.0000, 0.8819, 0.3333, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -71,10 +70,6 @@ Does not apply to this component: Internationalization.
 
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -108,20 +103,20 @@ quadrantChart
     LinkBox.Link: [0.93, 0.50] radius: 8, color: #1a7f37
     Link · repo/ssr-testing: [0.84, 0.12]
     Link · repo/ssr-testing: [0.84, 0.12]
-    MenuLinkItem: [0.80, 0.63]
-    RouterLinkStub: [0.80, 0.43]
-    TextLink: [0.79, 0.57]
-    Breadcrumb.Link: [0.69, 0.50]
-    MobileLink: [0.62, 0.34]
-    LinkSlottable: [0.59, 0.11]
+    MenuLinkItem: [0.80, 0.62]
+    RouterLinkStub: [0.80, 0.41]
+    TextLink: [0.79, 0.56]
+    Breadcrumb.Link: [0.69, 0.49]
+    MobileLink: [0.62, 0.32]
+    LinkSlottable: [0.59, 0.09]
 ```
 
 The most similar is Link · @repo/ssr-testing. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | — |
-| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | — |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | — |
+| [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | — |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both have a link that can show content and go somewhere. | Only MenuLinkItem can appear only sometimes. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both are links. Both have a link that can show content and go somewhere. | Only RouterLinkStub can appear only sometimes. |
 | [TextLink](spark-ui-components-textlink.md) | @spark-ui/components | React | 83.5 | Both are links. Both have a link that can show content and go somewhere. | Only TextLink has room for content in a link. |

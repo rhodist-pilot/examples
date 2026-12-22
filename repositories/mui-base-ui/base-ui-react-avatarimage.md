@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # AvatarImage
@@ -85,7 +85,7 @@ quadrantChart
     WaAvatar: [0.43, 0.44]
     FileUpload.PreviewImage: [0.32, 0.53]
     Icon: [0.31, 0.48]
-    QRCodeCanvas: [0.31, 0.36]
+    QRCodeCanvas: [0.31, 0.38]
     AvatarImage · radix-ui/react-avatar: [0.27, 0.49]
     RatingStarView: [0.27, 0.43]
 ```
@@ -99,7 +99,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both are images. Both can appear only sometimes, and have an image that can load something. | Only this one has an image that can be hidden. Only WaAvatar has an image that can show an image or media, carry a label and show content. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something. | Only this one has an image that can be hidden. Only FileUpload.PreviewImage can show content, and has an image that can show an image or media and carry a label. Not found in FileUpload.PreviewImage: what it is for. |
 | [Icon](../ant-design-ant-design-icons/ant-design-icons-es-components-icon-icon.md) | @ant-design/icons | React | 79.4 | Both are images. Both can be hidden and appear only sometimes, and have an image. | Only this one has an image that can be hidden and load something. Only Icon has an icon that can be hidden, and has an image that can take focus and be pressed. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both can appear only sometimes, and have an image that can load something. | Only this one has an image that can be hidden. Only QRCodeCanvas has an image that can show an image or media, carry a label and show content. Not found in QRCodeCanvas: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can appear only sometimes, and have an image that can load something. | Only this one has an image that can be hidden. Only QRCodeCanvas has an image that can show an image or media, carry a label and show content. Not found in QRCodeCanvas: what it is for. |
 | [AvatarImage · @radix-ui/react-avatar](../rhodist-pilot-primitives/radix-ui-react-avatar-avatarimage.md) | @radix-ui/react-avatar | React | 79.7 | Both are images. Both can appear only sometimes, and have an image. | Only this one has an image that can be hidden and load something. Only AvatarImage · @radix-ui/react-avatar has an image that can show an image or media. |
 | [RatingStarView](../rhodist-pilot-spark-ios/sparkcomponentrating-ratingstarview.md) | SparkComponentRating | SwiftUI | 76.5 | Both are images. Both can appear only sometimes, and have an image. | Only this one has an image that can be hidden and load something. Only RatingStarView has an image that can show an image or media. |
 

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # AlertDialog.Description
@@ -106,13 +106,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     AlertDialog.Description: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDialogDescription: [0.66, 0.50]
-    AvatarFallback: [0.66, 0.76]
+    AvatarFallback: [0.66, 0.78]
     CardTexts · spark-catalog: [0.66, 0.33]
     CardTexts · spark-catalog: [0.66, 0.33]
     CardTexts · spark-catalog: [0.66, 0.33]
     Dialog.Description: [0.66, 0.50]
-    DialogDescription · base-ui/react: [0.66, 0.60]
-    DialogDescription · radix-ui/react-dialog: [0.66, 0.50]
+    DialogDescription · base-ui/react: [0.66, 0.62]
+    DialogDescription · radix-ui/react-dialog: [0.66, 0.51]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -120,10 +120,10 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialogDescription](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both are text. Both have text that can show content. | — |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [Dialog.Description](spark-ui-components-dialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [DialogDescription · @base-ui/react](../mui-base-ui/base-ui-react-dialogdescription.md) | @base-ui/react | React | 79.2 | Both are text. Both have text that can show content. | — |
-| [DialogDescription · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogdescription.md) | @radix-ui/react-dialog | React | 73.2 | Both are text. Both have text that can show content. | — |
+| [DialogDescription · @base-ui/react](../mui-base-ui/base-ui-react-dialogdescription.md) | @base-ui/react | React | 80.3 | Both are text. Both have text that can show content. | — |
+| [DialogDescription · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogdescription.md) | @radix-ui/react-dialog | React | 74.2 | Both are text. Both have text that can show content. | — |

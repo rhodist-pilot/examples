@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # SplitBar
@@ -110,8 +110,8 @@ quadrantChart
     DropdownMenuSeparator: [0.30, 0.47]
     Menu.Separator: [0.30, 0.47]
     MenubarSeparator: [0.30, 0.43]
-    MenuSeparator: [0.30, 0.27]
-    Separator: [0.30, 0.66]
+    MenuSeparator: [0.30, 0.28]
+    Separator: [0.30, 0.67]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -124,8 +124,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropdownMenuSeparator](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuseparator.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can be disabled, be pressed and keep a value within limits. Only DropdownMenuSeparator has a separator that can show content. |
 | [Menu.Separator](../rhodist-pilot-spark-web/spark-ui-components-menu-separator.md) | @spark-ui/components | React | 72.4 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can be disabled, be pressed and keep a value within limits. Only Menu.Separator has a separator that can show content. |
 | [MenubarSeparator](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarseparator.md) | @radix-ui/react-menubar | React | 69.8 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can be disabled, be pressed and keep a value within limits. Only MenubarSeparator has a separator that can show content. |
-| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 59.9 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can be disabled, be pressed and keep a value within limits. Only MenuSeparator has a separator that can show content. |
-| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 83.3 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can be disabled, be pressed and keep a value within limits. Only Separator has a separator that can show content. |
+| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 60.7 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can be disabled, be pressed and keep a value within limits. Only MenuSeparator has a separator that can show content. |
+| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 84.3 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has a separator that can be disabled, be pressed and keep a value within limits. Only Separator has a separator that can show content. |
 
 ## What could not be checked
 

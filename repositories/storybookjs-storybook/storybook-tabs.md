@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 10.5.4
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Tabs
@@ -873,7 +873,7 @@ quadrantChart
     ListboxOptions: [0.28, 0.69]
     MenuItems: [0.28, 0.68]
     NavigationMenuContent: [0.28, 0.63]
-    NumberFieldScrubAreaCursor: [0.28, 0.87]
+    NumberFieldScrubAreaCursor: [0.28, 0.89]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -887,7 +887,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ListboxOptions](../rhodist-pilot-headlessui/headlessui-react-listboxoptions.md) | @headlessui/react | React | 77.7 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one has a tab that can show content. Not found in this one: what it is for. Not found in ListboxOptions: what it is for and what it is made of. |
 | [MenuItems](../rhodist-pilot-headlessui/headlessui-react-menuitems.md) | @headlessui/react | React | 76.8 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one has a tab that can show content. Not found in this one: what it is for. Not found in MenuItems: what it is for and what it is made of. |
 | [NavigationMenuContent](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenucontent.md) | @radix-ui/react-navigation-menu | React | 74.2 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one has a tab that can show content. Not found in this one: what it is for. Not found in NavigationMenuContent: what it is for and what it is made of. |
-| [NumberFieldScrubAreaCursor](../mui-base-ui/base-ui-react-numberfieldscrubareacursor.md) | @base-ui/react | React | 88.3 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one has a tab that can show content. Not found in this one: what it is for. Not found in NumberFieldScrubAreaCursor: what it is for and what it is made of. |
+| [NumberFieldScrubAreaCursor](../mui-base-ui/base-ui-react-numberfieldscrubareacursor.md) | @base-ui/react | React | 89.3 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one has a tab that can show content. Not found in this one: what it is for. Not found in NumberFieldScrubAreaCursor: what it is for and what it is made of. |
 
 ## What could not be checked
 

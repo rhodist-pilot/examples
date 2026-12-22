@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzTabBody
@@ -86,8 +86,8 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzTabBody: [0.93, 0.50] radius: 8, color: #1a7f37
     CarouselItem: [0.27, 0.46]
-    FocusGuard: [0.27, 0.44]
-    FilterDropdownClear: [0.23, 0.49]
+    FocusGuard: [0.27, 0.45]
+    FilterDropdownClear: [0.23, 0.52]
     MenuClear: [0.23, 0.64]
     TabPanel: [0.18, 0.58]
     AccordionContent: [0.17, 0.44]
@@ -100,8 +100,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CarouselItem](../rhodist-pilot-naive-ui/naive-ui-carouselitem.md) | naive-ui | Vue | 76.4 | Both can be hidden, take focus and show content. | Only CarouselItem has room for content in an option. Not found in this one: what it is for. |
-| [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) | @base-ui/react | React | 75.0 | Both can be hidden, take focus and show content. | Not found in this one: what it is for. |
-| [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 78.2 | Both can be hidden, take focus and show content. | Only FilterDropdownClear has a button that can be pressed. Not found in this one: what it is for. Not found in FilterDropdownClear: what it is for and what it is made of. |
+| [FocusGuard](../mui-base-ui/base-ui-react-focusguard.md) | @base-ui/react | React | 76.0 | Both can be hidden, take focus and show content. | Not found in this one: what it is for. |
+| [FilterDropdownClear](../mui-base-ui/base-ui-react-filterdropdownclear.md) | @base-ui/react | React | 79.8 | Both can be hidden, take focus and show content. | Only FilterDropdownClear has a button that can be pressed. Not found in this one: what it is for. Not found in FilterDropdownClear: what it is for and what it is made of. |
 | [MenuClear](../mui-base-ui/base-ui-react-menuclear.md) | @base-ui/react | React | 87.1 | Both can be hidden, take focus and show content. | Only MenuClear has a button that can be pressed. Not found in this one: what it is for. Not found in MenuClear: what it is for and what it is made of. |
 | [TabPanel](../rhodist-pilot-headlessui/headlessui-vue-tabpanel.md) | @headlessui/vue | Vue | 83.6 | Both can be hidden, take focus and show content. | Only TabPanel can appear only sometimes, and has a tab panel that can carry a label. Not found in this one: what it is for. Not found in TabPanel: what it is for and what it is made of. |
 | [AccordionContent](../rhodist-pilot-primitives/radix-ui-react-accordion-accordioncontent.md) | @radix-ui/react-accordion | React | 75.1 | Both can be hidden and show content. | Only this one can take focus. Not found in this one: what it is for. Not found in AccordionContent: what it is made of. |

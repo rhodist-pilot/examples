@@ -5,10 +5,9 @@ source: packages/react/toolbar/src/toolbar.tsx
 framework: React
 written or installed: written
 owner: none
-score: 75.48
+score: 76.32
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -21,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToolbarLink
@@ -36,7 +35,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ToolbarLink
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ToolbarLink"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7000, 0.7143, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ToolbarLink"]{1.0000, 1.0000, 0.8000, 0.0714, 0.7000, 0.7143, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -67,10 +66,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 
 - **Runtime dependencies.** The component declares 7 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -91,14 +86,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ToolbarLink · radix-ui/react-toolbar: [0.93, 0.50] radius: 8, color: #1a7f37
-    ToolbarLink · bits-ui: [0.45, 0.32]
-    RovingFocusGroupItem: [0.42, 0.34]
-    NavigationMenuLink: [0.39, 0.44]
-    WaLightboxItem: [0.38, 0.53]
+    ToolbarLink · bits-ui: [0.45, 0.31]
+    RovingFocusGroupItem: [0.42, 0.32]
+    NavigationMenuLink: [0.39, 0.43]
+    WaLightboxItem: [0.38, 0.51]
     ToolbarButton: [0.38, 0.50]
-    SilentUploader: [0.36, 0.45]
-    Upload: [0.36, 0.62]
-    Upload.Dragger: [0.36, 0.52]
+    SilentUploader: [0.36, 0.44]
+    Upload: [0.36, 0.60]
+    Upload.Dragger: [0.36, 0.51]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -109,7 +104,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RovingFocusGroupItem](radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both have text that can react to focus, respond to keys, take focus and be pressed. | Only this one has a link that can respond to keys, show content and go somewhere. Only RovingFocusGroupItem has room for content in text. Not found in RovingFocusGroupItem: what it is for. |
 | [NavigationMenuLink](../rhodist-pilot-bits-ui/bits-ui-navigationmenulink.md) | bits-ui | Svelte | 72.0 | Both are links. Both can react to focus, and have a link that can respond to keys, show content and go somewhere. | Only this one has text that can react to focus, respond to keys and take focus. Only NavigationMenuLink has a link that can react to focus, react to hover and mark the current item. |
 | [WaLightboxItem](../rhodist-pilot-webawesome/awesome-me-webawesome-walightboxitem.md) | @awesome.me/webawesome | Lit | 77.0 | Both are links. Both have a link that can respond to keys, show content and go somewhere, and have text that can show content. | Only this one has text that can react to focus, respond to keys and take focus. Only WaLightboxItem has a link that can open a popup, carry a label and take focus. |
-| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both have text that can react to focus, respond to keys, take focus and be pressed. | This one is a link and ToolbarButton is a button. Only this one has a link that can respond to keys and go somewhere, and has a link in text. Only ToolbarButton has a button that can be pressed, and has a button in text. |
+| [ToolbarButton](radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can react to focus, respond to keys, take focus and be pressed. | This one is a link and ToolbarButton is a button. Only this one has a link that can respond to keys and go somewhere, and has a link in text. Only ToolbarButton has a button that can be pressed, and has a button in text. |
 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) | @ant-design/x | React | 72.5 | Both have text that can react to focus, respond to keys and take focus, and have a link that can show content. | This one is a link and SilentUploader is text. Only this one has a link that can respond to keys. Only SilentUploader can take drag and drop, and has a link that can carry a label and open somewhere else. |
 | [Upload](../rhodist-pilot-ant-design/antd-upload.md) | antd | React | 82.5 | Both have text that can react to focus, respond to keys and take focus, and have a link that can show content. | This one is a link and Upload is text. Only this one has a link that can respond to keys. Only Upload can take drag and drop, and has a link that can carry a label and open somewhere else. |
 | [Upload.Dragger](../rhodist-pilot-ant-design/antd-upload-dragger.md) | antd | React | 76.8 | Both have text that can react to focus, respond to keys and take focus, and have a link that can show content. | This one is a link and Upload.Dragger is text. Only this one has a link that can respond to keys. Only Upload.Dragger can take drag and drop, and has a link that can carry a label and open somewhere else. |

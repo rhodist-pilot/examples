@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuFilterPopup
@@ -82,11 +82,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenuFilterPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    PopoverPopup: [0.32, 0.47]
+    PopoverPopup: [0.32, 0.49]
     Dialog.Content: [0.31, 0.50]
     Drawer.Content: [0.31, 0.49]
     BottomSheetScaffold: [0.30, 0.51]
-    MenuPopupPlain: [0.28, 0.21]
+    MenuPopupPlain: [0.28, 0.23]
     BottomSheet: [0.26, 0.50]
     ConfiguredBottomSheet · spark-catalog: [0.26, 0.03]
     ConfiguredBottomSheet · spark-catalog: [0.26, 0.03]
@@ -96,11 +96,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [PopoverPopup](base-ui-react-popoverpopup.md) | @base-ui/react | React | 79.6 | Both are dialogs. Both can respond to keys and carry a label, and have a dialog that can show content. | Only this one can run in a set direction and react to focus. Only PopoverPopup has a dialog that can carry a description. |
+| [PopoverPopup](base-ui-react-popoverpopup.md) | @base-ui/react | React | 80.6 | Both are dialogs. Both can respond to keys and carry a label, and have a dialog that can show content. | Only this one can run in a set direction and react to focus. Only PopoverPopup has a dialog that can carry a description. |
 | [Dialog.Content](../rhodist-pilot-spark-web/spark-ui-components-dialog-content.md) | @spark-ui/components | React | 81.6 | Both are dialogs. Both can respond to keys and carry a label, and have a dialog that can show content. | Only this one can run in a set direction and react to focus. Only Dialog.Content can carry a description and be hidden. |
 | [Drawer.Content](../rhodist-pilot-spark-web/spark-ui-components-drawer-content.md) | @spark-ui/components | React | 81.0 | Both are dialogs. Both can respond to keys and carry a label, and have a dialog that can show content. | Only this one can run in a set direction and react to focus. Only Drawer.Content can carry a description and be hidden. |
 | [BottomSheetScaffold](../rhodist-pilot-spark-android/spark-bottomsheetscaffold.md) | spark | Jetpack Compose | 82.1 | Both are dialogs. Both can carry a label, and have a dialog that can show content. | Only this one can run in a set direction, react to focus and respond to keys. Only BottomSheetScaffold can appear only sometimes, and has room for content in a dialog. |
-| [MenuPopupPlain](base-ui-react-menupopupplain.md) | @base-ui/react | React | 64.0 | Both can run in a set direction, react to focus, respond to keys and carry a label. | Not found in MenuPopupPlain: what it is for. |
+| [MenuPopupPlain](base-ui-react-menupopupplain.md) | @base-ui/react | React | 64.9 | Both can run in a set direction, react to focus, respond to keys and carry a label. | Not found in MenuPopupPlain: what it is for. |
 | [BottomSheet](../rhodist-pilot-spark-android/spark-bottomsheet.md) | spark | Jetpack Compose | 81.3 | Both are dialogs. Both have a dialog that can show content. | Only this one can run in a set direction, react to focus and respond to keys. Only BottomSheet can appear elsewhere on the page and appear only sometimes, and has room for content in a dialog. |
 | [ConfiguredBottomSheet · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-samples-bottomsheet-bottomsheetconfigurator-817a6f5b-configuredbottomsheet.md) | spark-catalog | Jetpack Compose | 51.1 | Both are dialogs. Both have a dialog that can show content. | Only this one can run in a set direction, react to focus and respond to keys. Only ConfiguredBottomSheet · spark-catalog can appear elsewhere on the page and appear only sometimes, and has room for content in a dialog. |
 | [ConfiguredBottomSheet · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-examples-samples-bottomsheet-bottomsheetexamples-6d846a5f-configuredbottomsheet.md) | spark-catalog | Jetpack Compose | 52.8 | Both are dialogs. Both have a dialog that can show content. | Only this one can run in a set direction, react to focus and respond to keys. Only ConfiguredBottomSheet · spark-catalog can appear elsewhere on the page and appear only sometimes, and has room for content in a dialog. |

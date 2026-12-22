@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TreeNodeContent
@@ -99,9 +99,9 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     TreeNodeContent: [0.93, 0.50] radius: 8, color: #1a7f37
     ResizeButton: [0.45, 0.54]
-    FieldLabel: [0.43, 0.77]
+    FieldLabel: [0.43, 0.79]
     FormLabel: [0.43, 0.62]
-    Label: [0.43, 0.69]
+    Label: [0.43, 0.70]
     ComboboxInternalDismissButton: [0.37, 0.79]
     Cell: [0.33, 0.49]
     Ellipsis: [0.33, 0.40]
@@ -113,9 +113,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ResizeButton](naive-ui-resizebutton.md) | naive-ui | Vue | 66.9 | Both are text. Both have text that can be pressed. | Only this one can appear only sometimes and show content, and has text that can take drag and drop. |
-| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 80.7 | Both are text. Both can show content, and have text that can be pressed. | Only this one can appear only sometimes, and has text that can take drag and drop. Only FieldLabel has text that can show content. |
+| [FieldLabel](../mui-base-ui/base-ui-react-fieldlabel.md) | @base-ui/react | React | 81.8 | Both are text. Both can show content, and have text that can be pressed. | Only this one can appear only sometimes, and has text that can take drag and drop. Only FieldLabel has text that can show content. |
 | [FormLabel](../rhodist-pilot-primitives/radix-ui-react-form-formlabel.md) | @radix-ui/react-form | React | 72.0 | Both are text. Both can show content, and have text that can be pressed. | Only this one can appear only sometimes, and has text that can take drag and drop. Only FormLabel has text that can show content. |
-| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 75.9 | Both are text. Both can show content, and have text that can be pressed. | Only this one can appear only sometimes, and has text that can take drag and drop. Only Label has text that can show content. |
+| [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 76.9 | Both are text. Both can show content, and have text that can be pressed. | Only this one can appear only sometimes, and has text that can take drag and drop. Only Label has text that can show content. |
 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) | @base-ui/react | React | 81.8 | Both are text. Both can show content, and have text that can be pressed. | Only this one can appear only sometimes, and has text that can take drag and drop. Only ComboboxInternalDismissButton has text that can take focus, carry a label and show content. |
 | [Cell](naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both are text. Both can appear only sometimes and show content, and have text that can be pressed. | Only this one has text that can take drag and drop. Only Cell can appear elsewhere on the page, and has text that can react to hover and show content. |
 | [Ellipsis](naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both are text. Both can appear only sometimes and show content, and have text that can be pressed. | Only this one has text that can take drag and drop. Only Ellipsis can appear elsewhere on the page, and has text that can react to hover and show content. |

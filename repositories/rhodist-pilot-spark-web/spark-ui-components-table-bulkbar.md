@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Table.BulkBar
@@ -89,7 +89,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Table.BulkBar: [0.93, 0.50] radius: 8, color: #1a7f37
     Toolbar · bits-ui: [0.50, 0.34]
-    Toolbar · radix-ui/react-toolbar: [0.34, 0.48]
+    Toolbar · radix-ui/react-toolbar: [0.34, 0.50]
     ToggleGroup: [0.33, 0.43]
     ToolbarToggleGroup: [0.33, 0.37]
     Avatar.User: [0.20, 0.50]
@@ -103,7 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Toolbar · bits-ui](../rhodist-pilot-bits-ui/bits-ui-toolbar.md) | bits-ui | Svelte | 70.9 | Both are toolbars. Both have a toolbar that can show content, and have room for content in a toolbar. | Only this one has a toolbar that can carry a label. Only Toolbar · bits-ui can appear only sometimes, and has room for content. |
-| [Toolbar · @radix-ui/react-toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 79.4 | Both are toolbars. Both have a toolbar that can show content. | Only this one has a toolbar that can carry a label, and has room for content in a toolbar. Only Toolbar · @radix-ui/react-toolbar can react to focus and take focus, and has a toolbar that can run in a set direction. |
+| [Toolbar · @radix-ui/react-toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 80.2 | Both are toolbars. Both have a toolbar that can show content. | Only this one has a toolbar that can carry a label, and has room for content in a toolbar. Only Toolbar · @radix-ui/react-toolbar can react to focus and take focus, and has a toolbar that can run in a set direction. |
 | [ToggleGroup](../rhodist-pilot-primitives/radix-ui-react-toggle-group-togglegroup.md) | @radix-ui/react-toggle-group | React | 76.0 | Both are toolbars. Both have a toolbar that can show content. | Only this one has a toolbar that can carry a label. Only ToggleGroup can react to focus and take focus, and has a radio group that can show content. |
 | [ToolbarToggleGroup](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbartogglegroup.md) | @radix-ui/react-toolbar | React | 72.4 | Both are toolbars. Both have a toolbar that can show content. | Only this one has a toolbar that can carry a label. Only ToolbarToggleGroup can react to focus and take focus, and has a radio group that can show content. |
 | [Avatar.User](spark-ui-components-avatar-user.md) | @spark-ui/components | React | 80.3 | Both can carry a label and show content. | Not found in Avatar.User: what it is for. |

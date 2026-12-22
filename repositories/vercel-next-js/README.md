@@ -1,6 +1,6 @@
 # vercel/next.js
 
-[← all components](../../README.md) · 12 components the organization installed, average score 63.8
+[← all components](../../README.md) · 12 components the organization installed, average score 63.9
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
@@ -13,6 +13,6 @@
 | [AppDevOverlayErrorBoundary](next-appdevoverlayerrorboundary.md) | `next` | 63.1 | 10 |
 | [ErrorBoundaryHandler](next-errorboundaryhandler.md) | `next` | 64.3 | 9 |
 | [Image](next-image.md) | `next` | 64.4 | 13 |
-| [Form](next-form.md) | `next` | 66.1 | 10 |
+| [Form](next-form.md) | `next` | 67.2 | 9 |
 | [GracefulDegradeBoundary](next-gracefuldegradeboundary.md) | `next` | 67.8 | 7 |
 | [Link](next-link.md) | `next` | 75.7 | 10 |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Menubar
@@ -87,7 +87,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Menubar · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
-    Menubar · radix-ui/react-menubar: [0.43, 0.59]
+    Menubar · radix-ui/react-menubar: [0.43, 0.62]
     ColorInput: [0.20, 0.41]
     Card · spark: [0.19, 0.84]
     Card · spark: [0.19, 0.83]
@@ -101,7 +101,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Menubar · @radix-ui/react-menubar](../rhodist-pilot-primitives/radix-ui-react-menubar-menubar.md) | @radix-ui/react-menubar | React | 77.1 | Both are menu bars. Both have a menu bar that can show content. | Only this one can appear only sometimes, and has room for content in a menu bar. Only Menubar · @radix-ui/react-menubar can react to focus, take focus and be pressed. |
+| [Menubar · @radix-ui/react-menubar](../rhodist-pilot-primitives/radix-ui-react-menubar-menubar.md) | @radix-ui/react-menubar | React | 78.4 | Both are menu bars. Both have a menu bar that can show content. | Only this one can appear only sometimes, and has room for content in a menu bar. Only Menubar · @radix-ui/react-menubar can react to focus, take focus and be pressed. |
 | [ColorInput](../rhodist-pilot-ant-design/antd-colorinput.md) | antd | React | 65.9 | Both can appear only sometimes and show content, and have room for content. | Only this one has room for content in a menu bar. Not found in ColorInput: what it is for. |
 | [Card · spark](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) | spark | Jetpack Compose | 91.8 | Both can appear only sometimes and show content, and have room for content. | Only this one has room for content in a menu bar and a menu bar. Not found in Card · spark: what it is for. |
 | [Card · spark](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) | spark | Jetpack Compose | 90.9 | Both can appear only sometimes and show content, and have room for content. | Only this one has room for content in a menu bar and a menu bar. Not found in Card · spark: what it is for. |

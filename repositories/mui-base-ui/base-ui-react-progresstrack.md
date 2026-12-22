@@ -5,17 +5,16 @@ source: progress/track/ProgressTrack.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 81.25
+score: 82.35
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - null tolerance
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ProgressTrack
@@ -30,7 +29,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ProgressTrack
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
-  curve c["ProgressTrack"]{1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ProgressTrack"]{1.0000, 0.8000, 0.5714, 0.8572, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -47,10 +46,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -86,14 +81,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ProgressTrack: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.06, 0.35]
-    Accordion: [0.06, 0.52]
-    Accordion.Item: [0.06, 0.47]
-    AccordionDemoCustomItem: [0.06, 0.09]
-    AccordionItem · base-ui/react: [0.06, 0.49]
-    AccordionItem · radix-ui/react-accordion: [0.06, 0.44]
-    AccordionRoot: [0.06, 0.49]
-    Affix: [0.06, 0.24]
+    A: [0.06, 0.33]
+    Accordion: [0.06, 0.50]
+    Accordion.Item: [0.06, 0.45]
+    AccordionDemoCustomItem: [0.06, 0.07]
+    AccordionItem · base-ui/react: [0.06, 0.50]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.42]
+    AccordionRoot: [0.06, 0.47]
+    Affix: [0.06, 0.22]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -104,7 +99,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
-| [AccordionItem · @base-ui/react](base-ui-react-accordionitem.md) | @base-ui/react | React | 80.4 | Both can show content. | Not found in either: what it is for and what it is made of. |
+| [AccordionItem · @base-ui/react](base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |

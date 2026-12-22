@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # LinkPreviewTrigger
@@ -99,9 +99,9 @@ quadrantChart
     DatePickerTrigger: [0.55, 0.45]
     DateRangePickerTrigger: [0.55, 0.45]
     PopoverTrigger · bits-ui: [0.55, 0.62]
-    PopoverTrigger · radix-ui/react-popover: [0.49, 0.65]
+    PopoverTrigger · radix-ui/react-popover: [0.49, 0.68]
     AlertDialogTrigger: [0.47, 0.63]
-    DialogTrigger · radix-ui/react-dialog: [0.47, 0.65]
+    DialogTrigger · radix-ui/react-dialog: [0.47, 0.67]
     DialogTrigger · bits-ui: [0.47, 0.52]
     MenuTrigger: [0.47, 0.60]
 ```
@@ -113,8 +113,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DatePickerTrigger](bits-ui-datepickertrigger.md) | bits-ui | Svelte | 62.8 | Both have a button that can open a popup, react to hover, control another part and open and close. | Only this one has a button that can react to focus. Only DatePickerTrigger has a button that can respond to keys and be disabled. Not found in either: what it is for. |
 | [DateRangePickerTrigger](bits-ui-daterangepickertrigger.md) | bits-ui | Svelte | 62.8 | Both have a button that can open a popup, react to hover, control another part and open and close. | Only this one has a button that can react to focus. Only DateRangePickerTrigger has a button that can respond to keys and be disabled. Not found in either: what it is for. |
 | [PopoverTrigger · bits-ui](bits-ui-popovertrigger.md) | bits-ui | Svelte | 73.0 | Both have a button that can open a popup, react to hover, control another part and open and close. | Only this one has a button that can react to focus. Only PopoverTrigger · bits-ui has a button that can respond to keys and be disabled. Not found in either: what it is for. |
-| [PopoverTrigger · @radix-ui/react-popover](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 74.9 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can react to hover and react to focus, and has room for content in a button. Not found in this one: what it is for. |
+| [PopoverTrigger · @radix-ui/react-popover](../rhodist-pilot-primitives/radix-ui-react-popover-popovertrigger.md) | @radix-ui/react-popover | React | 76.2 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can react to hover and react to focus, and has room for content in a button. Not found in this one: what it is for. |
 | [AlertDialogTrigger](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogtrigger.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one can appear only sometimes, and has a button that can react to hover and react to focus. Not found in this one: what it is for. |
-| [DialogTrigger · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 74.5 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one can appear only sometimes, and has a button that can react to hover and react to focus. Not found in this one: what it is for. |
+| [DialogTrigger · @radix-ui/react-dialog](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogtrigger.md) | @radix-ui/react-dialog | React | 75.9 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one can appear only sometimes, and has a button that can react to hover and react to focus. Not found in this one: what it is for. |
 | [DialogTrigger · bits-ui](bits-ui-dialogtrigger.md) | bits-ui | Svelte | 66.6 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can react to hover and react to focus. Only DialogTrigger · bits-ui has a button that can respond to keys and be disabled. Not found in this one: what it is for. |
 | [MenuTrigger](bits-ui-menutrigger.md) | bits-ui | Svelte | 71.3 | Both have a button that can open a popup, control another part, open and close and show content. | Only this one has a button that can react to hover and react to focus. Only MenuTrigger has a button that can respond to keys and be disabled. Not found in either: what it is for. |

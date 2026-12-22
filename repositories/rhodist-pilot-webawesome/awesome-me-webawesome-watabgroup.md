@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaTabGroup
@@ -103,7 +103,7 @@ quadrantChart
     TabsList · bits-ui: [0.24, 0.32]
     TabList · fixture/feature-vue-compound: [0.23, 0.81]
     NzTabNavBar: [0.22, 0.51]
-    TabsList · radix-ui/react-tabs: [0.22, 0.56]
+    TabsList · radix-ui/react-tabs: [0.22, 0.57]
     NzTypography: [0.21, 0.45]
     RovingFocusGroupItem: [0.19, 0.34]
     ContextMenuContent: [0.19, 0.42]
@@ -117,7 +117,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TabsList · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabslist.md) | bits-ui | Svelte | 64.5 | Both can appear only sometimes, have a tab list that can show content, and have room for content in a tab list. | Only this one can react to focus, respond to keys and be pressed. Only TabsList · bits-ui has a tab list that can run in a set direction. Not found in this one: what it is for. |
 | [TabList · @fixture/feature-vue-compound](../rhodist-pilot-known-components/fixture-feature-vue-compound-tablist.md) | @fixture/feature-vue-compound | Vue | 93.8 | Both have a tab list that can show content, and have room for content in a tab list. | Only this one can react to focus, respond to keys and be pressed. Only TabList · @fixture/feature-vue-compound has a tab list that can carry a label. Not found in this one: what it is for. |
 | [NzTabNavBar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztabnavbar.md) | ng-zorro-antd | Angular | 75.8 | Both can respond to keys and be pressed, have a tab list that can show content, and have room for content in a tab list. | Only this one can react to focus. Only NzTabNavBar has a tab that can take focus, and has a button that can be hidden and react to hover. Not found in either: what it is for. |
-| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 78.8 | Both can react to focus and be pressed, and have a tab list that can show content. | Only this one can respond to keys and appear only sometimes, and has room for content in a tab list. Only TabsList · @radix-ui/react-tabs can take focus, and has a tab list that can run in a set direction. Not found in this one: what it is for. |
+| [TabsList · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 79.6 | Both can react to focus and be pressed, and have a tab list that can show content. | Only this one can respond to keys and appear only sometimes, and has room for content in a tab list. Only TabsList · @radix-ui/react-tabs can take focus, and has a tab list that can run in a set direction. Not found in this one: what it is for. |
 | [NzTypography](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztypography.md) | ng-zorro-antd | Angular | 72.6 | Both can react to focus, be pressed, appear only sometimes and show content. | Only this one can respond to keys, and has room for content in a tab list. Not found in either: what it is for. |
 | [RovingFocusGroupItem](../rhodist-pilot-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both can react to focus, respond to keys, be pressed and appear only sometimes. | Only this one has a tab list that can show content, and has room for content in a tab list. Only RovingFocusGroupItem has text that can take focus and show content. Not found in either: what it is for. |
 | [ContextMenuContent](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenucontent.md) | @radix-ui/react-context-menu | React | 70.7 | Both can react to focus, respond to keys, be pressed and appear only sometimes. | Only this one has room for content in a tab list. Only ContextMenuContent can take focus, and has a menu that can show content. Not found in either: what it is for. |

@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Layout
@@ -115,7 +115,7 @@ quadrantChart
     Layout: [0.93, 0.50] radius: 8, color: #1a7f37
     Link · next: [0.67, 0.97]
     Page: [0.56, 0.55]
-    HoverCardTrigger: [0.49, 0.95]
+    HoverCardTrigger: [0.49, 0.97]
     LayoutChrome: [0.47, 0.69]
     MobileLink: [0.46, 0.96]
     MobileNav: [0.45, 0.69]
@@ -129,7 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Link · next](../vercel-next-js/next-link.md) | next | React | 75.7 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a heading and room for content. Not found in this one: what it is for. |
 | [Page](../rhodist-pilot-headlessui/playground-react-page.md) | playground-react | React | 44.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a link and room for content. Only Page has a heading that can show content, and has a heading in a list item and a link in a list item. Not found in this one: what it is for. |
-| [HoverCardTrigger](radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.0 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has room for content in a link, a heading and room for content. Only HoverCardTrigger has a link that can react to focus. Not found in this one: what it is for. |
+| [HoverCardTrigger](radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has room for content in a link, a heading and room for content. Only HoverCardTrigger has a link that can react to focus. Not found in this one: what it is for. |
 | [LayoutChrome](../rhodist-pilot-headlessui/playground-react-layoutchrome.md) | playground-react | React | 53.0 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has room for content in a link, a heading and a link. Only LayoutChrome has a main that can show content, and has room for content in a main and a link in a region. Not found in either: what it is for. |
 | [MobileLink](../rhodist-pilot-bits-ui/docs-mobilelink.md) | docs | Svelte | 69.4 | Both have a link that can be pressed, show content and go somewhere, and have room for content in a link. | Only this one can appear only sometimes, has a link that can react to hover, and has a heading. Not found in this one: what it is for. |
 | [MobileNav](../rhodist-pilot-bits-ui/docs-mobilenav.md) | docs | Svelte | 53.5 | Both have a link that can be pressed, show content and go somewhere, and have room for content in a link. | Only this one has a link that can react to hover, and has room for content. Only MobileNav has a heading that can show content, has an icon that can draw a picture, and has text. Not found in either: what it is for. |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Toolbar
@@ -89,7 +89,7 @@ quadrantChart
     Table.BulkBar: [0.50, 0.66]
     ToggleGroup: [0.38, 0.59]
     ToolbarToggleGroup: [0.38, 0.53]
-    Toolbar · radix-ui/react-toolbar: [0.36, 0.64]
+    Toolbar · radix-ui/react-toolbar: [0.36, 0.66]
     ColorInput: [0.20, 0.42]
     Card · spark: [0.19, 0.85]
     Card · spark: [0.19, 0.83]
@@ -103,7 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Table.BulkBar](../rhodist-pilot-spark-web/spark-ui-components-table-bulkbar.md) | @spark-ui/components | React | 80.3 | Both are toolbars. Both have a toolbar that can show content, and have room for content in a toolbar. | Only this one can appear only sometimes, and has room for content. Only Table.BulkBar has a toolbar that can carry a label. |
 | [ToggleGroup](../rhodist-pilot-primitives/radix-ui-react-toggle-group-togglegroup.md) | @radix-ui/react-toggle-group | React | 76.0 | Both are toolbars. Both can appear only sometimes, and have a toolbar that can show content. | Only this one has room for content. Only ToggleGroup can react to focus and take focus, and has a radio group that can show content. |
 | [ToolbarToggleGroup](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbartogglegroup.md) | @radix-ui/react-toolbar | React | 72.4 | Both are toolbars. Both can appear only sometimes, and have a toolbar that can show content. | Only this one has room for content. Only ToolbarToggleGroup can react to focus and take focus, and has a radio group that can show content. |
-| [Toolbar · @radix-ui/react-toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 79.4 | Both are toolbars. Both have a toolbar that can show content. | Only this one can appear only sometimes, and has room for content in a toolbar. Only Toolbar · @radix-ui/react-toolbar can react to focus and take focus, and has a toolbar that can run in a set direction. |
+| [Toolbar · @radix-ui/react-toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 80.2 | Both are toolbars. Both have a toolbar that can show content. | Only this one can appear only sometimes, and has room for content in a toolbar. Only Toolbar · @radix-ui/react-toolbar can react to focus and take focus, and has a toolbar that can run in a set direction. |
 | [ColorInput](../rhodist-pilot-ant-design/antd-colorinput.md) | antd | React | 65.9 | Both can appear only sometimes and show content, and have room for content. | Only this one has room for content in a toolbar. Not found in ColorInput: what it is for. |
 | [Card · spark](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-toggles-checkbox-ca6703a5-card.md) | spark | Jetpack Compose | 91.8 | Both can appear only sometimes and show content, and have room for content. | Only this one has room for content in a toolbar and a toolbar. Not found in Card · spark: what it is for. |
 | [Card · spark](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-toggles-radiobutton-822ca68f-card.md) | spark | Jetpack Compose | 90.9 | Both can appear only sometimes and show content, and have room for content. | Only this one has room for content in a toolbar and a toolbar. Not found in Card · spark: what it is for. |

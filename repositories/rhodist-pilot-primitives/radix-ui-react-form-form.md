@@ -5,10 +5,9 @@ source: packages/react/form/src/form.tsx
 framework: React
 written or installed: written
 owner: none
-score: 72.11
+score: 73.71
 findings:
   - component description
-  - composed content
   - edge case coverage
   - error containment
   - few runtime dependencies
@@ -26,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Form
@@ -41,7 +40,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Form
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Form"]{1.0000, 0.8333, 0.0714, 0.7692, 0.7857, 0.7550, 1.0000, 0.2500, 0.7500, 1.0000}
+  curve c["Form"]{1.0000, 0.8333, 0.0714, 0.7692, 0.7857, 0.7550, 1.0000, 0.2500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -64,10 +63,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
 - **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
 - **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Code Quality
 
@@ -106,14 +101,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Form · radix-ui/react-form: [0.93, 0.50] radius: 8, color: #1a7f37
-    Form · base-ui/react: [0.61, 0.63]
-    Form · next: [0.60, 0.40]
-    Form · naive-ui: [0.57, 0.34]
-    Home · playground-react: [0.30, 0.11]
+    Form · base-ui/react: [0.61, 0.60]
+    Form · next: [0.60, 0.39]
+    Form · naive-ui: [0.57, 0.31]
     Home · playground-react: [0.30, 0.09]
-    App: [0.27, 0.14]
-    CheckboxExternalFormTest: [0.23, 0.59]
-    RadioGroupFormResetTest: [0.22, 0.56]
+    Home · playground-react: [0.30, 0.06]
+    App: [0.27, 0.11]
+    CheckboxExternalFormTest: [0.23, 0.56]
+    RadioGroupFormResetTest: [0.22, 0.53]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -121,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both are forms. Both have a form that can show content and submit a form. | Only this one has a form that can reset a form. |
-| [Form · next](../vercel-next-js/next-form.md) | next | React | 66.1 | Both are forms. Both have a form that can show content and submit a form. | Only this one has a form that can reset a form. Only Form · next can appear only sometimes. |
+| [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both are forms. Both have a form that can show content and submit a form. | Only this one has a form that can reset a form. Only Form · next can appear only sometimes. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both are forms. Both have a form that can show content and submit a form. | Only this one has a form that can reset a form. Only Form · naive-ui has room for content in a form. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) | playground-react | React | 48.9 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one has a form that can reset a form and show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md) | playground-react | React | 47.3 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one has a form that can reset a form and show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |

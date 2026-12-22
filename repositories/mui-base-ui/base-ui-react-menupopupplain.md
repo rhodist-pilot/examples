@@ -5,10 +5,9 @@ source: menu/popup/MenuPopup.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 63.98
+score: 64.94
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input documentation
@@ -19,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # MenuPopupPlain
@@ -34,7 +33,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title MenuPopupPlain
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["MenuPopupPlain"]{0.5000, 1.0000, 0.5000, 0.0000, 0.8572, 0.6917, 1.0000, 0.1667, 0.7500, 1.0000}
+  curve c["MenuPopupPlain"]{0.5000, 1.0000, 0.5000, 0.0000, 0.8572, 0.6917, 1.0000, 0.1667, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -71,10 +70,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
   - `MenuPopup.mjs:27`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
   - `MenuPopup.mjs:29`: Variable 'idProp' is declared but never used. Unused variables should start with a '\_'.
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### Performance
 
 - **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
@@ -102,14 +97,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MenuPopupPlain: [0.93, 0.50] radius: 8, color: #1a7f37
-    MenuFilterPopup: [0.28, 0.79]
-    TabNavList: [0.22, 0.58]
-    TabsList: [0.16, 0.75]
-    Toolbar: [0.16, 0.76]
-    TabList: [0.15, 0.47]
-    MenuList: [0.14, 0.91]
-    WaTabGroup: [0.14, 0.69]
-    ContextMenuSeparator: [0.13, 0.61]
+    MenuFilterPopup: [0.28, 0.77]
+    TabNavList: [0.22, 0.56]
+    TabsList: [0.16, 0.74]
+    Toolbar: [0.16, 0.75]
+    TabList: [0.15, 0.45]
+    MenuList: [0.14, 0.89]
+    WaTabGroup: [0.14, 0.67]
+    ContextMenuSeparator: [0.13, 0.60]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -118,8 +113,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [MenuFilterPopup](base-ui-react-menufilterpopup.md) | @base-ui/react | React | 81.4 | Both can run in a set direction, react to focus, respond to keys and carry a label. | Not found in this one: what it is for. |
 | [TabNavList](../react-component-tabs/rc-component-tabs-tabnavlist.md) | @rc-component/tabs | React | 68.5 | Both can run in a set direction, respond to keys, carry a label and show content. | Only this one can react to focus. Only TabNavList can appear only sometimes, has a button that can be pressed, and has a button in a tab list. Not found in this one: what it is for. |
-| [TabsList](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 78.8 | Both can run in a set direction, react to focus and show content. | Only this one can respond to keys and carry a label. Only TabsList can take focus and be pressed. Not found in this one: what it is for. |
-| [Toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 79.4 | Both can run in a set direction, react to focus and show content. | Only this one can respond to keys and carry a label. Only Toolbar can take focus and be pressed. Not found in this one: what it is for. |
+| [TabsList](../rhodist-pilot-primitives/radix-ui-react-tabs-tabslist.md) | @radix-ui/react-tabs | React | 79.6 | Both can run in a set direction, react to focus and show content. | Only this one can respond to keys and carry a label. Only TabsList can take focus and be pressed. Not found in this one: what it is for. |
+| [Toolbar](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbar.md) | @radix-ui/react-toolbar | React | 80.2 | Both can run in a set direction, react to focus and show content. | Only this one can respond to keys and carry a label. Only Toolbar can take focus and be pressed. Not found in this one: what it is for. |
 | [TabList](../rhodist-pilot-acme-design-system/acme-react-tablist.md) | @acme/react | React | 62.1 | Both can respond to keys, carry a label and show content. | Only this one can run in a set direction and react to focus. Only TabList has room for content in a tab list. Not found in this one: what it is for. |
 | [MenuList](base-ui-react-menulist.md) | @base-ui/react | React | 88.3 | Both can run in a set direction, carry a label and show content. | Only this one can react to focus and respond to keys. Only MenuList has a menu that can take focus. Not found in this one: what it is for. |
 | [WaTabGroup](../rhodist-pilot-webawesome/awesome-me-webawesome-watabgroup.md) | @awesome.me/webawesome | Lit | 75.4 | Both can react to focus, respond to keys and show content. | Only this one can run in a set direction and carry a label. Only WaTabGroup can be pressed and appear only sometimes, and has room for content in a tab list. Not found in either: what it is for. |

@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzAvatar
@@ -121,7 +121,7 @@ quadrantChart
     FileUpload.PreviewImage: [0.56, 0.66]
     NzListItemMeta: [0.56, 0.45]
     NzQrcodeCanvas: [0.56, 0.22]
-    QRCodeCanvas: [0.54, 0.49]
+    QRCodeCanvas: [0.54, 0.51]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -135,4 +135,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has room for content. Not found in either: what it is for. |
 | [NzListItemMeta](ng-zorro-antd-nzlistitemmeta.md) | ng-zorro-antd | Angular | 69.6 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only NzListItemMeta has a heading that can show content, and has room for content in a heading. Not found in either: what it is for. |
 | [NzQrcodeCanvas](ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has room for content. Not found in this one: what it is for. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has room for content. Only QRCodeCanvas has an image that can show content. Not found in either: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has room for content. Only QRCodeCanvas has an image that can show content. Not found in either: what it is for. |

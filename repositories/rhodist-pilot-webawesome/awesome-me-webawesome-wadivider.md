@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaDivider
@@ -87,8 +87,8 @@ quadrantChart
     DropdownMenuSeparator: [0.61, 0.36]
     Menu.Separator: [0.61, 0.37]
     MenubarSeparator: [0.61, 0.33]
-    MenuSeparator: [0.61, 0.16]
-    Separator: [0.61, 0.55]
+    MenuSeparator: [0.61, 0.18]
+    Separator: [0.61, 0.57]
     ToolbarSeparator: [0.61, 0.50]
     Divider: [0.60, 0.56]
 ```
@@ -101,7 +101,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropdownMenuSeparator](../rhodist-pilot-primitives/radix-ui-react-dropdown-menu-dropdownmenuseparator.md) | @radix-ui/react-dropdown-menu | React | 71.9 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only DropdownMenuSeparator has a separator that can show content. |
 | [Menu.Separator](../rhodist-pilot-spark-web/spark-ui-components-menu-separator.md) | @spark-ui/components | React | 72.4 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only Menu.Separator has a separator that can show content. |
 | [MenubarSeparator](../rhodist-pilot-primitives/radix-ui-react-menubar-menubarseparator.md) | @radix-ui/react-menubar | React | 69.8 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only MenubarSeparator has a separator that can show content. |
-| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 59.9 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only MenuSeparator has a separator that can show content. |
-| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 83.3 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only Separator has a separator that can show content. |
+| [MenuSeparator](../rhodist-pilot-primitives/radix-ui-react-menu-menuseparator.md) | @radix-ui/react-menu | React | 60.7 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only MenuSeparator has a separator that can show content. |
+| [Separator](../mui-base-ui/base-ui-react-separator.md) | @base-ui/react | React | 84.3 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only Separator has a separator that can show content. |
 | [ToolbarSeparator](../mui-base-ui/base-ui-react-toolbarseparator.md) | @base-ui/react | React | 80.3 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only ToolbarSeparator has a separator that can show content. |
 | [Divider](../rhodist-pilot-spark-web/spark-ui-components-divider.md) | @spark-ui/components | React | 83.9 | Both are separators. Both can show content, and have a separator that can run in a set direction. | Only this one has room for content in a separator. Only Divider has a separator that can show content, and has room for content. |

@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # CheckboxExternalFormTest
@@ -90,8 +90,8 @@ quadrantChart
     SelectMultiTest: [0.55, 0.39]
     Form · base-ui/react: [0.39, 0.53]
     Form · naive-ui: [0.38, 0.25]
-    Form · next: [0.37, 0.31]
-    Form · radix-ui/react-form: [0.23, 0.41]
+    Form · next: [0.37, 0.33]
+    Form · radix-ui/react-form: [0.23, 0.44]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -104,5 +104,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SelectMultiTest](tests-selectmultitest.md) | tests | Svelte | 71.1 | Both are mains. Both have a form that can submit a form, and have a form in a main and a main. | Only SelectMultiTest has a button that can show content and be pressed, and has a button in a form. |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both have a form that can submit a form. | This one is a main and Form · @base-ui/react is a form. Only this one has a form in a main. Only Form · @base-ui/react has a form that can show content. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both have a form that can submit a form. | This one is a main and Form · naive-ui is a form. Only this one has a form in a main. Only Form · naive-ui has a form that can show content, and has room for content in a form. |
-| [Form · next](../vercel-next-js/next-form.md) | next | React | 66.1 | Both have a form that can submit a form. | This one is a main and Form · next is a form. Only this one has a form in a main. Only Form · next can appear only sometimes, and has a form that can show content. |
-| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 72.1 | Both have a form that can submit a form. | This one is a main and Form · @radix-ui/react-form is a form. Only this one has a form in a main. Only Form · @radix-ui/react-form has a form that can reset a form and show content. |
+| [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both have a form that can submit a form. | This one is a main and Form · next is a form. Only this one has a form in a main. Only Form · next can appear only sometimes, and has a form that can show content. |
+| [Form · @radix-ui/react-form](../rhodist-pilot-primitives/radix-ui-react-form-form.md) | @radix-ui/react-form | React | 73.7 | Both have a form that can submit a form. | This one is a main and Form · @radix-ui/react-form is a form. Only this one has a form in a main. Only Form · @radix-ui/react-form has a form that can reset a form and show content. |

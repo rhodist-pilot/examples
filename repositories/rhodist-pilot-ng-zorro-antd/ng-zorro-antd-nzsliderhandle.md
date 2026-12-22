@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzSliderHandle
@@ -120,7 +120,7 @@ quadrantChart
     NzSlider: [0.16, 0.37]
     NzNotification: [0.16, 0.47]
     NzNotificationContainer: [0.16, 0.44]
-    FilterDropdownList: [0.15, 0.47]
+    FilterDropdownList: [0.15, 0.49]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -134,4 +134,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzSlider](ng-zorro-antd-nzslider.md) | ng-zorro-antd | Angular | 61.6 | Both can react to hover and take focus. | Only NzSlider can respond to keys and appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [NzNotification](ng-zorro-antd-nznotification.md) | ng-zorro-antd | Angular | 67.3 | Both can react to hover and take focus. | Only NzNotification can be pressed and appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [NzNotificationContainer](ng-zorro-antd-nznotificationcontainer.md) | ng-zorro-antd | Angular | 65.9 | Both can react to hover and take focus. | Only NzNotificationContainer can be pressed and appear only sometimes, and has text that can show content. Not found in either: what it is for. |
-| [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) | @base-ui/react | React | 67.5 | Both can react to hover and take focus. | Only FilterDropdownList can react to focus, be pressed and show content. Not found in either: what it is for. |
+| [FilterDropdownList](../mui-base-ui/base-ui-react-filterdropdownlist.md) | @base-ui/react | React | 68.6 | Both can react to hover and take focus. | Only FilterDropdownList can react to focus, be pressed and show content. Not found in either: what it is for. |

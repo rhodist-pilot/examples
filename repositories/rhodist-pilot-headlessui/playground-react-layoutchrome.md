@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # LayoutChrome
@@ -121,7 +121,7 @@ quadrantChart
     Layout: [0.47, 0.31]
     Link: [0.47, 0.88]
     Page: [0.42, 0.36]
-    HoverCardTrigger: [0.37, 0.77]
+    HoverCardTrigger: [0.37, 0.78]
     SiteHeader: [0.32, 0.60]
     NzBreadCrumb: [0.31, 0.91]
     NzFloatButtonGroup: [0.31, 0.85]
@@ -135,7 +135,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Layout](../rhodist-pilot-primitives/repo-ssr-testing-layout.md) | @repo/ssr-testing | React | 41.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a main that can show content, and has room for content in a main and a link in a region. Only Layout has room for content in a link, a heading and a link. Not found in either: what it is for. |
 | [Link](../vercel-next-js/next-link.md) | next | React | 75.7 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a main that can show content, and has room for content in a main and a link in a region. Only Link has room for content in a link and a link. Not found in this one: what it is for. |
 | [Page](playground-react-page.md) | playground-react | React | 44.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a main that can show content, and has room for content in a main and a link in a region. Only Page has a heading that can show content, and has a heading in a list item and a link in a list item. Not found in this one: what it is for. |
-| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.0 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a main that can show content, and has room for content in a main and a link in a region. Only HoverCardTrigger has a link that can react to focus. Not found in this one: what it is for. |
+| [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a main that can show content, and has room for content in a main and a link in a region. Only HoverCardTrigger has a link that can react to focus. Not found in this one: what it is for. |
 | [SiteHeader](../rhodist-pilot-bits-ui/docs-siteheader.md) | docs | Svelte | 59.2 | Both have a link that can be pressed, show content and go somewhere, and have a link in a region. | Only this one has a main that can show content, has a link that can react to hover, and has room for content in a main. Only SiteHeader has a heading that can show content, has text that can show content, and has a heading in a region. Not found in this one: what it is for. |
 | [NzBreadCrumb](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbreadcrumb.md) | ng-zorro-antd | Angular | 77.7 | Both can appear only sometimes, and have a link that can be pressed, show content and go somewhere. | Only this one has a main that can show content, has a link that can react to hover, and has room for content in a main. Only NzBreadCrumb has text that can show content, and has a link in text. Not found in either: what it is for. |
 | [NzFloatButtonGroup](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) | ng-zorro-antd | Angular | 73.9 | Both can react to hover, and have a link that can be pressed, show content and go somewhere. | Only this one has an icon that can draw a picture. Only NzFloatButtonGroup has a link that can open somewhere else, and has a button that can show content and be pressed. Not found in either: what it is for. |

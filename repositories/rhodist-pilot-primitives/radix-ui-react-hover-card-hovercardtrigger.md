@@ -5,11 +5,10 @@ source: packages/react/hover-card/src/hover-card.tsx
 framework: React
 written or installed: written
 owner: none
-score: 69
+score: 69.83
 findings:
   - accessibility tests
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -24,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # HoverCardTrigger
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title HoverCardTrigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["HoverCardTrigger"]{1.0000, 1.0000, 0.8000, 0.0714, 0.4000, 0.5000, 0.9947, 1.0000, 0.0000, 0.3750, 1.0000}
+  curve c["HoverCardTrigger"]{1.0000, 1.0000, 0.8000, 0.0714, 0.4000, 0.5000, 0.9947, 1.0000, 0.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
@@ -61,11 +60,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 - **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
-
 #### Testing
 
 - **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
@@ -75,6 +69,10 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 #### Performance
 
 - **Runtime dependencies.** The component declares 10 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+
+#### Composition & Integration
+
+- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
 
 #### API Design
 
@@ -102,12 +100,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     HoverCardTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    Link · next: [0.69, 0.61]
-    NavigationMenuLink: [0.58, 0.55]
-    MobileLink: [0.53, 0.51]
-    Layout: [0.49, 0.05]
-    MenuLinkItem: [0.49, 0.80]
-    RouterLinkStub: [0.49, 0.60]
+    Link · next: [0.69, 0.60]
+    NavigationMenuLink: [0.58, 0.54]
+    MobileLink: [0.53, 0.49]
+    Layout: [0.49, 0.03]
+    MenuLinkItem: [0.49, 0.79]
+    RouterLinkStub: [0.49, 0.58]
     Link · repo/ssr-testing: [0.47, 0.29]
     Link · repo/ssr-testing: [0.47, 0.29]
 ```
@@ -122,5 +120,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Layout](repo-ssr-testing-layout.md) | @repo/ssr-testing | React | 41.8 | Both have a link that can react to hover, be pressed, show content and go somewhere. | Only this one has a link that can react to focus. Only Layout has room for content in a link, a heading and room for content. Not found in Layout: what it is for. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both are links. Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link that can react to focus, react to hover and be pressed. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both are links. Both can appear only sometimes, and have a link that can show content and go somewhere. | Only this one has a link that can react to focus, react to hover and be pressed. |
-| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can react to focus, react to hover and be pressed. |
-| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 56.5 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can react to focus, react to hover and be pressed. |
+| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can react to focus, react to hover and be pressed. |
+| [Link · @repo/ssr-testing](repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both are links. Both have a link that can show content and go somewhere. | Only this one has a link that can react to focus, react to hover and be pressed. |

@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Menu.SubmenuTrigger
@@ -102,7 +102,7 @@ quadrantChart
     RovingFocusGroupItem: [0.30, 0.26]
     MenuSubmenuTrigger: [0.28, 0.49]
     NavigationMenuTrigger: [0.27, 0.62]
-    ToolbarButton: [0.27, 0.42]
+    ToolbarButton: [0.27, 0.44]
     SliderThumb: [0.27, 0.28]
     AlertDialog.Portal: [0.26, 0.29]
     ComboboxPortal: [0.26, 0.64]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RovingFocusGroupItem](../rhodist-pilot-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both can react to focus, respond to keys and take focus, and have text that can show content. | Only this one can control another part, and has an icon that can show content and draw a picture. Only RovingFocusGroupItem has text that can be pressed, and has room for content in text. Not found in either: what it is for. |
 | [MenuSubmenuTrigger](../mui-base-ui/base-ui-react-menusubmenutrigger.md) | @base-ui/react | React | 79.6 | Both can control another part, react to focus, respond to keys and take focus. | Only this one has an icon that can draw a picture. Not found in either: what it is for. |
 | [NavigationMenuTrigger](../mui-base-ui/base-ui-react-navigationmenutrigger.md) | @base-ui/react | React | 87.2 | Both can control another part, take focus and appear only sometimes, and have text that can show content. | Only this one can react to focus and respond to keys, and has an icon that can show content. Only NavigationMenuTrigger has text that can be hidden. Not found in this one: what it is for. |
-| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 75.5 | Both can react to focus, respond to keys and take focus, and have text that can show content. | Only this one can control another part, and has an icon that can show content and draw a picture. Only ToolbarButton has text that can be pressed, has a button that can be pressed, and has a button in text. Not found in this one: what it is for. |
+| [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both can react to focus, respond to keys and take focus, and have text that can show content. | Only this one can control another part, and has an icon that can show content and draw a picture. Only ToolbarButton has text that can be pressed, has a button that can be pressed, and has a button in text. Not found in this one: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus and appear only sometimes, and have text that can show content. | Only this one can control another part and react to focus, and has an icon that can show content. Only SliderThumb has room for content in text. Not found in either: what it is for. |
 | [AlertDialog.Portal](spark-ui-components-alertdialog-portal.md) | @spark-ui/components | React | 67.6 | Both can control another part, take focus and appear only sometimes, and have text that can show content. | Only this one can react to focus and respond to keys, and has an icon that can show content. Only AlertDialog.Portal can appear elsewhere on the page, and has text that can be hidden. Not found in either: what it is for. |
 | [ComboboxPortal](../mui-base-ui/base-ui-react-comboboxportal.md) | @base-ui/react | React | 88.6 | Both can control another part, take focus and appear only sometimes, and have text that can show content. | Only this one can react to focus and respond to keys, and has an icon that can show content. Only ComboboxPortal can appear elsewhere on the page, and has text that can be hidden. Not found in either: what it is for. |

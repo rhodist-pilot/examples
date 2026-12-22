@@ -5,10 +5,9 @@ source: combobox/chips/ComboboxChips.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 69.98
+score: 70.94
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - import hygiene
   - input defaults
@@ -17,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxChips
@@ -32,7 +31,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ComboboxChips
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ComboboxChips"]{0.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
+  curve c["ComboboxChips"]{0.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.9167, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -53,10 +52,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -92,14 +87,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ComboboxChips: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Action: [0.19, 0.68]
-    AlertDialog.Cancel: [0.19, 0.68]
-    AlertDialogAction: [0.19, 0.56]
-    AlertDialogCancel: [0.19, 0.56]
-    AlertDialogTest: [0.19, 0.60]
-    Banner: [0.19, 0.39]
-    BaseAction: [0.19, 0.62]
-    Button: [0.19, 0.78]
+    AlertDialog.Action: [0.19, 0.66]
+    AlertDialog.Cancel: [0.19, 0.66]
+    AlertDialogAction: [0.19, 0.54]
+    AlertDialogCancel: [0.19, 0.54]
+    AlertDialogTest: [0.19, 0.58]
+    Banner: [0.19, 0.37]
+    BaseAction: [0.19, 0.60]
+    Button: [0.19, 0.79]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -113,7 +108,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialogTest](../rhodist-pilot-bits-ui/tests-alertdialogtest.md) | tests | Svelte | 76.0 | Both can be pressed and show content. | Only AlertDialogTest has text in a main and a button in a main. Not found in this one: what it is for. |
 | [Banner](../rhodist-pilot-known-components/acmebanner-banner.md) | AcmeBanner | SwiftUI | 63.1 | Both can be pressed and show content. | Not found in either: what it is for. |
 | [BaseAction](../rhodist-pilot-known-components/fixture-feature-rendered-by-tag-baseaction.md) | @fixture/feature-rendered-by-tag | Vue | 77.2 | Both can be pressed and show content. | Only BaseAction has room for content in a button. Not found in this one: what it is for. |
-| [Button](base-ui-react-button.md) | @base-ui/react | React | 87.0 | Both can be pressed and show content. | Not found in this one: what it is for. |
+| [Button](base-ui-react-button.md) | @base-ui/react | React | 88.5 | Both can be pressed and show content. | Not found in this one: what it is for. |
 
 ## What could not be checked
 

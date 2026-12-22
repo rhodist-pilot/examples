@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Popover.Content
@@ -100,8 +100,8 @@ quadrantChart
     BadgeGroup: [0.20, 0.42]
     BadgeItem: [0.20, 0.41]
     Breadcrumb · naive-ui: [0.20, 0.37]
-    Breadcrumb · spark-ui/components: [0.20, 0.40]
-    CheckboxGroup: [0.20, 0.43]
+    Breadcrumb · spark-ui/components: [0.20, 0.41]
+    CheckboxGroup: [0.20, 0.46]
     ChipGroup: [0.20, 0.55]
     Dropdown.Group: [0.20, 0.44]
     MenuFilterGroup: [0.20, 0.42]
@@ -114,8 +114,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [BadgeGroup](../rhodist-pilot-known-components/fixture-feature-react-wrapper-badgegroup.md) | @fixture/feature-react-wrapper | React | 78.5 | Both can carry a label and show content. | Not found in this one: what it is for. |
 | [BadgeItem](spark-ui-components-badgeitem.md) | @spark-ui/components | React | 78.0 | Both can carry a label and show content. | Not found in this one: what it is for. |
 | [Breadcrumb · naive-ui](../rhodist-pilot-naive-ui/naive-ui-breadcrumb.md) | naive-ui | Vue | 76.0 | Both can carry a label and show content. | Only Breadcrumb · naive-ui has a list in a navigation. Not found in this one: what it is for. |
-| [Breadcrumb · @spark-ui/components](spark-ui-components-breadcrumb.md) | @spark-ui/components | React | 77.4 | Both can carry a label and show content. | Only Breadcrumb · @spark-ui/components has a list in a navigation. Not found in this one: what it is for. |
-| [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 79.5 | Both can carry a label and show content. | Not found in this one: what it is for. |
+| [Breadcrumb · @spark-ui/components](spark-ui-components-breadcrumb.md) | @spark-ui/components | React | 78.2 | Both can carry a label and show content. | Only Breadcrumb · @spark-ui/components has a list in a navigation. Not found in this one: what it is for. |
+| [CheckboxGroup](../mui-base-ui/base-ui-react-checkboxgroup.md) | @base-ui/react | React | 81.0 | Both can carry a label and show content. | Not found in this one: what it is for. |
 | [ChipGroup](../rhodist-pilot-known-components/fixture-feature-vue-indirection-chipgroup.md) | @fixture/feature-vue-indirection | Vue | 86.3 | Both can carry a label and show content. | Not found in this one: what it is for. |
 | [Dropdown.Group](spark-ui-components-dropdown-group.md) | @spark-ui/components | React | 79.8 | Both can carry a label and show content. | Not found in this one: what it is for. |
 | [MenuFilterGroup](../mui-base-ui/base-ui-react-menufiltergroup.md) | @base-ui/react | React | 79.0 | Both can carry a label and show content. | Not found in this one: what it is for. |

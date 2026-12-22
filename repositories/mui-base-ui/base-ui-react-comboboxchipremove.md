@@ -5,10 +5,9 @@ source: combobox/chip-remove/ComboboxChipRemove.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 85.69
+score: 87.23
 findings:
   - component description
-  - composed content
   - few runtime dependencies
   - input defaults
   - input documentation
@@ -16,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ComboboxChipRemove
@@ -31,7 +30,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title ComboboxChipRemove
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ComboboxChipRemove"]{1.0000, 1.0000, 0.8800, 0.4571, 0.8572, 1.0000, 1.0000, 0.4000, 0.7500, 1.0000}
+  curve c["ComboboxChipRemove"]{1.0000, 1.0000, 0.8800, 0.4571, 0.8572, 1.0000, 1.0000, 0.4000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -49,10 +48,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: disabled. _Effort: small._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### Performance
 
@@ -78,14 +73,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ComboboxChipRemove: [0.93, 0.50] radius: 8, color: #1a7f37
-    DialogClose: [0.66, 0.18]
-    ToolbarButton: [0.66, 0.26]
+    DialogClose: [0.66, 0.16]
+    ToolbarButton: [0.66, 0.23]
     ComboboxClear: [0.64, 0.54]
-    PopoverClose: [0.62, 0.17]
-    ColorClear: [0.60, 0.14]
-    AccordionTrigger: [0.56, 0.19]
-    PaginationPage: [0.54, 0.20]
-    PaginationNextButton: [0.54, 0.19]
+    PopoverClose: [0.62, 0.14]
+    ColorClear: [0.60, 0.12]
+    AccordionTrigger: [0.56, 0.17]
+    PaginationPage: [0.54, 0.18]
+    PaginationNextButton: [0.54, 0.17]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -94,7 +89,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [DialogClose](../rhodist-pilot-bits-ui/bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only DialogClose can appear only sometimes, has a button that can be disabled, and has room for content in a button. |
 | [ToolbarButton](../rhodist-pilot-bits-ui/bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only ToolbarButton can appear only sometimes, has a button that can be disabled, and has room for content in a button. |
-| [ComboboxClear](base-ui-react-comboboxclear.md) | @base-ui/react | React | 87.9 | Both are buttons. Both have a button that can take focus, show content and be pressed. | Only this one has a button that can respond to keys. Only ComboboxClear can appear only sometimes. |
+| [ComboboxClear](base-ui-react-comboboxclear.md) | @base-ui/react | React | 89.5 | Both are buttons. Both have a button that can take focus, show content and be pressed. | Only this one has a button that can respond to keys. Only ComboboxClear can appear only sometimes. |
 | [PopoverClose](../rhodist-pilot-bits-ui/bits-ui-popoverclose.md) | bits-ui | Svelte | 65.6 | Both are buttons. Both have a button that can respond to keys, show content and be pressed. | Only this one has a button that can take focus. Only PopoverClose can appear only sometimes, and has room for content in a button and room for content. |
 | [ColorClear](../rhodist-pilot-ant-design/antd-colorclear.md) | antd | React | 64.2 | Both are buttons. Both have a button that can respond to keys, take focus and be pressed. | Only this one has a button that can show content. Only ColorClear has a button that can carry a label and be disabled. |
 | [AccordionTrigger](../rhodist-pilot-bits-ui/bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only AccordionTrigger can appear only sometimes, and has a button that can open and close and be disabled. |

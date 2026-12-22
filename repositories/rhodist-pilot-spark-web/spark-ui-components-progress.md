@@ -25,7 +25,7 @@ very similar components:
   - ProgressRoot
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Progress
@@ -112,7 +112,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Progress · spark-ui/components: [0.93, 0.50] radius: 8, color: #1a7f37
     ProgressRoot: [0.86, 0.64]
-    Progress · radix-ui/react-progress: [0.75, 0.51]
+    Progress · radix-ui/react-progress: [0.75, 0.52]
     CommandLoading: [0.68, 0.28]
     A11yProgress: [0.62, 0.15]
     WaProgressBar: [0.58, 0.40]
@@ -126,7 +126,7 @@ The most similar is ProgressRoot. Further right is more similar; higher scores m
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ProgressRoot](../mui-base-ui/base-ui-react-progressroot.md) | @base-ui/react | React | 88.6 | Both are progress bars. Both have a progress bar that can describe its value in words, show content, carry a label and keep a value within limits. | Only this one has room for content. |
-| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 80.8 | Both are progress bars. Both have a progress bar that can describe its value in words, show content, keep a value within limits and hold a value. | Only this one has a progress bar that can carry a label, and has room for content. |
+| [Progress · @radix-ui/react-progress](../rhodist-pilot-primitives/radix-ui-react-progress-progress.md) | @radix-ui/react-progress | React | 81.7 | Both are progress bars. Both have a progress bar that can describe its value in words, show content, keep a value within limits and hold a value. | Only this one has a progress bar that can carry a label, and has room for content. |
 | [CommandLoading](../rhodist-pilot-bits-ui/bits-ui-commandloading.md) | bits-ui | Svelte | 67.6 | Both are progress bars. Both have a progress bar that can show content, carry a label, keep a value within limits and hold a value. | Only this one has a progress bar that can describe its value in words. Only CommandLoading can appear only sometimes, and has room for content in a progress bar. |
 | [A11yProgress](spark-a11yprogress.md) | spark | React | 59.7 | Both have a progress bar that can describe its value in words, show content, carry a label and keep a value within limits. | This one is a progress bar and A11yProgress is a region. Only this one has room for content. Only A11yProgress has a progress bar in a region, room for content in a region and text in a region. |
 | [WaProgressBar](../rhodist-pilot-webawesome/awesome-me-webawesome-waprogressbar.md) | @awesome.me/webawesome | Lit | 74.5 | Both are progress bars. Both have a progress bar that can carry a label, keep a value within limits and hold a value. | Only this one has a progress bar that can describe its value in words and show content, and has room for content. Only WaProgressBar can appear only sometimes, and has room for content in a progress bar. |

@@ -23,7 +23,7 @@ very similar components:
   - Avatar · naive-ui
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Avatar
@@ -65,7 +65,7 @@ radar-beta
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
 - **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: gap, draggable, style, prefixCls, className, rootClassName, children, alt, crossOrigin, onClick. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: style, prefixCls, className, rootClassName, children, onClick. _Effort: small._
 
 #### API Design
 
@@ -108,7 +108,7 @@ quadrantChart
     FileUpload.PreviewImage: [0.54, 0.55]
     NzQrcodeCanvas: [0.53, 0.11]
     NzListItemMeta: [0.53, 0.34]
-    QRCodeCanvas: [0.51, 0.38]
+    QRCodeCanvas: [0.51, 0.40]
 ```
 
 The most similar is Avatar · naive-ui. Further right is more similar; higher scores more than this component.
@@ -122,7 +122,7 @@ The most similar is Avatar · naive-ui. Further right is more similar; higher sc
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has an image in text. Only FileUpload.PreviewImage has an image. Not found in FileUpload.PreviewImage: what it is for. |
 | [NzQrcodeCanvas](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | This one is text and NzQrcodeCanvas is an image. Only this one has text that can show content, and has an image in text. |
 | [NzListItemMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmeta.md) | ng-zorro-antd | Angular | 69.6 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has an image in text and room for content in text. Only NzListItemMeta has a heading that can show content, and has room for content in a heading. Not found in NzListItemMeta: what it is for. |
-| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 72.3 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has an image in text. Only QRCodeCanvas has an image that can show content. Not found in QRCodeCanvas: what it is for. |
+| [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has an image in text. Only QRCodeCanvas has an image that can show content. Not found in QRCodeCanvas: what it is for. |
 
 ## What could not be checked
 

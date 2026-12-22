@@ -5,10 +5,9 @@ source: packages/react/dialog/src/dialog.tsx
 framework: React
 written or installed: written
 owner: none
-score: 73.22
+score: 74.16
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - few todos
@@ -24,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # DialogDescription
@@ -39,7 +38,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title DialogDescription
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["DialogDescription"]{1.0000, 0.8000, 0.0714, 0.7400, 0.5000, 0.8414, 1.0000, 0.5000, 0.7500, 1.0000}
+  curve c["DialogDescription"]{1.0000, 0.8000, 0.0714, 0.7400, 0.5000, 0.8414, 1.0000, 0.5000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -69,10 +68,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, disabled, overflow, boundary. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -104,13 +99,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     DialogDescription · radix-ui/react-dialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Description: [0.66, 0.50]
-    AlertDialogDescription: [0.66, 0.50]
+    AlertDialog.Description: [0.66, 0.49]
+    AlertDialogDescription: [0.66, 0.49]
     AvatarFallback: [0.66, 0.77]
-    CardTexts · spark-catalog: [0.66, 0.34]
-    CardTexts · spark-catalog: [0.66, 0.34]
-    CardTexts · spark-catalog: [0.66, 0.34]
-    Dialog.Description: [0.66, 0.50]
+    CardTexts · spark-catalog: [0.66, 0.32]
+    CardTexts · spark-catalog: [0.66, 0.32]
+    CardTexts · spark-catalog: [0.66, 0.32]
+    Dialog.Description: [0.66, 0.49]
     DialogDescription · base-ui/react: [0.66, 0.60]
 ```
 
@@ -120,9 +115,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialog.Description](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
 | [AlertDialogDescription](radix-ui-react-alert-dialog-alertdialogdescription.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 89.2 | Both are text. Both have text that can show content. | — |
+| [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-checkboxexamples-cec96b75-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-examples-samples-toggles-radiobuttonexamples-dc630b69-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [CardTexts · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-examples-samples-toggles-switchexamples-3c179788-cardtexts.md) | spark-catalog | Jetpack Compose | 63.3 | Both are text. Both have text that can show content. | — |
 | [Dialog.Description](../rhodist-pilot-spark-web/spark-ui-components-dialog-description.md) | @spark-ui/components | React | 73.3 | Both are text. Both have text that can show content. | — |
-| [DialogDescription · @base-ui/react](../mui-base-ui/base-ui-react-dialogdescription.md) | @base-ui/react | React | 79.2 | Both are text. Both have text that can show content. | — |
+| [DialogDescription · @base-ui/react](../mui-base-ui/base-ui-react-dialogdescription.md) | @base-ui/react | React | 80.3 | Both are text. Both have text that can show content. | — |

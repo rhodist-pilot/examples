@@ -5,10 +5,9 @@ source: otp-field/root/OTPFieldRoot.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 82.37
+score: 83.61
 findings:
   - component description
-  - composed content
   - few inputs
   - few runtime dependencies
   - form integration
@@ -21,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # OTPFieldRoot
@@ -36,7 +35,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title OTPFieldRoot
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["OTPFieldRoot"]{1.0000, 1.0000, 0.8026, 0.5217, 0.8572, 0.6550, 1.0000, 0.5909, 0.6000, 1.0000}
+  curve c["OTPFieldRoot"]{1.0000, 1.0000, 0.8026, 0.5217, 0.8572, 0.6550, 1.0000, 0.5909, 0.8000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -55,11 +54,6 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 - **Missing optional inputs.** Add defensive access for the 9 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
-
 #### Code Quality
 
 - **Complexity.** The most complex function has a cyclomatic complexity of 45. Extract conditions into named helpers, or decompose the function. _Effort: medium._
@@ -69,6 +63,10 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
   - `OTPFieldRoot.mjs:56`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
   - `OTPFieldRoot.mjs:57`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `OTPFieldRoot.mjs:58`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
+
+#### Composition & Integration
+
+- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
 
 #### API Design
 
@@ -97,13 +95,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     OTPFieldRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputOTP: [0.55, 0.50]
-    WaOtpInput: [0.51, 0.36]
-    DateFieldInput: [0.43, 0.29]
-    TimeFieldInput: [0.43, 0.29]
-    OTPFieldInput: [0.37, 0.40]
-    A11yInputOTP: [0.35, 0.12]
-    WaKnownDate: [0.35, 0.40]
+    InputOTP: [0.55, 0.48]
+    WaOtpInput: [0.51, 0.34]
+    DateFieldInput: [0.43, 0.27]
+    TimeFieldInput: [0.43, 0.27]
+    OTPFieldInput: [0.37, 0.38]
+    A11yInputOTP: [0.35, 0.10]
+    WaKnownDate: [0.35, 0.38]
     FieldsetRoot: [0.35, 0.51]
 ```
 
@@ -118,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [OTPFieldInput](base-ui-react-otpfieldinput.md) | @base-ui/react | React | 76.6 | Both have a text field that can check a pattern, work in a form, be required and ask for a kind of keyboard. | This one is a group and OTPFieldInput is a text field. Only this one has a group that can carry a description and show content, and has a text field that can be hidden. Only OTPFieldInput has a text field that can be pressed, react to pasting and be marked invalid. |
 | [A11yInputOTP](../rhodist-pilot-spark-web/spark-a11yinputotp.md) | spark | React | 59.7 | Both have a group that can carry a description, and have a text field that can check a pattern, ask for a kind of keyboard and suggest entries. | This one is a group and A11yInputOTP is a region. Only this one has a text field that can be hidden, and has a group that can carry a label. Only A11yInputOTP has a text field that can react to copying and react to pasting, and has a group that can be pressed. |
 | [WaKnownDate](../rhodist-pilot-webawesome/awesome-me-webawesome-waknowndate.md) | @awesome.me/webawesome | Lit | 76.2 | Both have a text field that can check a pattern, be required, ask for a kind of keyboard and suggest entries. | Only this one has a group that can carry a description, and has a text field that can be hidden and work in a form. Only WaKnownDate has a date field that can take focus, be hidden and keep a value within limits. Not found in WaKnownDate: what it is for. |
-| [FieldsetRoot](base-ui-react-fieldsetroot.md) | @base-ui/react | React | 83.2 | Both are groups. Both can be disabled, and have a group that can carry a label and show content. | Only this one has a group that can carry a description, and has a text field that can check a pattern and be hidden. Only FieldsetRoot has a group that can be disabled. |
+| [FieldsetRoot](base-ui-react-fieldsetroot.md) | @base-ui/react | React | 84.2 | Both are groups. Both can be disabled, and have a group that can carry a label and show content. | Only this one has a group that can carry a description, and has a text field that can check a pattern and be hidden. Only FieldsetRoot has a group that can be disabled. |
 
 ## What could not be checked
 

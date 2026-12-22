@@ -33,7 +33,7 @@ very similar components:
   - SliderValue
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaRandomContent
@@ -106,7 +106,7 @@ quadrantChart
     Slider.Value: [0.86, 0.58]
     ComboboxEmpty: [0.83, 0.77]
     ComboboxStatus: [0.83, 0.77]
-    FilterDropdownEmpty: [0.83, 0.48]
+    FilterDropdownEmpty: [0.83, 0.50]
     MenuEmpty: [0.83, 0.77]
     SliderValue: [0.83, 0.71]
     Toast · fixture/feature-vue-imported-props: [0.51, 0.76]
@@ -120,7 +120,7 @@ The most similar is Slider.Value. Further right is more similar; higher scores m
 | [Slider.Value](../rhodist-pilot-spark-web/spark-ui-components-slider-value.md) | @spark-ui/components | React | 75.3 | Both are statuses. Both have a status that can announce changes and show content, and have room for content. | — |
 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can announce changes and show content. | Only this one has room for content. |
 | [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can announce changes and show content. | Only this one has room for content. |
-| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 69.5 | Both are statuses. Both have a status that can announce changes and show content. | Only this one has room for content. |
+| [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 70.5 | Both are statuses. Both have a status that can announce changes and show content. | Only this one has room for content. |
 | [MenuEmpty](../mui-base-ui/base-ui-react-menuempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can announce changes and show content. | Only this one has room for content. |
 | [SliderValue](../mui-base-ui/base-ui-react-slidervalue.md) | @base-ui/react | React | 83.1 | Both are statuses. Both have a status that can announce changes and show content. | Only this one has room for content. |
 | [Toast · @fixture/feature-vue-imported-props](../rhodist-pilot-known-components/fixture-feature-vue-imported-props-toast.md) | @fixture/feature-vue-imported-props | Vue | 86.1 | Both are statuses. Both have a status that can announce changes and show content. | Only this one has room for content. Only Toast · @fixture/feature-vue-imported-props has a button that can carry a label and be pressed, and has text that can show content. |

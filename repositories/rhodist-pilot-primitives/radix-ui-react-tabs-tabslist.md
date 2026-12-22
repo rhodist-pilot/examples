@@ -5,10 +5,9 @@ source: packages/react/tabs/src/tabs.tsx
 framework: React
 written or installed: written
 owner: none
-score: 78.75
+score: 79.59
 findings:
   - component description
-  - composed content
   - edge case coverage
   - few runtime dependencies
   - input defaults
@@ -22,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # TabsList
@@ -37,7 +36,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title TabsList
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TabsList"]{1.0000, 1.0000, 0.9000, 0.0714, 0.7000, 0.6429, 0.9750, 1.0000, 0.5000, 0.7500, 1.0000}
+  curve c["TabsList"]{1.0000, 1.0000, 0.9000, 0.0714, 0.7000, 0.6429, 0.9750, 1.0000, 0.5000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -68,10 +67,6 @@ Does not apply to this component: Internationalization, Versioning & Stability.
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
 
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-
 #### API Design
 
 - **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
@@ -96,14 +91,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TabsList · radix-ui/react-tabs: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabList · headlessui/vue: [0.60, 0.58]
-    TabsList · bits-ui: [0.55, 0.26]
-    TabNavList: [0.40, 0.33]
-    TabList · fixture/feature-vue-compound: [0.33, 0.75]
-    TabList · acme/react: [0.31, 0.22]
-    CarouselDots: [0.28, 0.28]
-    SimpleTabs: [0.27, 0.17]
-    TabsInDialog: [0.23, 0.11]
+    TabList · headlessui/vue: [0.60, 0.57]
+    TabsList · bits-ui: [0.55, 0.25]
+    TabNavList: [0.40, 0.32]
+    TabList · fixture/feature-vue-compound: [0.33, 0.74]
+    TabList · acme/react: [0.31, 0.21]
+    CarouselDots: [0.28, 0.26]
+    SimpleTabs: [0.27, 0.16]
+    TabsInDialog: [0.23, 0.09]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

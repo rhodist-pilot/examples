@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NavigationMenu
@@ -97,7 +97,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NavigationMenu · bits-ui: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationMenu · radix-ui/react-navigation-menu: [0.66, 0.57]
+    NavigationMenu · radix-ui/react-navigation-menu: [0.66, 0.60]
     WaBreadcrumb: [0.58, 0.51]
     DismissibleNavigationDrawer: [0.49, 0.65]
     ModalNavigationDrawer: [0.49, 0.65]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NavigationMenu · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 76.9 | Both are navigations. Both have a navigation that can carry a label and show content. | Only this one can appear only sometimes, and has room for content in a navigation and room for content. Only NavigationMenu · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
+| [NavigationMenu · @radix-ui/react-navigation-menu](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenu.md) | @radix-ui/react-navigation-menu | React | 78.2 | Both are navigations. Both have a navigation that can carry a label and show content. | Only this one can appear only sometimes, and has room for content in a navigation and room for content. Only NavigationMenu · @radix-ui/react-navigation-menu can appear elsewhere on the page. |
 | [WaBreadcrumb](../rhodist-pilot-webawesome/awesome-me-webawesome-wabreadcrumb.md) | @awesome.me/webawesome | Lit | 73.0 | Both are navigations. Both have a navigation that can carry a label and show content, and have room for content in a navigation. | Only this one can appear only sometimes, and has room for content. Only WaBreadcrumb has text that can be hidden and show content, and has room for content in text. |
 | [DismissibleNavigationDrawer](../rhodist-pilot-spark-android/spark-dismissiblenavigationdrawer.md) | spark | Jetpack Compose | 81.4 | Both are navigations. Both have a navigation that can show content, and have room for content in a navigation. | Only this one can appear only sometimes, has a navigation that can carry a label, and has room for content. |
 | [ModalNavigationDrawer](../rhodist-pilot-spark-android/spark-modalnavigationdrawer.md) | spark | Jetpack Compose | 81.4 | Both are navigations. Both have a navigation that can show content, and have room for content in a navigation. | Only this one can appear only sometimes, has a navigation that can carry a label, and has room for content. |

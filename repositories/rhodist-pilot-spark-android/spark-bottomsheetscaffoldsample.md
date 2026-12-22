@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # BottomSheetScaffoldSample
@@ -96,7 +96,7 @@ quadrantChart
     BottomSheetScaffoldSample: [0.93, 0.50] radius: 8, color: #1a7f37
     WaPopover: [0.27, 0.56]
     BottomSheetScaffold: [0.24, 0.72]
-    PopoverPopup: [0.20, 0.68]
+    PopoverPopup: [0.20, 0.69]
     Drawer: [0.20, 0.44]
     DrawerBodyWrapper: [0.20, 0.37]
     NDialog: [0.20, 0.52]
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [WaPopover](../rhodist-pilot-webawesome/awesome-me-webawesome-wapopover.md) | @awesome.me/webawesome | Lit | 72.7 | Both are dialogs. Both have a dialog. | Only WaPopover can be pressed and show content. |
 | [BottomSheetScaffold](spark-bottomsheetscaffold.md) | spark | Jetpack Compose | 82.1 | Both are dialogs. Both have a dialog. | Only BottomSheetScaffold can carry a label, has a dialog that can show content, and has room for content in a dialog. |
-| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 79.6 | Both are dialogs. Both have a dialog. | Only this one has a list in a dialog and text in a dialog. Only PopoverPopup has a dialog that can carry a description, respond to keys and carry a label. |
+| [PopoverPopup](../mui-base-ui/base-ui-react-popoverpopup.md) | @base-ui/react | React | 80.6 | Both are dialogs. Both have a dialog. | Only this one has a list in a dialog and text in a dialog. Only PopoverPopup has a dialog that can carry a description, respond to keys and carry a label. |
 | [Drawer](../rhodist-pilot-naive-ui/naive-ui-drawer.md) | naive-ui | Vue | 65.7 | Both are dialogs. Both have a dialog. | Only Drawer can scroll and react to focus, and has a dialog that can hold focus until dismissed. |
 | [DrawerBodyWrapper](../rhodist-pilot-naive-ui/naive-ui-drawerbodywrapper.md) | naive-ui | Vue | 61.0 | Both are dialogs. Both have a dialog. | Only DrawerBodyWrapper can scroll and react to focus, and has a dialog that can hold focus until dismissed. |
 | [NDialog](../rhodist-pilot-naive-ui/naive-ui-ndialog.md) | naive-ui | Vue | 70.2 | Both are dialogs. Both have text in a dialog and a dialog. | Only this one has a list in a dialog. Only NDialog has a button that can react to focus and respond to keys, and has text that can be disabled. |

@@ -21,7 +21,7 @@ very similar components:
   - AccordionPanel
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Accordion.ItemContent
@@ -99,7 +99,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Accordion.ItemContent: [0.93, 0.50] radius: 8, color: #1a7f37
     AccordionPanel: [0.84, 0.48]
-    Drawer.Footer: [0.48, 0.44]
+    Drawer.Footer: [0.48, 0.45]
     Card.Type: [0.48, 0.57]
     CalendarHeader: [0.47, 0.18]
     AlertDialog.Footer: [0.44, 0.47]
@@ -113,7 +113,7 @@ The most similar is AccordionPanel. Further right is more similar; higher scores
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AccordionPanel](../mui-base-ui/base-ui-react-accordionpanel.md) | @base-ui/react | React | 78.0 | Both are regions. Both can appear only sometimes, and have a region that can carry a label and show content. | — |
-| [Drawer.Footer](spark-ui-components-drawer-footer.md) | @spark-ui/components | React | 75.4 | Both are regions. Both have a region that can show content. | Only this one can appear only sometimes, and has a region that can carry a label. |
+| [Drawer.Footer](spark-ui-components-drawer-footer.md) | @spark-ui/components | React | 76.3 | Both are regions. Both have a region that can show content. | Only this one can appear only sometimes, and has a region that can carry a label. |
 | [Card.Type](spark-ui-components-card-type.md) | @spark-ui/components | React | 83.3 | Both are regions. Both can appear only sometimes, and have a region that can show content. | Only this one has a region that can carry a label. Only Card.Type has room for content in a region. |
 | [CalendarHeader](../rhodist-pilot-bits-ui/bits-ui-calendarheader.md) | bits-ui | Svelte | 60.2 | Both are regions. Both can appear only sometimes, and have a region that can show content. | Only this one has a region that can carry a label. Only CalendarHeader has room for content in a region and room for content. |
 | [AlertDialog.Footer](spark-ui-components-alertdialog-footer.md) | @spark-ui/components | React | 77.4 | Both are regions. Both have a region that can show content. | Only this one can appear only sometimes, and has a region that can carry a label. Only AlertDialog.Footer has room for content in a region. |

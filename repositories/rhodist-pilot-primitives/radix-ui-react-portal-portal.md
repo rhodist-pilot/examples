@@ -5,11 +5,10 @@ source: packages/react/portal/src/portal.tsx
 framework: React
 written or installed: written
 owner: none
-score: 79.53
+score: 80.46
 findings:
   - accessibility tests
   - component description
-  - composed content
   - edge case coverage
   - input defaults
   - state coverage
@@ -19,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.2.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Portal
@@ -34,7 +33,7 @@ rhodist version: source-42e1f44fabbe
 radar-beta
   title Portal
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["Portal"]{1.0000, 0.8000, 0.3571, 0.4000, 1.0000, 1.0000, 1.0000, 1.0000, 0.7500, 1.0000}
+  curve c["Portal"]{1.0000, 0.8000, 0.3571, 0.4000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -56,10 +55,6 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 - **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
 - **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
 - **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
-
-#### Composition & Integration
-
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
 
 #### API Design
 
@@ -97,14 +92,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Portal: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogPortal: [0.55, 0.35]
-    Announce: [0.55, 0.48]
-    ComboboxOptions: [0.55, 0.37]
-    ContextMenuPortal: [0.55, 0.31]
-    CursorHandle: [0.55, 0.42]
-    DialogPortal: [0.55, 0.36]
-    DndContext: [0.55, 0.17]
-    DragOverlay: [0.55, 0.23]
+    AlertDialogPortal: [0.55, 0.34]
+    Announce: [0.55, 0.46]
+    ComboboxOptions: [0.55, 0.35]
+    ContextMenuPortal: [0.55, 0.30]
+    CursorHandle: [0.55, 0.41]
+    DialogPortal: [0.55, 0.34]
+    DndContext: [0.55, 0.16]
+    DragOverlay: [0.55, 0.21]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # WaRating
@@ -116,7 +116,7 @@ quadrantChart
     RatingGroup: [0.46, 0.45]
     RangeSlider · material3: [0.44, 0.55]
     Slider · material3: [0.44, 0.53]
-    SliderThumbTrigger: [0.41, 0.47]
+    SliderThumbTrigger: [0.41, 0.49]
     RangeSlider · spark: [0.41, 0.73]
     Slider · spark: [0.41, 0.69]
 ```
@@ -130,6 +130,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RatingGroup](../rhodist-pilot-bits-ui/bits-ui-ratinggroup.md) | bits-ui | Svelte | 70.4 | Both are sliders. Both have a slider that can react to hover, respond to keys, carry a label and take focus. | Only this one has a slider that can be pressed and be read-only, and has text in a slider. Only RatingGroup has a slider that can be required, describe its value in words and run in a set direction. |
 | [RangeSlider · material3](../compose-material3/material3-rangeslider.md) | material3 | Jetpack Compose | 76.3 | Both are sliders. Both have a slider that can be disabled, change a value, keep a value within limits and hold a value. | Only this one has a slider that can be pressed, be read-only and react to hover. Only RangeSlider · material3 has a slider that can move in steps. |
 | [Slider · material3](../compose-material3/material3-slider.md) | material3 | Jetpack Compose | 75.2 | Both are sliders. Both have a slider that can be disabled, change a value, keep a value within limits and hold a value. | Only this one has a slider that can be pressed, be read-only and react to hover. Only Slider · material3 has a slider that can move in steps. |
-| [SliderThumbTrigger](../rhodist-pilot-primitives/radix-ui-react-slider-sliderthumbtrigger.md) | @radix-ui/react-slider | React | 71.5 | Both are sliders. Both have a slider that can carry a label, take focus, change a value and keep a value within limits. | Only this one has a slider that can be pressed, be read-only and react to hover. Only SliderThumbTrigger has a slider that can react to focus, run in a set direction and show content. |
+| [SliderThumbTrigger](../rhodist-pilot-primitives/radix-ui-react-slider-sliderthumbtrigger.md) | @radix-ui/react-slider | React | 72.6 | Both are sliders. Both have a slider that can carry a label, take focus, change a value and keep a value within limits. | Only this one has a slider that can be pressed, be read-only and react to hover. Only SliderThumbTrigger has a slider that can react to focus, run in a set direction and show content. |
 | [RangeSlider · spark](../rhodist-pilot-spark-android/spark-rangeslider.md) | spark | Jetpack Compose | 87.3 | Both are sliders. Both have a slider that can be disabled, change a value, keep a value within limits and hold a value. | Only this one has a slider that can be pressed, be read-only and react to hover. Only RangeSlider · spark has a slider that can show content and move in steps, and has room for content in a slider. |
 | [Slider · spark](../rhodist-pilot-spark-android/spark-slider.md) | spark | Jetpack Compose | 84.5 | Both are sliders. Both have a slider that can be disabled, change a value, keep a value within limits and hold a value. | Only this one has a slider that can be pressed, be read-only and react to hover. Only Slider · spark has a slider that can show content and move in steps, and has room for content in a slider. |

@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # ToolbarButton
@@ -80,7 +80,7 @@ quadrantChart
     ToolbarButton: [0.93, 0.50] radius: 8, color: #1a7f37
     AccordionMultiTestControlled: [0.28, 0.26]
     AccordionSingleTestControlled: [0.28, 0.22]
-    AccordionTrigger · base-ui/react: [0.28, 0.33]
+    AccordionTrigger · base-ui/react: [0.28, 0.36]
     AccordionTrigger · radix-ui/react-accordion: [0.28, 0.22]
     AddButton: [0.28, 0.17]
     AlertDialog.Action: [0.28, 0.31]
@@ -94,7 +94,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AccordionMultiTestControlled](../rhodist-pilot-bits-ui/tests-accordionmultitestcontrolled.md) | tests | Svelte | 77.5 | Both are buttons. Both have a button. | Only AccordionMultiTestControlled can appear only sometimes and show content, and has a button that can be pressed. |
 | [AccordionSingleTestControlled](../rhodist-pilot-bits-ui/tests-accordionsingletestcontrolled.md) | tests | Svelte | 75.2 | Both are buttons. Both have a button. | Only AccordionSingleTestControlled can appear only sometimes and show content, and has a button that can be pressed. |
-| [AccordionTrigger · @base-ui/react](base-ui-react-accordiontrigger.md) | @base-ui/react | React | 81.9 | Both are buttons. Both have a button. | Only AccordionTrigger · @base-ui/react has a button that can control another part, open and close and show content. |
+| [AccordionTrigger · @base-ui/react](base-ui-react-accordiontrigger.md) | @base-ui/react | React | 83.5 | Both are buttons. Both have a button. | Only AccordionTrigger · @base-ui/react has a button that can control another part, open and close and show content. |
 | [AccordionTrigger · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordiontrigger.md) | @radix-ui/react-accordion | React | 75.1 | Both are buttons. Both have a button. | Only AccordionTrigger · @radix-ui/react-accordion has a button that can control another part, open and close and be disabled. |
 | [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both have a button. | Only AddButton has a button that can carry a label, show content and be pressed. |
 | [AlertDialog.Action](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-action.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button. | Only AlertDialog.Action has a button that can show content and be pressed. |

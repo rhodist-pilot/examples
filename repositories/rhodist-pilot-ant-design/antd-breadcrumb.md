@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # Breadcrumb
@@ -75,7 +75,7 @@ radar-beta
 #### Documentation
 
 - **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, params, separator, dropdownIcon, style, className, rootClassName, children, routes, items, classNames, styles, itemRender. _Effort: small._
+- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, style, rootClassName, children, routes. _Effort: small._
 
 #### Code Quality
 
@@ -113,7 +113,7 @@ quadrantChart
     Breadcrumb.Item: [0.38, 0.42]
     InternalBreadcrumbItem: [0.38, 0.43]
     Breadcrumb · naive-ui: [0.35, 0.44]
-    Breadcrumb · spark-ui/components: [0.34, 0.46]
+    Breadcrumb · spark-ui/components: [0.34, 0.47]
     WaStepper: [0.32, 0.44]
 ```
 
@@ -127,7 +127,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Breadcrumb.Item](antd-breadcrumb-item.md) | antd | React | 75.0 | Both have a list item that can show content, have text that can show content, and have room for content in a list item and text in a list item. | This one is a navigation and Breadcrumb.Item is a list item. Only this one has a list that can show content, and has a list in a navigation and room for content in a list. |
 | [InternalBreadcrumbItem](antd-internalbreadcrumbitem.md) | antd | React | 75.5 | Both have a list item that can show content, have text that can show content, and have room for content in a list item and text in a list item. | This one is a navigation and InternalBreadcrumbItem is a list item. Only this one has a list that can show content, and has a list in a navigation and room for content in a list. |
 | [Breadcrumb · naive-ui](../rhodist-pilot-naive-ui/naive-ui-breadcrumb.md) | naive-ui | Vue | 76.0 | Both are navigations. Both have a list that can show content, and have a list in a navigation, room for content in a list and a navigation. | Only this one has a list item that can show content, has text that can show content, and has room for content in a list item. Only Breadcrumb · naive-ui has a navigation that can carry a label. |
-| [Breadcrumb · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb.md) | @spark-ui/components | React | 77.4 | Both are navigations. Both have a list that can show content, and have a list in a navigation and a navigation. | Only this one has a list item that can show content, has text that can show content, and has room for content in a list. Only Breadcrumb · @spark-ui/components has a navigation that can carry a label. |
+| [Breadcrumb · @spark-ui/components](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb.md) | @spark-ui/components | React | 78.2 | Both are navigations. Both have a list that can show content, and have a list in a navigation and a navigation. | Only this one has a list item that can show content, has text that can show content, and has room for content in a list. Only Breadcrumb · @spark-ui/components has a navigation that can carry a label. |
 | [WaStepper](../rhodist-pilot-webawesome/awesome-me-webawesome-wastepper.md) | @awesome.me/webawesome | Lit | 75.9 | Both are navigations. Both have a list that can show content, have text that can show content, and have a list in a navigation and room for content in a list. | Only this one has a list item that can show content, and has room for content in a list item and text in a list item. Only WaStepper has a navigation that can be pressed and carry a label, and has a group that can be pressed. |
 
 ## What could not be checked

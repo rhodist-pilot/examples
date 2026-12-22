@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-42e1f44fabbe
+rhodist version: source-28849daf2d67
 ---
 
 # NzDropdownMenu
@@ -101,7 +101,7 @@ quadrantChart
     Statistic: [0.26, 0.61]
     StatisticTimer: [0.26, 0.47]
     Toaster: [0.26, 0.36]
-    SelectScrollArrow: [0.21, 0.42]
+    SelectScrollArrow: [0.21, 0.44]
     SelectScrollDownArrow: [0.21, 0.69]
 ```
 
@@ -115,5 +115,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Statistic](../rhodist-pilot-ant-design/antd-statistic.md) | antd | React | 81.9 | Both can react to hover, appear only sometimes and show content. | Only Statistic has a list item in a list. Not found in either: what it is for. |
 | [StatisticTimer](../rhodist-pilot-ant-design/antd-statistictimer.md) | antd | React | 73.3 | Both can react to hover, appear only sometimes and show content. | Only StatisticTimer has a list item in a list. Not found in either: what it is for. |
 | [Toaster](../timolins-react-hot-toast/react-hot-toast-toaster.md) | react-hot-toast | React | 66.5 | Both can react to hover, appear only sometimes and show content. | Not found in either: what it is for. |
-| [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) | @base-ui/react | React | 70.5 | Both can react to hover, appear only sometimes and show content. | Only SelectScrollArrow can be hidden. Not found in this one: what it is for. Not found in SelectScrollArrow: what it is for and what it is made of. |
+| [SelectScrollArrow](../mui-base-ui/base-ui-react-selectscrollarrow.md) | @base-ui/react | React | 71.4 | Both can react to hover, appear only sometimes and show content. | Only SelectScrollArrow can be hidden. Not found in this one: what it is for. Not found in SelectScrollArrow: what it is for and what it is made of. |
 | [SelectScrollDownArrow](../mui-base-ui/base-ui-react-selectscrolldownarrow.md) | @base-ui/react | React | 86.6 | Both can react to hover, appear only sometimes and show content. | Only SelectScrollDownArrow can be hidden. Not found in this one: what it is for. Not found in SelectScrollDownArrow: what it is for and what it is made of. |
