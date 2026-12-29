@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # SparkLazyVStack
@@ -44,25 +44,25 @@ Does not apply to this component: Accessibility, Internationalization.
 
 #### Testing
 
-- **Accessibility tests.** Add tests that assert accessibility: run automated accessibility checks and query elements by their accessible role and name. _Effort: medium._
-- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. _Effort: medium._
+- **Accessibility tests.** The tests don't check accessibility. Add automated accessibility checks, and find elements by their role and name. _Effort: medium._
+- **Edge-case tests.** Edge cases the tests don't cover: null, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
 
 #### Documentation
 
-- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: content, spacing. _Effort: small._
+- **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
+- **Input documentation.** Undocumented inputs: content, spacing. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Composition & Integration
 
-- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+- **Style overrides.** Teams can't adjust how the component looks without editing its code. Accept a class name, a style or a theme override. _Effort: medium._
 
 #### API Design
 
-- **Input naming.** Rename inputs to follow the org's conventions: content (slot). _Effort: large._
+- **Input naming.** Inputs that don't follow the organization's naming convention: content (slot). Rename them to match. _Effort: large._
 
 #### Code Quality
 
-- **Deferred work.** Resolve or file issues for the TODO/FIXME/HACK comment. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+- **Unfinished work.** The code contains 1 note about unfinished work (TODO, FIXME or HACK). Finish the work, or move the notes to your issue tracker. _Effort: small._
 
 ### Impact
 

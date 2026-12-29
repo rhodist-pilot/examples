@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # ScrollableTabRowWithSubcomposeImpl
@@ -49,36 +49,36 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: selectedTabIndex, indicator. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: selectedTabIndex, indicator. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Internationalization
 
-- **Locale-aware formatting.** Use locale-aware formatting APIs for dates, numbers and currency. A hardcoded format is correct in one locale and wrong in hundreds. _Effort: medium._
+- **Local formats.** Dates, numbers or currency appear in one format for every reader. Format them for the reader's language and region. _Effort: medium._
 
 #### Resilience & Error Handling
 
-- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
-- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Error containment.** If something fails inside this component, it could break what's around it too. Catch the error and show a fallback. _Effort: medium._
+- **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 7 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 7 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 #### API Design
 
-- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
-- **Input naming.** Rename inputs to follow the org's conventions: indicator (slot). _Effort: large._
+- **Element access.** Teams can't reach the component's main element to measure, focus or animate it. Forward a reference to that element. _Effort: medium._
+- **Input naming.** Inputs that don't follow the organization's naming convention: indicator (slot). Rename them to match. _Effort: large._
 
 #### Composition & Integration
 
-- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+- **Style overrides.** Teams can't adjust how the component looks without editing its code. Accept a class name, a style or a theme override. _Effort: medium._
 
 #### Code Quality
 
-- **File size.** The component is 927 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
-- **Deferred work.** Resolve or file issues for the 4 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
-- **Complexity.** The most complex function has a cyclomatic complexity of 14. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 927 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
+- **Unfinished work.** The code contains 4 notes about unfinished work (TODO, FIXME or HACK). Finish the work, or move the notes to your issue tracker. _Effort: small._
+- **Complexity.** One function has 14 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
 
 ## Similarity
 
@@ -94,7 +94,7 @@ Too little of this component could be read to compare it with others.
 
 ## What could not be checked
 
-- **Semantic elements, Valid roles, Required annotations, Defined annotations, Annotation values, Exposed controls, Labels from the page, Button names, Link names, Form field names, Image names.** Not checked, because Rhodist could not work out from the source code what this component renders. This does not affect the score.
-- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Built-in elements, Valid roles, Missing accessibility details, Accessibility attributes, Accessibility values, Hidden controls, Labels from the page, Button names, Link names, Form field names, Image names.** Not checked, because Rhodist could not work out from the source code what this component renders. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

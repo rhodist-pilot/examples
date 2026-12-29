@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # OutlinedTextFieldLayout
@@ -44,22 +44,22 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 #### Documentation
 
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: modifier, textField, placeholder, label, leading, trailing, prefix, suffix, singleLine, labelPosition, labelProgress, onLabelMeasured, container, supporting, paddingValues. _Effort: small._
+- **Input documentation.** Undocumented inputs: modifier, textField, placeholder, label, leading, trailing, prefix, suffix, singleLine, labelPosition, labelProgress, onLabelMeasured, container, supporting, paddingValues. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 7 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 7 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 #### Code Quality
 
-- **File size.** The component is 1082 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
-- **Complexity.** The most complex function has a cyclomatic complexity of 23. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 1082 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
+- **Complexity.** One function has 23 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
 
 #### API Design
 
-- **Input naming.** Rename inputs to follow the org's conventions: textField (slot), placeholder (slot), label (slot), leading (slot), trailing (slot), prefix (slot), suffix (slot), container (slot), supporting (slot). _Effort: large._
-- **Controlled and uncontrolled state.** Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. _Effort: large._
-- **Input count.** The component takes 15 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Input naming.** Inputs that don't follow the organization's naming convention: textField (slot), placeholder (slot), label (slot), leading (slot), trailing (slot), prefix (slot), suffix (slot), container (slot), supporting (slot). Rename them to match. _Effort: large._
+- **State control.** Teams can't choose whether they or the component keep track of its state. Support both: a value with a change event, and an optional starting value. _Effort: large._
+- **Input count.** The component takes 15 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
 
 ### Impact
 
@@ -105,6 +105,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

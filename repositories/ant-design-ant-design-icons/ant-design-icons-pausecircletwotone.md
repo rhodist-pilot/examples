@@ -26,7 +26,7 @@ very similar components:
   - AlibabaOutlined
 component version: 6.3.4
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # PauseCircleTwoTone
@@ -53,32 +53,32 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 #### Documentation
 
-- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: twoToneColor, spin, rotate. _Effort: small._
+- **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: twoToneColor, spin, rotate. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Resilience & Error Handling
 
-- **Missing optional inputs.** Add defensive access for the 3 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Optional inputs left out.** The component uses 3 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
 #### Composition & Integration
 
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+- **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
+- **Style overrides.** Teams can't adjust how the component looks without editing its code. Accept a class name, a style or a theme override. _Effort: medium._
 
 #### API Design
 
-- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 
 #### Code Quality
 
-- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **Lint violations.** Fix this error. This does not affect the score. _Effort: medium._
+- **Import structure.** The code has 1 import from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **Coding rules.** The code breaks the organization's coding rules, with 1 error. Fix each one. This does not affect the score. _Effort: medium._
   - `PauseCircleTwoTone.js:1`: '\_extends' is a function.
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-- **Dependency weight.** The component delivers 26.2 KB of code from outside its repository, most of it from @ant-design/fast-color, @ant-design/colors, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Runtime dependencies.** The component needs 4 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+- **Dependency weight.** The component brings in 26.2 KB of code from outside its repository, mostly from @ant-design/fast-color, @ant-design/colors, clsx. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 
 ### Impact
 
@@ -120,7 +120,7 @@ The most similar is AccountBookFilled. Further right is more similar; higher sco
 
 ## What could not be checked
 
-- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

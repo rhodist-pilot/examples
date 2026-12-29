@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # TableRootWrapper
@@ -50,36 +50,36 @@ Could not be checked: Accessibility.
 
 #### Testing
 
-- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
-- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
+- **Edge-case tests.** Edge cases the tests don't cover: empty, null, disabled, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
+- **Tests exist.** The component has no tests, so a change could break it unnoticed. Add a test file for it. _Effort: medium._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 18 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
-- **Dependency weight.** The component delivers 3.4 KB of code from outside its repository, most of it from class-variance-authority, clsx. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Runtime dependencies.** The component needs 18 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+- **Partial downloads.** Teams may download parts of this package they don't use: unused code can't be dropped, importing it may run code. Publish the package so a build can leave out what isn't used. _Effort: medium._
+- **Dependency weight.** The component brings in 3.4 KB of code from outside its repository, mostly from class-variance-authority, clsx. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 
 #### Resilience & Error Handling
 
-- **Missing optional inputs.** Add defensive access for the 14 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Optional inputs left out.** The component uses 14 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
 #### Documentation
 
-- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
-- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: children, className, selectionBehavior, onKeyDownCapture, onResizeStart, onResize, onResizeEnd, selectedKeys, onSelectionChange, sortDescriptor, onSortChange. _Effort: small._
+- **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
+- **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
+- **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
+- **Input documentation.** Undocumented inputs: children, className, selectionBehavior, onKeyDownCapture, onResizeStart, onResize, onResizeEnd, selectedKeys, onSelectionChange, sortDescriptor, onSortChange. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### API Design
 
-- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
-- **Input count.** The component takes 19 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
-- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Element access.** Teams can't reach the component's main element to measure, focus or animate it. Forward a reference to that element. _Effort: medium._
+- **Input count.** The component takes 19 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
+- **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 
 #### Dependencies
 
-- **Dependency tree size.** The resolved dependency tree contains 115 packages. Choose dependencies with smaller trees, or inline the specific functionality needed. _Effort: large._
-- **Peer dependencies.** Fix the peer dependency ranges that do not match the versions the org installs: react, react-dom, tailwindcss. This does not affect the score. _Effort: medium._
+- **Dependency tree size.** Installing the component brings in 115 packages, all to be kept secure and up to date. Choose dependencies that bring in fewer. _Effort: large._
+- **Supported versions.** The component doesn't support the installed version of these packages: react, react-dom, tailwindcss. Update the versions it says it supports. This does not affect the score. _Effort: medium._
 
 ### Impact
 

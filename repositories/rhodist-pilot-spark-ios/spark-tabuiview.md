@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # TabUIView
@@ -46,35 +46,35 @@ radar-beta
 
 #### Resilience & Error Handling
 
-- **Missing optional inputs.** Add defensive access for the optional input consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Optional inputs left out.** The component uses 1 optional input without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
 #### Design Token Compliance
 
-- **Spacing tokens.** Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. _Effort: small._
-- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
-- **Hardcoded values.** Reduce the total hardcoded style values (1 found). Each one is a value that cannot respond to a token change. _Effort: small._
+- **Spacing tokens.** Some spacing is hardcoded, so it won't change with the design system. Use design tokens for margins, padding and gaps. _Effort: small._
+- **Theme support.** Some styles stay the same in every theme. Take them from the theme instead of fixed values. _Effort: medium._
+- **Hardcoded values.** The styles contain 1 hardcoded value, which won't change with the design system. Use design tokens instead. _Effort: small._
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 
 #### Internationalization
 
-- **Text overflow.** Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. _Effort: medium._
+- **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
 
 #### Testing
 
-- **Interaction tests.** Add tests that simulate real user interactions — clicks, typing, keyboard navigation — rather than only asserting on rendered output. _Effort: medium._
-- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: null, overflow, boundary. _Effort: medium._
+- **Interaction tests.** Few or no tests use the component the way a person would. Add tests that click, type and move around with the keyboard. _Effort: medium._
+- **Edge-case tests.** Edge cases the tests don't cover: null, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
 
 #### API Design
 
-- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 
 #### Code Quality
 
-- **File size.** The component is 474 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **File size.** The component is 474 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
 
 ## Similarity
 

@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # PullToRefreshBox
@@ -43,18 +43,18 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 7 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: it is published as a module consumers can import from. Publish it so the build can leave the rest behind. _Effort: medium._
+- **Runtime dependencies.** The component needs 7 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+- **Partial downloads.** Teams may download parts of this package they don't use: it isn't published in a form teams can import parts of. Publish the package so a build can leave out what isn't used. _Effort: medium._
 
 #### Code Quality
 
-- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **Deferred work.** Resolve or file issues for the 4 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
-- **File size.** The component is 516 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Import structure.** The code has 1 import from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **Unfinished work.** The code contains 4 notes about unfinished work (TODO, FIXME or HACK). Finish the work, or move the notes to your issue tracker. _Effort: small._
+- **File size.** The component is 516 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
 
 #### API Design
 
-- **Input naming.** Rename inputs to follow the org's conventions: indicator (slot), content (slot). _Effort: large._
+- **Input naming.** Inputs that don't follow the organization's naming convention: indicator (slot), content (slot). Rename them to match. _Effort: large._
 
 ## Similarity
 
@@ -89,6 +89,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

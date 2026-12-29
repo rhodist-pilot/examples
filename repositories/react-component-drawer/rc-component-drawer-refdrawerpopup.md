@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.4.4
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # RefDrawerPopup
@@ -50,43 +50,43 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 #### Internationalization
 
-- **Translatable text.** Wrap the 0 hardcoded strings in the org's i18n function, or accept them through an input. Hardcoded strings lock the component to one language. _Effort: medium._
+- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, open, inline, push, forceRender, keyboard, autoFocus, focusTrap, rootClassName, rootStyle, zIndex, placement, id, className, style, children, width, height, mask, maskClosable, maskClassName, maskStyle, motion, maskMotion, afterOpenChange, onClose, classNames, styles, drawerRender, resizable, onMouseEnter, onMouseOver, onMouseLeave, onClick, onKeyDown, onKeyUp, onFocus. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: prefixCls, open, inline, push, forceRender, keyboard, autoFocus, focusTrap, rootClassName, rootStyle, zIndex, placement, id, className, style, children, width, height, mask, maskClosable, maskClassName, maskStyle, motion, maskMotion, afterOpenChange, onClose, classNames, styles, drawerRender, resizable, onMouseEnter, onMouseOver, onMouseLeave, onClick, onKeyDown, onKeyUp, onFocus. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Resilience & Error Handling
 
-- **Missing optional inputs.** Add defensive access for the 33 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Optional inputs left out.** The component uses 33 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
 #### Accessibility
 
-- **Keyboard operability.** Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. _Effort: medium._
-- **Semantic elements.** Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. _Effort: medium._
+- **Keyboard use.** Some controls can't be used with a keyboard. Make every control work from the keyboard: Enter and Space to activate, arrow keys in menus, Escape to close. _Effort: medium._
+- **Built-in elements.** Some parts are generic containers made to act like a built-in element, such as a button or a heading. Use the built-in element instead. _Effort: medium._
 
 #### Performance
 
-- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; importing it runs nothing. Publish it so the build can leave the rest behind. _Effort: medium._
-- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-- **Dependency weight.** The component delivers 67.4 KB of code from outside its repository, most of it from @rc-component/util, @rc-component/motion, react-is. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Partial downloads.** Teams may download parts of this package they don't use: unused code can't be dropped, importing it may run code. Publish the package so a build can leave out what isn't used. _Effort: medium._
+- **Runtime dependencies.** The component needs 4 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+- **Dependency weight.** The component brings in 67.4 KB of code from outside its repository, mostly from @rc-component/util, @rc-component/motion, react-is. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 
 #### API Design
 
-- **Controlled and uncontrolled state.** Support both usage patterns: controlled, where the consumer owns state via a value input and a change event, and uncontrolled, where the component owns it from an optional initial value. _Effort: large._
-- **Input count.** The component takes 40 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
-- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
-- **Input naming.** Rename inputs to follow the org's conventions: afterOpenChange (event), drawerRender (slot). _Effort: large._
+- **State control.** Teams can't choose whether they or the component keep track of its state. Support both: a value with a change event, and an optional starting value. _Effort: large._
+- **Input count.** The component takes 40 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
+- **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
+- **Input naming.** Inputs that don't follow the organization's naming convention: afterOpenChange (event), drawerRender (slot). Rename them to match. _Effort: large._
 
 #### Code Quality
 
-- **Complexity.** The most complex function has a cyclomatic complexity of 32. Extract conditions into named helpers, or decompose the function. _Effort: medium._
-- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+- **Complexity.** One function has 32 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
+- **Coding rules.** The code breaks the organization's coding rules, with 3 errors. Fix each one. This does not affect the score. _Effort: medium._
   - `DrawerPopup.js:1`: '\_extends' is a function.
   - `DrawerPopup.js:94`: React Hook useEffect has a missing dependency: 'parentContext'
   - `DrawerPopup.js:102`: React Hook useEffect has a missing dependency: 'parentContext'
-- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
+- **Framework practices.** The code breaks some of its framework's recommended practices. Follow the framework's recommendations. This does not affect the score. _Effort: medium._
 
 ### Impact
 
@@ -129,7 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

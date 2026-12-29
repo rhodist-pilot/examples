@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 12.11.2
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # Handle
@@ -51,21 +51,21 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: type, position, isValidConnection, isConnectable, isConnectableStart, isConnectableEnd, id, onConnect, children, className, onMouseDown, onTouchStart. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: type, position, isValidConnection, isConnectable, isConnectableStart, isConnectableEnd, id, onConnect, children, className, onMouseDown, onTouchStart. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Accessibility
 
-- **Keyboard operability.** Add keyboard event handling to every interactive element. Activation elements need Enter and Space; menus need Arrow keys; dismissible overlays need Escape. _Effort: medium._
-- **Semantic elements.** Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. _Effort: medium._
+- **Keyboard use.** Some controls can't be used with a keyboard. Make every control work from the keyboard: Enter and Space to activate, arrow keys in menus, Escape to close. _Effort: medium._
+- **Built-in elements.** Some parts are generic containers made to act like a built-in element, such as a button or a heading. Use the built-in element instead. _Effort: medium._
 
 #### Code Quality
 
-- **Debug leftovers.** Remove the 3 debug artifacts. Debug output pollutes the console, risks leaking information, and signals unfinished work. _Effort: small._
-- **Complexity.** The most complex function has a cyclomatic complexity of 58. Extract conditions into named helpers, or decompose the function. _Effort: medium._
-- **File size.** The component is 3511 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
-- **Import hygiene.** Replace the 3 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **Lint violations.** Fix these 44 errors. This does not affect the score. _Effort: medium._
+- **Debug leftovers.** The component contains 3 debugging statements left over from development. Remove it. _Effort: small._
+- **Complexity.** One function has 58 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
+- **File size.** The component is 3511 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
+- **Import structure.** The code has 3 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **Coding rules.** The code breaks the organization's coding rules, with 44 errors. Fix each one. This does not affect the score. _Effort: medium._
 
   <details>
   <summary>All 44</summary>
@@ -116,28 +116,28 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
   - `index.js:4872`: React Hook useEffect has missing dependencies: 'resizeDirection', 'store', and 'id'
 
   </details>
-- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
+- **Framework practices.** The code breaks some of its framework's recommended practices. Follow the framework's recommendations. This does not affect the score. _Effort: medium._
 
 #### Resilience & Error Handling
 
-- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
-- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
-- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'children', 'className', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
+- **Error containment.** If something fails inside this component, it could break what's around it too. Catch the error and show a fallback. _Effort: medium._
+- **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
+- **Required inputs left out.** The component could break without these required inputs, and nothing warns that they're missing: children, className. Show a fallback when one is missing, or declare its type. _Effort: medium._
 
 #### Composition & Integration
 
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+- **Server rendering.** The component can crash when a page is built on a server. Check that browser-only features are available before using them. _Effort: medium._
 
 #### API Design
 
-- **Typed inputs.** Add types to every public input. Untyped: type, position, isValidConnection, isConnectable, isConnectableStart, isConnectableEnd, id, onConnect, children, className, onMouseDown, onTouchStart. _Effort: medium._
-- **Input count.** The component takes 12 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
+- **Typed inputs.** Inputs that don't say what kind of value they accept: type, position, isValidConnection, isConnectable, isConnectableStart, isConnectableEnd, id, onConnect, children, className, onMouseDown, onTouchStart. Add a type to each one. _Effort: medium._
+- **Input count.** The component takes 12 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
 
 #### Performance
 
-- **Bundle size.** The raw bundle is 161381 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
-- **Compressed bundle size.** The gzipped bundle is 27136 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
-- **Dependency weight.** The component delivers 127.8 KB of code from outside its repository, most of it from d3-selection, d3-transition, d3-zoom. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Bundle size.** The component's code is 161.4 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The component's compressed code is 27.1 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component brings in 127.8 KB of code from outside its repository, mostly from d3-selection, d3-transition, d3-zoom. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 
 ## Similarity
 
@@ -172,7 +172,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

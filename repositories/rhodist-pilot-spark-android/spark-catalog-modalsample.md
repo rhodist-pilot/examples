@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # ModalSample
@@ -56,49 +56,49 @@ Does not apply to this component: Versioning & Stability.
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 19 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 19 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 #### Resilience & Error Handling
 
-- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
-- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Error containment.** If something fails inside this component, it could break what's around it too. Catch the error and show a fallback. _Effort: medium._
+- **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
 
 #### Testing
 
-- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
-- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
+- **Edge-case tests.** Edge cases the tests don't cover: empty, null, disabled, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
+- **Tests exist.** The component has no tests, so a change could break it unnoticed. Add a test file for it. _Effort: medium._
 
 #### Composition & Integration
 
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
-- **Style overrides.** Provide a way for consumers to customize appearance without modifying the source — a class name input, a style input, CSS parts, or a theme override. _Effort: medium._
+- **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
+- **Use in forms.** The component doesn't work in a form the way built-in controls do. Support a name, a value and a change event. _Effort: medium._
+- **Style overrides.** Teams can't adjust how the component looks without editing its code. Accept a class name, a style or a theme override. _Effort: medium._
 
 #### Internationalization
 
-- **Text overflow.** Add overflow handling to text elements. Translated text is frequently longer than the original and will otherwise break the layout. _Effort: medium._
-- **Translatable text.** Wrap the hardcoded string in the org's i18n function, or accept it through an input. Hardcoded strings lock the component to one language. _Effort: medium._
+- **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
+- **Translatable text.** The component has 1 piece of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: paddingValues, withButtons, withContent. _Effort: small._
-- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
-- **Usage examples.** Add usage examples showing common configurations. 1 found. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: paddingValues, withButtons, withContent. Say what each one controls, which values it accepts and its default. _Effort: small._
+- **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
+- **Usage examples.** The documentation has only 1 usage example. Add examples of common uses. _Effort: small._
 
 #### Accessibility
 
-- **Button names.** Give every button a name assistive technology can announce: visible text, a labeling attribute, or a labeling relationship. An icon-only button needs a label of its own. _Effort: small._
-- **Form field names.** Give every form field a name assistive technology can announce, usually a label tied to the field. Placeholder text is not a name. _Effort: small._
+- **Button names.** Some buttons have no name for screen readers to announce. Give every button visible text or a label, including icon-only buttons. _Effort: small._
+- **Form field names.** Some form fields have no name for screen readers to announce. Give every form field a label. Placeholder text doesn't count. _Effort: small._
 
 #### API Design
 
-- **Boolean inputs.** Replace mutually exclusive boolean inputs with a single enum: withButtons / withContent. _Effort: large._
-- **Element access.** Forward refs to the root element so consumers can measure it, focus it, or animate it. _Effort: medium._
+- **On/off inputs.** Some on/off inputs look like one choice split into several: withButtons / withContent. Combine them into a single input that lists the options. _Effort: large._
+- **Element access.** Teams can't reach the component's main element to measure, focus or animate it. Forward a reference to that element. _Effort: medium._
 
 #### Code Quality
 
-- **Deferred work.** Resolve or file issues for the 3 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
+- **Unfinished work.** The code contains 3 notes about unfinished work (TODO, FIXME or HACK). Finish the work, or move the notes to your issue tracker. _Effort: small._
 
 ### Impact
 

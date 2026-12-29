@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 22.3.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # CdkVirtualScrollViewport
@@ -50,41 +50,41 @@ Does not apply to this component: Accessibility, Versioning & Stability. Could n
 
 #### Internationalization
 
-- **Right-to-left layout.** Replace the 9 physical directional properties with logical equivalents (inline-start, inline-end), which follow text direction automatically. _Effort: small._
+- **Right-to-left layout.** The layout has 9 styles fixed to left or right, which won't flip for languages such as Arabic. Use start and end instead of left and right. _Effort: small._
 
 #### Resilience & Error Handling
 
-- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
-- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
-- **Missing optional inputs.** Add defensive access for the 2 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Error containment.** If something fails inside this component, it could break what's around it too. Catch the error and show a fallback. _Effort: medium._
+- **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
+- **Optional inputs left out.** The component uses 2 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
 #### Design Token Compliance
 
-- **Spacing tokens.** Replace hardcoded spacing values (margin, padding, gap) with spacing tokens. Consistent spacing creates visual rhythm across the system. _Effort: small._
-- **Theme compatibility.** Drive visual properties through theme-contextual mechanisms (custom properties, theme objects, environment values) so they change with the active theme. _Effort: medium._
-- **Hardcoded values.** Reduce the total hardcoded style values (8 found). Each one is a value that cannot respond to a token change. _Effort: small._
+- **Spacing tokens.** Some spacing is hardcoded, so it won't change with the design system. Use design tokens for margins, padding and gaps. _Effort: small._
+- **Theme support.** Some styles stay the same in every theme. Take them from the theme instead of fixed values. _Effort: medium._
+- **Hardcoded values.** The styles contain 8 hardcoded values, which won't change with the design system. Use design tokens instead. _Effort: small._
 
 #### Documentation
 
-- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
+- **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
 
 #### Composition & Integration
 
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+- **Server rendering.** The component can crash when a page is built on a server. Check that browser-only features are available before using them. _Effort: medium._
 
 #### Code Quality
 
-- **File size.** The component is 1371 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
-- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **Complexity.** The most complex function has a cyclomatic complexity of 15. Extract conditions into named helpers, or decompose the function. _Effort: medium._
+- **File size.** The component is 1371 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
+- **Import structure.** The code has 1 import from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **Complexity.** One function has 15 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
 
 #### API Design
 
-- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 
 #### Performance
 
-- **Bundle size.** The raw bundle is 66338 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
+- **Bundle size.** The component's code is 66.3 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
 
 ## Similarity
 
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

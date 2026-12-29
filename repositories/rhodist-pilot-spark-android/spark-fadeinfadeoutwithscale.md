@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # FadeInFadeOutWithScale
@@ -47,28 +47,28 @@ Does not apply to this component: Accessibility, Internationalization, Versionin
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 18 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 18 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 #### Documentation
 
-- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
-- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
-- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
+- **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
+- **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
+- **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
 
 #### Resilience & Error Handling
 
-- **Error containment.** Implement error containment so a failure inside this component does not crash the parent tree. Catch the error and render a fallback state. _Effort: medium._
-- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Error containment.** If something fails inside this component, it could break what's around it too. Catch the error and show a fallback. _Effort: medium._
+- **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
 
 #### API Design
 
-- **Input naming.** Rename inputs to follow the org's conventions: content (slot). _Effort: large._
+- **Input naming.** Inputs that don't follow the organization's naming convention: content (slot). Rename them to match. _Effort: large._
 
 #### Testing
 
-- **Visual regression baseline.** Create a visual regression baseline so future changes can be compared against a known-good state. _Effort: medium._
-- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: boundary. _Effort: medium._
+- **Visual tests.** No test catches a change to how the component looks. Add visual tests that compare it with a saved image. _Effort: medium._
+- **Edge-case tests.** Edge cases the tests don't cover: boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
 
 ### Impact
 

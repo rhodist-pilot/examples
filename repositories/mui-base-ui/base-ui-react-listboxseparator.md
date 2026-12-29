@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # ListboxSeparator
@@ -42,24 +42,24 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 #### Documentation
 
-- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: className, render, orientation, style. _Effort: small._
+- **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: className, render, orientation, style. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### API Design
 
-- **Typed inputs.** Add types to every public input. Untyped: className, render, orientation, style. _Effort: medium._
+- **Typed inputs.** Inputs that don't say what kind of value they accept: className, render, orientation, style. Add a type to each one. _Effort: medium._
 
 #### Resilience & Error Handling
 
-- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'className', 'render', 'style', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
+- **Required inputs left out.** The component could break without these required inputs, and nothing warns that they're missing: className, render, style. Show a fallback when one is missing, or declare its type. _Effort: medium._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 5 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 #### Code Quality
 
-- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+- **Coding rules.** The code breaks the organization's coding rules, with 3 errors. Fix each one. This does not affect the score. _Effort: medium._
   - `ListboxSeparator.mjs:14`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `ListboxSeparator.mjs:15`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
   - `ListboxSeparator.mjs:17`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
@@ -97,7 +97,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
-- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

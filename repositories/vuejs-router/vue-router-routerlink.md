@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 4.6.5
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # RouterLink
@@ -43,26 +43,26 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: to, replace, activeClass, exactActiveClass, custom, ariaCurrentValue, viewTransition. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: to, replace, activeClass, exactActiveClass, custom, ariaCurrentValue, viewTransition. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Code Quality
 
-- **Complexity.** The most complex function has a cyclomatic complexity of 126. Extract conditions into named helpers, or decompose the function. _Effort: medium._
-- **File size.** The component is 1323 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Complexity.** One function has 126 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
+- **File size.** The component is 1323 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
 
 #### Composition & Integration
 
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+- **Server rendering.** The component can crash when a page is built on a server. Check that browser-only features are available before using them. _Effort: medium._
 
 #### Resilience & Error Handling
 
-- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
+- **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
 
 #### Performance
 
-- **Bundle size.** The raw bundle is 90385 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
-- **Compressed bundle size.** The gzipped bundle is 13513 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Bundle size.** The component's code is 90.4 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The component's compressed code is 13.5 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
 
 ### Other versions in this audit
 
@@ -106,7 +106,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 ## What could not be checked
 
 - **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # Progress
@@ -47,47 +47,47 @@ radar-beta
 
 #### Resilience & Error Handling
 
-- **Missing optional inputs.** Add defensive access for the 18 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Optional inputs left out.** The component uses 18 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 48 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-- **Bundle size.** The raw bundle is 134743 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
-- **Compressed bundle size.** The gzipped bundle is 20738 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
-- **Dependency weight.** The component delivers 483.1 KB of code from outside its repository, most of it from @rc-component/form, @rc-component/trigger, @ant-design/cssinjs. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Runtime dependencies.** The component needs 48 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+- **Bundle size.** The component's code is 134.7 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The component's compressed code is 20.7 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component brings in 483.1 KB of code from outside its repository, mostly from @rc-component/form, @rc-component/trigger, @ant-design/cssinjs. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 
 #### API Design
 
-- **Input count.** The component takes 26 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
-- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
-- **Input naming.** Rename inputs to follow the org's conventions: format (slot). _Effort: large._
+- **Input count.** The component takes 26 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
+- **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
+- **Input naming.** Inputs that don't follow the organization's naming convention: format (slot). Rename them to match. _Effort: large._
 
 #### Code Quality
 
-- **Complexity.** The most complex function has a cyclomatic complexity of 39. Extract conditions into named helpers, or decompose the function. _Effort: medium._
-- **Import hygiene.** Replace the 4 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **File size.** The component is 327 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
-- **Lint violations.** Fix these 6 errors. This does not affect the score. _Effort: medium._
+- **Complexity.** One function has 39 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
+- **Import structure.** The code has 4 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **File size.** The component is 327 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
+- **Coding rules.** The code breaks the organization's coding rules, with 6 errors. Fix each one. This does not affect the score. _Effort: medium._
   - `progress.tsx:126`: React Hook useMemo has a missing dependency: 'strokeColorNotArray'
   - `progress.tsx:134`: React Hook useMemo has unnecessary dependency: strokeColor
   - `progress.tsx:137`: React Hook useMemo has a missing dependency: 'props'
   - `progress.tsx:192`: React Hook useMemo has a missing dependency: 'props'
   - `progress.tsx:225`: React Hook useMemo has unnecessary dependency: percentNumber
   - `progress.tsx:225`: React Hook useMemo has unnecessary dependency: type
-- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
+- **Framework practices.** The code breaks some of its framework's recommended practices. Follow the framework's recommendations. This does not affect the score. _Effort: medium._
 
 #### Documentation
 
-- **Component description.** Expand the component description: describe its purpose, primary use cases and key behaviors, not just its name. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: prefixCls, className, rootClassName, width, style, children. _Effort: small._
+- **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: prefixCls, className, rootClassName, width, style, children. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Accessibility
 
-- **Semantic elements.** Use the element the platform provides for this purpose instead of a generic container annotated to behave like one, so its meaning does not depend on an annotation staying correct. _Effort: medium._
+- **Built-in elements.** Some parts are generic containers made to act like a built-in element, such as a button or a heading. Use the built-in element instead. _Effort: medium._
 
 #### Testing
 
-- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, disabled, overflow, boundary. _Effort: medium._
+- **Edge-case tests.** Edge cases the tests don't cover: empty, disabled, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
 
 ### Impact
 

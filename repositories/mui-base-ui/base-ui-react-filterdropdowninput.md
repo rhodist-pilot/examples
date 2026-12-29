@@ -20,7 +20,7 @@ very similar components:
   - MenuInput
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # FilterDropdownInput
@@ -47,34 +47,34 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: render, className, style, id, disabled, activeItemId, navigationProps. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: render, className, style, id, disabled, activeItemId, navigationProps. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Resilience & Error Handling
 
-- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'render', 'className', 'style', 'id', 'disabled', 'activeItemId', 'navigationProps', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
+- **Required inputs left out.** The component could break without these required inputs, and nothing warns that they're missing: render, className, style, id, disabled, activeItemId, navigationProps. Show a fallback when one is missing, or declare its type. _Effort: medium._
 
 #### API Design
 
-- **Typed inputs.** Add types to every public input. Untyped: render, className, style, id, disabled, activeItemId, navigationProps. _Effort: medium._
+- **Typed inputs.** Inputs that don't say what kind of value they accept: render, className, style, id, disabled, activeItemId, navigationProps. Add a type to each one. _Effort: medium._
 
 #### Composition & Integration
 
-- **Composed content.** Accept composed content so consumers can customize the component's interior without forking it. _Effort: large._
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
+- **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
+- **Use in forms.** The component doesn't work in a form the way built-in controls do. Support a name, a value and a change event. _Effort: medium._
 
 #### Code Quality
 
-- **Import hygiene.** Replace the deep import with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **Complexity.** The most complex function has a cyclomatic complexity of 15. Extract conditions into named helpers, or decompose the function. _Effort: medium._
-- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+- **Import structure.** The code has 1 import from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **Complexity.** One function has 15 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
+- **Coding rules.** The code breaks the organization's coding rules, with 3 errors. Fix each one. This does not affect the score. _Effort: medium._
   - `FilterDropdownInput.mjs:17`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
   - `FilterDropdownInput.mjs:18`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `FilterDropdownInput.mjs:19`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 5 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 ### Impact
 
@@ -120,7 +120,7 @@ The most similar is MenuInput. Further right is more similar; higher scores more
 
 ## What could not be checked
 
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

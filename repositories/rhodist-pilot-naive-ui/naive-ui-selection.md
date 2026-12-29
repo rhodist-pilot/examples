@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # Selection
@@ -53,47 +53,47 @@ Does not apply to this component: Internationalization.
 
 #### Testing
 
-- **Edge-case tests.** Add tests for the uncovered edge cases and name them clearly so they are discoverable. Missing: empty, null, disabled, overflow, boundary. _Effort: medium._
-- **Tests exist.** Create a test file for this component. Untested components cannot be confidently maintained or refactored. _Effort: medium._
+- **Edge-case tests.** Edge cases the tests don't cover: empty, null, disabled, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
+- **Tests exist.** The component has no tests, so a change could break it unnoticed. Add a test file for it. _Effort: medium._
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: clsPrefix, bordered, active, pattern, placeholder, selectedOption, selectedOptions, labelField, valueField, multiple, filterable, clearable, disabled, size, loading, autofocus, showArrow, inputProps, focused, renderTag, onKeydown, onClick, onBlur, onFocus, onDeleteOption, maxTagCount, ellipsisTagPopoverProps, onClear, onPatternInput, onPatternFocus, onPatternBlur, renderLabel, status, inlineThemeDisabled, ignoreComposition, onResize. _Effort: small._
-- **Documented states.** Add examples for each state this component has. Missing: default. _Effort: small._
-- **Usage examples.** Add usage examples showing common configurations. None were found. _Effort: small._
-- **Usage guidance.** Add a section to this component's package README saying when to use — and when not to use — the components it ships, so consumers can pick the right one. This is one file per package, shared by every component in it. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: clsPrefix, bordered, active, pattern, placeholder, selectedOption, selectedOptions, labelField, valueField, multiple, filterable, clearable, disabled, size, loading, autofocus, showArrow, inputProps, focused, renderTag, onKeydown, onClick, onBlur, onFocus, onDeleteOption, maxTagCount, ellipsisTagPopoverProps, onClear, onPatternInput, onPatternFocus, onPatternBlur, renderLabel, status, inlineThemeDisabled, ignoreComposition, onResize. Say what each one controls, which values it accepts and its default. _Effort: small._
+- **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
+- **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
+- **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
 
 #### Composition & Integration
 
-- **Form integration.** Support standard form patterns — a name, a value, and a change handler — so the component works inside existing form infrastructure. _Effort: medium._
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+- **Use in forms.** The component doesn't work in a form the way built-in controls do. Support a name, a value and a change event. _Effort: medium._
+- **Server rendering.** The component can crash when a page is built on a server. Check that browser-only features are available before using them. _Effort: medium._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 18 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-- **Bundle size.** The raw bundle is 166582 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
-- **Dependency weight.** The component delivers 258.9 KB of code from outside its repository, most of it from lodash-es, vueuc, @juggle/resize-observer. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
-- **Compressed bundle size.** The gzipped bundle is 23907 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
+- **Runtime dependencies.** The component needs 18 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+- **Bundle size.** The component's code is 166.6 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component brings in 258.9 KB of code from outside its repository, mostly from lodash-es, vueuc, @juggle/resize-observer. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The component's compressed code is 23.9 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
 
 #### Code Quality
 
-- **Complexity.** The most complex function has a cyclomatic complexity of 53. Extract conditions into named helpers, or decompose the function. _Effort: medium._
-- **File size.** The component is 998 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
-- **Lint violations.** Fix these 2 errors. This does not affect the score. _Effort: medium._
+- **Complexity.** One function has 53 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
+- **File size.** The component is 998 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
+- **Coding rules.** The code breaks the organization's coding rules, with 2 errors. Fix each one. This does not affect the score. _Effort: medium._
   - `Selection.tsx:27`: Identifier 'Fragment' is imported but never used.
   - `Selection.tsx:609`: Duplicate key 'renderLabel'. May cause name collision in script or template tag.
-- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
+- **Framework practices.** The code breaks some of its framework's recommended practices. Follow the framework's recommendations. This does not affect the score. _Effort: medium._
 
 #### API Design
 
-- **Input count.** The component takes 36 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
-- **Typed inputs.** Add types to every public input. Untyped: bordered, selectedOption, selectedOptions, size, inputProps, renderTag, onKeydown, onClick, onBlur, onFocus, onDeleteOption, maxTagCount, ellipsisTagPopoverProps, onClear, onPatternInput, onPatternFocus, onPatternBlur, renderLabel, status, onResize. _Effort: medium._
-- **Input defaults.** Provide sensible defaults for optional inputs so consumers configure only what they need to change. _Effort: medium._
+- **Input count.** The component takes 36 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
+- **Typed inputs.** Inputs that don't say what kind of value they accept: bordered, selectedOption, selectedOptions, size, inputProps, renderTag, onKeydown, onClick, onBlur, onFocus, onDeleteOption, maxTagCount, ellipsisTagPopoverProps, onClear, onPatternInput, onPatternFocus, onPatternBlur, renderLabel, status, onResize. Add a type to each one. _Effort: medium._
+- **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 
 #### Resilience & Error Handling
 
-- **Missing optional inputs.** Add defensive access for the 6 optional inputs consumed without a guard — a null check, a default, or safe navigation. _Effort: medium._
+- **Optional inputs left out.** The component uses 6 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
 ### Impact
 

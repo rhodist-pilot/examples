@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 10.5.4
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # ManagerProvider
@@ -51,24 +51,24 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 17 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
-- **Tree-shakability.** A consumer cannot take only the parts of this package it uses: unused code can be dropped; it is published as a module consumers can import from. Publish it so the build can leave the rest behind. _Effort: medium._
-- **Bundle size.** The raw bundle is 1410098 bytes. Remove unused code, replace heavy dependencies, or extract shared utilities. This does not affect the score. _Effort: medium._
-- **Compressed bundle size.** The gzipped bundle is 210672 bytes. Remove code the component does not need. Compression already shrinks repetition, so what is left to cut is unique code and dependencies. This does not affect the score. _Effort: medium._
-- **Dependency weight.** The component delivers 313.8 KB of code from outside its repository, most of it from @storybook/icons, semver, @storybook/global. Import only the parts it uses, prefer smaller packages, or write the small parts yourself. This does not affect the score. _Effort: medium._
+- **Runtime dependencies.** The component needs 17 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+- **Partial downloads.** Teams may download parts of this package they don't use: unused code can't be dropped, it isn't published in a form teams can import parts of. Publish the package so a build can leave out what isn't used. _Effort: medium._
+- **Bundle size.** The component's code is 1.4 MB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
+- **Compressed bundle size.** The component's compressed code is 210.7 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
+- **Dependency weight.** The component brings in 313.8 KB of code from outside its repository, mostly from @storybook/icons, semver, @storybook/global. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 
 #### Code Quality
 
-- **Complexity.** The most complex function has a cyclomatic complexity of 168. Extract conditions into named helpers, or decompose the function. _Effort: medium._
-- **File size.** The component is 3129 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
-- **Deferred work.** Resolve or file issues for the 4 TODO/FIXME/HACK comments. Deferred work belongs in the issue tracker, not the source. _Effort: small._
-- **Import hygiene.** Replace the 24 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **Lint violations.** Fix these 147 errors. This does not affect the score. _Effort: medium._
+- **Complexity.** One function has 168 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
+- **File size.** The component is 3129 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
+- **Unfinished work.** The code contains 4 notes about unfinished work (TODO, FIXME or HACK). Finish the work, or move the notes to your issue tracker. _Effort: small._
+- **Import structure.** The code has 24 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **Coding rules.** The code breaks the organization's coding rules, with 147 errors. Fix each one. This does not affect the score. _Effort: medium._
 
   <details>
   <summary>All 147</summary>
@@ -222,25 +222,25 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
   - `index.js:3139`: Expected expression to be used
 
   </details>
-- **Framework practices.** Follow the framework's recommended patterns. These rules encode hard-won knowledge about pitfalls specific to the framework. This does not affect the score. _Effort: medium._
+- **Framework practices.** The code breaks some of its framework's recommended practices. Follow the framework's recommendations. This does not affect the score. _Effort: medium._
 
 #### API Design
 
-- **Input count.** The component takes 98 inputs. Split the component into smaller ones, or group related inputs into one, so each component takes fewer. _Effort: large._
-- **Typed inputs.** Add types to every public input. Untyped: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. _Effort: medium._
+- **Input count.** The component takes 98 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
+- **Typed inputs.** Inputs that don't say what kind of value they accept: api, state, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, singleStory, docsOptions, url, id, url, version, type, source, refId, type, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, singleStory, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, state, storyId, viewMode, docsOptions, id, refId, id, refId, storyId, viewMode, id, id, kind, title, story, name, storyId, storyId, args, filters, state, singleStory, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, asset, subpath, versioned, renderer, ref, color, size, fullAPI, store, provider, data, children, effect, filter, children, universalTestProviderStore, useUniversalStore. Add a type to each one. _Effort: medium._
 
 #### Composition & Integration
 
-- **SSR compatibility.** Guard browser-specific API access with environment checks. Touching browser-only APIs during server rendering crashes the render. _Effort: medium._
+- **Server rendering.** The component can crash when a page is built on a server. Check that browser-only features are available before using them. _Effort: medium._
 
 #### Resilience & Error Handling
 
-- **Loading state.** Handle the loading state explicitly, so users know content is on its way. _Effort: medium._
-- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'api', 'provider', 'store', 'fullAPI', 'provider', 'globalParameters', 'kindParameters', 'stories', 'value', 'store', 'provider', 'url', 'id', 'url', 'version', 'source', 'store', 'fullAPI', 'provider', 'globals', 'storyGlobals', 'userGlobals', 'globals', 'storyGlobals', 'userGlobals', 'globals', 'globalTypes', 'store', 'provider', 'store', 'notifications', 'notifications', 'provider', 'fullAPI', 'provider', 'store', 'navigate', 'fullAPI', 'store', 'fullAPI', 'provider', 'fullAPI', 'store', 'navigate', 'provider', 'viewMode', 'id', 'id', 'viewMode', 'id', 'id', 'kind', 'args', 'filters', 'store', 'navigate', 'provider', 'fullAPI', 'userGlobals', 'initialGlobals', 'store', 'versioned', 'renderer', 'fullAPI', 'store', 'provider', 'children', 'effect', 'children', 'universalTestProviderStore', 'useUniversalStore', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
+- **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
+- **Required inputs left out.** The component could break without these required inputs, and nothing warns that they're missing: api, provider, store, fullAPI, provider, globalParameters, kindParameters, stories, value, store, provider, url, id, url, version, source, store, fullAPI, provider, globals, storyGlobals, userGlobals, globals, storyGlobals, userGlobals, globals, globalTypes, store, provider, store, notifications, notifications, provider, fullAPI, provider, store, navigate, fullAPI, store, fullAPI, provider, fullAPI, store, navigate, provider, viewMode, id, id, viewMode, id, id, kind, args, filters, store, navigate, provider, fullAPI, userGlobals, initialGlobals, store, versioned, renderer, fullAPI, store, provider, children, effect, children, universalTestProviderStore, useUniversalStore. Show a fallback when one is missing, or declare its type. _Effort: medium._
 
 #### Dependencies
 
-- **Known vulnerabilities.** Update or replace the dependencies carrying known vulnerabilities, critical ones first: semver 7.8.0 (moderate, GHSA-rfgr-cjwv-66j6, fixed in 7.8.6). _Effort: medium._
+- **Known vulnerabilities.** Packages the component depends on have known security problems: semver 7.8.0 (moderate, GHSA-rfgr-cjwv-66j6, fixed in 7.8.6). Update or replace them, critical ones first. _Effort: medium._
 
 ### Impact
 
@@ -285,6 +285,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 ## What could not be checked
 
 - **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
-- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

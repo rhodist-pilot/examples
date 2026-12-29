@@ -18,7 +18,7 @@ very similar components:
   - MenuFilterRadioGroup
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # MenuRadioGroupPlain
@@ -45,25 +45,25 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 #### Documentation
 
-- **Component description.** Add a description explaining what this component does, when to use it, and how it fits in the system. _Effort: small._
-- **Input documentation.** Document each input with what it controls, which values are valid, and what happens by default. Undocumented: render, className, value, defaultValue, onValueChange, disabled, style, aria-labelledby. _Effort: small._
+- **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
+- **Input documentation.** Undocumented inputs: render, className, value, defaultValue, onValueChange, disabled, style, aria-labelledby. Say what each one controls, which values it accepts and its default. _Effort: small._
 
 #### Resilience & Error Handling
 
-- **Missing required inputs.** Add fallback behavior for the untyped required inputs 'render', 'className', 'value', 'defaultValue', 'onValueChange', 'style', 'aria-labelledby', or declare a type so the compiler enforces them. A missing required input should degrade visibly rather than throw. _Effort: medium._
+- **Required inputs left out.** The component could break without these required inputs, and nothing warns that they're missing: render, className, value, defaultValue, onValueChange, style, aria-labelledby. Show a fallback when one is missing, or declare its type. _Effort: medium._
 
 #### API Design
 
-- **Typed inputs.** Add types to every public input. Untyped: render, className, value, defaultValue, onValueChange, disabled, style, aria-labelledby. _Effort: medium._
+- **Typed inputs.** Inputs that don't say what kind of value they accept: render, className, value, defaultValue, onValueChange, disabled, style, aria-labelledby. Add a type to each one. _Effort: medium._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 5 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 5 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 #### Code Quality
 
-- **Import hygiene.** Replace the 3 deep imports with imports from package entry points, which survive internal restructuring. _Effort: small._
-- **Lint violations.** Fix these 3 errors. This does not affect the score. _Effort: medium._
+- **Import structure.** The code has 3 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
+- **Coding rules.** The code breaks the organization's coding rules, with 3 errors. Fix each one. This does not affect the score. _Effort: medium._
   - `MenuRadioGroup.mjs:16`: Variable 'render' is declared but never used. Unused variables should start with a '\_'.
   - `MenuRadioGroup.mjs:17`: Variable 'className' is declared but never used. Unused variables should start with a '\_'.
   - `MenuRadioGroup.mjs:22`: Variable 'style' is declared but never used. Unused variables should start with a '\_'.
@@ -114,7 +114,7 @@ The most similar is FieldsetRoot. Further right is more similar; higher scores m
 
 ## What could not be checked
 
-- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
 - **Known vulnerabilities.** Not checked, because at least one of its dependencies could not be looked up in GitHub's advisory database. This does not affect the score.

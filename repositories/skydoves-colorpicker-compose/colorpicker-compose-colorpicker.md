@@ -14,7 +14,7 @@ findings:
 very similar components: none
 component version: 1.3.0
 contract version: 0.1.0
-rhodist version: source-28849daf2d67
+rhodist version: source-104857db1256
 ---
 
 # ColorPicker
@@ -41,16 +41,16 @@ Does not apply to this component: Internationalization, Versioning & Stability. 
 
 #### Code Quality
 
-- **Dead code.** Remove the 5 pieces of dead code — statements that can never run, and private declarations nothing uses. _Effort: small._
-- **File size.** The component is 429 lines long. Extract sub-components, hooks, or utilities to keep each file focused. _Effort: medium._
+- **Unused code.** The component contains 5 pieces of code that can never run or that nothing uses. Remove it. _Effort: small._
+- **File size.** The component is 429 lines long, which makes it hard to read and change. Split it into smaller pieces. _Effort: medium._
 
 #### API Design
 
-- **Input naming.** Rename inputs to follow the org's conventions: wheelImageBitmap (slot), drawOnPosSelected (slot). _Effort: large._
+- **Input naming.** Inputs that don't follow the organization's naming convention: wheelImageBitmap (slot), drawOnPosSelected (slot). Rename them to match. _Effort: large._
 
 #### Performance
 
-- **Runtime dependencies.** The component declares 4 runtime dependencies. Remove the ones it does not need, or replace small ones with the component's own code. _Effort: large._
+- **Runtime dependencies.** The component needs 4 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
 
 ## Similarity
 
@@ -66,7 +66,7 @@ Too little of this component could be read to compare it with others.
 
 ## What could not be checked
 
-- **Semantic elements, Valid roles, Required annotations, Defined annotations, Annotation values, Exposed controls, Labels from the page, Button names, Link names, Form field names, Image names, Composed content.** Not checked, because Rhodist could not work out from the source code what this component renders. This does not affect the score.
-- **Tests exist, Accessibility tests, Edge-case tests, Visual regression baseline.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
+- **Built-in elements, Valid roles, Missing accessibility details, Accessibility attributes, Accessibility values, Hidden controls, Labels from the page, Button names, Link names, Form field names, Image names, Custom content.** Not checked, because Rhodist could not work out from the source code what this component renders. This does not affect the score.
+- **Tests exist, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.
