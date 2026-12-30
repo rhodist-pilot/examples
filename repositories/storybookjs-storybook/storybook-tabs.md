@@ -5,7 +5,7 @@ source: dist/components/index.js
 framework: React
 written or installed: installed
 owner: none
-score: 66.12
+score: 67.92
 findings:
   - component description
   - element access
@@ -24,11 +24,10 @@ findings:
   - small files
   - ssr compatibility
   - style overrides
-  - translatable text
 very similar components: none
 component version: 10.5.4
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Tabs
@@ -43,7 +42,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Tabs
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Tabs"]{1.0000, 1.0000, 0.6583, 0.0000, 0.5000, 0.4500, 0.8800, 0.6190, 0.5273, 0.2500, 1.0000}
+  curve c["Tabs"]{1.0000, 1.0000, 0.6583, 0.0000, 0.5000, 0.4500, 0.8800, 1.0000, 0.5273, 0.2500, 1.0000}
   max 1
   min 0
   showLegend false
@@ -830,10 +829,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 - **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
 - **Optional inputs left out.** The component uses 2 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### API Design
 
 - **Element access.** Teams can't reach the component's main element to measure, focus or animate it. Forward a reference to that element. _Effort: medium._
@@ -866,14 +861,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Tabs: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogPortal: [0.28, 0.58]
-    CursorHandle: [0.28, 0.64]
-    DialogPortal: [0.28, 0.58]
-    Follower: [0.28, 0.53]
-    ListboxOptions: [0.28, 0.69]
-    MenuItems: [0.28, 0.68]
-    NavigationMenuContent: [0.28, 0.63]
-    NumberFieldScrubAreaCursor: [0.28, 0.89]
+    AlertDialogPortal: [0.28, 0.55]
+    CursorHandle: [0.28, 0.61]
+    DialogPortal: [0.28, 0.55]
+    Follower: [0.28, 0.50]
+    ListboxOptions: [0.28, 0.66]
+    MenuItems: [0.28, 0.65]
+    NavigationMenuContent: [0.28, 0.60]
+    NumberFieldScrubAreaCursor: [0.28, 0.86]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

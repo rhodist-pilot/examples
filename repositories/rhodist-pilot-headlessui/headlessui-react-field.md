@@ -5,7 +5,7 @@ source: packages/@headlessui-react/src/components/field/field.tsx
 framework: React
 written or installed: written
 owner: none
-score: 73.17
+score: 76.83
 findings:
   - component description
   - edge case coverage
@@ -14,14 +14,13 @@ findings:
   - input documentation
   - null tolerance
   - state coverage
-  - translatable text
   - usage examples
   - usage guidance
   - visual regression baseline
 very similar components: none
 component version: 2.2.10
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Field
@@ -35,20 +34,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title Field
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Field"]{1.0000, 0.8333, 0.0714, 0.7400, 0.8572, 1.0000, 1.0000, 0.0000, 0.2500, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["Field"]{1.0000, 0.8333, 0.0714, 0.7400, 0.8572, 1.0000, 1.0000, 0.2500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Versioning & Stability. Could not be checked: Accessibility.
+Does not apply to this component: Versioning & Stability. Could not be checked: Accessibility, Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -98,14 +93,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Field: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialogContent: [0.51, 0.45]
-    AlertDialogFlowRow: [0.51, 0.32]
-    AlertDialogImpl: [0.51, 0.32]
-    Composite: [0.51, 0.68]
-    ContextMenuArea: [0.51, 0.75]
-    DatePickerDialog: [0.51, 0.47]
-    DockedSearchBar: [0.51, 0.61]
-    FloatingOverlay: [0.51, 0.79]
+    AlertDialogContent: [0.51, 0.39]
+    AlertDialogFlowRow: [0.51, 0.26]
+    AlertDialogImpl: [0.51, 0.26]
+    Composite: [0.51, 0.62]
+    ContextMenuArea: [0.51, 0.69]
+    DatePickerDialog: [0.51, 0.41]
+    DockedSearchBar: [0.51, 0.55]
+    FloatingOverlay: [0.51, 0.73]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -124,3 +119,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 ## What could not be checked
 
 - **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

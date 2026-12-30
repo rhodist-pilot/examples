@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ProgressTracker.StepIndicator
@@ -109,7 +109,7 @@ quadrantChart
     DataAttrsTable: [0.58, 0.22]
     DataAttrsValueContent: [0.58, 0.30]
     EllipsisMeasure: [0.58, 0.17]
-    InputOTP.Slot: [0.58, 0.45]
+    InputOTP.Slot: [0.58, 0.51]
     PropsTable: [0.58, 0.23]
 ```
 
@@ -123,5 +123,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DataAttrsTable](../rhodist-pilot-bits-ui/docs-dataattrstable.md) | docs | Svelte | 59.8 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has an icon that can show content and draw a picture. Not found in this one: what it is for and what it is made of. Not found in DataAttrsTable: what it is for. |
 | [DataAttrsValueContent](../rhodist-pilot-bits-ui/docs-dataattrsvaluecontent.md) | docs | Svelte | 65.1 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has an icon that can show content and draw a picture. Not found in this one: what it is for and what it is made of. Not found in DataAttrsValueContent: what it is for. |
 | [EllipsisMeasure](../rhodist-pilot-ant-design/antd-ellipsismeasure.md) | antd | React | 57.4 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has an icon that can show content and draw a picture. Not found in this one: what it is for and what it is made of. Not found in EllipsisMeasure: what it is for. |
-| [InputOTP.Slot](spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 74.0 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has an icon that can show content and draw a picture. Not found in this one: what it is for and what it is made of. Not found in InputOTP.Slot: what it is for. |
+| [InputOTP.Slot](spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 77.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has an icon that can show content and draw a picture. Not found in this one: what it is for and what it is made of. Not found in InputOTP.Slot: what it is for. |
 | [PropsTable](../rhodist-pilot-bits-ui/docs-propstable.md) | docs | Svelte | 60.9 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has an icon that can show content and draw a picture. Not found in this one: what it is for and what it is made of. Not found in PropsTable: what it is for. |

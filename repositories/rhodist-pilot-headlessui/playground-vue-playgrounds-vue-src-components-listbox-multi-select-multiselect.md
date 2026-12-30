@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # MultiSelect
@@ -130,7 +130,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [MultiSelect · playground-vue](playground-vue-playgrounds-vue-src-components-combobox-multi-select-multiselect.md) | playground-vue | Vue | 57.0 | Both are forms. Both have an icon that can be pressed, have an option that can react to focus, have a form that can submit a form, and have a list box that can take several choices. | Only this one has a list box that can track an active item and run in a set direction. Only MultiSelect · playground-vue has a combo box that can track an active item, react to focus and take focus. |
-| [Form](playground-vue-form.md) | playground-vue | Vue | 58.7 | Both are forms. Both have a list box that can track an active item, run in a set direction, respond to keys and take focus. | Only this one has text in a list item. Only Form has a radio button that can carry a description, has a switch that can carry a description, and has a checkbox that can be read-only. |
+| [Form](playground-vue-form.md) | playground-vue | Vue | 58.8 | Both are forms. Both have a list box that can track an active item, run in a set direction, respond to keys and take focus. | Only this one has text in a list item. Only Form has a radio button that can carry a description, has a switch that can carry a description, and has a checkbox that can be read-only. |
 | [Listbox](playground-vue-listbox.md) | playground-vue | Vue | 54.1 | Both have a list box that can track an active item, run in a set direction, respond to keys and take focus. | Only this one has a form that can submit a form, and has a list item in a form and an option in a form. Only Listbox has an option, a list box and a list item. Not found in Listbox: what it is for. |
 | [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | playground-vue | Vue | 55.7 | Both have a list box that can track an active item, run in a set direction, respond to keys and take focus. | This one is a form and MultipleElements is a text field. Only this one has a form that can submit a form, and has a list item in a form and an option in a form. Only MultipleElements has a text field that can show a hint, and has an option and a list box. |
 | [VirtualExample](playground-vue-virtualexample.md) | playground-vue | Vue | 53.7 | Both have an option that can react to focus and take focus, and have a list box that can take several choices and carry a label. | Only this one has a list box that can track an active item and run in a set direction, and has a form that can submit a form. Only VirtualExample has a combo box that can track an active item, react to focus and take focus. Not found in VirtualExample: what it is for. |

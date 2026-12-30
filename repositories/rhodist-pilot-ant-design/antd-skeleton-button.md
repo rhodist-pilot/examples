@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Skeleton.Button
@@ -91,7 +91,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Skeleton.Button: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionDemoCustomItem: [0.17, 0.16]
+    AccordionDemoCustomItem: [0.17, 0.20]
     Skeleton.Avatar: [0.17, 0.49]
     Skeleton.Input: [0.17, 0.49]
     TooltipDemoGroup: [0.17, 0.20]
@@ -105,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content, and have text. | Not found in either: what it is for. |
+| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 59.5 | Both can show content, and have text. | Not found in either: what it is for. |
 | [Skeleton.Avatar](antd-skeleton-avatar.md) | antd | React | 76.7 | Both can show content, and have text. | Not found in either: what it is for. |
 | [Skeleton.Input](antd-skeleton-input.md) | antd | React | 76.6 | Both can show content, and have text. | Not found in either: what it is for. |
 | [TooltipDemoGroup](../rhodist-pilot-bits-ui/docs-tooltipdemogroup.md) | docs | Svelte | 59.0 | Both can show content, and have text. | Not found in either: what it is for. |

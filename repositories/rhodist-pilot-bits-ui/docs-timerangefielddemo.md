@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TimeRangeFieldDemo
@@ -100,8 +100,8 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     TimeRangeFieldDemo: [0.93, 0.50] radius: 8, color: #1a7f37
     Affix: [0.52, 0.83]
-    Anchor: [0.52, 0.72]
-    CalendarHeading: [0.52, 0.59]
+    Anchor: [0.52, 0.74]
+    CalendarHeading: [0.52, 0.64]
     CommandGroup: [0.52, 0.69]
     CommandSeparator: [0.52, 0.67]
     DateRangeFieldDemo: [0.52, 0.50]
@@ -114,8 +114,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Affix](../rhodist-pilot-ant-design/antd-affix.md) | antd | React | 79.3 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |
-| [Anchor](../rhodist-pilot-ant-design/antd-anchor.md) | antd | React | 73.0 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for and what it is made of. Not found in Anchor: what it is for. |
-| [CalendarHeading](bits-ui-calendarheading.md) | bits-ui | Svelte | 65.3 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for and what it is made of. Not found in CalendarHeading: what it is for. |
+| [Anchor](../rhodist-pilot-ant-design/antd-anchor.md) | antd | React | 74.2 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for and what it is made of. Not found in Anchor: what it is for. |
+| [CalendarHeading](bits-ui-calendarheading.md) | bits-ui | Svelte | 68.1 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for and what it is made of. Not found in CalendarHeading: what it is for. |
 | [CommandGroup](bits-ui-commandgroup.md) | bits-ui | Svelte | 70.9 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for and what it is made of. Not found in CommandGroup: what it is for. |
 | [CommandSeparator](bits-ui-commandseparator.md) | bits-ui | Svelte | 69.8 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for and what it is made of. Not found in CommandSeparator: what it is for. |
 | [DateRangeFieldDemo](docs-daterangefielddemo.md) | docs | Svelte | 59.7 | Both can be hidden, appear only sometimes and show content. | Not found in either: what it is for and what it is made of. |

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Modal
@@ -110,7 +110,7 @@ quadrantChart
     Modal: [0.93, 0.50] radius: 8, color: #1a7f37
     ConfirmDialogWrapper: [0.42, 0.41]
     Drawer: [0.42, 0.59]
-    DrawerPanel: [0.42, 0.42]
+    DrawerPanel: [0.42, 0.44]
     HookModal: [0.42, 0.27]
     NzSkeleton: [0.42, 0.35]
     Skeleton: [0.38, 0.66]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) | antd | React | 70.9 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [Drawer](antd-drawer.md) | antd | React | 81.7 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
-| [DrawerPanel](antd-drawerpanel.md) | antd | React | 71.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
+| [DrawerPanel](antd-drawerpanel.md) | antd | React | 72.8 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [HookModal](antd-hookmodal.md) | antd | React | 62.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [NzSkeleton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzskeleton.md) | ng-zorro-antd | Angular | 67.4 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [Skeleton](antd-skeleton.md) | antd | React | 85.9 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only this one can show content, and has room for content. Not found in either: what it is for. |

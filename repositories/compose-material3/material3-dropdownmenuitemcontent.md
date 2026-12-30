@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # DropdownMenuItemContent
@@ -91,7 +91,7 @@ quadrantChart
     ButtonContainerView: [0.27, 0.55]
     ChipOutlined: [0.27, 0.63]
     ChipTinted: [0.27, 0.63]
-    SparkStepper: [0.27, 0.37]
+    SparkStepper: [0.27, 0.39]
     Chip: [0.27, 0.36]
 ```
 
@@ -105,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ButtonContainerView](../rhodist-pilot-spark-ios/sparkcomponentbutton-buttoncontainerview.md) | SparkComponentButton | SwiftUI | 80.2 | Both can be disabled and be pressed. | Only this one can appear only sometimes and show content. Not found in this one: what it is for. |
 | [ChipOutlined](../rhodist-pilot-spark-android/spark-chipoutlined.md) | spark | Jetpack Compose | 85.0 | Both can be disabled and be pressed. | Only this one can appear only sometimes and show content. Not found in this one: what it is for. |
 | [ChipTinted](../rhodist-pilot-spark-android/spark-chiptinted.md) | spark | Jetpack Compose | 85.0 | Both can be disabled and be pressed. | Only this one can appear only sometimes and show content. Not found in this one: what it is for. |
-| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both can be disabled, be pressed and appear only sometimes. | Only this one can show content. Only SparkStepper can be hidden. Not found in this one: what it is for. |
+| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both can be disabled, be pressed and appear only sometimes. | Only this one can show content. Only SparkStepper can be hidden. Not found in this one: what it is for. |
 | [Chip](material3-chip.md) | material3 | Jetpack Compose | 68.5 | Both can be disabled, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 
 ## What could not be checked

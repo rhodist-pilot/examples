@@ -20,7 +20,7 @@ very similar components:
   - FormLabel
 component version: 2.1.17
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Label

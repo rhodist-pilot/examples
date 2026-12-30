@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TooltipDemoDelayDuration
@@ -103,8 +103,8 @@ quadrantChart
     TooltipDemoDelayDuration: [0.93, 0.50] radius: 8, color: #1a7f37
     ContextMenuDemoNested: [0.59, 0.57]
     DropdownMenuDemoNested: [0.59, 0.57]
-    MeterDemoCustom: [0.54, 0.66]
-    ProgressDemoCustom: [0.54, 0.66]
+    MeterDemoCustom: [0.54, 0.71]
+    ProgressDemoCustom: [0.54, 0.71]
     AccordionDemoCustom: [0.43, 0.61]
     AccordionDemoMultiple: [0.43, 0.61]
     AccordionDemoSingle: [0.43, 0.61]
@@ -117,8 +117,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ContextMenuDemoNested](docs-contextmenudemonested.md) | docs | Svelte | 59.0 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
 | [DropdownMenuDemoNested](docs-dropdownmenudemonested.md) | docs | Svelte | 59.0 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
-| [MeterDemoCustom](docs-meterdemocustom.md) | docs | Svelte | 64.4 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
-| [ProgressDemoCustom](docs-progressdemocustom.md) | docs | Svelte | 64.4 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
+| [MeterDemoCustom](docs-meterdemocustom.md) | docs | Svelte | 67.7 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
+| [ProgressDemoCustom](docs-progressdemocustom.md) | docs | Svelte | 67.7 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
 | [AccordionDemoCustom](docs-accordiondemocustom.md) | docs | Svelte | 61.5 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only this one has text that can show content. Not found in either: what it is for. |
 | [AccordionDemoMultiple](docs-accordiondemomultiple.md) | docs | Svelte | 61.5 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only this one has text that can show content. Not found in either: what it is for. |
 | [AccordionDemoSingle](docs-accordiondemosingle.md) | docs | Svelte | 61.5 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only this one has text that can show content. Not found in either: what it is for. |

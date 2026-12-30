@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.20.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SandpackPreview
@@ -199,7 +199,7 @@ quadrantChart
     DemoCodeTabs: [0.51, 0.47]
     NzModalClose: [0.49, 0.73]
     SparkTextLink: [0.47, 0.75]
-    AddButton: [0.47, 0.57]
+    AddButton: [0.47, 0.63]
     Chip: [0.44, 0.83]
 ```
 
@@ -213,7 +213,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DemoCodeTabs](../rhodist-pilot-bits-ui/docs-democodetabs.md) | docs | Svelte | 66.5 | Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only DemoCodeTabs has text that can show content. Not found in either: what it is for. |
 | [NzModalClose](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) | ng-zorro-antd | Angular | 81.6 | Both have a button that can carry a label and be pressed. | Only this one can appear only sometimes and show content, and has room for content. Only NzModalClose has text in a button. Not found in this one: what it is for. |
 | [SparkTextLink](../rhodist-pilot-spark-ios/sparkcomponenttextlink-sparktextlink.md) | SparkComponentTextLink | SwiftUI | 83.1 | Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only this one can show content, and has room for content. Only SparkTextLink can be hidden, and has text in a button. Not found in this one: what it is for. |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only this one has room for content. Only AddButton has a button that can show content. Not found in this one: what it is for. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only this one has room for content. Only AddButton has a button that can show content. Not found in this one: what it is for. |
 | [Chip](../rhodist-pilot-known-components/fixture-feature-vue-indirection-chip.md) | @fixture/feature-vue-indirection | Vue | 88.2 | Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only this one has a button and room for content. Only Chip has text that can show content, and has a button in text and room for content in text. Not found in this one: what it is for. |
 
 ## What could not be checked

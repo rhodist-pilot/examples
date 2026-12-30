@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # MultiSelect
@@ -130,7 +130,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Form](playground-vue-form.md) | playground-vue | Vue | 58.7 | Both are forms. Both have a combo box that can track an active item, react to focus, respond to keys and take focus. | Only this one has a list item in a list box and text in a list item. Only Form has a radio button that can carry a description, has a switch that can carry a description, and has a list box that can track an active item. |
+| [Form](playground-vue-form.md) | playground-vue | Vue | 58.8 | Both are forms. Both have a combo box that can track an active item, react to focus, respond to keys and take focus. | Only this one has a list item in a list box and text in a list item. Only Form has a radio button that can carry a description, has a switch that can carry a description, and has a list box that can track an active item. |
 | [MultiSelect · playground-vue](playground-vue-playgrounds-vue-src-components-listbox-multi-select-multiselect.md) | playground-vue | Vue | 56.5 | Both are forms. Both have an icon that can be pressed, have an option that can react to focus, have a form that can submit a form, and have a list box that can take several choices. | Only this one has a combo box that can track an active item, react to focus and take focus. Only MultiSelect · playground-vue has a list box that can track an active item and run in a set direction. |
 | [VirtualExample](playground-vue-virtualexample.md) | playground-vue | Vue | 53.7 | Both have a combo box that can track an active item, react to focus, respond to keys and take focus. | Only this one has a form that can submit a form, and has a list box in a form and a button in a form. Only VirtualExample has a list box and text. Not found in VirtualExample: what it is for. |
 | [ComboboxVirtualized](playground-vue-comboboxvirtualized.md) | playground-vue | Vue | 55.3 | Both have a combo box that can track an active item, react to focus, respond to keys and take focus. | This one is a form and ComboboxVirtualized is a combo box. Only this one has a form that can submit a form, and has a list box in a form and a button in a form. Only ComboboxVirtualized has an option in a combo box, a list box and text. |

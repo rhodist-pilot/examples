@@ -5,7 +5,7 @@ source: playgrounds/react/page-examples/combinations/form.tsx
 framework: React
 written or installed: written
 owner: none
-score: 50.42
+score: 50.48
 findings:
   - changelog
   - component description
@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # App
@@ -44,7 +44,7 @@ rhodist version: source-104857db1256
 radar-beta
   title App
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["App"]{1.0000, 1.0000, 0.5000, 0.0000, 0.0000, 0.0000, 0.8295, 0.3708, 0.4500, 0.0000, 0.3750, 1.0000}
+  curve c["App"]{1.0000, 1.0000, 0.5000, 0.0000, 0.0000, 0.0000, 0.8295, 0.3708, 0.4645, 0.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
@@ -127,7 +127,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     App: [0.93, 0.50] radius: 8, color: #1a7f37
-    Home · playground-react: [0.45, 0.48]
+    Home · playground-react: [0.45, 0.47]
     Home · playground-react: [0.45, 0.45]
     Form · next: [0.31, 0.78]
     Form · base-ui/react: [0.30, 0.97]

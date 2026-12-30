@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzModalFooter
@@ -97,7 +97,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzModalFooter: [0.93, 0.50] radius: 8, color: #1a7f37
     WaCopyButton: [0.45, 0.35]
-    SparkStepper: [0.45, 0.33]
+    SparkStepper: [0.45, 0.35]
     ChipDashed: [0.44, 0.67]
     FilledIconButton: [0.44, 0.62]
     IconButton: [0.44, 0.62]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [WaCopyButton](../rhodist-pilot-webawesome/awesome-me-webawesome-wacopybutton.md) | @awesome.me/webawesome | Lit | 70.5 | Both can be pressed, and have a button that can be hidden, be disabled and show content. | Only WaCopyButton has a button that can carry a label, and has room for content in a button. Not found in this one: what it is for. |
-| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both can be hidden and appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has a button that can be hidden and show content. Only SparkStepper has room for content. Not found in this one: what it is for. |
+| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both can be hidden and appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has a button that can be hidden and show content. Only SparkStepper has room for content. Not found in this one: what it is for. |
 | [ChipDashed](../rhodist-pilot-spark-android/spark-chipdashed.md) | spark | Jetpack Compose | 89.4 | Both have a button that can be disabled, show content and be pressed. | Only this one can appear only sometimes, and has a button that can be hidden. Only ChipDashed has room for content in a button. Not found in this one: what it is for. |
 | [FilledIconButton](../rhodist-pilot-spark-android/spark-fillediconbutton.md) | spark | Jetpack Compose | 86.9 | Both have a button that can be disabled, show content and be pressed. | Only this one can appear only sometimes, and has a button that can be hidden. Only FilledIconButton has room for content in a button. Not found in this one: what it is for. |
 | [IconButton](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) | spark | Jetpack Compose | 86.9 | Both have a button that can be disabled, show content and be pressed. | Only this one can appear only sometimes, and has a button that can be hidden. Only IconButton has room for content in a button. Not found in this one: what it is for. |

@@ -5,7 +5,7 @@ source: playgrounds/vue/src/components/combinations/form.vue
 framework: Vue
 written or installed: written
 owner: none
-score: 58.7
+score: 58.82
 findings:
   - changelog
   - component description
@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Form
@@ -40,7 +40,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Form
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Form"]{1.0000, 1.0000, 1.0000, 0.0000, 0.0000, 0.0000, 1.0000, 0.4320, 0.2909, 0.0000, 0.7500, 1.0000}
+  curve c["Form"]{1.0000, 1.0000, 1.0000, 0.0000, 0.0000, 0.0000, 1.0000, 0.4320, 0.3200, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
@@ -116,8 +116,8 @@ quadrantChart
     ComboboxCountries: [0.40, 0.50]
     ComboboxOpenOnFocus: [0.40, 0.50]
     ComboboxWithPureTailwind: [0.40, 0.50]
-    ComboboxVirtualWithEmptyStates: [0.40, 0.47]
-    VirtualExample: [0.39, 0.42]
+    ComboboxVirtualWithEmptyStates: [0.40, 0.46]
+    VirtualExample: [0.39, 0.41]
     ComboboxVirtualized: [0.39, 0.44]
 ```
 

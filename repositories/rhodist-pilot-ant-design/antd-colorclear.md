@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ColorClear
@@ -109,7 +109,7 @@ quadrantChart
     DialogClose: [0.64, 0.54]
     ToolbarButton: [0.64, 0.62]
     PanelPicker: [0.61, 0.54]
-    CalendarDay: [0.61, 0.47]
+    CalendarDay: [0.61, 0.51]
     CalendarNextButton: [0.61, 0.54]
     CalendarPrevButton: [0.61, 0.54]
     ColorTrigger: [0.60, 0.48]
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DialogClose](../rhodist-pilot-bits-ui/bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can respond to keys, take focus, be disabled and be pressed. | Only this one has a button that can carry a label. Only DialogClose can appear only sometimes, has a button that can show content, and has room for content in a button. |
 | [ToolbarButton](../rhodist-pilot-bits-ui/bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both are buttons. Both have a button that can respond to keys, take focus, be disabled and be pressed. | Only this one has a button that can carry a label. Only ToolbarButton can appear only sometimes, has a button that can show content, and has room for content in a button. |
 | [PanelPicker](antd-panelpicker.md) | antd | React | 66.6 | Both have a button that can respond to keys, take focus, carry a label and be disabled. | Only PanelPicker can appear only sometimes and show content, and has room for content. Not found in PanelPicker: what it is for. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys. Only CalendarDay can appear only sometimes, has a button that can show content, and has room for content in a button. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys. Only CalendarDay can appear only sometimes, has a button that can show content, and has room for content in a button. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys. Only CalendarNextButton can appear only sometimes, has a button that can show content, and has room for content in a button. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys. Only CalendarPrevButton can appear only sometimes, has a button that can show content, and has room for content in a button. |
 | [ColorTrigger](antd-colortrigger.md) | antd | React | 63.1 | Both have a button that can respond to keys, take focus, carry a label and be disabled. | Only ColorTrigger can appear only sometimes, and has text that can show content. Not found in ColorTrigger: what it is for. |

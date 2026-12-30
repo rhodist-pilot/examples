@@ -23,7 +23,7 @@ very similar components:
   - Meter
 component version: 1.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Gauge
@@ -94,7 +94,7 @@ quadrantChart
     Meter · bits-ui: [0.67, 0.41]
     A11yMeter: [0.41, 0.25]
     A11yCircularMeter: [0.39, 0.25]
-    SegmentedGauge: [0.25, 0.54]
+    SegmentedGauge: [0.25, 0.57]
 ```
 
 The most similar is Meter · @fixture/feature-npm-delivered. Further right is more similar; higher scores more than this component.
@@ -108,7 +108,7 @@ The most similar is Meter · @fixture/feature-npm-delivered. Further right is mo
 | [Meter · bits-ui](../rhodist-pilot-bits-ui/bits-ui-meter.md) | bits-ui | Svelte | 69.0 | Both are meters. Both have a meter that can show content, keep a value within limits and hold a value. | Only this one has a meter that can carry a label. Only Meter · bits-ui can appear only sometimes, and has room for content in a meter and room for content. |
 | [A11yMeter](../rhodist-pilot-spark-web/spark-a11ymeter.md) | spark | React | 59.7 | Both have a meter that can carry a label, show content, keep a value within limits and hold a value. | This one is a meter and A11yMeter is a region. Only A11yMeter has a meter that can describe its value in words, and has text that can be hidden and show content. |
 | [A11yCircularMeter](../rhodist-pilot-spark-web/spark-a11ycircularmeter.md) | spark | React | 59.7 | Both have a meter that can carry a label, show content, keep a value within limits and hold a value. | This one is a meter and A11yCircularMeter is a region. Only A11yCircularMeter has a meter that can describe its value in words, and has text that can be hidden and show content. |
-| [SegmentedGauge](../rhodist-pilot-spark-web/spark-ui-components-segmentedgauge.md) | @spark-ui/components | React | 77.2 | Both can keep a value within limits, hold a value, carry a label and show content. | Only SegmentedGauge can carry a description and appear only sometimes. Not found in SegmentedGauge: what it is for. |
+| [SegmentedGauge](../rhodist-pilot-spark-web/spark-ui-components-segmentedgauge.md) | @spark-ui/components | React | 78.8 | Both can keep a value within limits, hold a value, carry a label and show content. | Only SegmentedGauge can carry a description and appear only sometimes. Not found in SegmentedGauge: what it is for. |
 
 ## What could not be checked
 

@@ -5,7 +5,7 @@ source: es/InputNumber.js
 framework: React
 written or installed: installed
 author: tsjxyz@gmail.com
-score: 74.62
+score: 75.29
 findings:
   - component description
   - composed content
@@ -16,12 +16,11 @@ findings:
   - null tolerance
   - simple functions
   - small files
-  - translatable text
   - tree shakability
 very similar components: none
 component version: 1.8.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # InputNumber
@@ -36,7 +35,7 @@ rhodist version: source-104857db1256
 radar-beta
   title InputNumber
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["InputNumber"]{1.0000, 1.0000, 0.7449, 0.0000, 0.6667, 0.6986, 1.0000, 0.8571, 0.5250, 0.6000, 1.0000}
+  curve c["InputNumber"]{1.0000, 1.0000, 0.7449, 0.0000, 0.6667, 0.6986, 1.0000, 1.0000, 0.5250, 0.6000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -80,10 +79,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 - **Input count.** The component takes 40 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
 - **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 ### Impact
 
 ```mermaid
@@ -99,14 +94,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     InputNumber: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzInputNumber: [0.59, 0.46]
-    WaNumberInput: [0.53, 0.53]
-    NumberFieldRoot: [0.49, 0.75]
-    StepperConfigurationItemView: [0.45, 0.53]
-    Stepper: [0.41, 0.63]
-    NzColorFormat: [0.35, 0.43]
-    PopoverDemoTransition: [0.33, 0.23]
-    NzColorPicker: [0.32, 0.36]
+    NzInputNumber: [0.59, 0.45]
+    WaNumberInput: [0.53, 0.52]
+    NumberFieldRoot: [0.49, 0.74]
+    StepperConfigurationItemView: [0.45, 0.52]
+    Stepper: [0.41, 0.62]
+    NzColorFormat: [0.35, 0.42]
+    PopoverDemoTransition: [0.33, 0.22]
+    NzColorPicker: [0.32, 0.35]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

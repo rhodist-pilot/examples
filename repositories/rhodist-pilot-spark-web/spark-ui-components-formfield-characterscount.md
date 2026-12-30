@@ -5,7 +5,7 @@ source: packages/components/src/form-field/FormFieldCharactersCount.tsx
 framework: React
 written or installed: written
 owner: none
-score: 80.7
+score: 82.08
 findings:
   - component description
   - composed content
@@ -15,13 +15,12 @@ findings:
   - input documentation
   - null tolerance
   - small dependency tree
-  - translatable text
   - tree shakability
   - visual regression baseline
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FormField.CharactersCount
@@ -36,7 +35,7 @@ rhodist version: source-104857db1256
 radar-beta
   title FormField.CharactersCount
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FormField.CharactersCount"]{1.0000, 1.0000, 0.8667, 0.7292, 0.7000, 0.1667, 1.0000, 0.8819, 0.6667, 0.2000, 0.7500, 1.0000, 1.0000}
+  curve c["FormField.CharactersCount"]{1.0000, 1.0000, 0.8667, 0.7292, 0.7000, 0.1667, 1.0000, 0.8819, 1.0000, 0.2000, 0.7500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -53,10 +52,6 @@ radar-beta
 #### Resilience & Error Handling
 
 - **Optional inputs left out.** The component uses 4 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -96,14 +91,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FormField.CharactersCount: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaNumberTicker: [0.50, 0.42]
-    WaCounter: [0.49, 0.46]
-    DatePickerHeadline: [0.45, 0.66]
-    CartBadge: [0.42, 0.24]
-    FocusGuard: [0.41, 0.42]
+    WaNumberTicker: [0.50, 0.39]
+    WaCounter: [0.49, 0.43]
+    DatePickerHeadline: [0.45, 0.64]
+    CartBadge: [0.42, 0.22]
+    FocusGuard: [0.41, 0.40]
     PriceTag: [0.39, 0.03]
-    SingleNumber: [0.39, 0.42]
-    SlotMachineNumber: [0.39, 0.28]
+    SingleNumber: [0.39, 0.40]
+    SlotMachineNumber: [0.39, 0.25]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

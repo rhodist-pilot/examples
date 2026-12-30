@@ -5,7 +5,7 @@ source: playgrounds/react/page-examples/transitions/component-examples/nested/hi
 framework: React
 written or installed: written
 owner: none
-score: 54.73
+score: 54.86
 findings:
   - changelog
   - component description
@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Home
@@ -39,7 +39,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Home
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["Home"]{1.0000, 1.0000, 0.5000, 0.0000, 0.0000, 0.0000, 1.0000, 0.3708, 0.4706, 0.3750, 1.0000}
+  curve c["Home"]{1.0000, 1.0000, 0.5000, 0.0000, 0.0000, 0.0000, 1.0000, 0.3708, 0.5000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
@@ -76,13 +76,13 @@ Does not apply to this component: Resilience & Error Handling, Versioning & Stab
 - **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
 - **Style overrides.** Teams can't adjust how the component looks without editing its code. Accept a class name, a style or a theme override. _Effort: medium._
 
-#### Internationalization
-
-- **Translatable text.** The component has 8 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### API Design
 
 - **Element access.** Teams can't reach the component's main element to measure, focus or animate it. Forward a reference to that element. _Effort: medium._
+
+#### Internationalization
+
+- **Translatable text.** The component has 8 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 ### Impact
 
@@ -103,7 +103,7 @@ quadrantChart
     Home · playground-react: [0.93, 0.50] radius: 8, color: #1a7f37
     Home · playground-react: [0.66, 0.50]
     Home · playground-react: [0.66, 0.44]
-    AppearExample: [0.55, 0.47]
+    AppearExample: [0.55, 0.46]
     AlertDialog.Action: [0.54, 0.93]
     AlertDialog.Cancel: [0.54, 0.93]
     AlertDialogAction: [0.54, 0.81]
@@ -115,7 +115,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Home · playground-react](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | playground-react | React | 54.7 | Both have a button that can show content and be pressed, and have a button in text and text. | Not found in either: what it is for. |
+| [Home · playground-react](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | playground-react | React | 54.9 | Both have a button that can show content and be pressed, and have a button in text and text. | Not found in either: what it is for. |
 | [Home · playground-react](playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) | playground-react | React | 51.2 | Both have a button that can show content and be pressed, and have a button in text and text. | Not found in either: what it is for. |
 | [AppearExample](playground-react-appearexample.md) | playground-react | React | 52.7 | Both have a button that can show content and be pressed, and have text. | Only this one has a button in text. Only AppearExample can appear only sometimes, and has a button. Not found in either: what it is for. |
 | [AlertDialog.Action](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-action.md) | @spark-ui/components | React | 80.5 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only AlertDialog.Action has a button. Not found in this one: what it is for. |

@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ItemHolder
@@ -116,7 +116,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ItemHolder: [0.93, 0.50] radius: 8, color: #1a7f37
     Form.Item: [0.71, 0.51]
-    FormItemLabel: [0.68, 0.65]
+    FormItemLabel: [0.68, 0.71]
     Badge: [0.45, 0.81]
     ComboboxInternalDismissButton: [0.45, 0.86]
     PriceTag: [0.42, 0.70]
@@ -130,7 +130,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Form.Item](antd-form-item.md) | antd | React | 60.9 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Not found in either: what it is for. |
-| [FormItemLabel](antd-formitemlabel.md) | antd | React | 69.6 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one has room for content. Not found in either: what it is for. |
+| [FormItemLabel](antd-formitemlabel.md) | antd | React | 73.0 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one has room for content. Not found in either: what it is for. |
 | [Badge](antd-badge.md) | antd | React | 79.1 | Both can appear only sometimes, and have text that can carry a label and show content. | Only this one has text that can take focus, and has room for content. Not found in this one: what it is for. |
 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) | @base-ui/react | React | 81.8 | Both have text that can take focus, carry a label and show content. | Only this one can appear only sometimes, and has room for content in text. Only ComboboxInternalDismissButton has text that can be pressed. Not found in this one: what it is for. |
 | [PriceTag](../rhodist-pilot-known-components/fixture-installed-storefront-pricetag.md) | @fixture/installed-storefront | React | 72.3 | Both can appear only sometimes, and have text that can carry a label and show content. | Only this one has text that can take focus, and has room for content in text and room for content. Not found in this one: what it is for. |

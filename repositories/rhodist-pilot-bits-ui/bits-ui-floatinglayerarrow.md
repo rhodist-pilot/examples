@@ -28,7 +28,7 @@ very similar components:
   - TooltipArrow
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FloatingLayerArrow
@@ -120,7 +120,7 @@ quadrantChart
     Combobox.ItemIndicator: [0.68, 0.83]
     Dropdown.ItemIndicator: [0.68, 0.82]
     FormField.StateMessage: [0.65, 0.76]
-    SelectValue: [0.64, 0.49]
+    SelectValue: [0.64, 0.54]
 ```
 
 The most similar is Arrow. Further right is more similar; higher scores more than this component.
@@ -134,4 +134,4 @@ The most similar is Arrow. Further right is more similar; higher scores more tha
 | [Combobox.ItemIndicator](../rhodist-pilot-spark-web/spark-ui-components-combobox-itemindicator.md) | @spark-ui/components | React | 80.8 | Both are text. Both can appear only sometimes, have text that can show content, and have an icon in text and room for content in text. | Only this one has room for content. Only Combobox.ItemIndicator has an icon that can show content. |
 | [Dropdown.ItemIndicator](../rhodist-pilot-spark-web/spark-ui-components-dropdown-itemindicator.md) | @spark-ui/components | React | 80.4 | Both are text. Both can appear only sometimes, have text that can show content, and have an icon in text and room for content in text. | Only this one has room for content. Only Dropdown.ItemIndicator has an icon that can show content. |
 | [FormField.StateMessage](../rhodist-pilot-spark-web/spark-ui-components-formfield-statemessage.md) | @spark-ui/components | React | 76.7 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content. | Only this one has an icon in text and room for content in text. Only FormField.StateMessage has an icon that can show content. |
-| [SelectValue](bits-ui-selectvalue.md) | bits-ui | Svelte | 60.9 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has an icon that can draw a picture, and has an icon in text. |
+| [SelectValue](bits-ui-selectvalue.md) | bits-ui | Svelte | 63.8 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has an icon that can draw a picture, and has an icon in text. |

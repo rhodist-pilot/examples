@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PopoverContent
@@ -116,7 +116,7 @@ quadrantChart
     AlertDialogContent: [0.36, 0.52]
     DialogContent: [0.32, 0.51]
     SliderThumb: [0.26, 0.32]
-    Command: [0.24, 0.43]
+    Command: [0.24, 0.48]
     SelectContent: [0.24, 0.45]
     Calendar: [0.21, 0.36]
     RangeCalendar: [0.21, 0.37]
@@ -130,7 +130,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AlertDialogContent](radix-ui-react-alert-dialog-alertdialogcontent.md) | @radix-ui/react-alert-dialog | React | 78.4 | Both can respond to keys, take focus and appear only sometimes, and have a dialog that can show content. | Not found in this one: what it is for. |
 | [DialogContent](radix-ui-react-dialog-dialogcontent.md) | @radix-ui/react-dialog | React | 77.9 | Both can respond to keys, take focus and appear only sometimes, and have a dialog that can show content. | Not found in either: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | Only this one has a dialog that can show content. Only SliderThumb has room for content in text. Not found in either: what it is for. |
-| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 73.1 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | Only this one has a dialog that can show content. Only Command has room for content in an application, text in an application and room for content in text. Not found in this one: what it is for. |
+| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 76.2 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | Only this one has a dialog that can show content. Only Command has room for content in an application, text in an application and room for content in text. Not found in this one: what it is for. |
 | [SelectContent](radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | Only SelectContent can appear elsewhere on the page. Not found in this one: what it is for. |
 | [Calendar](../rhodist-pilot-bits-ui/bits-ui-calendar.md) | bits-ui | Svelte | 69.0 | Both can respond to keys, appear only sometimes and show content, and have room for content. | Only this one can take focus. Not found in either: what it is for. |
 | [RangeCalendar](../rhodist-pilot-bits-ui/bits-ui-rangecalendar.md) | bits-ui | Svelte | 69.5 | Both can respond to keys, appear only sometimes and show content, and have room for content. | Only this one can take focus. Not found in either: what it is for. |

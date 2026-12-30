@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkSegmentedControl
@@ -78,7 +78,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SparkSegmentedControl: [0.93, 0.50] radius: 8, color: #1a7f37
     SwitchView: [0.36, 0.24]
-    CheckboxView: [0.33, 0.45]
+    CheckboxView: [0.33, 0.48]
     AcmeButton: [0.33, 0.51]
     FeatureTogglesView: [0.32, 0.24]
     Button: [0.31, 0.64]
@@ -92,7 +92,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SwitchView](sparkcomponentswitch-switchview.md) | SparkComponentSwitch | SwiftUI | 67.6 | Both are lists. Both can describe its value in words, be disabled, be pressed and appear only sometimes. | Only this one can open a popup and appear elsewhere on the page. Only SwitchView can be hidden, has text that can set how many lines it shows, and has text in a list. |
-| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can describe its value in words and be pressed. | This one is a list and CheckboxView is a button. Only this one can open a popup, has a button that can be disabled, and has a button in a list. Only CheckboxView can be selected, and has text in a button. |
+| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both can appear elsewhere on the page and appear only sometimes, and have a button that can describe its value in words and be pressed. | This one is a list and CheckboxView is a button. Only this one can open a popup, has a button that can be disabled, and has a button in a list. Only CheckboxView can be selected, and has text in a button. |
 | [AcmeButton](../rhodist-pilot-acme-ios/acmeui-acmebutton.md) | AcmeUI | SwiftUI | 83.9 | Both can appear only sometimes, and have a button that can describe its value in words, be disabled and be pressed. | This one is a list and AcmeButton is a button. Only this one can open a popup and appear elsewhere on the page, and has a button in a list. Only AcmeButton has a progress bar that can be hidden, has text that can show content, and has text in a button. |
 | [FeatureTogglesView](sparkdemo-featuretogglesview.md) | SparkDemo | SwiftUI | 67.6 | Both are lists. Both can appear only sometimes, have a button that can be pressed, and have a button in a list. | Only this one can open a popup, and has a button that can describe its value in words and be disabled. Only FeatureTogglesView has an image that can show an image or media, and has a region in a list and an image in a button. |
 | [Button](../rhodist-pilot-known-components/acmebutton-button.md) | AcmeButton | SwiftUI | 92.0 | Both can appear only sometimes, and have a button that can describe its value in words, be disabled and be pressed. | This one is a list and Button is a button. Only this one can open a popup and appear elsewhere on the page, and has a button in a list. Only Button has a progress bar that can be hidden, has a button that can carry a label, and has room for content in a button. |

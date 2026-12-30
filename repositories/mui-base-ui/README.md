@@ -1,6 +1,6 @@
 # mui/base-ui
 
-[← all components](../../README.md) · 213 components the organization installed, average score 83.0
+[← all components](../../README.md) · 213 components the organization installed, average score 83.1
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
@@ -20,7 +20,6 @@
 | [FocusGuard](base-ui-react-focusguard.md) | `@base-ui/react` | 76.0 | 5 |
 | [SliderThumb](base-ui-react-sliderthumb.md) | `@base-ui/react` | 76.1 | 9 |
 | [OTPFieldInput](base-ui-react-otpfieldinput.md) | `@base-ui/react` | 76.6 | 9 |
-| [ScrollAreaRoot](base-ui-react-scrollarearoot.md) | `@base-ui/react` | 77.2 | 7 |
 | [DialogPopup](base-ui-react-dialogpopup.md) | `@base-ui/react` | 77.3 | 6 |
 | [ToastRoot](base-ui-react-toastroot.md) | `@base-ui/react` | 77.3 | 10 |
 | [ToastViewport](base-ui-react-toastviewport.md) | `@base-ui/react` | 77.4 | 11 |
@@ -66,6 +65,7 @@
 | [FieldRoot](base-ui-react-fieldroot.md) | `@base-ui/react` | 80.7 | 8 |
 | [CheckboxGroup](base-ui-react-checkboxgroup.md) | `@base-ui/react` | 81.0 | 10 |
 | [FieldDescription](base-ui-react-fielddescription.md) | `@base-ui/react` | 81.1 | 6 |
+| [ScrollAreaRoot](base-ui-react-scrollarearoot.md) | `@base-ui/react` | 81.2 | 6 |
 | [NumberFieldDecrement](base-ui-react-numberfielddecrement.md) | `@base-ui/react` | 81.3 | 5 |
 | [NumberFieldIncrement](base-ui-react-numberfieldincrement.md) | `@base-ui/react` | 81.3 | 5 |
 | [SliderIndicator](base-ui-react-sliderindicator.md) | `@base-ui/react` | 81.3 | 5 |

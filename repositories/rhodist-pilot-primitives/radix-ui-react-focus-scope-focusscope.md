@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FocusScope
@@ -110,7 +110,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FocusScope: [0.93, 0.50] radius: 8, color: #1a7f37
-    Command: [0.27, 0.49]
+    Command: [0.27, 0.54]
     SliderThumb: [0.27, 0.38]
     Menu: [0.24, 0.49]
     ComboboxChipRemove: [0.21, 0.73]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 73.1 | Both can respond to keys, take focus and show content. | Only Command can appear only sometimes, and has room for content in an application and text in an application. Not found in this one: what it is for. |
+| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 76.2 | Both can respond to keys, take focus and show content. | Only Command can appear only sometimes, and has room for content in an application and text in an application. Not found in this one: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus and show content. | Only SliderThumb can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
 | [Menu](../react-component-menu/rc-component-menu-menu.md) | @rc-component/menu | React | 73.2 | Both can respond to keys, take focus and show content. | Only Menu can be hidden. Not found in this one: what it is for. |
 | [ComboboxChipRemove](../mui-base-ui/base-ui-react-comboboxchipremove.md) | @base-ui/react | React | 87.2 | Both can respond to keys, take focus and show content. | Only ComboboxChipRemove has a button that can be pressed. Not found in this one: what it is for. |

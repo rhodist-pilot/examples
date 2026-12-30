@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Skeleton
@@ -97,7 +97,7 @@ quadrantChart
     Skeleton: [0.93, 0.50] radius: 8, color: #1a7f37
     ConfirmDialogWrapper: [0.38, 0.25]
     Drawer: [0.38, 0.43]
-    DrawerPanel: [0.38, 0.26]
+    DrawerPanel: [0.38, 0.28]
     HookModal: [0.38, 0.11]
     Modal: [0.38, 0.34]
     NzSkeleton: [0.38, 0.19]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ConfirmDialogWrapper](antd-confirmdialogwrapper.md) | antd | React | 70.9 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only ConfirmDialogWrapper can show content, and has room for content. Not found in either: what it is for. |
 | [Drawer](antd-drawer.md) | antd | React | 81.7 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only Drawer can show content, and has room for content. Not found in either: what it is for. |
-| [DrawerPanel](antd-drawerpanel.md) | antd | React | 71.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only DrawerPanel can show content, and has room for content. Not found in either: what it is for. |
+| [DrawerPanel](antd-drawerpanel.md) | antd | React | 72.8 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only DrawerPanel can show content, and has room for content. Not found in either: what it is for. |
 | [HookModal](antd-hookmodal.md) | antd | React | 62.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only HookModal can show content, and has room for content. Not found in either: what it is for. |
 | [Modal](antd-modal.md) | antd | React | 76.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only Modal can show content, and has room for content. Not found in either: what it is for. |
 | [NzSkeleton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzskeleton.md) | ng-zorro-antd | Angular | 67.4 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only NzSkeleton can show content, and has room for content. Not found in either: what it is for. |

@@ -5,7 +5,7 @@ source: components/empty/simple.tsx
 framework: React
 written or installed: written
 owner: none
-score: 68.42
+score: 71.93
 findings:
   - accessibility tests
   - component description
@@ -14,13 +14,12 @@ findings:
   - element access
   - few runtime dependencies
   - style overrides
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Simple
@@ -34,20 +33,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title Simple
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
-  curve c["Simple"]{1.0000, 0.5000, 0.3000, 0.5400, 0.5000, 1.0000, 1.0000, 0.0000, 0.3750, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Versioning & Stability"], a9["Security"]
+  curve c["Simple"]{1.0000, 0.5000, 0.3000, 0.5400, 0.5000, 1.0000, 1.0000, 0.3750, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility, Resilience & Error Handling.
+Does not apply to this component: Accessibility, Resilience & Error Handling. Could not be checked: Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -84,14 +79,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Simple: [0.93, 0.50] radius: 8, color: #1a7f37
-    StopLoadingIcon: [0.31, 0.43]
-    Accessibility: [0.29, 0.74]
-    Accessibility16Filled: [0.29, 0.70]
-    Accessibility16Regular: [0.29, 0.70]
-    Accessibility20Filled: [0.29, 0.70]
-    Accessibility20Regular: [0.29, 0.70]
-    Accessibility24Filled: [0.29, 0.70]
-    Accessibility24Regular: [0.29, 0.70]
+    StopLoadingIcon: [0.31, 0.37]
+    Accessibility: [0.29, 0.68]
+    Accessibility16Filled: [0.29, 0.64]
+    Accessibility16Regular: [0.29, 0.64]
+    Accessibility20Filled: [0.29, 0.64]
+    Accessibility20Regular: [0.29, 0.64]
+    Accessibility24Filled: [0.29, 0.64]
+    Accessibility24Regular: [0.29, 0.64]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -109,4 +104,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

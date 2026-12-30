@@ -32,7 +32,7 @@ very similar components:
   - NzPaginationSimple
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzPagination
@@ -132,7 +132,7 @@ quadrantChart
     NzCronExpression: [0.28, 0.54]
     NzTimePicker: [0.26, 0.59]
     NzPaginationDefault: [0.26, 0.52]
-    NzTransferList: [0.23, 0.60]
+    NzTransferList: [0.23, 0.61]
     MenuItem: [0.22, 0.71]
 ```
 
@@ -146,5 +146,5 @@ The most similar is NzPaginationSimple. Further right is more similar; higher sc
 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) | ng-zorro-antd | Angular | 68.2 | Both can be pressed, have a list item that can show content, and have a text field that can be disabled and hold a value. | Only this one has a list item that can be disabled and carry a label, and has a text field that can respond to keys. Only NzCronExpression has a text field that can work in a form, react to focus and change a value. Not found in either: what it is for. |
 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) | ng-zorro-antd | Angular | 71.1 | Both have a list item that can be pressed, and have a text field that can respond to keys, be disabled and hold a value. | Only this one has a list item that can be disabled and carry a label. Only NzTimePicker has a text field that can suggest entries, react to focus and be read-only. Not found in this one: what it is for. |
 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) | ng-zorro-antd | Angular | 67.0 | Both can appear only sometimes, have a list item that can be disabled and show content, and have a list item in a list. | Only this one has a list item that can carry a label and be pressed, and has a text field that can respond to keys. Not found in this one: what it is for. |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both have a list item that can be pressed and show content, and have a text field that can be disabled and hold a value. | Only this one has a list item that can be disabled and carry a label, and has a text field that can respond to keys. Only NzTransferList has a text field that can show a hint and change a value, and has a button that can take focus. Not found in this one: what it is for. |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both have a list item that can be pressed and show content, and have a text field that can be disabled and hold a value. | Only this one has a list item that can be disabled and carry a label, and has a text field that can respond to keys. Only NzTransferList has a text field that can show a hint and change a value, and has a button that can take focus. Not found in this one: what it is for. |
 | [MenuItem](../react-component-menu/rc-component-menu-menuitem.md) | @rc-component/menu | React | 78.0 | Both can respond to keys, and have a list item that can be disabled, be pressed and show content. | Only this one has a list item that can carry a label, and has a text field that can respond to keys and be disabled. Only MenuItem has a list item that can react to focus, respond to keys and take focus. Not found in this one: what it is for. |

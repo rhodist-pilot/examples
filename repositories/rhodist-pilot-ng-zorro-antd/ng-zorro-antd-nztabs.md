@@ -33,7 +33,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTabs
@@ -130,7 +130,7 @@ quadrantChart
     Tab: [0.31, 0.72]
     NzTabNavOperation: [0.31, 0.55]
     TabsTrigger: [0.30, 0.50]
-    WaLightbox: [0.28, 0.51]
+    WaLightbox: [0.28, 0.53]
     WaCarousel: [0.26, 0.49]
 ```
 
@@ -144,5 +144,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Tab](../rhodist-pilot-headlessui/headlessui-vue-tab.md) | @headlessui/vue | Vue | 84.9 | Both have a tab that can take focus, show content, control another part and be disabled. | Only this one has a tab list that can show content, has a button that can be hidden, and has a tab panel that can carry a label. Not found in this one: what it is for. |
 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) | ng-zorro-antd | Angular | 74.8 | Both have a button that can be hidden and react to hover, and have a list item that can be pressed and show content. | Only this one has a tab that can take focus, control another part and be disabled. Not found in this one: what it is for. |
 | [TabsTrigger](../rhodist-pilot-bits-ui/bits-ui-tabstrigger.md) | bits-ui | Svelte | 71.7 | Both have a tab that can take focus, show content, control another part and be disabled. | Only this one has a tab list that can show content, has a button that can be hidden, and has a tab panel that can carry a label. Only TabsTrigger has a tab that can react to focus. Not found in this one: what it is for. |
-| [WaLightbox](../rhodist-pilot-webawesome/awesome-me-webawesome-walightbox.md) | @awesome.me/webawesome | Lit | 72.3 | Both have a tab that can take focus, control another part and be pressed, and have a button that can be hidden. | Only this one has a tab list that can show content, and has a tab that can show content and be disabled. Only WaLightbox has a tab list that can be hidden, has a tab that can carry a label, and has a dialog that can take focus. Not found in this one: what it is for. |
+| [WaLightbox](../rhodist-pilot-webawesome/awesome-me-webawesome-walightbox.md) | @awesome.me/webawesome | Lit | 73.6 | Both have a tab that can take focus, control another part and be pressed, and have a button that can be hidden. | Only this one has a tab list that can show content, and has a tab that can show content and be disabled. Only WaLightbox has a tab list that can be hidden, has a tab that can carry a label, and has a dialog that can take focus. Not found in this one: what it is for. |
 | [WaCarousel](../rhodist-pilot-webawesome/awesome-me-webawesome-wacarousel.md) | @awesome.me/webawesome | Lit | 71.1 | Both can control another part, and have a tab that can take focus, be pressed and be selected. | Only this one has a tab that can control another part and be disabled, and has a button that can be hidden. Only WaCarousel has a tab list that can control another part, has a tab that can carry a label, and has a region that can carry a label. Not found in this one: what it is for. |

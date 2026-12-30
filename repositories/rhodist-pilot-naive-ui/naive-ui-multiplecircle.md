@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # MultipleCircle
@@ -90,7 +90,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     MultipleCircle: [0.93, 0.50] radius: 8, color: #1a7f37
     Affix: [0.40, 0.62]
-    CalendarHeading: [0.40, 0.38]
+    CalendarHeading: [0.40, 0.43]
     CommandGroup: [0.40, 0.48]
     CommandSeparator: [0.40, 0.46]
     SegmentedGauge.Segment: [0.40, 0.67]
@@ -104,7 +104,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Affix](../rhodist-pilot-ant-design/antd-affix.md) | antd | React | 79.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one has an icon that can draw a picture. Not found in either: what it is for. |
-| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 65.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one has an icon that can draw a picture. Not found in either: what it is for. |
+| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 68.1 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one has an icon that can draw a picture. Not found in either: what it is for. |
 | [CommandGroup](../rhodist-pilot-bits-ui/bits-ui-commandgroup.md) | bits-ui | Svelte | 70.9 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one has an icon that can draw a picture. Not found in either: what it is for. |
 | [CommandSeparator](../rhodist-pilot-bits-ui/bits-ui-commandseparator.md) | bits-ui | Svelte | 69.8 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one has an icon that can draw a picture. Not found in either: what it is for. |
 | [SegmentedGauge.Segment](../rhodist-pilot-spark-web/spark-ui-components-segmentedgauge-segment.md) | @spark-ui/components | React | 82.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one has an icon that can draw a picture. Not found in either: what it is for. |

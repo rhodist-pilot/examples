@@ -25,7 +25,7 @@ very similar components:
   - NzQrcodeCanvas
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaAvatar
@@ -101,7 +101,7 @@ quadrantChart
     FileUpload.PreviewImage: [0.61, 0.60]
     NzAvatar: [0.57, 0.44]
     NzListItemMetaAvatar: [0.57, 0.36]
-    Avatar.Group: [0.52, 0.44]
+    Avatar.Group: [0.52, 0.46]
     RatingStar: [0.51, 0.65]
     Avatar: [0.51, 0.55]
 ```
@@ -115,6 +115,6 @@ The most similar is NzQrcodeCanvas. Further right is more similar; higher scores
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content, and has room for content. Not found in FileUpload.PreviewImage: what it is for. |
 | [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only NzAvatar has text that can show content. Not found in NzAvatar: what it is for. |
 | [NzListItemMetaAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only NzListItemMetaAvatar has text that can show content. Not found in NzListItemMetaAvatar: what it is for. |
-| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only Avatar.Group has text that can show content, and has an image in text. Not found in Avatar.Group: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.9 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image that can show content. Only Avatar.Group has text that can show content, and has an image in text. Not found in Avatar.Group: what it is for. |
 | [RatingStar](../rhodist-pilot-spark-android/spark-ratingstar.md) | spark | Jetpack Compose | 85.3 | Both are images. Both can appear only sometimes, and have an image that can show an image or media and carry a label. | Only this one has an image that can load something and show content, and has room for content. |
 | [Avatar](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | This one is an image and Avatar is text. Only this one has room for content. Only Avatar has an image in text and room for content in text. |

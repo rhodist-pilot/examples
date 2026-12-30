@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # A11yInputOTP
@@ -107,7 +107,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     A11yInputOTP: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOTP: [0.60, 0.88]
-    WaOtpInput: [0.44, 0.74]
+    WaOtpInput: [0.44, 0.75]
     A11yStepper: [0.43, 0.55]
     A11yTextarea: [0.40, 0.54]
     A11yInput: [0.39, 0.50]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [InputOTP](spark-ui-components-inputotp.md) | @spark-ui/components | React | 82.3 | Both have a text field that can react to copying and check a pattern, and have a group that can be pressed and carry a description. | This one is a region and InputOTP is a group. Only this one has text that can be hidden and show content, and has a group in a region. |
-| [WaOtpInput](../rhodist-pilot-webawesome/awesome-me-webawesome-waotpinput.md) | @awesome.me/webawesome | Lit | 73.9 | Both have a group that can be pressed, and have a text field that can react to pasting, carry a description and ask for a kind of keyboard. | This one is a region and WaOtpInput is a group. Only this one has a text field that can react to copying and check a pattern, and has a group that can carry a description. Only WaOtpInput has a group that can carry a label, and has room for content in text and text. |
+| [WaOtpInput](../rhodist-pilot-webawesome/awesome-me-webawesome-waotpinput.md) | @awesome.me/webawesome | Lit | 74.7 | Both have a group that can be pressed, and have a text field that can react to pasting, carry a description and ask for a kind of keyboard. | This one is a region and WaOtpInput is a group. Only this one has a text field that can react to copying and check a pattern, and has a group that can carry a description. Only WaOtpInput has a group that can carry a label, and has room for content in text and text. |
 | [A11yStepper](spark-a11ystepper.md) | spark | React | 62.5 | Both are regions. Both have a text field that can react to pasting, be marked invalid, ask for a kind of keyboard and suggest entries. | Only this one has a text field that can react to copying, and has a group that can be pressed and carry a description. Only A11yStepper has a number field that can be hidden, react to focus and take focus. |
 | [A11yTextarea](spark-a11ytextarea.md) | spark | React | 62.4 | Both are regions. Both can be required, and have a text field that can carry a description, be marked invalid and respond to keys. | Only this one has a text field that can react to copying, and has a group that can be pressed and carry a description. Only A11yTextarea has a text field that can show content and set how many lines it shows, and has a text field in a region. |
 | [A11yInput](spark-a11yinput.md) | spark | React | 59.7 | Both are regions. Both can be required, and have a text field that can carry a description, be marked invalid and respond to keys. | Only this one has a text field that can react to copying, and has a group that can be pressed and carry a description. Only A11yInput has a button that can announce changes, show that it is busy and take focus. |

@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ThemingIcon
@@ -89,9 +89,9 @@ quadrantChart
     Icon: [0.21, 0.67]
     NzQrcodeSvg: [0.21, 0.27]
     QRCodeSVG: [0.21, 0.63]
-    CellSignalNone: [0.20, 0.46]
-    CellSignalNoneIcon: [0.20, 0.46]
-    WifiNone: [0.20, 0.46]
+    CellSignalNone: [0.20, 0.52]
+    CellSignalNoneIcon: [0.20, 0.52]
+    WifiNone: [0.20, 0.52]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -103,6 +103,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Icon](../ant-design-ant-design-icons/ant-design-icons-es-components-icon-icon.md) | @ant-design/icons | React | 79.4 | Both are images. Both have an icon that can draw a picture, and have an image. | Only this one has an icon in an image. Only Icon has an icon that can be hidden, and has an image that can take focus and be pressed. |
 | [NzQrcodeSvg](ng-zorro-antd-nzqrcodesvg.md) | ng-zorro-antd | Angular | 55.5 | Both are images. Both can draw a picture, and have an image. | Only NzQrcodeSvg can go somewhere and appear only sometimes. |
 | [QRCodeSVG](../react-component-qrcode/rc-component-qrcode-qrcodesvg.md) | @rc-component/qrcode | React | 76.9 | Both are images. Both can draw a picture, and have an image. | Only QRCodeSVG can go somewhere, appear only sometimes and show content. |
-| [CellSignalNone](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can draw a picture, and have an image. | Only CellSignalNone can appear only sometimes, has an image that can show content, and has room for content in an image. |
-| [CellSignalNoneIcon](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can draw a picture, and have an image. | Only CellSignalNoneIcon can appear only sometimes, has an image that can show content, and has room for content in an image. |
-| [WifiNone](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can draw a picture, and have an image. | Only WifiNone can appear only sometimes, has an image that can show content, and has room for content in an image. |
+| [CellSignalNone](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can draw a picture, and have an image. | Only CellSignalNone can appear only sometimes, has an image that can show content, and has room for content in an image. |
+| [CellSignalNoneIcon](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can draw a picture, and have an image. | Only CellSignalNoneIcon can appear only sometimes, has an image that can show content, and has room for content in an image. |
+| [WifiNone](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can draw a picture, and have an image. | Only WifiNone can appear only sometimes, has an image that can show content, and has room for content in an image. |

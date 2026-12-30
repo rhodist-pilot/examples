@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzSelectItem
@@ -117,7 +117,7 @@ quadrantChart
     Label: [0.42, 0.66]
     NzCascaderOption: [0.42, 0.58]
     ComboboxInternalDismissButton: [0.37, 0.74]
-    Layout.Sider: [0.35, 0.53]
+    Layout.Sider: [0.35, 0.57]
     DemoCodeContainer: [0.34, 0.41]
     DemoCodeTabs: [0.34, 0.48]
 ```
@@ -131,6 +131,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 76.9 | Both have text that can be pressed and show content. | Only this one can carry a label and appear only sometimes. Not found in this one: what it is for. |
 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) | ng-zorro-antd | Angular | 72.3 | Both can carry a label and appear only sometimes, and have text that can be pressed. | Not found in either: what it is for. |
 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) | @base-ui/react | React | 81.8 | Both can carry a label, and have text that can be pressed and show content. | Only this one can appear only sometimes. Only ComboboxInternalDismissButton has text that can take focus. Not found in this one: what it is for. |
-| [Layout.Sider](../rhodist-pilot-ant-design/antd-layout-sider.md) | antd | React | 69.6 | Both can appear only sometimes, and have text that can be pressed and show content. | Only this one can carry a label. Only Layout.Sider has room for content in a complementary. Not found in this one: what it is for. |
+| [Layout.Sider](../rhodist-pilot-ant-design/antd-layout-sider.md) | antd | React | 71.6 | Both can appear only sometimes, and have text that can be pressed and show content. | Only this one can carry a label. Only Layout.Sider has room for content in a complementary. Not found in this one: what it is for. |
 | [DemoCodeContainer](../rhodist-pilot-bits-ui/docs-democodecontainer.md) | docs | Svelte | 62.0 | Both can carry a label, be pressed and appear only sometimes, and have text that can show content. | Only this one has text that can be pressed. Only DemoCodeContainer has a button that can be pressed. Not found in either: what it is for. |
 | [DemoCodeTabs](../rhodist-pilot-bits-ui/docs-democodetabs.md) | docs | Svelte | 66.5 | Both can carry a label, be pressed and appear only sometimes, and have text that can show content. | Only this one has text that can be pressed. Only DemoCodeTabs has a button that can be pressed. Not found in either: what it is for. |

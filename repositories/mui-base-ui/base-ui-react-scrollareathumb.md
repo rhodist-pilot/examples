@@ -13,7 +13,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ScrollAreaThumb
@@ -69,7 +69,7 @@ quadrantChart
     App: [0.24, 0.03]
     Checkbox: [0.24, 0.36]
     Group: [0.24, 0.28]
-    Transfer.List: [0.24, 0.27]
+    Transfer.List: [0.24, 0.28]
     ScrollBar: [0.22, 0.17]
     Mermaid: [0.21, 0.24]
     Popup: [0.21, 0.07]
@@ -83,7 +83,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and show content. | Only App can appear only sometimes. Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed and show content. | Only Checkbox can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and show content. | Only Group can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
-| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and show content. | Only Transfer.List can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 75.5 | Both can react to hover, be pressed and show content. | Only Transfer.List can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
 | [ScrollBar](../react-component-virtual-list/rc-component-virtual-list-scrollbar.md) | @rc-component/virtual-list | React | 68.7 | Both can react to hover and be pressed. | Only this one can show content. Not found in either: what it is for. |
 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) | @ant-design/x | React | 73.3 | Both can react to hover, be pressed and show content. | Only Mermaid can appear only sometimes. Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed and show content. | Only Popup can appear only sometimes. Not found in either: what it is for. |

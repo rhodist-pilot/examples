@@ -21,7 +21,7 @@ very similar components:
   - AddButton
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Carousel.PageIndicator
@@ -95,11 +95,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Carousel.PageIndicator: [0.93, 0.50] radius: 8, color: #1a7f37
-    AddButton: [0.76, 0.32]
+    AddButton: [0.76, 0.38]
     IconButton: [0.64, 0.15]
     CopyCodeButton: [0.63, 0.23]
     NzModalClose: [0.63, 0.48]
-    PaginationPage: [0.63, 0.25]
+    PaginationPage: [0.63, 0.29]
     BaseAction: [0.61, 0.40]
     Button · docs: [0.61, 0.28]
     Button · playground-vue: [0.61, 0.19]
@@ -109,11 +109,11 @@ The most similar is AddButton. Further right is more similar; higher scores more
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has room for content in a button. Only AddButton can appear only sometimes. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has room for content in a button. Only AddButton can appear only sometimes. |
 | [IconButton](../rhodist-pilot-acme-design-system/acme-react-iconbutton.md) | @acme/react | React | 62.0 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has room for content in a button. Only IconButton has a button that can be disabled. |
 | [CopyCodeButton](../rhodist-pilot-bits-ui/docs-copycodebutton.md) | docs | Svelte | 67.1 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one has a button that can show content, and has room for content in a button. Only CopyCodeButton can appear only sometimes. |
 | [NzModalClose](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) | ng-zorro-antd | Angular | 81.6 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one has a button that can show content, and has room for content in a button. Only NzModalClose has text in a button. |
-| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both are buttons. Both have a button that can carry a label, show content and be pressed, and have room for content in a button. | Only PaginationPage can appear only sometimes, has a button that can respond to keys, and has room for content. |
+| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 70.8 | Both are buttons. Both have a button that can carry a label, show content and be pressed, and have room for content in a button. | Only PaginationPage can appear only sometimes, has a button that can respond to keys, and has room for content. |
 | [BaseAction](../rhodist-pilot-known-components/fixture-feature-rendered-by-tag-baseaction.md) | @fixture/feature-rendered-by-tag | Vue | 77.2 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one has a button that can carry a label. |
 | [Button · docs](../rhodist-pilot-bits-ui/docs-docs-src-lib-components-ui-button-button-button.md) | docs | Svelte | 69.7 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one has a button that can carry a label. |
 | [Button · playground-vue](../rhodist-pilot-headlessui/playground-vue-button.md) | playground-vue | Vue | 64.8 | Both are buttons. Both have a button that can show content and be pressed, and have room for content in a button. | Only this one has a button that can carry a label. |

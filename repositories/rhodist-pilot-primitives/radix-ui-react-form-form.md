@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Form
@@ -120,6 +120,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both are forms. Both have a form that can show content and submit a form. | Only this one has a form that can reset a form. Only Form · naive-ui has room for content in a form. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-listbox-multi-select-home.md) | playground-react | React | 48.9 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one has a form that can reset a form and show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md) | playground-react | React | 47.3 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one has a form that can reset a form and show content. Only Home · playground-react can be read-only and appear elsewhere on the page, and has an icon that can be pressed. |
-| [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-combinations-form-app.md) | playground-react | React | 50.4 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one has a form that can reset a form and show content. Only App can be read-only, and has a link that can open somewhere else and go somewhere. |
+| [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-combinations-form-app.md) | playground-react | React | 50.5 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one has a form that can reset a form and show content. Only App can be read-only, and has a link that can open somewhere else and go somewhere. |
 | [CheckboxExternalFormTest](../rhodist-pilot-bits-ui/tests-checkboxexternalformtest.md) | tests | Svelte | 77.5 | Both have a form that can submit a form. | This one is a form and CheckboxExternalFormTest is a main. Only this one has a form that can reset a form and show content. Only CheckboxExternalFormTest has a form in a main. |
 | [RadioGroupFormResetTest](../rhodist-pilot-bits-ui/tests-radiogroupformresettest.md) | tests | Svelte | 75.6 | Both are forms. Both can show content, and have a form. | Only this one has a form that can reset a form, show content and submit a form. Only RadioGroupFormResetTest has a button that can be pressed, has text that can show content, and has a button in a form. |

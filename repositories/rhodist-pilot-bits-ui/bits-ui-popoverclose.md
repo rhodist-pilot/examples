@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PopoverClose
@@ -88,7 +88,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PopoverClose: [0.93, 0.50] radius: 8, color: #1a7f37
-    PaginationPage: [0.72, 0.54]
+    PaginationPage: [0.72, 0.59]
     PaginationNextButton: [0.72, 0.53]
     PaginationPrevButton: [0.72, 0.53]
     DialogClose: [0.63, 0.52]
@@ -102,7 +102,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [PaginationPage](bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only PaginationPage has a button that can carry a label. |
+| [PaginationPage](bits-ui-paginationpage.md) | bits-ui | Svelte | 70.8 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only PaginationPage has a button that can carry a label. |
 | [PaginationNextButton](bits-ui-paginationnextbutton.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only PaginationNextButton has a button that can be disabled. |
 | [PaginationPrevButton](bits-ui-paginationprevbutton.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only PaginationPrevButton has a button that can be disabled. |
 | [DialogClose](bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only DialogClose has a button that can take focus and be disabled. |

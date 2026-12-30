@@ -5,7 +5,7 @@ source: Modules/Components/Checkbox/Sources/Core/View/SwiftUI/CheckboxView.swift
 framework: SwiftUI
 written or installed: written
 owner: none
-score: 80.54
+score: 82.31
 findings:
   - component description
   - controlled uncontrolled support
@@ -19,12 +19,11 @@ findings:
   - semantic elements
   - spacing tokens
   - theme compatibility
-  - translatable text
   - usage examples
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CheckboxView
@@ -39,7 +38,7 @@ rhodist version: source-104857db1256
 radar-beta
   title CheckboxView
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["CheckboxView"]{0.9211, 0.7386, 0.7500, 0.5000, 0.6154, 1.0000, 1.0000, 1.0000, 0.5556, 0.7500, 1.0000, 1.0000, 1.0000}
+  curve c["CheckboxView"]{0.9211, 0.7386, 0.7500, 0.5000, 0.6154, 1.0000, 1.0000, 1.0000, 1.0000, 0.7500, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -52,10 +51,6 @@ radar-beta
 - **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Input documentation.** Undocumented inputs: isEnabled, viewModel. Say what each one controls, which values it accepts and its default. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -90,14 +85,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CheckboxView: [0.93, 0.50] radius: 8, color: #1a7f37
-    ProgressTrackerUIControl: [0.55, 0.59]
-    AcmeButton: [0.51, 0.56]
-    ChipView: [0.48, 0.36]
-    SparkUIRadioButton: [0.47, 0.49]
-    SparkUIRatingInput: [0.45, 0.45]
-    TabItemViewDeprecated: [0.43, 0.51]
-    TabSingleItemDeprecated: [0.43, 0.59]
-    SparkUICheckbox: [0.43, 0.48]
+    ProgressTrackerUIControl: [0.55, 0.56]
+    AcmeButton: [0.51, 0.53]
+    ChipView: [0.48, 0.33]
+    SparkUIRadioButton: [0.47, 0.46]
+    SparkUIRatingInput: [0.45, 0.42]
+    TabItemViewDeprecated: [0.43, 0.48]
+    TabSingleItemDeprecated: [0.43, 0.56]
+    SparkUICheckbox: [0.43, 0.45]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -112,3 +107,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TabItemViewDeprecated](sparkcomponenttab-tabitemviewdeprecated.md) | SparkComponentTab | SwiftUI | 80.8 | Both are buttons. Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can be selected, and has a button that can describe its value in words. Only TabItemViewDeprecated can carry a label. |
 | [TabSingleItemDeprecated](sparkcomponenttab-tabsingleitemdeprecated.md) | SparkComponentTab | SwiftUI | 86.1 | Both are buttons. Both can appear elsewhere on the page and appear only sometimes, and have a button that can be pressed. | Only this one can be selected, and has a button that can describe its value in words. Only TabSingleItemDeprecated can carry a label. |
 | [SparkUICheckbox](spark-sparkuicheckbox.md) | Spark | UIKit | 79.6 | Both are buttons. Both can describe its value in words, have a button that can be pressed, and have text in a button. | Only this one can be selected, appear elsewhere on the page and appear only sometimes. Only SparkUICheckbox has an image that can show an image or media, and has text that can be hidden. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

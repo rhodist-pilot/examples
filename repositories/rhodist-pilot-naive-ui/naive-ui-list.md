@@ -20,7 +20,7 @@ very similar components:
   - NavigationMenuList
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # List
@@ -85,7 +85,7 @@ quadrantChart
     Ol · naive-ui: [0.70, 0.53]
     Ul · docs: [0.70, 0.23]
     Ul · naive-ui: [0.70, 0.53]
-    NzTimeline: [0.70, 0.45]
+    NzTimeline: [0.70, 0.49]
     Legend: [0.65, 0.54]
 ```
 
@@ -99,7 +99,7 @@ The most similar is NavigationMenuList. Further right is more similar; higher sc
 | [Ol · naive-ui](naive-ui-ol.md) | naive-ui | Vue | 73.1 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one can appear only sometimes. |
 | [Ul · docs](../rhodist-pilot-bits-ui/docs-ul.md) | docs | Svelte | 55.4 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one can appear only sometimes. |
 | [Ul · naive-ui](naive-ui-ul.md) | naive-ui | Vue | 73.1 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one can appear only sometimes. |
-| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 68.6 | Both are lists. Both can appear only sometimes, and have a list that can show content. | Only this one has room for content in a list. Only NzTimeline has a list item in a list and room for content. |
+| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 70.5 | Both are lists. Both can appear only sometimes, and have a list that can show content. | Only this one has room for content in a list. Only NzTimeline has a list item in a list and room for content. |
 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) | @vendor/chart-kit | React | 73.9 | Both are lists. Both have a list that can show content. | Only this one can appear only sometimes, and has room for content in a list. |
 
 ## What could not be checked

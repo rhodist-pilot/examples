@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzColorFormat
@@ -121,7 +121,7 @@ quadrantChart
     NzColorPicker: [0.55, 0.44]
     NzInputNumber: [0.41, 0.53]
     NzDatePicker: [0.40, 0.55]
-    NzTransferList: [0.39, 0.52]
+    NzTransferList: [0.39, 0.53]
     NzTimePicker: [0.37, 0.51]
     WaInput: [0.37, 0.60]
     Selection: [0.36, 0.41]
@@ -135,7 +135,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) | ng-zorro-antd | Angular | 66.5 | Both have a number field that can scroll, show a hint, suggest entries and be disabled. | Only NzColorPicker has a button that can open and close. Not found in NzColorPicker: what it is for. |
 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both have a number field that can scroll, show a hint, suggest entries and be disabled. | This one is a text field and NzInputNumber is a number field. Only this one has a text field that can suggest entries, take focus when shown and be disabled. |
 | [NzDatePicker](ng-zorro-antd-nzdatepicker.md) | ng-zorro-antd | Angular | 73.5 | Both are text fields. Both can show a hint and be read-only, and have a text field that can suggest entries and be disabled. | Only this one has a number field that can scroll, show a hint and suggest entries. Only NzDatePicker has a text field that can react to focus, be read-only and show a hint. |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both are text fields. Both can show a hint, have a text field that can be disabled and change a value, and have a button that can take focus. | Only this one has a number field that can scroll, show a hint and suggest entries. Only NzTransferList has a text field that can show a hint. |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both are text fields. Both can show a hint, have a text field that can be disabled and change a value, and have a button that can take focus. | Only this one has a number field that can scroll, show a hint and suggest entries. Only NzTransferList has a text field that can show a hint. |
 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) | ng-zorro-antd | Angular | 71.1 | Both are text fields. Both can show a hint and be read-only, and have a text field that can suggest entries and be disabled. | Only this one has a number field that can scroll, show a hint and suggest entries. Only NzTimePicker has a text field that can react to focus, be read-only and show a hint. |
 | [WaInput](../rhodist-pilot-webawesome/awesome-me-webawesome-wainput.md) | @awesome.me/webawesome | Lit | 76.2 | Both are text fields. Both can move in steps and keep a value within limits, and have a text field that can suggest entries and take focus when shown. | Only this one has a number field that can scroll, show a hint and suggest entries. Only WaInput has a text field that can keep a value within limits, move in steps and check a pattern. |
 | [Selection](../rhodist-pilot-naive-ui/naive-ui-selection.md) | naive-ui | Vue | 64.8 | Both are text fields. Both can show a hint and be read-only, and have a text field that can take focus when shown and be disabled. | Only this one has a number field that can scroll, show a hint and suggest entries. Only Selection has a text field that can take focus, react to focus and be read-only. |

@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzFloatButtonGroup
@@ -101,8 +101,8 @@ quadrantChart
     NzAnchorLink: [0.49, 0.52]
     Anchor.Link: [0.42, 0.54]
     NzUploadList: [0.41, 0.48]
-    ComponentMeta: [0.41, 0.16]
-    FloatButtonGroup: [0.41, 0.48]
+    ComponentMeta: [0.41, 0.17]
+    FloatButtonGroup: [0.41, 0.54]
     PurePanel: [0.41, 0.41]
 ```
 
@@ -115,6 +115,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) | ng-zorro-antd | Angular | 75.3 | Both have a link that can open somewhere else, be pressed, show content and go somewhere. | Only this one can react to hover, and has a button that can show content and be pressed. Not found in this one: what it is for. |
 | [Anchor.Link](../rhodist-pilot-ant-design/antd-anchor-link.md) | antd | React | 76.5 | Both have a link that can open somewhere else, be pressed, show content and go somewhere. | Only this one can react to hover, and has a button that can show content and be pressed. Not found in this one: what it is for. |
 | [NzUploadList](ng-zorro-antd-nzuploadlist.md) | ng-zorro-antd | Angular | 72.7 | Both have a link that can open somewhere else, be pressed, show content and go somewhere. | Only this one can react to hover, and has text in a button. Only NzUploadList has a link that can download a file, has text that can be pressed, and has an image that can show an image or media. Not found in either: what it is for. |
-| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 53.8 | Both have a link that can open somewhere else and go somewhere, have a button that can be pressed, and have text that can show content. | Only this one can react to hover, and has a link that can be pressed and show content. Not found in either: what it is for. |
-| [FloatButtonGroup](../rhodist-pilot-ant-design/antd-floatbuttongroup.md) | antd | React | 73.0 | Both can react to hover, and have a link that can be pressed, show content and go somewhere. | Only this one has a link that can open somewhere else. Only FloatButtonGroup has a link that can take focus and be disabled, and has a button that can be disabled. Not found in either: what it is for. |
+| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 54.1 | Both have a link that can open somewhere else and go somewhere, have a button that can be pressed, and have text that can show content. | Only this one can react to hover, and has a link that can be pressed and show content. Not found in either: what it is for. |
+| [FloatButtonGroup](../rhodist-pilot-ant-design/antd-floatbuttongroup.md) | antd | React | 76.0 | Both can react to hover, and have a link that can be pressed, show content and go somewhere. | Only this one has a link that can open somewhere else. Only FloatButtonGroup has a link that can take focus and be disabled, and has a button that can be disabled. Not found in either: what it is for. |
 | [PurePanel](../rhodist-pilot-ant-design/antd-components-float-button-purepanel-purepanel.md) | antd | React | 68.4 | Both can react to hover, and have a link that can be pressed, show content and go somewhere. | Only this one has a link that can open somewhere else. Only PurePanel has a link that can take focus and be disabled, and has a button that can be disabled. Not found in either: what it is for. |

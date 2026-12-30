@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RadioButtonView
@@ -80,7 +80,7 @@ quadrantChart
     RadioButtonView: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioButtonGroupView: [0.33, 0.25]
     ProgressTrackerUIControl: [0.26, 0.53]
-    CheckboxView: [0.22, 0.44]
+    CheckboxView: [0.22, 0.47]
     Combobox.Item: [0.19, 0.43]
     RatingDisplayUIView: [0.18, 0.62]
     RatingDisplayView: [0.18, 0.55]
@@ -94,7 +94,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [RadioButtonGroupView](sparkcomponentradiobutton-radiobuttongroupview.md) | SparkComponentRadioButton | SwiftUI | 69.3 | Both can describe its value in words, be selected, carry a label and appear only sometimes. | Not found in either: what it is for. |
 | [ProgressTrackerUIControl](spark-progresstrackeruicontrol.md) | Spark | UIKit | 85.9 | Both can describe its value in words, be selected and carry a label. | Only this one can appear only sometimes. Only ProgressTrackerUIControl has a button that can show content and be pressed. Not found in this one: what it is for. |
-| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both can describe its value in words, be selected and appear only sometimes. | Only this one can carry a label. Only CheckboxView can appear elsewhere on the page, and has a button that can be pressed. Not found in this one: what it is for. |
+| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both can describe its value in words, be selected and appear only sometimes. | Only this one can carry a label. Only CheckboxView can appear elsewhere on the page, and has a button that can be pressed. Not found in this one: what it is for. |
 | [Combobox.Item](../rhodist-pilot-spark-web/spark-ui-components-combobox-item.md) | @spark-ui/components | React | 79.6 | Both can be selected, carry a label and appear only sometimes. | Only this one can describe its value in words. Only Combobox.Item has a list item that can show content. Not found in this one: what it is for. |
 | [RatingDisplayUIView](spark-ratingdisplayuiview.md) | Spark | UIKit | 91.3 | Both can describe its value in words and appear only sometimes. | Only this one can be selected and carry a label. Not found in either: what it is for. |
 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) | SparkComponentRating | SwiftUI | 86.8 | Both can describe its value in words and appear only sometimes. | Only this one can be selected and carry a label. Not found in either: what it is for. |

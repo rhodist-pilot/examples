@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # DocsPager
@@ -110,7 +110,7 @@ quadrantChart
     LinkSlottable · repo/ssr-testing: [0.52, 0.40]
     Widget: [0.49, 0.03]
     A11yTextLink: [0.45, 0.38]
-    ColorView: [0.44, 0.69]
+    ColorView: [0.44, 0.74]
     SidebarSponsor: [0.42, 0.47]
     SidebarSponsorMobile: [0.42, 0.47]
     SidebarNavMainItems: [0.40, 0.54]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) | @repo/ssr-testing | React | 55.5 | Both can show content, have a link that can go somewhere, and have text in a link. | Only this one can appear only sometimes, and has text that can show content. Not found in this one: what it is for. |
 | [Widget](../rhodist-pilot-known-components/fixture-scoring-button-bad-widget.md) | @fixture/scoring-button-bad | React | 33.4 | Both have a link that can go somewhere, and have text that can show content. | Only this one can appear only sometimes. Only Widget can be pressed. Not found in either: what it is for. |
 | [A11yTextLink](../rhodist-pilot-spark-web/spark-a11ytextlink.md) | spark | React | 54.6 | Both can appear only sometimes, have a link that can go somewhere, have text that can show content, and have text in a link. | Only this one has a link. Only A11yTextLink has a link that can show content, and has a link in text and text in a region. Not found in this one: what it is for. |
-| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both can appear only sometimes, have a link that can go somewhere, and have text. | Only this one has text that can show content, and has text in a link and a link. Only ColorView has a list in a link, a link in a list and a region in a list. Not found in this one: what it is for. |
+| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both can appear only sometimes, have a link that can go somewhere, and have text. | Only this one has text that can show content, and has text in a link and a link. Only ColorView has a list in a link, a link in a list and a region in a list. Not found in this one: what it is for. |
 | [SidebarSponsor](docs-sidebarsponsor.md) | docs | Svelte | 59.9 | Both have a link that can go somewhere, and have text in a link. | Only this one can appear only sometimes, and has text that can show content. Only SidebarSponsor has an icon that can draw a picture, and has a heading in a link and an icon in a link. Not found in this one: what it is for. |
 | [SidebarSponsorMobile](docs-sidebarsponsormobile.md) | docs | Svelte | 59.9 | Both have a link that can go somewhere, and have text in a link. | Only this one can appear only sometimes, and has text that can show content. Only SidebarSponsorMobile has an icon that can draw a picture, and has a heading in a link and an icon in a link. Not found in this one: what it is for. |
 | [SidebarNavMainItems](docs-sidebarnavmainitems.md) | docs | Svelte | 64.1 | Both have a link that can go somewhere, have text that can show content, and have text in a link. | Only SidebarNavMainItems has a link that can open somewhere else and show content. Not found in this one: what it is for. |

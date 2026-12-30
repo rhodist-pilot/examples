@@ -5,7 +5,7 @@ source: components/empty/empty.component.ts
 framework: Angular
 written or installed: written
 owner: "@simplejason"
-score: 70.95
+score: 73.01
 findings:
   - accessibility tests
   - changelog
@@ -20,7 +20,6 @@ findings:
   - loading state handling
   - null tolerance
   - state coverage
-  - translatable text
   - tree shakability
   - usage examples
   - usage guidance
@@ -29,7 +28,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzEmpty
@@ -44,7 +43,7 @@ rhodist version: source-104857db1256
 radar-beta
   title NzEmpty
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzEmpty"]{1.0000, 1.0000, 0.8667, 0.0000, 0.4400, 0.5952, 0.9167, 1.0000, 0.5000, 0.1667, 0.7500, 1.0000, 0.8696}
+  curve c["NzEmpty"]{1.0000, 1.0000, 0.8667, 0.0000, 0.4400, 0.5952, 0.9167, 1.0000, 1.0000, 0.1667, 0.7500, 1.0000, 0.8696}
   max 1
   min 0
   showLegend false
@@ -72,10 +71,6 @@ radar-beta
 - **Accessibility tests.** The tests don't check accessibility. Add automated accessibility checks, and find elements by their role and name. _Effort: medium._
 - **Visual tests.** No test catches a change to how the component looks. Add visual tests that compare it with a saved image. _Effort: medium._
 - **Edge-case tests.** Edge cases the tests don't cover: null, disabled, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -121,14 +116,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzEmpty: [0.93, 0.50] radius: 8, color: #1a7f37
-    EmptyExamplesState: [0.46, 0.44]
-    RatingSimple: [0.46, 0.79]
-    RatingSimpleLarge: [0.46, 0.79]
-    RatingSimpleSample: [0.46, 0.21]
-    SparkRatingSmall: [0.46, 0.70]
-    NzEmbedEmpty: [0.44, 0.44]
-    NzListEmpty: [0.44, 0.44]
-    NzList: [0.43, 0.51]
+    EmptyExamplesState: [0.46, 0.41]
+    RatingSimple: [0.46, 0.76]
+    RatingSimpleLarge: [0.46, 0.76]
+    RatingSimpleSample: [0.46, 0.17]
+    SparkRatingSmall: [0.46, 0.66]
+    NzEmbedEmpty: [0.44, 0.40]
+    NzListEmpty: [0.44, 0.40]
+    NzList: [0.43, 0.48]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

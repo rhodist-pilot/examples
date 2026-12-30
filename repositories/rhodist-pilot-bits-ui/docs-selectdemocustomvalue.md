@@ -19,13 +19,12 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SelectDemoCustomValue
@@ -61,7 +60,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -140,3 +138,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NudgerForm](../rhodist-pilot-spark-android/spark-nudgerform.md) | spark | Jetpack Compose | 84.7 | Both have a button that can carry a label, be disabled and be pressed, and have text that can show content. | Only this one has a button that can respond to keys. Not found in either: what it is for. |
 | [Nudger](../rhodist-pilot-spark-android/spark-nudger.md) | spark | Jetpack Compose | 85.4 | Both have a button that can carry a label, be disabled and be pressed, and have text that can show content. | Only this one has a button that can respond to keys. Not found in either: what it is for. |
 | [SparkNudger](../rhodist-pilot-spark-android/spark-sparknudger.md) | spark | Jetpack Compose | 80.6 | Both have a button that can carry a label, be disabled and be pressed, and have text that can show content. | Only this one has a button that can respond to keys. Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

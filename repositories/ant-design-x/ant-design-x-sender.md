@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 2.10.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Sender
@@ -106,7 +106,7 @@ quadrantChart
     ActionButton · antd: [0.41, 0.58]
     ClearButton: [0.41, 0.53]
     ConfirmCancelBtn: [0.41, 0.32]
-    ConfirmContent: [0.41, 0.44]
+    ConfirmContent: [0.41, 0.46]
     ConfirmOkBtn: [0.41, 0.32]
     Footer: [0.41, 0.48]
 ```
@@ -120,7 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ActionButton · antd](../rhodist-pilot-ant-design/antd-actionbutton.md) | antd | React | 79.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a text field that can react to pasting, respond to keys and take focus. Not found in this one: what it is for. |
 | [ClearButton](ant-design-x-clearbutton.md) | @ant-design/x | React | 76.1 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a text field that can react to pasting, respond to keys and take focus. Not found in this one: what it is for. |
 | [ConfirmCancelBtn](../rhodist-pilot-ant-design/antd-confirmcancelbtn.md) | antd | React | 63.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a text field that can react to pasting, respond to keys and take focus. Not found in this one: what it is for. |
-| [ConfirmContent](../rhodist-pilot-ant-design/antd-confirmcontent.md) | antd | React | 71.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a text field that can react to pasting, respond to keys and take focus. Not found in either: what it is for. |
+| [ConfirmContent](../rhodist-pilot-ant-design/antd-confirmcontent.md) | antd | React | 72.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a text field that can react to pasting, respond to keys and take focus. Not found in either: what it is for. |
 | [ConfirmOkBtn](../rhodist-pilot-ant-design/antd-confirmokbtn.md) | antd | React | 63.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a text field that can react to pasting, respond to keys and take focus. Not found in this one: what it is for. |
 | [Footer](../rhodist-pilot-ant-design/antd-footer.md) | antd | React | 73.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a text field that can react to pasting, respond to keys and take focus. Not found in either: what it is for. |
 

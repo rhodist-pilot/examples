@@ -20,7 +20,7 @@ very similar components:
   - Input.TextArea
 component version: 1.4.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TextArea
@@ -97,7 +97,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TextArea: [0.93, 0.50] radius: 8, color: #1a7f37
-    Editable: [0.84, 0.46]
+    Editable: [0.84, 0.52]
     Input.TextArea: [0.84, 0.48]
     Base: [0.70, 0.35]
     Typography.Paragraph: [0.70, 0.49]
@@ -111,7 +111,7 @@ The most similar is Editable. Further right is more similar; higher scores more 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 73.9 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | — |
+| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 77.0 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | — |
 | [Input.TextArea](../rhodist-pilot-ant-design/antd-input-textarea.md) | antd | React | 74.6 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | — |
 | [Base](../rhodist-pilot-ant-design/antd-base.md) | antd | React | 67.3 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Base has text that can react to hover and be hidden, and has room for content in text. |
 | [Typography.Paragraph](../rhodist-pilot-ant-design/antd-typography-paragraph.md) | antd | React | 75.5 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Typography.Paragraph has text that can react to hover and be hidden, and has room for content in text. |

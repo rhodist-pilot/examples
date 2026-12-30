@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 16.2.11
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Head
@@ -119,7 +119,7 @@ quadrantChart
     Document: [0.26, 0.46]
     SlotMachine: [0.23, 0.65]
     FadeInExpandTransition: [0.23, 0.62]
-    Error: [0.23, 0.51]
+    Error: [0.23, 0.57]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -133,7 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Document](next-document.md) | next | React | 59.3 | Both can work in a form, appear only sometimes and show content, and have room for content. | Only Document can show an image or media. Not found in either: what it is for. |
 | [SlotMachine](../rhodist-pilot-naive-ui/naive-ui-slotmachine.md) | naive-ui | Vue | 70.4 | Both can work in a form, appear only sometimes and show content. | Only this one has room for content. Only SlotMachine has text that can show content. Not found in this one: what it is for. |
 | [FadeInExpandTransition](../rhodist-pilot-naive-ui/naive-ui-fadeinexpandtransition.md) | naive-ui | Vue | 68.7 | Both can work in a form and show content. | Only this one can appear only sometimes. Not found in either: what it is for. |
-| [Error](next-error.md) | next | React | 62.3 | Both can work in a form, appear only sometimes and show content. | Only Error has a heading that can show content. Not found in either: what it is for. |
+| [Error](next-error.md) | next | React | 66.0 | Both can work in a form, appear only sometimes and show content. | Only Error has a heading that can show content. Not found in either: what it is for. |
 
 ## What could not be checked
 

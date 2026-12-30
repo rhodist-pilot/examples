@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 2.10.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Conversations
@@ -96,7 +96,7 @@ quadrantChart
     Conversations: [0.93, 0.50] radius: 8, color: #1a7f37
     List: [0.51, 0.43]
     NavigationMenuList: [0.51, 0.32]
-    NzTimeline: [0.51, 0.39]
+    NzTimeline: [0.51, 0.42]
     Dropdown.Items: [0.45, 0.52]
     Legend: [0.45, 0.48]
     Ol · docs: [0.45, 0.17]
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [List](../rhodist-pilot-naive-ui/naive-ui-list.md) | naive-ui | Vue | 71.4 | Both are lists. Both can appear only sometimes, and have a list that can show content. | Only this one has text that can show content, and has a separator in a list and text in a separator. |
 | [NavigationMenuList](../rhodist-pilot-bits-ui/bits-ui-navigationmenulist.md) | bits-ui | Svelte | 64.2 | Both are lists. Both can appear only sometimes, and have a list that can show content. | Only this one has text that can show content, and has a separator in a list and text in a separator. Only NavigationMenuList has room for content. |
-| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 68.6 | Both are lists. Both can appear only sometimes, and have a list that can show content. | Only this one has text that can show content, and has a separator in a list and text in a separator. Only NzTimeline has room for content. |
+| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 70.5 | Both are lists. Both can appear only sometimes, and have a list that can show content. | Only this one has text that can show content, and has a separator in a list and text in a separator. Only NzTimeline has room for content. |
 | [Dropdown.Items](../rhodist-pilot-spark-web/spark-ui-components-dropdown-items.md) | @spark-ui/components | React | 76.7 | Both are lists. Both have a list that can show content. | Only this one has text that can show content, and has a separator in a list and text in a separator. |
 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) | @vendor/chart-kit | React | 73.9 | Both are lists. Both have a list that can show content. | Only this one has text that can show content, and has a separator in a list and text in a separator. |
 | [Ol · docs](../rhodist-pilot-bits-ui/docs-ol.md) | docs | Svelte | 55.4 | Both are lists. Both have a list that can show content. | Only this one has text that can show content, and has a separator in a list and text in a separator. |

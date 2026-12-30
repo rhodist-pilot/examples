@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 2.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Tab
@@ -107,7 +107,7 @@ quadrantChart
     Tab · headlessui/vue: [0.67, 0.88]
     TabsTrigger: [0.64, 0.66]
     TabsTab: [0.63, 0.86]
-    Tabs.Trigger: [0.63, 0.86]
+    Tabs.Trigger: [0.63, 0.89]
     Tab · spark: [0.52, 0.95]
     WaTab: [0.51, 0.73]
     SparkTab: [0.50, 0.92]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Tab · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tab.md) | @headlessui/vue | Vue | 84.9 | Both are tabs. Both have a tab that can take focus, show content, control another part and be pressed. | Only this one has room for content in a tab. Only Tab · @headlessui/vue has a tab that can respond to keys and be disabled. |
 | [TabsTrigger](../rhodist-pilot-bits-ui/bits-ui-tabstrigger.md) | bits-ui | Svelte | 71.7 | Both are tabs. Both have a tab that can take focus, show content, control another part and be pressed. | Only TabsTrigger has a tab that can react to focus, respond to keys and be disabled. |
 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) | @base-ui/react | React | 83.7 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can take focus, and has room for content in a tab. Only TabsTab has a tab that can react to focus. |
-| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 83.8 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can take focus, and has room for content in a tab. Only Tabs.Trigger can appear only sometimes, and has a tab that can react to focus. |
+| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 85.2 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can take focus, and has room for content in a tab. Only Tabs.Trigger can appear only sometimes, and has a tab that can react to focus. |
 | [Tab · spark](../rhodist-pilot-spark-android/spark-tab.md) | spark | Jetpack Compose | 89.1 | Both are tabs. Both have a tab that can be pressed and be selected, and have room for content in a tab. | Only this one has a tab that can take focus and control another part. Only Tab · spark has a tab that can be disabled. |
 | [WaTab](../rhodist-pilot-webawesome/awesome-me-webawesome-watab.md) | @awesome.me/webawesome | Lit | 75.8 | Both are tabs. Both have a tab that can take focus and be selected, and have room for content in a tab. | Only this one has a tab that can show content, control another part and be pressed. Only WaTab has a tab that can be disabled. |
 | [SparkTab](../rhodist-pilot-spark-android/spark-sparktab.md) | spark | Jetpack Compose | 86.9 | Both are tabs. Both have a tab that can be pressed and be selected, and have room for content in a tab. | Only this one has a tab that can take focus, show content and control another part. Only SparkTab has a tab that can be disabled. |

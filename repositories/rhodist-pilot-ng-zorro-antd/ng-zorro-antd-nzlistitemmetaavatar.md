@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzListItemMetaAvatar
@@ -104,7 +104,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzListItemMetaAvatar: [0.93, 0.50] radius: 8, color: #1a7f37
     NzAvatar: [0.72, 0.58]
-    Avatar.Group: [0.64, 0.58]
+    Avatar.Group: [0.64, 0.60]
     Avatar: [0.63, 0.69]
     WaAvatar: [0.57, 0.64]
     FileUpload.PreviewImage: [0.56, 0.74]
@@ -118,7 +118,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzAvatar](ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Not found in either: what it is for. |
-| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has an image. Only Avatar.Group has an image in text and room for content in text. Not found in either: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.9 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has an image. Only Avatar.Group has an image in text and room for content in text. Not found in either: what it is for. |
 | [Avatar](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has room for content and an image. Only Avatar has an image in text and room for content in text. Not found in this one: what it is for. |
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content. Only WaAvatar has an image that can show content. Not found in this one: what it is for. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has room for content. Not found in either: what it is for. |

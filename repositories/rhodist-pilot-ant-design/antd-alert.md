@@ -5,7 +5,7 @@ source: components/alert/Alert.tsx
 framework: React
 written or installed: written
 owner: none
-score: 82.61
+score: 83.41
 findings:
   - component description
   - edge case coverage
@@ -18,12 +18,11 @@ findings:
   - null tolerance
   - simple functions
   - small files
-  - translatable text
 very similar components:
   - Alert.ErrorBoundary
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Alert
@@ -38,7 +37,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Alert
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Alert"]{1.0000, 1.0000, 0.6190, 0.7325, 0.9077, 0.5000, 0.6883, 1.0000, 0.8000, 0.2000, 1.0000, 1.0000, 1.0000}
+  curve c["Alert"]{1.0000, 1.0000, 0.6190, 0.7325, 0.9077, 0.5000, 0.6883, 1.0000, 1.0000, 0.2000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -74,10 +73,6 @@ radar-beta
 - **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
 - **Input documentation.** Undocumented inputs: style, prefixCls, className, rootClassName, onMouseEnter, onMouseLeave, onClick, id. Say what each one controls, which values it accepts and its default. _Effort: small._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Testing
 
 - **Edge-case tests.** Edge cases the tests don't cover: empty, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
@@ -105,14 +100,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Alert · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    Alert.ErrorBoundary: [0.90, 0.12]
-    Alert · fixture/feature-vue-jsx: [0.37, 0.59]
-    NzSubMenuTitle: [0.29, 0.32]
-    Nudger: [0.28, 0.55]
-    SparkNudger: [0.28, 0.47]
-    Notification: [0.28, 0.40]
-    PurePanel · antd: [0.28, 0.25]
-    PurePanel · antd: [0.28, 0.32]
+    Alert.ErrorBoundary: [0.90, 0.11]
+    Alert · fixture/feature-vue-jsx: [0.37, 0.58]
+    NzSubMenuTitle: [0.29, 0.31]
+    Nudger: [0.28, 0.53]
+    SparkNudger: [0.28, 0.45]
+    Notification: [0.28, 0.39]
+    PurePanel · antd: [0.28, 0.24]
+    PurePanel · antd: [0.28, 0.31]
 ```
 
 The most similar is Alert.ErrorBoundary. Further right is more similar; higher scores more than this component.

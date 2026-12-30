@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.10.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Sources
@@ -117,7 +117,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Navigation](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-navigation.md) | ng-zorro-antd | Angular | 72.6 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has an image that can take focus and carry a label, and has room for content in text. Only Navigation has a list that can show content, and has a list in a list item. Not found in this one: what it is for. |
 | [NzCodeBox](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcodebox.md) | ng-zorro-antd | Angular | 60.7 | Both can carry a label, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has an image that can take focus, and has a link in a list item and text in a link. Only NzCodeBox can show an image or media, and has a link in a region. Not found in this one: what it is for. |
-| [ComponentMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 53.8 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list item that can be pressed, and has an image that can take focus and be pressed. Not found in either: what it is for. |
+| [ComponentMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 54.1 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list item that can be pressed, and has an image that can take focus and be pressed. Not found in either: what it is for. |
 | [NzFloatButtonGroup](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzfloatbuttongroup.md) | ng-zorro-antd | Angular | 73.9 | Both can carry a label, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list item that can be pressed, and has an image that can take focus and be pressed. Only NzFloatButtonGroup can react to hover, has a link that can show content, and has a button that can show content. Not found in either: what it is for. |
 | [NzFloatButton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzfloatbutton.md) | ng-zorro-antd | Angular | 68.9 | Both can carry a label, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list item that can be pressed, and has an image that can take focus and be pressed. Only NzFloatButton has a link that can show content, and has a button that can show content. Not found in either: what it is for. |
 | [NzFloatButtonTop](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzfloatbuttontop.md) | ng-zorro-antd | Angular | 61.3 | Both can carry a label, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list item that can be pressed, and has an image that can take focus and be pressed. Only NzFloatButtonTop has a link that can show content, and has a button that can show content. Not found in either: what it is for. |

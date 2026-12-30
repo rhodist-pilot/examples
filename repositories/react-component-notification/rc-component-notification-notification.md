@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 2.1.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Notification
@@ -98,7 +98,7 @@ quadrantChart
     Notification: [0.93, 0.50] radius: 8, color: #1a7f37
     PurePanel · antd: [0.49, 0.35]
     PurePanel · antd: [0.49, 0.42]
-    AddButton: [0.48, 0.43]
+    AddButton: [0.48, 0.49]
     PinInputTest: [0.48, 0.49]
     ToggleGroupMultiTest: [0.48, 0.40]
     ToggleGroupTest: [0.48, 0.40]
@@ -112,7 +112,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [PurePanel · antd](../rhodist-pilot-ant-design/antd-components-message-purepanel-purepanel.md) | antd | React | 67.9 | Both can react to hover, and have a button that can carry a label, show content and be pressed. | Not found in either: what it is for. |
 | [PurePanel · antd](../rhodist-pilot-ant-design/antd-components-notification-purepanel-purepanel.md) | antd | React | 71.8 | Both can react to hover, and have a button that can carry a label, show content and be pressed. | Not found in either: what it is for. |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both can appear only sometimes, and have a button that can carry a label, show content and be pressed. | Only this one can react to hover. Not found in this one: what it is for. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both can appear only sometimes, and have a button that can carry a label, show content and be pressed. | Only this one can react to hover. Not found in this one: what it is for. |
 | [PinInputTest](../rhodist-pilot-bits-ui/tests-pininputtest.md) | tests | Svelte | 76.2 | Both can appear only sometimes, and have a button that can carry a label, show content and be pressed. | Only this one can react to hover. Not found in this one: what it is for. |
 | [ToggleGroupMultiTest](../rhodist-pilot-bits-ui/tests-togglegroupmultitest.md) | tests | Svelte | 70.7 | Both can appear only sometimes, and have a button that can carry a label, show content and be pressed. | Only this one can react to hover. Not found in this one: what it is for. |
 | [ToggleGroupTest](../rhodist-pilot-bits-ui/tests-togglegrouptest.md) | tests | Svelte | 70.7 | Both can appear only sometimes, and have a button that can carry a label, show content and be pressed. | Only this one can react to hover. Not found in this one: what it is for. |

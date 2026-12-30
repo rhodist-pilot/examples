@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RangeSliderImpl
@@ -76,7 +76,7 @@ quadrantChart
     RangeSliderImpl: [0.93, 0.50] radius: 8, color: #1a7f37
     Form.Item: [0.27, 0.38]
     ItemHolder: [0.27, 0.37]
-    FormItemLabel: [0.23, 0.53]
+    FormItemLabel: [0.23, 0.58]
     NzSegmented: [0.23, 0.62]
     CopyBtn: [0.22, 0.50]
     Think: [0.20, 0.49]
@@ -90,7 +90,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Form.Item](../rhodist-pilot-ant-design/antd-form-item.md) | antd | React | 60.9 | Both can take focus, carry a label and show content, and have room for content. | Only Form.Item can appear only sometimes. Not found in either: what it is for. |
 | [ItemHolder](../rhodist-pilot-ant-design/antd-itemholder.md) | antd | React | 60.5 | Both can take focus, carry a label and show content, and have room for content. | Only ItemHolder can appear only sometimes. Not found in either: what it is for. |
-| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 69.6 | Both can take focus, carry a label and show content. | Only this one has room for content. Only FormItemLabel can appear only sometimes. Not found in either: what it is for. |
+| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 73.0 | Both can take focus, carry a label and show content. | Only this one has room for content. Only FormItemLabel can appear only sometimes. Not found in either: what it is for. |
 | [NzSegmented](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzsegmented.md) | ng-zorro-antd | Angular | 75.1 | Both can take focus, carry a label and show content. | Only this one has room for content. Only NzSegmented can appear only sometimes. Not found in this one: what it is for. |
 | [CopyBtn](../rhodist-pilot-ant-design/antd-copybtn.md) | antd | React | 68.1 | Both can take focus, carry a label and show content, and have room for content. | Only CopyBtn can appear only sometimes, and has a button that can be pressed. Not found in this one: what it is for. |
 | [Think](../ant-design-x/ant-design-x-think.md) | @ant-design/x | React | 67.3 | Both can take focus, carry a label and show content, and have room for content. | Only Think can appear only sometimes, and has an image that can be pressed. Not found in either: what it is for. |

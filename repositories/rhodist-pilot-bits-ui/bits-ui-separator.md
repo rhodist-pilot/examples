@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Separator
@@ -95,8 +95,8 @@ quadrantChart
     Divider: [0.28, 0.81]
     A11yDivider: [0.26, 0.32]
     Affix: [0.22, 0.73]
-    Anchor: [0.22, 0.62]
-    CalendarHeading: [0.22, 0.50]
+    Anchor: [0.22, 0.64]
+    CalendarHeading: [0.22, 0.54]
     CommandGroup: [0.22, 0.59]
     CommandSeparator: [0.22, 0.57]
 ```
@@ -109,7 +109,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Divider](../rhodist-pilot-spark-web/spark-ui-components-divider.md) | @spark-ui/components | React | 83.9 | Both can run in a set direction and show content, and have room for content. | Only this one can be hidden and appear only sometimes. Not found in this one: what it is for. |
 | [A11yDivider](../rhodist-pilot-spark-web/spark-a11ydivider.md) | spark | React | 54.6 | Both can run in a set direction, appear only sometimes and show content. | Only this one can be hidden, and has room for content. Only A11yDivider has a separator in a region and text in a region. Not found in this one: what it is for. |
 | [Affix](../rhodist-pilot-ant-design/antd-affix.md) | antd | React | 79.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one can run in a set direction. Not found in either: what it is for. |
-| [Anchor](../rhodist-pilot-ant-design/antd-anchor.md) | antd | React | 73.0 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one can run in a set direction. Not found in either: what it is for. |
-| [CalendarHeading](bits-ui-calendarheading.md) | bits-ui | Svelte | 65.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one can run in a set direction. Not found in either: what it is for. |
+| [Anchor](../rhodist-pilot-ant-design/antd-anchor.md) | antd | React | 74.2 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one can run in a set direction. Not found in either: what it is for. |
+| [CalendarHeading](bits-ui-calendarheading.md) | bits-ui | Svelte | 68.1 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one can run in a set direction. Not found in either: what it is for. |
 | [CommandGroup](bits-ui-commandgroup.md) | bits-ui | Svelte | 70.9 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one can run in a set direction. Not found in either: what it is for. |
 | [CommandSeparator](bits-ui-commandseparator.md) | bits-ui | Svelte | 69.8 | Both can be hidden, appear only sometimes and show content, and have room for content. | Only this one can run in a set direction. Not found in either: what it is for. |

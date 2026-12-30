@@ -5,7 +5,7 @@ source: packages/webawesome/src/components/drawer/drawer.ts
 framework: Lit
 written or installed: written
 author: Web Awesome
-score: 73.76
+score: 76.93
 findings:
   - boolean input hygiene
   - changelog
@@ -17,7 +17,6 @@ findings:
   - no known vulnerabilities
   - ssr compatibility
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -27,7 +26,7 @@ very similar components:
   - WaDialog
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaDrawer
@@ -41,18 +40,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title WaDrawer
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaDrawer"]{1.0000, 1.0000, 0.9107, 0.5000, 0.7000, 0.1667, 0.9167, 0.5000, 0.0000, 0.5000, 0.6250, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["WaDrawer"]{1.0000, 1.0000, 0.9107, 0.5000, 0.7000, 0.1667, 0.9167, 0.5000, 0.5000, 0.6250, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
+Could not be checked: Internationalization.
+
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -105,20 +102,20 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     WaDrawer: [0.93, 0.50] radius: 8, color: #1a7f37
     WaDialog: [0.88, 0.50]
-    Dialog · acme/react: [0.42, 0.62]
-    Content: [0.36, 0.43]
-    Panel: [0.36, 0.48]
-    PurePanel: [0.36, 0.54]
-    Dialog · fixture/feature-react-composition: [0.35, 0.52]
-    WaPopover: [0.34, 0.48]
-    BottomSheetScaffold: [0.33, 0.64]
+    Dialog · acme/react: [0.42, 0.57]
+    Content: [0.36, 0.37]
+    Panel: [0.36, 0.43]
+    PurePanel: [0.36, 0.49]
+    Dialog · fixture/feature-react-composition: [0.35, 0.47]
+    WaPopover: [0.34, 0.43]
+    BottomSheetScaffold: [0.33, 0.59]
 ```
 
 The most similar is WaDialog. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [WaDialog](awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 73.7 | Both are dialogs. Both can be hidden, have a dialog that can be pressed and carry a label, and have a heading that can show content. | — |
+| [WaDialog](awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 76.8 | Both are dialogs. Both can be hidden, have a dialog that can be pressed and carry a label, and have a heading that can show content. | — |
 | [Dialog · @acme/react](../rhodist-pilot-acme-design-system/acme-react-dialog.md) | @acme/react | React | 81.1 | Both are dialogs. Both can be hidden and be pressed, have a dialog that can carry a label, and have a heading that can show content. | Only this one has a dialog that can be pressed, and has room for content in a heading. Only Dialog · @acme/react has a dialog that can respond to keys, has a button that can show that it is busy, and has text that can be hidden. |
 | [Content](../react-component-dialog/rc-component-dialog-content.md) | @rc-component/dialog | React | 69.3 | Both are dialogs. Both have a dialog that can be pressed and carry a label, and have room for content in a dialog. | Only this one can be hidden, has a heading that can show content, and has a heading in a dialog. Only Content has a dialog that can react to focus, take focus and hold focus until dismissed. |
 | [Panel](../react-component-dialog/rc-component-dialog-panel.md) | @rc-component/dialog | React | 72.7 | Both are dialogs. Both have a dialog that can be pressed and carry a label, and have room for content in a dialog. | Only this one can be hidden, has a heading that can show content, and has a heading in a dialog. Only Panel has a dialog that can react to focus, take focus and hold focus until dismissed. |
@@ -126,3 +123,7 @@ The most similar is WaDialog. Further right is more similar; higher scores more 
 | [Dialog · @fixture/feature-react-composition](../rhodist-pilot-known-components/fixture-feature-react-composition-dialog.md) | @fixture/feature-react-composition | React | 75.1 | Both are dialogs. Both can be pressed, have a heading that can show content, and have a heading in a dialog and room for content in a dialog. | Only this one can be hidden, and has a dialog that can be pressed and carry a label. Only Dialog · @fixture/feature-react-composition has a dialog that can hold focus until dismissed, and has a button that can show content and be pressed. |
 | [WaPopover](awesome-me-webawesome-wapopover.md) | @awesome.me/webawesome | Lit | 72.7 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only this one can be hidden and appear only sometimes, and has a dialog that can carry a label. |
 | [BottomSheetScaffold](../rhodist-pilot-spark-android/spark-bottomsheetscaffold.md) | spark | Jetpack Compose | 82.1 | Both are dialogs. Both can carry a label and appear only sometimes, and have room for content in a dialog and a dialog. | Only this one can be hidden, has a dialog that can be pressed, and has a heading that can show content. Only BottomSheetScaffold has a dialog that can show content. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

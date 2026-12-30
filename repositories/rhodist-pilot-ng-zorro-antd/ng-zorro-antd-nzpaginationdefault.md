@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzPaginationDefault
@@ -126,7 +126,7 @@ quadrantChart
     NzPaginationSimple: [0.41, 0.58]
     Paragraph: [0.34, 0.58]
     List.Item: [0.32, 0.60]
-    NzTimeline: [0.31, 0.53]
+    NzTimeline: [0.31, 0.56]
     NzTabNavOperation: [0.31, 0.63]
     NzCronExpressionPreview: [0.30, 0.50]
 ```
@@ -140,6 +140,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) | ng-zorro-antd | Angular | 71.6 | Both are lists. Both can appear only sometimes, have a list item that can be disabled and show content, and have a list item in a list. | Only NzPaginationSimple has a list item that can carry a label and be pressed, and has a text field that can respond to keys. |
 | [Paragraph](../rhodist-pilot-ant-design/antd-paragraph.md) | antd | React | 71.7 | Both are lists. Both can appear only sometimes, and have a list item in a list and a list. | Only this one has a list item that can be disabled and show content. |
 | [List.Item](../rhodist-pilot-ant-design/antd-list-item.md) | antd | React | 73.0 | Both can appear only sometimes, have a list item that can show content, and have a list item in a list and a list. | Only this one has a list item that can be disabled. Only List.Item has text in a list item and room for content. Not found in List.Item: what it is for. |
-| [NzTimeline](ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 68.6 | Both are lists. Both can appear only sometimes and show content, and have a list item in a list and a list. | Only this one has a list item that can be disabled and show content. Only NzTimeline has a list that can show content, and has room for content. |
+| [NzTimeline](ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 70.5 | Both are lists. Both can appear only sometimes and show content, and have a list item in a list and a list. | Only this one has a list item that can be disabled and show content. Only NzTimeline has a list that can show content, and has room for content. |
 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) | ng-zorro-antd | Angular | 74.8 | Both are lists. Both can appear only sometimes, have a list item that can show content, and have a list item in a list and a list. | Only this one has a list item that can be disabled. Only NzTabNavOperation has a button that can be hidden and react to hover, and has a list item that can be pressed. |
 | [NzCronExpressionPreview](ng-zorro-antd-nzcronexpressionpreview.md) | ng-zorro-antd | Angular | 67.3 | Both can appear only sometimes, have a list item that can show content, and have a list item in a list and a list. | Only this one has a list item that can be disabled. Only NzCronExpressionPreview can be pressed. Not found in NzCronExpressionPreview: what it is for. |

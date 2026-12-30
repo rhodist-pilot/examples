@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RatingDisplay.Count
@@ -101,7 +101,7 @@ quadrantChart
     RatingDisplay.Count: [0.93, 0.50] radius: 8, color: #1a7f37
     Divider.Content: [0.72, 0.54]
     RatingDisplay.Value: [0.72, 0.54]
-    SelectValue: [0.70, 0.22]
+    SelectValue: [0.70, 0.27]
     Checkbox: [0.69, 0.56]
     Code: [0.69, 0.34]
     Dropdown.Value: [0.69, 0.53]
@@ -115,7 +115,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Divider.Content](spark-ui-components-divider-content.md) | @spark-ui/components | React | 80.1 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | — |
 | [RatingDisplay.Value](spark-ui-components-ratingdisplay-value.md) | @spark-ui/components | React | 79.8 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | — |
-| [SelectValue](../rhodist-pilot-bits-ui/bits-ui-selectvalue.md) | bits-ui | Svelte | 60.9 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only SelectValue has room for content. |
+| [SelectValue](../rhodist-pilot-bits-ui/bits-ui-selectvalue.md) | bits-ui | Svelte | 63.8 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only SelectValue has room for content. |
 | [Checkbox](spark-ui-components-checkbox.md) | @spark-ui/components | React | 81.2 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | — |
 | [Code](../rhodist-pilot-naive-ui/naive-ui-code.md) | naive-ui | Vue | 68.1 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | — |
 | [Dropdown.Value](spark-ui-components-dropdown-value.md) | @spark-ui/components | React | 79.3 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | — |

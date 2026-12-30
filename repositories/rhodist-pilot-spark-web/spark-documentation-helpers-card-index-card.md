@@ -24,7 +24,7 @@ very similar components:
   - Menu.LinkItem
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Card
@@ -99,7 +99,7 @@ quadrantChart
     SidebarNavItems: [0.55, 0.45]
     NzAnchorLink: [0.54, 0.64]
     FooterItem: [0.53, 0.52]
-    CopyPageDropdown: [0.52, 0.41]
+    CopyPageDropdown: [0.52, 0.46]
 ```
 
 The most similar is Menu.LinkItem. Further right is more similar; higher scores more than this component.
@@ -113,4 +113,4 @@ The most similar is Menu.LinkItem. Further right is more similar; higher scores 
 | [SidebarNavItems](../rhodist-pilot-bits-ui/docs-sidebarnavitems.md) | docs | Svelte | 64.1 | Both have a link that can open somewhere else and go somewhere, have text that can show content, and have text in a link. | Only this one has a separator in a link and room for content in a link. Only SidebarNavItems has a link that can show content, and has text. Not found in SidebarNavItems: what it is for. |
 | [NzAnchorLink](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzanchorlink.md) | ng-zorro-antd | Angular | 75.3 | Both are links. Both have a link that can open somewhere else and go somewhere, have text that can show content, and have text in a link. | Only this one has a separator in a link and room for content in a link. Only NzAnchorLink has a link that can carry a label, be pressed and show content. |
 | [FooterItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-footeritem.md) | ng-zorro-antd | Angular | 68.2 | Both have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a separator in a link, room for content in a link and text in a link. Only FooterItem has a link that can show content, and has text and room for content. Not found in FooterItem: what it is for. |
-| [CopyPageDropdown](../rhodist-pilot-bits-ui/docs-copypagedropdown.md) | docs | Svelte | 61.6 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only this one has text that can show content, and has a separator in a link and room for content in a link. Not found in CopyPageDropdown: what it is for. |
+| [CopyPageDropdown](../rhodist-pilot-bits-ui/docs-copypagedropdown.md) | docs | Svelte | 64.4 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only this one has text that can show content, and has a separator in a link and room for content in a link. Not found in CopyPageDropdown: what it is for. |

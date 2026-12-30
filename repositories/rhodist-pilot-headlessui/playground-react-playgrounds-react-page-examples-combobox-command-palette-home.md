@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Home
@@ -145,7 +145,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-combobox-combobox-countries-home.md) | playground-react | React | 43.3 | Both can be read-only, appear elsewhere on the page, hold a value and change a value. | Only this one has an image that can show an image or media. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-react-page-examples-combobox-combobox-open-on-focus-1c87aa2d-home.md) | playground-react | React | 43.3 | Both can be read-only, appear elsewhere on the page, hold a value and change a value. | Only this one has an image that can show an image or media. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-page-examples-combobox-combobox-with-pure-tailwind-7d0de562-home.md) | playground-react | React | 43.3 | Both can be read-only, appear elsewhere on the page, hold a value and change a value. | Only this one has an image that can show an image or media. Not found in either: what it is for. |
-| [Home · playground-react](playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.7 | Both can be read-only, appear elsewhere on the page, hold a value and change a value. | Only this one has an image that can show an image or media. Only Home · playground-react has an option in a combo box and a combo box in text. Not found in this one: what it is for. |
+| [Home · playground-react](playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.8 | Both can be read-only, appear elsewhere on the page, hold a value and change a value. | Only this one has an image that can show an image or media. Only Home · playground-react has an option in a combo box and a combo box in text. Not found in this one: what it is for. |
 | [Home · playground-react](playground-react-combobox-combobox-virtual-with-empty-states-460d9d65-home.md) | playground-react | React | 50.6 | Both can be read-only, appear elsewhere on the page, hold a value and change a value. | Only this one has an image that can show an image or media. Only Home · playground-react has a button that can show content and be pressed. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md) | playground-react | React | 52.2 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only this one can hold a value and change a value, and has an image that can show an image or media. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) | playground-react | React | 52.2 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only this one can hold a value and change a value, and has an image that can show an image or media. Not found in either: what it is for. |

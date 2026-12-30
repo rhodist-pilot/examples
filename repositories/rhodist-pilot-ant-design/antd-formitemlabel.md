@@ -5,7 +5,7 @@ source: components/form/FormItemLabel.tsx
 framework: React
 written or installed: written
 owner: none
-score: 69.6
+score: 72.96
 findings:
   - component description
   - edge case coverage
@@ -18,13 +18,12 @@ findings:
   - null tolerance
   - simple functions
   - style overrides
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FormItemLabel
@@ -38,20 +37,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title FormItemLabel
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["FormItemLabel"]{1.0000, 0.5714, 0.2143, 0.9200, 0.5000, 0.7542, 1.0000, 0.0000, 0.2500, 0.6250, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["FormItemLabel"]{1.0000, 0.5714, 0.2143, 0.9200, 0.5000, 0.7542, 1.0000, 0.2500, 0.6250, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility.
+Does not apply to this component: Accessibility. Could not be checked: Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -112,14 +107,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FormItemLabel: [0.93, 0.50] radius: 8, color: #1a7f37
-    Form.Item: [0.68, 0.35]
-    ItemHolder: [0.68, 0.35]
-    Badge: [0.47, 0.66]
-    ComboboxInternalDismissButton: [0.46, 0.70]
-    PriceTag: [0.43, 0.54]
-    ScrollNumber: [0.43, 0.59]
-    ComboboxPopup: [0.39, 0.51]
-    CartBadge: [0.35, 0.43]
+    Form.Item: [0.68, 0.30]
+    ItemHolder: [0.68, 0.29]
+    Badge: [0.47, 0.60]
+    ComboboxInternalDismissButton: [0.46, 0.65]
+    PriceTag: [0.43, 0.49]
+    ScrollNumber: [0.43, 0.54]
+    ComboboxPopup: [0.39, 0.45]
+    CartBadge: [0.35, 0.37]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -137,4 +132,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

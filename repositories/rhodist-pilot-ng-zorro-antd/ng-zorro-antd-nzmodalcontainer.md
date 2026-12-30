@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzModalContainer
@@ -96,8 +96,8 @@ quadrantChart
     Content: [0.38, 0.39]
     Panel: [0.38, 0.44]
     PurePanel: [0.38, 0.50]
-    WaDialog: [0.32, 0.46]
-    WaDrawer: [0.32, 0.46]
+    WaDialog: [0.32, 0.51]
+    WaDrawer: [0.32, 0.51]
     Drawer: [0.32, 0.33]
     ColorSelector: [0.30, 0.24]
 ```
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Content](../react-component-dialog/rc-component-dialog-content.md) | @rc-component/dialog | React | 69.3 | Both are dialogs. Both have a dialog that can take focus and be pressed, and have a button that can be pressed. | Only this one can appear elsewhere on the page, and has a button in a document and a document in a dialog. Only Content has a dialog that can react to focus, hold focus until dismissed and carry a label. |
 | [Panel](../react-component-dialog/rc-component-dialog-panel.md) | @rc-component/dialog | React | 72.7 | Both are dialogs. Both have a dialog that can take focus and be pressed, and have a button that can be pressed. | Only this one can appear elsewhere on the page, and has a button in a document and a document in a dialog. Only Panel has a dialog that can react to focus, hold focus until dismissed and carry a label. |
 | [PurePanel](../rhodist-pilot-ant-design/antd-components-modal-purepanel-purepanel.md) | antd | React | 76.1 | Both are dialogs. Both have a dialog that can take focus and be pressed, and have a button that can be pressed. | Only this one can appear elsewhere on the page, and has a button in a document and a document in a dialog. Only PurePanel has a dialog that can react to focus, hold focus until dismissed and carry a label. |
-| [WaDialog](../rhodist-pilot-webawesome/awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 73.7 | Both are dialogs. Both can appear only sometimes and show content, and have a dialog that can be pressed. | Only this one can appear elsewhere on the page, has a dialog that can take focus, and has a button that can be pressed. Only WaDialog can be hidden, has a dialog that can carry a label, and has a heading that can show content. |
-| [WaDrawer](../rhodist-pilot-webawesome/awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 73.8 | Both are dialogs. Both can appear only sometimes and show content, and have a dialog that can be pressed. | Only this one can appear elsewhere on the page, has a dialog that can take focus, and has a button that can be pressed. Only WaDrawer can be hidden, has a dialog that can carry a label, and has a heading that can show content. |
+| [WaDialog](../rhodist-pilot-webawesome/awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 76.8 | Both are dialogs. Both can appear only sometimes and show content, and have a dialog that can be pressed. | Only this one can appear elsewhere on the page, has a dialog that can take focus, and has a button that can be pressed. Only WaDialog can be hidden, has a dialog that can carry a label, and has a heading that can show content. |
+| [WaDrawer](../rhodist-pilot-webawesome/awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 76.9 | Both are dialogs. Both can appear only sometimes and show content, and have a dialog that can be pressed. | Only this one can appear elsewhere on the page, has a dialog that can take focus, and has a button that can be pressed. Only WaDrawer can be hidden, has a dialog that can carry a label, and has a heading that can show content. |
 | [Drawer](../rhodist-pilot-naive-ui/naive-ui-drawer.md) | naive-ui | Vue | 65.7 | Both are dialogs. Both can appear elsewhere on the page, take focus and be pressed, and have a dialog. | Only Drawer can scroll and react to focus, and has a dialog that can hold focus until dismissed. |
 | [ColorSelector](../rhodist-pilot-spark-android/spark-catalog-colorselector.md) | spark-catalog | Jetpack Compose | 60.3 | Both are dialogs. Both can appear elsewhere on the page, be pressed and appear only sometimes, and have a dialog. | Only this one has a dialog that can take focus, and has a button in a document and a document in a dialog. Only ColorSelector has a navigation that can show content, has a region that can show content, and has text that can show content. |

@@ -5,7 +5,7 @@ source: packages/components/src/input-otp/InputOTPSlot.tsx
 framework: React
 written or installed: written
 owner: none
-score: 74.03
+score: 77.22
 findings:
   - component description
   - composed content
@@ -17,13 +17,12 @@ findings:
   - null tolerance
   - simple functions
   - small dependency tree
-  - translatable text
   - tree shakability
   - visual regression baseline
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # InputOTP.Slot
@@ -37,18 +36,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title InputOTP.Slot
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["InputOTP.Slot"]{1.0000, 1.0000, 0.6000, 0.6875, 0.7400, 0.1667, 0.9750, 0.8819, 0.0000, 0.0000, 0.7500, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["InputOTP.Slot"]{1.0000, 1.0000, 0.6000, 0.6875, 0.7400, 0.1667, 0.9750, 0.8819, 0.0000, 0.7500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
+Could not be checked: Internationalization.
+
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -107,14 +104,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     InputOTP.Slot: [0.93, 0.50] radius: 8, color: #1a7f37
-    CssVarsDetailsMobile: [0.65, 0.34]
-    EllipsisMeasure: [0.65, 0.22]
-    WaNumberTicker: [0.65, 0.53]
-    ComboboxItemIndicator: [0.64, 0.60]
-    SegmentedControl.Indicator: [0.64, 0.59]
-    SelectItemIndicator: [0.64, 0.60]
-    WaCounter: [0.62, 0.57]
-    CssVarsTable: [0.61, 0.26]
+    CssVarsDetailsMobile: [0.65, 0.29]
+    EllipsisMeasure: [0.65, 0.17]
+    WaNumberTicker: [0.65, 0.48]
+    ComboboxItemIndicator: [0.64, 0.55]
+    SegmentedControl.Indicator: [0.64, 0.54]
+    SelectItemIndicator: [0.64, 0.55]
+    WaCounter: [0.62, 0.52]
+    CssVarsTable: [0.61, 0.21]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -129,3 +126,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SelectItemIndicator](../mui-base-ui/base-ui-react-selectitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for. Not found in SelectItemIndicator: what it is for and what it is made of. |
 | [WaCounter](../rhodist-pilot-webawesome/awesome-me-webawesome-wacounter.md) | @awesome.me/webawesome | Lit | 78.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Only WaCounter has room for content. Not found in this one: what it is for. |
 | [CssVarsTable](../rhodist-pilot-bits-ui/docs-cssvarstable.md) | docs | Svelte | 59.8 | Both can appear only sometimes, and have text that can be hidden and show content. | Only CssVarsTable has room for content in text. Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

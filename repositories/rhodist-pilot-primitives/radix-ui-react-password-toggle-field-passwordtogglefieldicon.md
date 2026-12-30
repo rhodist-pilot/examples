@@ -5,7 +5,7 @@ source: packages/react/password-toggle-field/src/password-toggle-field.tsx
 framework: React
 written or installed: written
 owner: none
-score: 69.23
+score: 72.31
 findings:
   - component description
   - edge case coverage
@@ -21,13 +21,12 @@ findings:
   - small files
   - ssr compatibility
   - state coverage
-  - translatable text
   - usage examples
   - visual regression baseline
 very similar components: none
 component version: 0.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PasswordToggleFieldIcon
@@ -41,20 +40,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title PasswordToggleFieldIcon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["PasswordToggleFieldIcon"]{1.0000, 1.0000, 0.7222, 0.1429, 0.7000, 0.5715, 0.7867, 1.0000, 0.0000, 0.0000, 0.6250, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["PasswordToggleFieldIcon"]{1.0000, 1.0000, 0.7222, 0.1429, 0.7000, 0.5715, 0.7867, 1.0000, 0.0000, 0.6250, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Versioning & Stability.
+Does not apply to this component: Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -112,14 +107,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PasswordToggleFieldIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    CloseIcon: [0.49, 0.63]
-    AcademicCapIcon · heroicons/react: [0.41, 0.74]
-    AcademicCapIcon · heroicons/react: [0.41, 0.74]
-    AdjustmentsIcon · heroicons/react: [0.41, 0.74]
-    AdjustmentsIcon · heroicons/react: [0.41, 0.74]
-    AnnotationIcon · heroicons/react: [0.41, 0.74]
-    AnnotationIcon · heroicons/react: [0.41, 0.74]
-    ArchiveIcon: [0.41, 0.74]
+    CloseIcon: [0.49, 0.58]
+    AcademicCapIcon · heroicons/react: [0.41, 0.69]
+    AcademicCapIcon · heroicons/react: [0.41, 0.69]
+    AdjustmentsIcon · heroicons/react: [0.41, 0.69]
+    AdjustmentsIcon · heroicons/react: [0.41, 0.69]
+    AnnotationIcon · heroicons/react: [0.41, 0.69]
+    AnnotationIcon · heroicons/react: [0.41, 0.69]
+    ArchiveIcon: [0.41, 0.69]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -134,3 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AnnotationIcon · @heroicons/react](../tailwindlabs-heroicons/heroicons-react-outline-esm-annotationicon-annotationicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden. | Only this one has an icon that can show content. Only AnnotationIcon · @heroicons/react has an icon that can draw a picture. Not found in either: what it is for and what it is made of. |
 | [AnnotationIcon · @heroicons/react](../tailwindlabs-heroicons/heroicons-react-solid-esm-annotationicon-annotationicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden. | Only this one has an icon that can show content. Only AnnotationIcon · @heroicons/react has an icon that can draw a picture. Not found in either: what it is for and what it is made of. |
 | [ArchiveIcon](../tailwindlabs-heroicons/heroicons-react-outline-esm-archiveicon-archiveicon.md) | @heroicons/react | React | 83.7 | Both have an icon that can be hidden. | Only this one has an icon that can show content. Only ArchiveIcon has an icon that can draw a picture. Not found in either: what it is for and what it is made of. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

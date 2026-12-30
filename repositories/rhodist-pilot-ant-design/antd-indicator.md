@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Indicator
@@ -100,7 +100,7 @@ quadrantChart
     Spin: [0.53, 0.91]
     Table: [0.53, 0.68]
     Mentions: [0.52, 0.76]
-    List: [0.42, 0.82]
+    List: [0.42, 0.83]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Spin](antd-spin.md) | antd | React | 85.6 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only Spin can show that it is busy, announce changes and show content. Not found in either: what it is for. |
 | [Table](antd-table.md) | antd | React | 71.7 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only Table can show that it is busy, announce changes and show content. Not found in either: what it is for. |
 | [Mentions](antd-mentions.md) | antd | React | 76.4 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only Mentions can show that it is busy and announce changes, and has room for content. Not found in either: what it is for. |
-| [List](antd-list.md) | antd | React | 80.3 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only List can show that it is busy and announce changes, and has an image that can show an image or media. Not found in either: what it is for. |
+| [List](antd-list.md) | antd | React | 81.1 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only List can show that it is busy and announce changes, and has an image that can show an image or media. Not found in either: what it is for. |
 
 ## What could not be checked
 

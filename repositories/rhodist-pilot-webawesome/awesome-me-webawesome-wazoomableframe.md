@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaZoomableFrame
@@ -104,7 +104,7 @@ quadrantChart
     WaZoomableFrame: [0.93, 0.50] radius: 8, color: #1a7f37
     SparkUITab: [0.35, 0.72]
     SparkUIXXX: [0.35, 0.71]
-    CalendarDay: [0.35, 0.28]
+    CalendarDay: [0.35, 0.32]
     CalendarNextButton: [0.35, 0.35]
     CalendarPrevButton: [0.35, 0.35]
     IconButton: [0.33, 0.28]
@@ -118,7 +118,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SparkUITab](../rhodist-pilot-spark-ios/spark-sparkuitab.md) | Spark | UIKit | 88.4 | Both can show an image or media, and have a button that can carry a label, be disabled and show content. | Only this one can load something and work in a form, and has text that can show content. Only SparkUITab can be hidden, and has a scrolling area in a button. Not found in this one: what it is for. |
 | [SparkUIXXX](../rhodist-pilot-spark-ios/spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) | Spark | UIKit | 88.3 | Both can show an image or media, and have a button that can carry a label, be disabled and show content. | Only this one can load something and work in a form, and has text that can show content. Only SparkUIXXX can be hidden, and has a scrolling area in a button. Not found in this one: what it is for. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can load something, work in a form and show an image or media. Only CalendarDay has a button that can take focus. Not found in this one: what it is for. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can load something, work in a form and show an image or media. Only CalendarDay has a button that can take focus. Not found in this one: what it is for. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can load something, work in a form and show an image or media. Only CalendarNextButton has a button that can take focus. Not found in this one: what it is for. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can load something, work in a form and show an image or media. Only CalendarPrevButton has a button that can take focus. Not found in this one: what it is for. |
 | [IconButton](../rhodist-pilot-acme-design-system/acme-react-iconbutton.md) | @acme/react | React | 62.0 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can load something, work in a form and show an image or media. Not found in this one: what it is for. |

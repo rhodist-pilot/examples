@@ -5,7 +5,7 @@ source: components/typography/Editable.tsx
 framework: React
 written or installed: written
 owner: none
-score: 73.89
+score: 76.97
 findings:
   - component description
   - controlled uncontrolled support
@@ -19,7 +19,6 @@ findings:
   - input naming
   - null tolerance
   - simple functions
-  - translatable text
   - usage examples
   - usage guidance
   - visual regression baseline
@@ -28,7 +27,7 @@ very similar components:
   - TextArea
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Editable
@@ -42,18 +41,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title Editable
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Editable"]{1.0000, 1.0000, 0.4847, 0.2143, 0.8000, 0.5000, 0.8917, 1.0000, 0.0000, 0.3333, 1.0000, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["Editable"]{1.0000, 1.0000, 0.4847, 0.2143, 0.8000, 0.5000, 0.8917, 1.0000, 0.3333, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
+Could not be checked: Internationalization.
+
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -114,14 +111,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Editable: [0.93, 0.50] radius: 8, color: #1a7f37
-    Input.TextArea: [0.84, 0.51]
-    TextArea: [0.84, 0.54]
-    Base: [0.70, 0.39]
-    Typography.Paragraph: [0.70, 0.53]
-    Typography.Text: [0.70, 0.53]
-    Typography.Title: [0.70, 0.53]
-    Mentions: [0.67, 0.46]
-    Input: [0.58, 0.53]
+    Input.TextArea: [0.84, 0.46]
+    TextArea: [0.84, 0.48]
+    Base: [0.70, 0.34]
+    Typography.Paragraph: [0.70, 0.48]
+    Typography.Text: [0.70, 0.48]
+    Typography.Title: [0.70, 0.48]
+    Mentions: [0.67, 0.41]
+    Input: [0.58, 0.48]
 ```
 
 The most similar is Input.TextArea. Further right is more similar; higher scores more than this component.
@@ -140,4 +137,5 @@ The most similar is Input.TextArea. Further right is more similar; higher scores
 ## What could not be checked
 
 - **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

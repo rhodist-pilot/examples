@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 2.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Alert
@@ -65,9 +65,9 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Alert · fixture/feature-vue-jsx: [0.93, 0.50] radius: 8, color: #1a7f37
     Chip: [0.41, 0.37]
-    Alert · antd: [0.37, 0.41]
+    Alert · antd: [0.37, 0.42]
     Alert.ErrorBoundary: [0.37, 0.03]
-    PaginationPage: [0.32, 0.16]
+    PaginationPage: [0.32, 0.21]
     ColorPicker: [0.32, 0.39]
     ColorTrigger: [0.30, 0.08]
     SelectDemoCustomValue: [0.30, 0.03]
@@ -79,9 +79,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Chip](fixture-feature-npm-peers-chip.md) | @fixture/feature-npm-peers | React | 80.5 | Both have a button that can respond to keys, carry a label and be pressed, and have text that can show content. | This one is an alert and Chip is text. Only this one has an alert that can announce changes, and has a button in an alert and text in an alert. Only Chip has a button in text. |
-| [Alert · antd](../rhodist-pilot-ant-design/antd-alert.md) | antd | React | 82.6 | Both are alerts. Both have a button that can be pressed, have text that can show content, and have a button in an alert and text in an alert. | Only this one has an alert that can announce changes, and has a button that can respond to keys and carry a label. Only Alert · antd has an alert that can react to hover and be pressed, and has a button that can be disabled. |
+| [Alert · antd](../rhodist-pilot-ant-design/antd-alert.md) | antd | React | 83.4 | Both are alerts. Both have a button that can be pressed, have text that can show content, and have a button in an alert and text in an alert. | Only this one has an alert that can announce changes, and has a button that can respond to keys and carry a label. Only Alert · antd has an alert that can react to hover and be pressed, and has a button that can be disabled. |
 | [Alert.ErrorBoundary](../rhodist-pilot-ant-design/antd-alert-errorboundary.md) | antd | React | 60.1 | Both are alerts. Both have a button that can be pressed, have text that can show content, and have a button in an alert and text in an alert. | Only this one has an alert that can announce changes, and has a button that can respond to keys and carry a label. Only Alert.ErrorBoundary has an alert that can react to hover and be pressed, and has a button that can be disabled. |
-| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both can appear only sometimes, and have a button that can respond to keys, carry a label and be pressed. | This one is an alert and PaginationPage is a button. Only this one has an alert that can announce changes, has text that can show content, and has a button in an alert. Only PaginationPage has a button that can show content, and has room for content in a button and room for content. |
+| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 70.8 | Both can appear only sometimes, and have a button that can respond to keys, carry a label and be pressed. | This one is an alert and PaginationPage is a button. Only this one has an alert that can announce changes, has text that can show content, and has a button in an alert. Only PaginationPage has a button that can show content, and has room for content in a button and room for content. |
 | [ColorPicker](../rhodist-pilot-ant-design/antd-colorpicker.md) | antd | React | 81.6 | Both have a button that can respond to keys, carry a label and be pressed, and have text that can show content. | Only this one has an alert that can announce changes, and has a button in an alert and text in an alert. Only ColorPicker has a button that can take focus and be disabled. Not found in ColorPicker: what it is for. |
 | [ColorTrigger](../rhodist-pilot-ant-design/antd-colortrigger.md) | antd | React | 63.1 | Both have a button that can respond to keys, carry a label and be pressed, and have text that can show content. | Only this one has an alert that can announce changes, and has a button in an alert and text in an alert. Only ColorTrigger has a button that can take focus and be disabled. Not found in ColorTrigger: what it is for. |
 | [SelectDemoCustomValue](../rhodist-pilot-bits-ui/docs-selectdemocustomvalue.md) | docs | Svelte | 59.5 | Both have a button that can respond to keys, carry a label and be pressed, and have text that can show content. | Only this one has an alert that can announce changes, and has a button in an alert and text in an alert. Only SelectDemoCustomValue has a button that can take focus and be disabled. Not found in SelectDemoCustomValue: what it is for. |

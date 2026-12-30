@@ -33,7 +33,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTable
@@ -129,7 +129,7 @@ quadrantChart
     NzTimePicker: [0.25, 0.63]
     NzCronExpression: [0.23, 0.58]
     NzPaginationItem: [0.23, 0.74]
-    NzTransferList: [0.22, 0.63]
+    NzTransferList: [0.22, 0.64]
     ListBody: [0.20, 0.70]
     NzSelectTopControl: [0.20, 0.57]
 ```
@@ -143,6 +143,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) | ng-zorro-antd | Angular | 71.1 | Both have a list item that can be pressed, and have a text field that can respond to keys, be disabled and hold a value. | Only this one can scroll, and has a list item that can be disabled and carry a label. Only NzTimePicker has a text field that can suggest entries, react to focus and be read-only. Not found in this one: what it is for. |
 | [NzCronExpression](ng-zorro-antd-nzcronexpression.md) | ng-zorro-antd | Angular | 68.2 | Both can be pressed, have a list item that can show content, and have a text field that can be disabled and hold a value. | Only this one has a list item that can be disabled and carry a label, and has a row group that can show content. Only NzCronExpression has a text field that can work in a form, react to focus and change a value. Not found in either: what it is for. |
 | [NzPaginationItem](ng-zorro-antd-nzpaginationitem.md) | ng-zorro-antd | Angular | 77.8 | Both can be disabled, and have a list item that can carry a label, be pressed and show content. | Only this one has a list item that can be disabled, has a row group that can show content, and has a text field that can respond to keys. Only NzPaginationItem has a button that can carry a label and be disabled, and has a button in a list item. Not found in this one: what it is for. |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both have a list item that can be pressed and show content, and have a text field that can be disabled and hold a value. | Only this one has a list item that can be disabled and carry a label, and has a row group that can show content. Only NzTransferList has a text field that can show a hint and change a value, and has a button that can take focus. Not found in this one: what it is for. |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both have a list item that can be pressed and show content, and have a text field that can be disabled and hold a value. | Only this one has a list item that can be disabled and carry a label, and has a row group that can show content. Only NzTransferList has a text field that can show a hint and change a value, and has a button that can take focus. Not found in this one: what it is for. |
 | [ListBody](../rhodist-pilot-ant-design/antd-listbody.md) | antd | React | 75.5 | Both can scroll, be disabled and be pressed, and have a list item that can carry a label. | Only this one has a list item that can be disabled and be pressed, and has a text field that can respond to keys. Only ListBody has text that can react to hover and be pressed, and has a button that can carry a label. Not found in this one: what it is for. |
 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) | ng-zorro-antd | Angular | 67.6 | Both can respond to keys and carry a label, and have a text field that can be disabled and hold a value. | Only this one has a list item that can be disabled and show content, and has a row group that can show content. Only NzSelectTopControl has a text field that can suggest entries, take focus when shown and change a value. Not found in either: what it is for. |

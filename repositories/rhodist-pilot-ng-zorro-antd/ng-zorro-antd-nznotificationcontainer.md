@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzNotificationContainer
@@ -108,7 +108,7 @@ quadrantChart
     App: [0.29, 0.32]
     Checkbox: [0.29, 0.73]
     Group: [0.29, 0.66]
-    Transfer.List: [0.29, 0.65]
+    Transfer.List: [0.29, 0.66]
     NzAlert: [0.27, 0.77]
     NzInputWrapper: [0.27, 0.65]
 ```
@@ -122,6 +122,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only this one can take focus. Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only this one can take focus. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only this one can take focus. Not found in either: what it is for. |
-| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only this one can take focus. Not found in either: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 75.5 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only this one can take focus. Not found in either: what it is for. |
 | [NzAlert](ng-zorro-antd-nzalert.md) | ng-zorro-antd | Angular | 82.3 | Both can take focus, be pressed and appear only sometimes, and have text that can show content. | Only this one can react to hover. Not found in either: what it is for. |
 | [NzInputWrapper](ng-zorro-antd-nzinputwrapper.md) | ng-zorro-antd | Angular | 75.1 | Both can take focus, be pressed and appear only sometimes, and have text that can show content. | Only this one can react to hover. Not found in either: what it is for. |

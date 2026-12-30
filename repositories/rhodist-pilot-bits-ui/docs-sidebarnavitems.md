@@ -20,14 +20,13 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
   - validated urls
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SidebarNavItems
@@ -64,7 +63,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -138,3 +136,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Footer](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-footer.md) | ng-zorro-antd | Angular | 66.8 | Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | Only this one has a link and text. Only Footer can carry a label, and has text in a region. Not found in this one: what it is for. |
 | [SidebarNav](docs-sidebarnav.md) | docs | Svelte | 60.7 | Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | Only this one has a link and text. Only SidebarNav has a heading that can show content, and has a heading in a navigation and a link in a navigation. Not found in this one: what it is for. |
 | [NzAnchorLink](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzanchorlink.md) | ng-zorro-antd | Angular | 75.3 | Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | Only this one has text. Only NzAnchorLink has a link that can carry a label and be pressed, and has room for content. Not found in this one: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

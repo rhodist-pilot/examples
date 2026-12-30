@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Table
@@ -105,7 +105,7 @@ quadrantChart
     Spin: [0.63, 0.73]
     Indicator: [0.53, 0.32]
     Looper: [0.53, 0.31]
-    List: [0.52, 0.64]
+    List: [0.52, 0.66]
     Progress: [0.51, 0.43]
     ProgressIcon: [0.42, 0.63]
 ```
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Spin](antd-spin.md) | antd | React | 85.6 | Both can show that it is busy, and have a progress bar that can draw a picture, keep a value within limits and hold a value. | Not found in either: what it is for. |
 | [Indicator](antd-indicator.md) | antd | React | 61.0 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only this one can show that it is busy, announce changes and show content. Not found in either: what it is for. |
 | [Looper](antd-looper.md) | antd | React | 60.2 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only this one can show that it is busy, announce changes and show content. Not found in either: what it is for. |
-| [List](antd-list.md) | antd | React | 80.3 | Both can show that it is busy, and have a progress bar that can draw a picture, keep a value within limits and hold a value. | Only List has an image that can show an image or media and carry a label. Not found in either: what it is for. |
+| [List](antd-list.md) | antd | React | 81.1 | Both can show that it is busy, and have a progress bar that can draw a picture, keep a value within limits and hold a value. | Only List has an image that can show an image or media and carry a label. Not found in either: what it is for. |
 | [Progress](antd-components-spin-indicator-progress-progress.md) | antd | React | 67.3 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value, and have a progress bar in text. | Only this one can show that it is busy and announce changes. Not found in this one: what it is for. |
 | [ProgressIcon](antd-progressicon.md) | antd | React | 79.2 | Both have a progress bar that can draw a picture, keep a value within limits and hold a value. | Only this one can show that it is busy and announce changes, and has a progress bar in text. Not found in this one: what it is for. |
 

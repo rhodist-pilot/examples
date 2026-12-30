@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AccordionDemoSingle
@@ -90,9 +90,9 @@ quadrantChart
     AccordionDemoMultiple: [0.50, 0.50]
     ContextMenuDemoNested: [0.47, 0.46]
     DropdownMenuDemoNested: [0.47, 0.46]
-    CheckboxDemoCustom: [0.45, 0.52]
+    CheckboxDemoCustom: [0.45, 0.57]
     SelectDemoCustomAnchor: [0.45, 0.45]
-    SwitchDemoCustom: [0.45, 0.53]
+    SwitchDemoCustom: [0.45, 0.59]
     CloseIcon: [0.44, 0.76]
 ```
 
@@ -104,7 +104,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AccordionDemoMultiple](docs-accordiondemomultiple.md) | docs | Svelte | 61.5 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Not found in either: what it is for. |
 | [ContextMenuDemoNested](docs-contextmenudemonested.md) | docs | Svelte | 59.0 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only ContextMenuDemoNested has text that can show content. Not found in either: what it is for. |
 | [DropdownMenuDemoNested](docs-dropdownmenudemonested.md) | docs | Svelte | 59.0 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only DropdownMenuDemoNested has text that can show content. Not found in either: what it is for. |
-| [CheckboxDemoCustom](docs-checkboxdemocustom.md) | docs | Svelte | 62.7 | Both can appear only sometimes and show content, and have an icon that can be hidden and draw a picture. | Not found in this one: what it is for. Not found in CheckboxDemoCustom: what it is for and what it is made of. |
+| [CheckboxDemoCustom](docs-checkboxdemocustom.md) | docs | Svelte | 65.9 | Both can appear only sometimes and show content, and have an icon that can be hidden and draw a picture. | Not found in this one: what it is for. Not found in CheckboxDemoCustom: what it is for and what it is made of. |
 | [SelectDemoCustomAnchor](docs-selectdemocustomanchor.md) | docs | Svelte | 58.4 | Both can appear only sometimes and show content, and have an icon that can be hidden and draw a picture. | Not found in this one: what it is for. Not found in SelectDemoCustomAnchor: what it is for and what it is made of. |
-| [SwitchDemoCustom](docs-switchdemocustom.md) | docs | Svelte | 63.5 | Both can appear only sometimes and show content, and have an icon that can be hidden and draw a picture. | Not found in this one: what it is for. Not found in SwitchDemoCustom: what it is for and what it is made of. |
+| [SwitchDemoCustom](docs-switchdemocustom.md) | docs | Svelte | 66.7 | Both can appear only sometimes and show content, and have an icon that can be hidden and draw a picture. | Not found in this one: what it is for. Not found in SwitchDemoCustom: what it is for and what it is made of. |
 | [CloseIcon](../wobsoriano-svelte-sonner/svelte-sonner-closeicon.md) | svelte-sonner | Svelte | 76.9 | Both have an icon that can be hidden and draw a picture. | Only this one can appear only sometimes and show content. Not found in this one: what it is for. Not found in CloseIcon: what it is for and what it is made of. |

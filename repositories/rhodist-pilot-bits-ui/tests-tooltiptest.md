@@ -32,7 +32,7 @@ very similar components:
   - ToggleTest
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TooltipTest
@@ -109,9 +109,9 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     TooltipTest: [0.93, 0.50] radius: 8, color: #1a7f37
     LinkPreviewTest: [0.82, 0.50]
-    MeterTest: [0.82, 0.57]
-    ProgressTest: [0.82, 0.58]
-    SwitchTest: [0.82, 0.58]
+    MeterTest: [0.82, 0.63]
+    ProgressTest: [0.82, 0.63]
+    SwitchTest: [0.82, 0.63]
     ToggleTest: [0.82, 0.58]
     LinkPreviewForceMountTest: [0.76, 0.52]
     PopoverOverlayTest: [0.76, 0.55]
@@ -123,9 +123,9 @@ The most similar is LinkPreviewTest. Further right is more similar; higher score
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [LinkPreviewTest](tests-linkpreviewtest.md) | tests | Svelte | 70.8 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
-| [MeterTest](tests-metertest.md) | tests | Svelte | 75.2 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
-| [ProgressTest](tests-progresstest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
-| [SwitchTest](tests-switchtest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
+| [MeterTest](tests-metertest.md) | tests | Svelte | 78.5 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
+| [ProgressTest](tests-progresstest.md) | tests | Svelte | 78.9 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
+| [SwitchTest](tests-switchtest.md) | tests | Svelte | 78.9 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
 | [ToggleTest](tests-toggletest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) | tests | Svelte | 72.0 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only LinkPreviewForceMountTest can appear only sometimes. |
 | [PopoverOverlayTest](tests-popoveroverlaytest.md) | tests | Svelte | 73.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only PopoverOverlayTest can appear only sometimes. |

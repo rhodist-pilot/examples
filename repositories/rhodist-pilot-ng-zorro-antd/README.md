@@ -4,8 +4,8 @@
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [ComponentsOverview](ng-zorro-antd-componentsoverview.md) | `ng-zorro-antd` | 52.3 | 24 |
-| [ComponentMeta](ng-zorro-antd-componentmeta.md) | `ng-zorro-antd` | 53.8 | 21 |
+| [ComponentsOverview](ng-zorro-antd-componentsoverview.md) | `ng-zorro-antd` | 52.4 | 24 |
+| [ComponentMeta](ng-zorro-antd-componentmeta.md) | `ng-zorro-antd` | 54.1 | 21 |
 | [NzQrcodeSvg](ng-zorro-antd-nzqrcodesvg.md) | `ng-zorro-antd` | 55.5 | 22 |
 | [NzQrcodeCanvas](ng-zorro-antd-nzqrcodecanvas.md) | `ng-zorro-antd` | 56.1 | 20 |
 | [NzSelect](ng-zorro-antd-nzselect.md) | `ng-zorro-antd` | 56.3 | 24 |
@@ -36,22 +36,22 @@
 | [NzTreeNode](ng-zorro-antd-nztreenode.md) | `ng-zorro-antd` | 64.5 | 15 |
 | [NzTableInnerScroll](ng-zorro-antd-nztableinnerscroll.md) | `ng-zorro-antd` | 65.0 | 21 |
 | [NzCalendar](ng-zorro-antd-nzcalendar.md) | `ng-zorro-antd` | 65.4 | 21 |
-| [NzStep](ng-zorro-antd-nzstep.md) | `ng-zorro-antd` | 65.5 | 20 |
 | [NzFormLabel](ng-zorro-antd-nzformlabel.md) | `ng-zorro-antd` | 65.6 | 18 |
 | [NzTrMeasure](ng-zorro-antd-nztrmeasure.md) | `ng-zorro-antd` | 65.6 | 18 |
 | [NzGraph](ng-zorro-antd-nzgraph.md) | `ng-zorro-antd` | 65.6 | 22 |
 | [NzPagination](ng-zorro-antd-nzpagination.md) | `ng-zorro-antd` | 65.6 | 21 |
 | [NzImagePreview](ng-zorro-antd-nzimagepreview.md) | `ng-zorro-antd` | 65.6 | 22 |
-| [Side](ng-zorro-antd-side.md) | `ng-zorro-antd` | 65.9 | 12 |
 | [NzNotificationContainer](ng-zorro-antd-nznotificationcontainer.md) | `ng-zorro-antd` | 65.9 | 15 |
 | [NavBottom](ng-zorro-antd-navbottom.md) | `ng-zorro-antd` | 66.0 | 11 |
 | [FooterCol](ng-zorro-antd-footercol.md) | `ng-zorro-antd` | 66.3 | 9 |
 | [NgAntdColorBlock](ng-zorro-antd-ngantdcolorblock.md) | `ng-zorro-antd` | 66.4 | 17 |
+| [Side](ng-zorro-antd-side.md) | `ng-zorro-antd` | 66.4 | 11 |
 | [NzHashCode](ng-zorro-antd-nzhashcode.md) | `ng-zorro-antd` | 66.4 | 19 |
 | [NzTreeVirtualScrollView](ng-zorro-antd-nztreevirtualscrollview.md) | `ng-zorro-antd` | 66.4 | 16 |
 | [NzColorPicker](ng-zorro-antd-nzcolorpicker.md) | `ng-zorro-antd` | 66.5 | 20 |
 | [NzOptionContainer](ng-zorro-antd-nzoptioncontainer.md) | `ng-zorro-antd` | 66.5 | 19 |
 | [NzMessageContainer](ng-zorro-antd-nzmessagecontainer.md) | `ng-zorro-antd` | 66.5 | 15 |
+| [NzStep](ng-zorro-antd-nzstep.md) | `ng-zorro-antd` | 66.5 | 19 |
 | [Picker](ng-zorro-antd-picker.md) | `ng-zorro-antd` | 66.5 | 12 |
 | [NzSider](ng-zorro-antd-nzsider.md) | `ng-zorro-antd` | 66.6 | 17 |
 | [NzSegmentedItem](ng-zorro-antd-nzsegmenteditem.md) | `ng-zorro-antd` | 66.8 | 20 |
@@ -94,7 +94,6 @@
 | [NzCascader](ng-zorro-antd-nzcascader.md) | `ng-zorro-antd` | 68.5 | 25 |
 | [NzTag](ng-zorro-antd-nztag.md) | `ng-zorro-antd` | 68.5 | 17 |
 | [GithubButton](ng-zorro-antd-githubbutton.md) | `ng-zorro-antd` | 68.6 | 12 |
-| [NzTimeline](ng-zorro-antd-nztimeline.md) | `ng-zorro-antd` | 68.6 | 19 |
 | [NzSliderMarks](ng-zorro-antd-nzslidermarks.md) | `ng-zorro-antd` | 68.8 | 17 |
 | [NzListItemActions](ng-zorro-antd-nzlistitemactions.md) | `ng-zorro-antd` | 68.8 | 17 |
 | [NzTableInnerDefault](ng-zorro-antd-nztableinnerdefault.md) | `ng-zorro-antd` | 68.8 | 16 |
@@ -131,6 +130,7 @@
 | [NzCheckList](ng-zorro-antd-nzchecklist.md) | `ng-zorro-antd` | 70.2 | 17 |
 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) | `ng-zorro-antd` | 70.3 | 18 |
 | [NzAnchor](ng-zorro-antd-nzanchor.md) | `ng-zorro-antd` | 70.4 | 19 |
+| [NzTimeline](ng-zorro-antd-nztimeline.md) | `ng-zorro-antd` | 70.5 | 18 |
 | [NzDrawer](ng-zorro-antd-nzdrawer.md) | `ng-zorro-antd` | 70.5 | 23 |
 | [NzStatistic](ng-zorro-antd-nzstatistic.md) | `ng-zorro-antd` | 70.5 | 15 |
 | [NzThead](ng-zorro-antd-nzthead.md) | `ng-zorro-antd` | 70.5 | 17 |
@@ -139,15 +139,13 @@
 | [NzListItemExtra](ng-zorro-antd-nzlistitemextra.md) | `ng-zorro-antd` | 70.6 | 13 |
 | [NzBadgeSup](ng-zorro-antd-nzbadgesup.md) | `ng-zorro-antd` | 70.7 | 18 |
 | [NzResult](ng-zorro-antd-nzresult.md) | `ng-zorro-antd` | 70.7 | 14 |
-| [NzEmpty](ng-zorro-antd-nzempty.md) | `ng-zorro-antd` | 71.0 | 19 |
-| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | `ng-zorro-antd` | 71.0 | 20 |
 | [NzTimelineItem](ng-zorro-antd-nztimelineitem.md) | `ng-zorro-antd` | 71.1 | 14 |
 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) | `ng-zorro-antd` | 71.1 | 24 |
 | [NzTreeIndent](ng-zorro-antd-nztreeindent.md) | `ng-zorro-antd` | 71.1 | 16 |
+| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | `ng-zorro-antd` | 71.2 | 19 |
 | [NzSplitterPanel](ng-zorro-antd-nzsplitterpanel.md) | `ng-zorro-antd` | 71.2 | 13 |
 | [NzSplitter](ng-zorro-antd-nzsplitter.md) | `ng-zorro-antd` | 71.3 | 20 |
 | [NzDescriptions](ng-zorro-antd-nzdescriptions.md) | `ng-zorro-antd` | 71.3 | 19 |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | `ng-zorro-antd` | 71.4 | 24 |
 | [NzResizeHandle](ng-zorro-antd-nzresizehandle.md) | `ng-zorro-antd` | 71.5 | 15 |
 | [NzCard](ng-zorro-antd-nzcard.md) | `ng-zorro-antd` | 71.5 | 18 |
 | [NzList](ng-zorro-antd-nzlist.md) | `ng-zorro-antd` | 71.6 | 18 |
@@ -163,6 +161,7 @@
 | [NzSpin](ng-zorro-antd-nzspin.md) | `ng-zorro-antd` | 72.0 | 15 |
 | [NzAutocomplete](ng-zorro-antd-nzautocomplete.md) | `ng-zorro-antd` | 72.2 | 19 |
 | [NzSubmenuInlineChild](ng-zorro-antd-nzsubmenuinlinechild.md) | `ng-zorro-antd` | 72.2 | 15 |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | `ng-zorro-antd` | 72.2 | 23 |
 | [NzCascaderOption](ng-zorro-antd-nzcascaderoption.md) | `ng-zorro-antd` | 72.3 | 15 |
 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) | `ng-zorro-antd` | 72.3 | 21 |
 | [NzModal](ng-zorro-antd-nzmodal.md) | `ng-zorro-antd` | 72.4 | 18 |
@@ -171,7 +170,6 @@
 | [NzSplitterBar](ng-zorro-antd-nzsplitterbar.md) | `ng-zorro-antd` | 72.4 | 18 |
 | [NzWatermark](ng-zorro-antd-nzwatermark.md) | `ng-zorro-antd` | 72.4 | 15 |
 | [NzCountdown](ng-zorro-antd-nzcountdown.md) | `ng-zorro-antd` | 72.5 | 14 |
-| [NzTypography](ng-zorro-antd-nztypography.md) | `ng-zorro-antd` | 72.6 | 20 |
 | [Navigation](ng-zorro-antd-navigation.md) | `ng-zorro-antd` | 72.6 | 9 |
 | [DecadeHeader](ng-zorro-antd-decadeheader.md) | `ng-zorro-antd` | 72.6 | 15 |
 | [YearHeader](ng-zorro-antd-yearheader.md) | `ng-zorro-antd` | 72.6 | 15 |
@@ -182,8 +180,9 @@
 | [NzBadge](ng-zorro-antd-nzbadge.md) | `ng-zorro-antd` | 72.8 | 17 |
 | [NzTreeDropIndicator](ng-zorro-antd-nztreedropindicator.md) | `ng-zorro-antd` | 72.9 | 15 |
 | [NzMessage](ng-zorro-antd-nzmessage.md) | `ng-zorro-antd` | 73.0 | 14 |
+| [NzEmpty](ng-zorro-antd-nzempty.md) | `ng-zorro-antd` | 73.0 | 18 |
 | [NzCheckbox](ng-zorro-antd-nzcheckbox.md) | `ng-zorro-antd` | 73.1 | 16 |
-| [NzCarousel](ng-zorro-antd-nzcarousel.md) | `ng-zorro-antd` | 73.2 | 24 |
+| [NzCarousel](ng-zorro-antd-nzcarousel.md) | `ng-zorro-antd` | 73.2 | 23 |
 | [NzSiderTrigger](ng-zorro-antd-nzsidertrigger.md) | `ng-zorro-antd` | 73.3 | 14 |
 | [NzFormControl](ng-zorro-antd-nzformcontrol.md) | `ng-zorro-antd` | 73.4 | 17 |
 | [NzDatePicker](ng-zorro-antd-nzdatepicker.md) | `ng-zorro-antd` | 73.5 | 23 |
@@ -222,6 +221,7 @@
 | [NzHeader](ng-zorro-antd-nzheader.md) | `ng-zorro-antd` | 75.3 | 10 |
 | [NzTreeView](ng-zorro-antd-components-tree-view-tree-view-nztreeview.md) | `ng-zorro-antd` | 75.4 | 12 |
 | [NzRibbon](ng-zorro-antd-nzribbon.md) | `ng-zorro-antd` | 75.6 | 14 |
+| [NzTypography](ng-zorro-antd-nztypography.md) | `ng-zorro-antd` | 75.6 | 19 |
 | [NzTabNavBar](ng-zorro-antd-nztabnavbar.md) | `ng-zorro-antd` | 75.8 | 21 |
 | [NzSkeletonElementAvatar](ng-zorro-antd-nzskeletonelementavatar.md) | `ng-zorro-antd` | 75.9 | 12 |
 | [NzSkeletonElementButton](ng-zorro-antd-nzskeletonelementbutton.md) | `ng-zorro-antd` | 75.9 | 12 |

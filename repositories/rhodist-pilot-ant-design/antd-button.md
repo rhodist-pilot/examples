@@ -30,7 +30,7 @@ very similar components:
   - NormalOkBtn
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Button

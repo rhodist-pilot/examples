@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AvatarLetterState
@@ -90,7 +90,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     AvatarLetterState: [0.93, 0.50] radius: 8, color: #1a7f37
-    DropShadowItemView: [0.65, 0.37]
+    DropShadowItemView: [0.65, 0.40]
     SparkAvatarUser: [0.57, 0.56]
     ClickableText: [0.55, 0.63]
     PreviewFileTexts: [0.55, 0.57]
@@ -104,7 +104,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 70.5 | Both have text that can set how many lines it shows. | Not found in either: what it is for. |
+| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 72.2 | Both have text that can set how many lines it shows. | Not found in either: what it is for. |
 | [SparkAvatarUser](spark-sparkavataruser.md) | spark | Jetpack Compose | 81.4 | Both have text that can set how many lines it shows. | Only SparkAvatarUser can appear only sometimes and show content, and has room for content. Not found in either: what it is for. |
 | [ClickableText](../compose-foundation/foundation-clickabletext.md) | foundation | Jetpack Compose | 85.9 | Both have text that can set how many lines it shows. | Only ClickableText has text that can show content. Not found in this one: what it is for. |
 | [PreviewFileTexts](spark-previewfiletexts.md) | spark | Jetpack Compose | 82.3 | Both have text that can set how many lines it shows. | Only PreviewFileTexts has text that can show content. Not found in either: what it is for. |

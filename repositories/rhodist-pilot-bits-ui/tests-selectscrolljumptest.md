@@ -18,14 +18,13 @@ findings:
   - pluralization
   - state coverage
   - style overrides
-  - translatable text
   - usage examples
   - usage guidance
   - visual regression baseline
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SelectScrollJumpTest
@@ -62,7 +61,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Composition & Integration
 
@@ -125,3 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SliderTestWithLabels](tests-slidertestwithlabels.md) | tests | Svelte | 66.8 | Both are mains. Both can appear only sometimes and show content, and have a main. | Only SliderTestWithLabels has text in a main. |
 | [SliderManyStepsTest](tests-slidermanystepstest.md) | tests | Svelte | 68.6 | Both are mains. Both can appear only sometimes, and have a main. | Only this one can show content. Only SliderManyStepsTest has text in a main. |
 | [SliderRangeTest](tests-sliderrangetest.md) | tests | Svelte | 63.3 | Both are mains. Both can appear only sometimes, and have a main. | Only this one can show content. Only SliderRangeTest has text in a main. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

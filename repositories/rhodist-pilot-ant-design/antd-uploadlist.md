@@ -23,14 +23,13 @@ findings:
   - simple functions
   - ssr compatibility
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components:
   - ListItem
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # UploadList
@@ -58,7 +57,6 @@ Does not apply to this component: Accessibility.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -128,7 +126,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     UploadList: [0.93, 0.50] radius: 8, color: #1a7f37
-    ListItem: [0.76, 0.65]
+    ListItem: [0.76, 0.66]
     SilentUploader: [0.62, 0.77]
     Upload: [0.62, 0.93]
     Upload.Dragger: [0.62, 0.84]
@@ -142,7 +140,7 @@ The most similar is ListItem. Further right is more similar; higher scores more 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ListItem](antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.6 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Not found in either: what it is for. |
+| [ListItem](antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.9 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Not found in either: what it is for. |
 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) | @ant-design/x | React | 72.5 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Only this one has a link and room for content. Only SilentUploader can take drag and drop, and has text that can react to focus. Not found in this one: what it is for. |
 | [Upload](antd-upload.md) | antd | React | 82.5 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Only this one has a link and room for content. Only Upload can take drag and drop, and has text that can react to focus. Not found in this one: what it is for. |
 | [Upload.Dragger](antd-upload-dragger.md) | antd | React | 76.8 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Only this one has a link and room for content. Only Upload.Dragger can take drag and drop, and has text that can react to focus. Not found in this one: what it is for. |
@@ -153,4 +151,5 @@ The most similar is ListItem. Further right is more similar; higher scores more 
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

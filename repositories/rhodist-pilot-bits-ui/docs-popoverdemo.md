@@ -26,7 +26,7 @@ very similar components:
   - PopoverDemoTransition
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PopoverDemo
@@ -115,7 +115,7 @@ quadrantChart
     PopoverDemoOverlay: [0.88, 0.50]
     PopoverDemoTransition: [0.86, 0.50]
     StepperConfigurationItemView: [0.48, 0.81]
-    InputNumber: [0.32, 0.77]
+    InputNumber: [0.32, 0.78]
     NumberFieldRoot: [0.32, 0.97]
     WaNumberInput: [0.30, 0.80]
     NzInputNumber: [0.29, 0.73]
@@ -129,7 +129,7 @@ The most similar is PopoverDemoOverlay. Further right is more similar; higher sc
 | [PopoverDemoOverlay](docs-popoverdemooverlay.md) | docs | Svelte | 58.3 | Both are number fields. Both have a number field that can change a value and hold a value, and have text that can be hidden. | — |
 | [PopoverDemoTransition](docs-popoverdemotransition.md) | docs | Svelte | 58.3 | Both are number fields. Both have a number field that can change a value and hold a value, and have text that can be hidden. | Only PopoverDemoTransition can appear only sometimes. |
 | [StepperConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-stepperconfigurationitemview.md) | SparkDemo | SwiftUI | 76.7 | Both are number fields. Both have a number field that can change a value and hold a value, and have text. | Only this one has text that can be hidden, and has a heading. Only StepperConfigurationItemView can appear only sometimes, and has a number field that can move in steps and keep a value within limits. |
-| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both are number fields. Both have a number field that can change a value and hold a value. | Only this one has text that can be hidden. Only InputNumber has a number field that can suggest entries, be disabled and be read-only. |
+| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 75.3 | Both are number fields. Both have a number field that can change a value and hold a value. | Only this one has text that can be hidden. Only InputNumber has a number field that can suggest entries, be disabled and be read-only. |
 | [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 89.9 | Both are number fields. Both can be hidden, and have a number field that can change a value and hold a value. | Only this one has text that can be hidden. Only NumberFieldRoot has a number field that can be hidden, react to focus and take focus. Not found in NumberFieldRoot: what it is made of. |
 | [WaNumberInput](../rhodist-pilot-webawesome/awesome-me-webawesome-wanumberinput.md) | @awesome.me/webawesome | Lit | 76.5 | Both are number fields. Both have a number field that can change a value and hold a value, and have text that can be hidden. | Only this one has a heading. Only WaNumberInput has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. |
 | [NzInputNumber](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both are number fields. Both have a number field that can change a value and hold a value, and have text. | Only this one has text that can be hidden. Only NzInputNumber has a number field that can scroll, show a hint and suggest entries. |

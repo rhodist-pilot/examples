@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Masonry
@@ -115,7 +115,7 @@ quadrantChart
     QRCodeCanvas: [0.18, 0.49]
     WaAvatar: [0.18, 0.54]
     Avatar · antd: [0.17, 0.59]
-    Avatar.Group: [0.17, 0.48]
+    Avatar.Group: [0.17, 0.50]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -129,7 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [QRCodeCanvas](../react-component-qrcode/rc-component-qrcode-qrcodecanvas.md) | @rc-component/qrcode | React | 73.2 | Both can load something, appear only sometimes and show content. | Only QRCodeCanvas has an image that can show an image or media, carry a label and show content. Not found in either: what it is for. |
 | [WaAvatar](../rhodist-pilot-webawesome/awesome-me-webawesome-waavatar.md) | @awesome.me/webawesome | Lit | 76.5 | Both can load something, appear only sometimes and show content. | Only WaAvatar has an image that can show an image or media, carry a label and show content. Not found in this one: what it is for. |
 | [Avatar · antd](antd-avatar.md) | antd | React | 79.5 | Both can load something, appear only sometimes and show content. | Only Avatar · antd has an image that can show an image or media and carry a label, and has text that can show content. Not found in this one: what it is for. |
-| [Avatar.Group](antd-avatar-group.md) | antd | React | 73.0 | Both can load something, appear only sometimes and show content. | Only Avatar.Group has an image that can show an image or media and carry a label, and has text that can show content. Not found in either: what it is for. |
+| [Avatar.Group](antd-avatar-group.md) | antd | React | 73.9 | Both can load something, appear only sometimes and show content. | Only Avatar.Group has an image that can show an image or media and carry a label, and has text that can show content. Not found in either: what it is for. |
 
 ## What could not be checked
 

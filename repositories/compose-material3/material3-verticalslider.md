@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # VerticalSlider
@@ -86,7 +86,7 @@ quadrantChart
     SliderImpl: [0.21, 0.30]
     SelectChildTriggerTest: [0.20, 0.43]
     ContextMenuTrigger: [0.15, 0.27]
-    InfiniteScroll: [0.15, 0.23]
+    InfiniteScroll: [0.15, 0.26]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -100,7 +100,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SliderImpl](material3-sliderimpl.md) | material3 | Jetpack Compose | 68.0 | Both can take focus and show content. | Not found in either: what it is for. |
 | [SelectChildTriggerTest](../rhodist-pilot-bits-ui/tests-selectchildtriggertest.md) | tests | Svelte | 76.0 | Both can take focus. | Only this one can show content. Only SelectChildTriggerTest has a button in a main. Not found in this one: what it is for. |
 | [ContextMenuTrigger](../rhodist-pilot-bits-ui/bits-ui-contextmenutrigger.md) | bits-ui | Svelte | 66.1 | Both can take focus and show content. | Only ContextMenuTrigger can appear only sometimes. Not found in either: what it is for. |
-| [InfiniteScroll](../ankeetmaini-react-infinite-scroll-component/react-infinite-scroll-component-infinitescroll.md) | react-infinite-scroll-component | React | 64.0 | Both can take focus and show content. | Only InfiniteScroll can appear only sometimes. Not found in either: what it is for. |
+| [InfiniteScroll](../ankeetmaini-react-infinite-scroll-component/react-infinite-scroll-component-infinitescroll.md) | react-infinite-scroll-component | React | 65.6 | Both can take focus and show content. | Only InfiniteScroll can appear only sometimes. Not found in either: what it is for. |
 
 ## What could not be checked
 

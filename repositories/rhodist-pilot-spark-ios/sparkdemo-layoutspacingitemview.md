@@ -16,13 +16,12 @@ findings:
   - style overrides
   - text overflow handling
   - theme compatibility
-  - translatable text
   - typography tokens
   - usage examples
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # LayoutSpacingItemView
@@ -50,7 +49,6 @@ Does not apply to this component: Accessibility, Resilience & Error Handling, Ve
 #### Internationalization
 
 - **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Design Token Compliance
 
@@ -93,7 +91,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     LayoutSpacingItemView: [0.93, 0.50] radius: 8, color: #1a7f37
-    BadgeView: [0.37, 0.83]
+    BadgeView: [0.37, 0.88]
     ComboboxDemo: [0.37, 0.31]
     ComboboxDemoAutoScrollDelay: [0.37, 0.31]
     ComboboxDemoTransition: [0.37, 0.31]
@@ -107,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [BadgeView](sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 85.4 | Both can appear only sometimes, and have text. | Not found in this one: what it is for. |
+| [BadgeView](sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 88.5 | Both can appear only sometimes, and have text. | Not found in this one: what it is for. |
 | [ComboboxDemo](../rhodist-pilot-bits-ui/docs-comboboxdemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Not found in either: what it is for. |
 | [ComboboxDemoAutoScrollDelay](../rhodist-pilot-bits-ui/docs-comboboxdemoautoscrolldelay.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Not found in either: what it is for. |
 | [ComboboxDemoTransition](../rhodist-pilot-bits-ui/docs-comboboxdemotransition.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Not found in either: what it is for. |
@@ -115,3 +113,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DatePickerTitle](../compose-material3/material3-datepickertitle.md) | material3 | Jetpack Compose | 77.3 | Both can appear only sometimes, and have text. | Not found in this one: what it is for. |
 | [DateRangePickerTitle](../compose-material3/material3-daterangepickertitle.md) | material3 | Jetpack Compose | 77.6 | Both can appear only sometimes, and have text. | Not found in this one: what it is for. |
 | [DropdownMenuDemo](../rhodist-pilot-bits-ui/docs-dropdownmenudemo.md) | docs | Svelte | 57.5 | Both can appear only sometimes, and have text. | Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

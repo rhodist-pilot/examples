@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ListItem
@@ -77,7 +77,7 @@ quadrantChart
     AccordionMultiTest: [0.32, 0.53]
     AccordionSingleForceMountTest: [0.32, 0.51]
     AccordionSingleTest: [0.32, 0.53]
-    AlertDialog: [0.32, 0.31]
+    AlertDialog: [0.32, 0.36]
     AppDevOverlayErrorBoundary: [0.32, 0.36]
 ```
 
@@ -91,7 +91,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AccordionMultiTest](../rhodist-pilot-bits-ui/tests-accordionmultitest.md) | tests | Svelte | 73.4 | Both can appear only sometimes and show content. | Not found in AccordionMultiTest: what it is for and what it is made of. |
 | [AccordionSingleForceMountTest](../rhodist-pilot-bits-ui/tests-accordionsingleforcemounttest.md) | tests | Svelte | 72.0 | Both can appear only sometimes and show content. | Not found in AccordionSingleForceMountTest: what it is for and what it is made of. |
 | [AccordionSingleTest](../rhodist-pilot-bits-ui/tests-accordionsingletest.md) | tests | Svelte | 73.4 | Both can appear only sometimes and show content. | Not found in AccordionSingleTest: what it is for and what it is made of. |
-| [AlertDialog](../rhodist-pilot-bits-ui/docs-alertdialog.md) | docs | Svelte | 59.9 | Both can appear only sometimes and show content. | Not found in AlertDialog: what it is for and what it is made of. |
+| [AlertDialog](../rhodist-pilot-bits-ui/docs-alertdialog.md) | docs | Svelte | 62.9 | Both can appear only sometimes and show content. | Not found in AlertDialog: what it is for and what it is made of. |
 | [AppDevOverlayErrorBoundary](../vercel-next-js/next-appdevoverlayerrorboundary.md) | next | React | 63.1 | Both can appear only sometimes and show content. | Not found in AppDevOverlayErrorBoundary: what it is for and what it is made of. |
 
 ## What could not be checked

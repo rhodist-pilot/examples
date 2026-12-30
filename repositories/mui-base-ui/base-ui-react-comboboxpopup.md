@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComboboxPopup
@@ -92,7 +92,7 @@ quadrantChart
     ComboboxPopup: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxInternalDismissButton: [0.53, 0.69]
     Form.Item: [0.39, 0.34]
-    FormItemLabel: [0.39, 0.49]
+    FormItemLabel: [0.39, 0.55]
     ItemHolder: [0.39, 0.34]
     RovingFocusGroupItem: [0.38, 0.43]
     ToolbarButton: [0.35, 0.60]
@@ -106,7 +106,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ComboboxInternalDismissButton](base-ui-react-comboboxinternaldismissbutton.md) | @base-ui/react | React | 81.8 | Both have text that can take focus, carry a label, be pressed and show content. | Only this one can react to focus and appear only sometimes. Not found in this one: what it is for. |
 | [Form.Item](../rhodist-pilot-ant-design/antd-form-item.md) | antd | React | 60.9 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one can react to focus, and has text that can be pressed. Only Form.Item has room for content in text. Not found in either: what it is for. |
-| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 69.6 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one can react to focus, and has text that can be pressed. Only FormItemLabel has room for content in text. Not found in either: what it is for. |
+| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 73.0 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one can react to focus, and has text that can be pressed. Only FormItemLabel has room for content in text. Not found in either: what it is for. |
 | [ItemHolder](../rhodist-pilot-ant-design/antd-itemholder.md) | antd | React | 60.5 | Both can appear only sometimes, and have text that can take focus, carry a label and show content. | Only this one can react to focus, and has text that can be pressed. Only ItemHolder has room for content in text. Not found in either: what it is for. |
 | [RovingFocusGroupItem](../rhodist-pilot-primitives/radix-ui-react-roving-focus-rovingfocusgroupitem.md) | @radix-ui/react-roving-focus | React | 65.7 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has text that can carry a label. Only RovingFocusGroupItem has text that can respond to keys, and has room for content in text. Not found in either: what it is for. |
 | [ToolbarButton](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarbutton.md) | @radix-ui/react-toolbar | React | 76.3 | Both can react to focus, and have text that can take focus, be pressed and show content. | Only this one has text that can carry a label. Only ToolbarButton has text that can respond to keys, has a button that can be pressed, and has a button in text. Not found in this one: what it is for. |

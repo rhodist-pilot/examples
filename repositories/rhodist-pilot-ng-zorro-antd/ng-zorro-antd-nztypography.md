@@ -5,7 +5,7 @@ source: components/typography/typography.component.ts
 framework: Angular
 written or installed: written
 owner: "@hsuanxyz"
-score: 72.58
+score: 75.6
 findings:
   - changelog
   - component description
@@ -21,7 +21,6 @@ findings:
   - small files
   - ssr compatibility
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -30,7 +29,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTypography
@@ -44,12 +43,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title NzTypography
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzTypography"]{1.0000, 1.0000, 0.7146, 0.0000, 0.7692, 0.5952, 0.9122, 1.0000, 0.0000, 0.3611, 0.6250, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["NzTypography"]{1.0000, 1.0000, 0.7146, 0.0000, 0.7692, 0.5952, 0.9122, 1.0000, 0.3611, 0.6250, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
+
+Could not be checked: Internationalization.
 
 ### Findings
 
@@ -61,10 +62,6 @@ radar-beta
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -116,14 +113,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzTypography: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTextEdit: [0.55, 0.45]
-    Example: [0.30, 0.11]
-    Home · playground-react: [0.30, 0.17]
-    Home · playground-react: [0.29, 0.05]
-    AppearExample: [0.28, 0.17]
-    SandpackConsole · codesandbox/sandpack-react: [0.28, 0.41]
-    SandpackConsole · codesandbox/sandpack-react: [0.28, 0.41]
-    ChipSuggestion: [0.27, 0.09]
+    NzTextEdit: [0.55, 0.40]
+    Example: [0.30, 0.06]
+    Home · playground-react: [0.30, 0.12]
+    Home · playground-react: [0.29, 0.03]
+    AppearExample: [0.28, 0.12]
+    SandpackConsole · codesandbox/sandpack-react: [0.28, 0.36]
+    SandpackConsole · codesandbox/sandpack-react: [0.28, 0.36]
+    ChipSuggestion: [0.27, 0.04]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -138,3 +135,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-index-sandpackconsole.md) | @codesandbox/sandpack-react | React | 67.3 | Both can appear only sometimes, have a button that can be pressed, and have text. | Only this one has a text field that can react to focus. Not found in either: what it is for. |
 | [SandpackConsole · @codesandbox/sandpack-react](../codesandbox-sandpack/codesandbox-sandpack-react-dist-unstyled-index-sandpackconsole.md) | @codesandbox/sandpack-react | React | 67.3 | Both can appear only sometimes, have a button that can be pressed, and have text. | Only this one has a text field that can react to focus. Not found in either: what it is for. |
 | [ChipSuggestion](../rhodist-pilot-spark-android/spark-catalog-chipsuggestion.md) | spark-catalog | Jetpack Compose | 48.2 | Both have a text field that can react to focus, and have a button that can be pressed. | Only this one can appear only sometimes and show content, and has room for content. Only ChipSuggestion has a text field that can change a value and hold a value, and has an image that can show an image or media. Not found in this one: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

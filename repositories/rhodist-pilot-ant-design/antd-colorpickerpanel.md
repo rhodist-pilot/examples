@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ColorPickerPanel
@@ -117,7 +117,7 @@ quadrantChart
     ColorClear: [0.53, 0.43]
     DialogClose: [0.46, 0.47]
     ToolbarButton: [0.46, 0.54]
-    CalendarDay: [0.43, 0.39]
+    CalendarDay: [0.43, 0.44]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -131,7 +131,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ColorClear](antd-colorclear.md) | antd | React | 64.2 | Both have a button that can respond to keys, take focus, carry a label and be disabled. | Only this one has text that can show content, and has text in a separator and a separator. Not found in this one: what it is for. |
 | [DialogClose](../rhodist-pilot-bits-ui/bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both have a button that can respond to keys, take focus, be disabled and be pressed. | Only this one has a button that can carry a label, has text that can show content, and has text in a separator. Only DialogClose has room for content in a button. Not found in this one: what it is for. |
 | [ToolbarButton](../rhodist-pilot-bits-ui/bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both have a button that can respond to keys, take focus, be disabled and be pressed. | Only this one has a button that can carry a label, has text that can show content, and has text in a separator. Only ToolbarButton has room for content in a button. Not found in this one: what it is for. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys, has text that can show content, and has text in a separator. Only CalendarDay has room for content in a button. Not found in this one: what it is for. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys, has text that can show content, and has text in a separator. Only CalendarDay has room for content in a button. Not found in this one: what it is for. |
 
 ## What could not be checked
 

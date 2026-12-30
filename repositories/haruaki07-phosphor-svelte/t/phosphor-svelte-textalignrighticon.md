@@ -5,7 +5,7 @@ source: lib/TextAlignRightIcon.svelte
 framework: Svelte
 written or installed: installed
 author: haruaki07
-score: 67.1
+score: 70.55
 findings:
   - component description
   - element access
@@ -13,12 +13,11 @@ findings:
   - input documentation
   - labels from page
   - null tolerance
-  - translatable text
   - tree shakability
 very similar components: none
 component version: 3.1.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TextAlignRightIcon
@@ -32,14 +31,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title TextAlignRightIcon
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["TextAlignRightIcon"]{0.7692, 1.0000, 0.6000, 0.0000, 0.6667, 1.0000, 1.0000, 0.0000, 0.0000, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["TextAlignRightIcon"]{0.7692, 1.0000, 0.6000, 0.0000, 0.6667, 1.0000, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing, Internationalization.
 
 ### Findings
 
@@ -47,10 +46,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 - **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
 - **Input documentation.** Undocumented inputs: children, color, size, weight, mirrored. Say what each one controls, which values it accepts and its default. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -91,17 +86,18 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CellSignalNone](../c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
-| [CellSignalNoneIcon](../c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
-| [WifiNone](../w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
-| [WifiNoneIcon](../w/phosphor-svelte-wifinoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
-| [Acorn](../a/phosphor-svelte-acorn.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
-| [AcornIcon](../a/phosphor-svelte-acornicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
-| [AddressBook](../a/phosphor-svelte-addressbook.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
-| [AddressBookIcon](../a/phosphor-svelte-addressbookicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [CellSignalNone](../c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [CellSignalNoneIcon](../c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [WifiNone](../w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [WifiNoneIcon](../w/phosphor-svelte-wifinoneicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [Acorn](../a/phosphor-svelte-acorn.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [AcornIcon](../a/phosphor-svelte-acornicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [AddressBook](../a/phosphor-svelte-addressbook.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
+| [AddressBookIcon](../a/phosphor-svelte-addressbookicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content and draw a picture, and have room for content in an image. | — |
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Tests exist, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

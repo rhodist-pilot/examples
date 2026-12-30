@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PanelPicker
@@ -111,7 +111,7 @@ quadrantChart
     ColorPickerPanel: [0.58, 0.53]
     DialogClose: [0.53, 0.50]
     ToolbarButton: [0.53, 0.58]
-    CalendarDay: [0.51, 0.43]
+    CalendarDay: [0.51, 0.47]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -125,7 +125,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ColorPickerPanel](antd-colorpickerpanel.md) | antd | React | 68.6 | Both have a button that can respond to keys, take focus, carry a label and be disabled. | Only ColorPickerPanel has text in a separator and room for content in text. Not found in either: what it is for. |
 | [DialogClose](../rhodist-pilot-bits-ui/bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both have a button that can respond to keys, take focus, be disabled and be pressed. | Only this one has a button that can carry a label. Only DialogClose has room for content in a button. Not found in this one: what it is for. |
 | [ToolbarButton](../rhodist-pilot-bits-ui/bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both have a button that can respond to keys, take focus, be disabled and be pressed. | Only this one has a button that can carry a label. Only ToolbarButton has room for content in a button. Not found in this one: what it is for. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys. Only CalendarDay has room for content in a button. Not found in this one: what it is for. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both have a button that can take focus, carry a label, be disabled and be pressed. | Only this one has a button that can respond to keys. Only CalendarDay has room for content in a button. Not found in this one: what it is for. |
 
 ## What could not be checked
 

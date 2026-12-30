@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # BottomSheetScaffold
@@ -98,7 +98,7 @@ quadrantChart
     TreeNodeContent: [0.27, 0.34]
     ButtonView: [0.24, 0.35]
     IconButtonView: [0.24, 0.40]
-    SparkStepper: [0.22, 0.42]
+    SparkStepper: [0.22, 0.43]
     UploadTrigger: [0.22, 0.42]
     RouteToRebrandedIconButton: [0.21, 0.62]
     SparkIconButton: [0.21, 0.56]
@@ -112,7 +112,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TreeNodeContent](../rhodist-pilot-naive-ui/naive-ui-treenodecontent.md) | naive-ui | Vue | 64.6 | Both can take drag and drop, be pressed, appear only sometimes and show content. | Only this one can be disabled, and has room for content. Not found in this one: what it is for. |
 | [ButtonView](../rhodist-pilot-spark-ios/sparkcomponentbutton-buttonview.md) | SparkComponentButton | SwiftUI | 65.7 | Both can be disabled, be pressed and appear only sometimes, and have room for content. | Only this one can take drag and drop and show content. Not found in this one: what it is for. |
 | [IconButtonView](../rhodist-pilot-spark-ios/sparkcomponentbutton-iconbuttonview.md) | SparkComponentButton | SwiftUI | 68.5 | Both can be disabled, be pressed and appear only sometimes, and have room for content. | Only this one can take drag and drop and show content. Not found in this one: what it is for. |
-| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both can be disabled, be pressed and appear only sometimes, and have room for content. | Only this one can take drag and drop and show content. Only SparkStepper can be hidden. Not found in this one: what it is for. |
+| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both can be disabled, be pressed and appear only sometimes, and have room for content. | Only this one can take drag and drop and show content. Only SparkStepper can be hidden. Not found in this one: what it is for. |
 | [UploadTrigger](../rhodist-pilot-naive-ui/naive-ui-uploadtrigger.md) | naive-ui | Vue | 69.7 | Both can take drag and drop, be disabled, be pressed and appear only sometimes. | Only UploadTrigger has text that can carry a label and be hidden, and has an icon that can draw a picture. Not found in either: what it is for. |
 | [RouteToRebrandedIconButton](../rhodist-pilot-spark-android/spark-routetorebrandediconbutton.md) | spark | Jetpack Compose | 81.6 | Both can be disabled, be pressed and appear only sometimes, and have room for content. | Only this one can take drag and drop. Not found in either: what it is for. |
 | [SparkIconButton](../rhodist-pilot-spark-android/spark-sparkiconbutton.md) | spark | Jetpack Compose | 78.2 | Both can be disabled, be pressed and appear only sometimes, and have room for content. | Only this one can take drag and drop. Not found in either: what it is for. |

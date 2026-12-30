@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 3.1.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ColorPicker
@@ -87,7 +87,7 @@ quadrantChart
     AccordionMultiTest: [0.21, 0.34]
     AccordionSingleForceMountTest: [0.21, 0.32]
     AccordionSingleTest: [0.21, 0.34]
-    AlertDialog: [0.21, 0.11]
+    AlertDialog: [0.21, 0.16]
     AppDevOverlayErrorBoundary: [0.21, 0.17]
     Bubble: [0.21, 0.27]
     CalendarDemo: [0.21, 0.03]
@@ -101,7 +101,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AccordionMultiTest](../rhodist-pilot-bits-ui/tests-accordionmultitest.md) | tests | Svelte | 73.4 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AccordionMultiTest: what it is for and what it is made of. |
 | [AccordionSingleForceMountTest](../rhodist-pilot-bits-ui/tests-accordionsingleforcemounttest.md) | tests | Svelte | 72.0 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AccordionSingleForceMountTest: what it is for and what it is made of. |
 | [AccordionSingleTest](../rhodist-pilot-bits-ui/tests-accordionsingletest.md) | tests | Svelte | 73.4 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AccordionSingleTest: what it is for and what it is made of. |
-| [AlertDialog](../rhodist-pilot-bits-ui/docs-alertdialog.md) | docs | Svelte | 59.9 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AlertDialog: what it is for and what it is made of. |
+| [AlertDialog](../rhodist-pilot-bits-ui/docs-alertdialog.md) | docs | Svelte | 62.9 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AlertDialog: what it is for and what it is made of. |
 | [AppDevOverlayErrorBoundary](../vercel-next-js/next-appdevoverlayerrorboundary.md) | next | React | 63.1 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in AppDevOverlayErrorBoundary: what it is for and what it is made of. |
 | [Bubble](../ant-design-x/ant-design-x-bubble.md) | @ant-design/x | React | 68.9 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in Bubble: what it is for and what it is made of. |
 | [CalendarDemo](../rhodist-pilot-bits-ui/docs-calendardemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes and show content. | Not found in this one: what it is for. Not found in CalendarDemo: what it is for and what it is made of. |

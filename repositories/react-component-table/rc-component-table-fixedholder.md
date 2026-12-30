@@ -5,7 +5,7 @@ source: es/FixedHolder/index.js
 framework: React
 written or installed: installed
 author: yiminghe@gmail.com, afc163@gmail.com
-score: 65.31
+score: 69.27
 findings:
   - component description
   - few inputs
@@ -16,12 +16,11 @@ findings:
   - null tolerance
   - required input defaults
   - simple functions
-  - translatable text
   - tree shakability
 very similar components: none
 component version: 1.12.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FixedHolder
@@ -35,14 +34,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title FixedHolder
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["FixedHolder"]{1.0000, 0.7024, 0.0000, 0.5238, 0.9500, 1.0000, 0.0000, 0.0953, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["FixedHolder"]{1.0000, 0.7024, 0.0000, 0.5238, 0.9500, 1.0000, 0.0953, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Versioning & Stability. Could not be checked: Accessibility, Testing.
+Does not apply to this component: Versioning & Stability. Could not be checked: Accessibility, Testing, Internationalization.
 
 ### Findings
 
@@ -50,10 +49,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 - **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
 - **Input documentation.** Undocumented inputs: className, style, noData, maxContentScroll, colWidths, columCount, direction, fixHeader, stickyTopOffset, stickyBottomOffset, stickyClassName, scrollX, tableLayout, onScroll, children, colGroup, columns, flattenColumns, stickyOffsets, onHeaderRow. Say what each one controls, which values it accepts and its default. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -100,14 +95,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FixedHolder: [0.93, 0.50] radius: 8, color: #1a7f37
-    A11yRadioGroup: [0.32, 0.32]
-    Accordion: [0.32, 0.45]
-    AccordionContent: [0.32, 0.54]
-    AccordionDemoTransitions: [0.32, 0.31]
-    AccordionItem: [0.32, 0.56]
-    AccordionMountAnimationTest: [0.32, 0.61]
-    AccordionMultiTest: [0.32, 0.63]
-    AccordionSingleForceMountTest: [0.32, 0.61]
+    A11yRadioGroup: [0.32, 0.26]
+    Accordion: [0.32, 0.38]
+    AccordionContent: [0.32, 0.48]
+    AccordionDemoTransitions: [0.32, 0.25]
+    AccordionItem: [0.32, 0.49]
+    AccordionMountAnimationTest: [0.32, 0.55]
+    AccordionMultiTest: [0.32, 0.57]
+    AccordionSingleForceMountTest: [0.32, 0.55]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -126,6 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 ## What could not be checked
 
 - **Labels from the page.** Not checked, because Rhodist could not tell which element receives an attribute set on this component, such as a label. This does not affect the score.
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

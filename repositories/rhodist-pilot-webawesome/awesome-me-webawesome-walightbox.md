@@ -5,7 +5,7 @@ source: packages/webawesome/src/components/lightbox/lightbox.ts
 framework: Lit
 written or installed: written
 author: Web Awesome
-score: 72.27
+score: 73.64
 findings:
   - changelog
   - edge case coverage
@@ -21,7 +21,6 @@ findings:
   - small files
   - ssr compatibility
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -31,7 +30,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaLightbox
@@ -46,7 +45,7 @@ rhodist version: source-104857db1256
 radar-beta
   title WaLightbox
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["WaLightbox"]{0.9456, 1.0000, 0.9583, 0.5000, 0.7692, 0.1667, 0.5000, 0.5000, 0.6667, 0.5000, 0.6250, 0.8696}
+  curve c["WaLightbox"]{0.9456, 1.0000, 0.9583, 0.5000, 0.7692, 0.1667, 0.5000, 0.5000, 1.0000, 0.5000, 0.6250, 0.8696}
   max 1
   min 0
   showLegend false
@@ -90,10 +89,6 @@ Does not apply to this component: Versioning & Stability.
 
 - **Server rendering.** The component can crash when a page is built on a server. Check that browser-only features are available before using them. _Effort: medium._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Testing
 
 - **Edge-case tests.** Edge cases the tests don't cover: empty, null, disabled, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
@@ -121,14 +116,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaLightbox: [0.93, 0.50] radius: 8, color: #1a7f37
-    NDialogEnvironment: [0.36, 0.29]
-    NDialogProvider: [0.36, 0.36]
-    Content: [0.33, 0.45]
-    Panel: [0.33, 0.51]
-    PurePanel: [0.33, 0.56]
-    Dialog: [0.33, 0.65]
-    NDialog: [0.31, 0.46]
-    DrawerBodyWrapper: [0.30, 0.31]
+    NDialogEnvironment: [0.36, 0.27]
+    NDialogProvider: [0.36, 0.34]
+    Content: [0.33, 0.43]
+    Panel: [0.33, 0.48]
+    PurePanel: [0.33, 0.54]
+    Dialog: [0.33, 0.62]
+    NDialog: [0.31, 0.44]
+    DrawerBodyWrapper: [0.30, 0.29]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

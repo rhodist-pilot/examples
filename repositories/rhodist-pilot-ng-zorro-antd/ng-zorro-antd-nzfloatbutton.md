@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzFloatButton
@@ -133,7 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzFloatButtonGroup](ng-zorro-antd-nzfloatbuttongroup.md) | ng-zorro-antd | Angular | 73.9 | Both have a link that can open somewhere else, be pressed, show content and go somewhere. | Only NzFloatButtonGroup can react to hover. Not found in either: what it is for. |
 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) | ng-zorro-antd | Angular | 75.3 | Both have a link that can open somewhere else, be pressed, show content and go somewhere. | Only this one has a button that can show content and be pressed, and has text in a button. Only NzAnchorLink has room for content. Not found in this one: what it is for. |
 | [Anchor.Link](../rhodist-pilot-ant-design/antd-anchor-link.md) | antd | React | 76.5 | Both have a link that can open somewhere else, be pressed, show content and go somewhere. | Only this one has a button that can show content and be pressed, and has text that can show content. Only Anchor.Link has room for content. Not found in this one: what it is for. |
-| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 53.8 | Both have a link that can open somewhere else and go somewhere, have a button that can be pressed, and have text that can show content. | Only this one has a link that can be pressed and show content, and has a button that can show content. Not found in either: what it is for. |
+| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 54.1 | Both have a link that can open somewhere else and go somewhere, have a button that can be pressed, and have text that can show content. | Only this one has a link that can be pressed and show content, and has a button that can show content. Not found in either: what it is for. |
 | [Navigation](ng-zorro-antd-navigation.md) | ng-zorro-antd | Angular | 72.6 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one can carry a label, and has a link and a button. Only Navigation has a list in a list item, a link in a list item and a list item in a list. Not found in this one: what it is for. |
 | [SidebarNavMainItems](../rhodist-pilot-bits-ui/docs-sidebarnavmainitems.md) | docs | Svelte | 64.1 | Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | Only this one has a link that can be pressed, and has a button that can show content and be pressed. Not found in this one: what it is for. |
 | [SidebarNavItems](../rhodist-pilot-bits-ui/docs-sidebarnavitems.md) | docs | Svelte | 64.1 | Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | Only this one has a link that can be pressed, and has a button that can show content and be pressed. Only SidebarNavItems has text. Not found in either: what it is for. |

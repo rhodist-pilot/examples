@@ -20,14 +20,13 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
   - validated urls
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SidebarNavMainItems
@@ -64,7 +63,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -138,3 +136,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FooterItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-footeritem.md) | ng-zorro-antd | Angular | 68.2 | Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | Only this one has text in a link. Only FooterItem has text and room for content. Not found in FooterItem: what it is for. |
 | [WaBreadcrumbItem](../rhodist-pilot-webawesome/awesome-me-webawesome-wabreadcrumbitem.md) | @awesome.me/webawesome | Lit | 78.8 | Both are links. Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | Only this one has text in a link. Only WaBreadcrumbItem has text that can be hidden, has a button that can show content, and has room for content in a link. |
 | [Anchor.Link](../rhodist-pilot-ant-design/antd-anchor-link.md) | antd | React | 76.5 | Both are links. Both have a link that can open somewhere else, show content and go somewhere. | Only this one has text that can show content, and has text in a link. Only Anchor.Link has a link that can carry a label and be pressed, and has room for content. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

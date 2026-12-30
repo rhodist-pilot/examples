@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CalendarFooter
@@ -110,7 +110,7 @@ quadrantChart
     IconButton: [0.44, 0.16]
     DateRangePopup: [0.41, 0.37]
     NzCarousel: [0.39, 0.35]
-    CalendarDay: [0.38, 0.17]
+    CalendarDay: [0.38, 0.21]
     CalendarNextButton: [0.38, 0.24]
     CalendarPrevButton: [0.38, 0.24]
     RepeatableIconButton: [0.37, 0.39]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [IconButton](../rhodist-pilot-acme-design-system/acme-react-iconbutton.md) | @acme/react | React | 62.0 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one has a list that can show content, and has a button in a list item and a list item in a list. Not found in this one: what it is for. |
 | [DateRangePopup](ng-zorro-antd-daterangepopup.md) | ng-zorro-antd | Angular | 74.3 | Both have a list that can show content, and have a button that can carry a label, be disabled and show content. | Only DateRangePopup can take focus, and has a list item that can react to hover. Not found in this one: what it is for. |
 | [NzCarousel](ng-zorro-antd-nzcarousel.md) | ng-zorro-antd | Angular | 73.2 | Both have a button that can carry a label, show content and be pressed, and have a button in a list item. | Only this one has a list that can show content, and has a button that can be disabled. Only NzCarousel can take focus. Not found in either: what it is for. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one has a list that can show content, and has a button in a list item and a list item in a list. Only CalendarDay has a button that can take focus, and has room for content in a button and room for content. Not found in this one: what it is for. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one has a list that can show content, and has a button in a list item and a list item in a list. Only CalendarDay has a button that can take focus, and has room for content in a button and room for content. Not found in this one: what it is for. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one has a list that can show content, and has a button in a list item and a list item in a list. Only CalendarNextButton has a button that can take focus, and has room for content in a button and room for content. Not found in this one: what it is for. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one has a list that can show content, and has a button in a list item and a list item in a list. Only CalendarPrevButton has a button that can take focus, and has room for content in a button and room for content. Not found in this one: what it is for. |
 | [RepeatableIconButton](../rhodist-pilot-spark-android/spark-repeatableiconbutton.md) | spark | Jetpack Compose | 75.8 | Both have a button that can carry a label, be disabled and be pressed. | Only this one has a list that can show content, has a button that can show content, and has a button in a list item. Not found in this one: what it is for. |

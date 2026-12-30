@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # OTPFieldRoot
@@ -96,7 +96,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     OTPFieldRoot: [0.93, 0.50] radius: 8, color: #1a7f37
     InputOTP: [0.55, 0.48]
-    WaOtpInput: [0.51, 0.34]
+    WaOtpInput: [0.51, 0.35]
     DateFieldInput: [0.43, 0.27]
     TimeFieldInput: [0.43, 0.27]
     OTPFieldInput: [0.37, 0.38]
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [InputOTP](../rhodist-pilot-spark-web/spark-ui-components-inputotp.md) | @spark-ui/components | React | 82.3 | Both are groups. Both have a group that can carry a description, and have a text field that can check a pattern, ask for a kind of keyboard and suggest entries. | Only this one has a text field that can be hidden, and has a group that can carry a label. Only InputOTP has a text field that can react to copying and react to pasting, and has a group that can be pressed. |
-| [WaOtpInput](../rhodist-pilot-webawesome/awesome-me-webawesome-waotpinput.md) | @awesome.me/webawesome | Lit | 73.9 | Both are groups. Both have a text field that can be required, ask for a kind of keyboard and suggest entries, and have a group that can carry a label. | Only this one has a group that can carry a description, and has a text field that can check a pattern and be hidden. Only WaOtpInput has a group that can be pressed, and has a text field that can react to pasting and carry a description. |
+| [WaOtpInput](../rhodist-pilot-webawesome/awesome-me-webawesome-waotpinput.md) | @awesome.me/webawesome | Lit | 74.7 | Both are groups. Both have a text field that can be required, ask for a kind of keyboard and suggest entries, and have a group that can carry a label. | Only this one has a group that can carry a description, and has a text field that can check a pattern and be hidden. Only WaOtpInput has a group that can be pressed, and has a text field that can react to pasting and carry a description. |
 | [DateFieldInput](../rhodist-pilot-bits-ui/bits-ui-datefieldinput.md) | bits-ui | Svelte | 69.8 | Both are groups. Both have a group that can carry a description and carry a label, and have a text field that can be hidden and take focus. | Only this one has a text field that can check a pattern, work in a form and be required. Only DateFieldInput has a group that can be disabled, and has a checkbox that can be hidden and hold a value. |
 | [TimeFieldInput](../rhodist-pilot-bits-ui/bits-ui-timefieldinput.md) | bits-ui | Svelte | 69.8 | Both are groups. Both have a group that can carry a description and carry a label, and have a text field that can be hidden and take focus. | Only this one has a text field that can check a pattern, work in a form and be required. Only TimeFieldInput has a group that can be disabled, and has a checkbox that can be hidden and hold a value. |
 | [OTPFieldInput](base-ui-react-otpfieldinput.md) | @base-ui/react | React | 76.6 | Both have a text field that can check a pattern, work in a form, be required and ask for a kind of keyboard. | This one is a group and OTPFieldInput is a text field. Only this one has a group that can carry a description and show content, and has a text field that can be hidden. Only OTPFieldInput has a text field that can be pressed, react to pasting and be marked invalid. |

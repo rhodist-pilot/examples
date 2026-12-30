@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AlertDialogImpl
@@ -94,7 +94,7 @@ quadrantChart
     AlertDialogImpl: [0.93, 0.50] radius: 8, color: #1a7f37
     DatePickerDialog: [0.72, 0.65]
     Composite: [0.51, 0.86]
-    Field: [0.51, 0.68]
+    Field: [0.51, 0.74]
     FloatingOverlay: [0.51, 0.97]
     FormFieldsProvider: [0.51, 0.52]
     NavigationMenuSub: [0.51, 0.68]
@@ -108,7 +108,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [DatePickerDialog](material3-datepickerdialog.md) | material3 | Jetpack Compose | 71.5 | Both are alert dialogs. Both can appear elsewhere on the page and show content, and have an alert dialog and room for content in an alert dialog. | — |
 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) | @floating-ui/react | React | 84.0 | Both can appear elsewhere on the page and show content. | Not found in Composite: what it is for and what it is made of. |
-| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 73.2 | Both can appear elsewhere on the page and show content. | Not found in Field: what it is for and what it is made of. |
+| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 76.8 | Both can appear elsewhere on the page and show content. | Not found in Field: what it is for and what it is made of. |
 | [FloatingOverlay](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) | @floating-ui/react | React | 90.4 | Both can appear elsewhere on the page and show content. | Not found in FloatingOverlay: what it is for and what it is made of. |
 | [FormFieldsProvider](../rhodist-pilot-headlessui/headlessui-react-formfieldsprovider.md) | @headlessui/react | React | 63.8 | Both can appear elsewhere on the page and show content. | Not found in FormFieldsProvider: what it is for and what it is made of. |
 | [NavigationMenuSub](../rhodist-pilot-primitives/radix-ui-react-navigation-menu-navigationmenusub.md) | @radix-ui/react-navigation-menu | React | 73.3 | Both can appear elsewhere on the page and show content. | Not found in NavigationMenuSub: what it is for and what it is made of. |

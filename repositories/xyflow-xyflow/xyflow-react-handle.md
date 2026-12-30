@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 12.11.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Handle
@@ -154,7 +154,7 @@ quadrantChart
     MiniMapNode: [0.28, 0.34]
     ColorSelector: [0.26, 0.49]
     Composite: [0.25, 0.88]
-    Field: [0.25, 0.70]
+    Field: [0.25, 0.76]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -168,7 +168,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [MiniMapNode](xyflow-react-minimapnode.md) | @xyflow/react | React | 51.2 | Both can appear elsewhere on the page and be pressed. | Only this one can show content. Not found in either: what it is for. |
 | [ColorSelector](../rhodist-pilot-spark-android/spark-catalog-colorselector.md) | spark-catalog | Jetpack Compose | 60.3 | Both can appear elsewhere on the page, be pressed and show content. | Only ColorSelector has a navigation in a dialog, a region in a dialog and a navigation in a region. Not found in this one: what it is for. |
 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) | @floating-ui/react | React | 84.0 | Both can appear elsewhere on the page and show content. | Only this one can be pressed. Not found in this one: what it is for. Not found in Composite: what it is for and what it is made of. |
-| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 73.2 | Both can appear elsewhere on the page and show content. | Only this one can be pressed. Not found in this one: what it is for. Not found in Field: what it is for and what it is made of. |
+| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 76.8 | Both can appear elsewhere on the page and show content. | Only this one can be pressed. Not found in this one: what it is for. Not found in Field: what it is for and what it is made of. |
 
 ## What could not be checked
 

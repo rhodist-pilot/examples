@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Image
@@ -107,7 +107,7 @@ quadrantChart
     Mentions: [0.30, 0.53]
     Spin: [0.30, 0.68]
     Table: [0.30, 0.45]
-    List: [0.28, 0.59]
+    List: [0.28, 0.60]
     ComboboxEmpty: [0.26, 0.69]
     ComboboxStatus: [0.26, 0.69]
 ```
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Mentions](antd-mentions.md) | antd | React | 76.4 | Both can show that it is busy, keep a value within limits, announce changes and hold a value. | Only this one can carry a label. Only Mentions has a progress bar that can draw a picture, and has a progress bar in text. Not found in either: what it is for. |
 | [Spin](antd-spin.md) | antd | React | 85.6 | Both can show that it is busy, keep a value within limits, announce changes and hold a value. | Only this one can carry a label. Only Spin has a progress bar that can draw a picture, and has a progress bar in text. Not found in either: what it is for. |
 | [Table](antd-table.md) | antd | React | 71.7 | Both can show that it is busy, keep a value within limits, announce changes and hold a value. | Only this one can carry a label. Only Table has a progress bar that can draw a picture, and has a progress bar in text. Not found in either: what it is for. |
-| [List](antd-list.md) | antd | React | 80.3 | Both can show that it is busy, keep a value within limits, announce changes and hold a value. | Only List has a progress bar that can draw a picture, has an image that can show an image or media, and has a progress bar in text. Not found in either: what it is for. |
+| [List](antd-list.md) | antd | React | 81.1 | Both can show that it is busy, keep a value within limits, announce changes and hold a value. | Only List has a progress bar that can draw a picture, has an image that can show an image or media, and has a progress bar in text. Not found in either: what it is for. |
 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both can show content, and have a status that can announce changes. | Only this one can show that it is busy, keep a value within limits and hold a value. Only ComboboxEmpty has a status that can show content. Not found in this one: what it is for. |
 | [ComboboxStatus](../mui-base-ui/base-ui-react-comboboxstatus.md) | @base-ui/react | React | 86.6 | Both can show content, and have a status that can announce changes. | Only this one can show that it is busy, keep a value within limits and hold a value. Only ComboboxStatus has a status that can show content. Not found in this one: what it is for. |
 

@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SelectList
@@ -85,7 +85,7 @@ quadrantChart
     SelectPopup: [0.32, 0.36]
     SelectContent: [0.32, 0.37]
     CommandList: [0.30, 0.18]
-    RefOptionList · rc-component/select: [0.28, 0.24]
+    RefOptionList · rc-component/select: [0.28, 0.29]
     RefOptionList · rc-component/tree-select: [0.28, 0.34]
     Carousel: [0.18, 0.12]
 ```
@@ -99,7 +99,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SelectPopup](base-ui-react-selectpopup.md) | @base-ui/react | React | 73.5 | Both can take several choices, scroll, be read-only and show content. | Only SelectPopup can respond to keys. Not found in SelectPopup: what it is for. |
 | [SelectContent](../rhodist-pilot-primitives/radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both are list boxes. Both have a list box that can show content. | Only this one has a list box that can be read-only, scroll and take several choices. Only SelectContent can appear elsewhere on the page, respond to keys and take focus. |
 | [CommandList](../rhodist-pilot-bits-ui/bits-ui-commandlist.md) | bits-ui | Svelte | 62.7 | Both are list boxes. Both have a list box that can show content. | Only this one has a list box that can be read-only, scroll and take several choices. Only CommandList can appear only sometimes, has a list box that can carry a label, and has room for content in a list box. |
-| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both are list boxes. Both can scroll, and have a list box that can show content. | Only this one has a list box that can be read-only and take several choices. Only RefOptionList · @rc-component/select can be selected, has a list box that can be pressed, and has a group that can carry a label. |
+| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 69.6 | Both are list boxes. Both can scroll, and have a list box that can show content. | Only this one has a list box that can be read-only and take several choices. Only RefOptionList · @rc-component/select can be selected, has a list box that can be pressed, and has a group that can carry a label. |
 | [RefOptionList · @rc-component/tree-select](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) | @rc-component/tree-select | React | 72.7 | Both are list boxes. Both have a list box that can show content. | Only this one has a list box that can be read-only, scroll and take several choices. Only RefOptionList · @rc-component/tree-select has text that can announce changes and show content, and has a list box that can be pressed. |
 | [Carousel](../rhodist-pilot-naive-ui/naive-ui-carousel.md) | naive-ui | Vue | 59.2 | Both are list boxes. Both can show content, and have a list box. | Only this one has a list box that can be read-only, scroll and take several choices. Only Carousel has a button that can be selected, react to hover and respond to keys. |
 

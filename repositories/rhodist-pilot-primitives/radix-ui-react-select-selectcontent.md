@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SelectContent
@@ -122,7 +122,7 @@ quadrantChart
     SelectList: [0.32, 0.63]
     ComboboxOptions: [0.31, 0.58]
     Carousel: [0.27, 0.24]
-    RefOptionList · rc-component/select: [0.27, 0.37]
+    RefOptionList · rc-component/select: [0.27, 0.42]
     AlertDialogContent: [0.24, 0.57]
 ```
 
@@ -136,5 +136,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SelectList](../mui-base-ui/base-ui-react-selectlist.md) | @base-ui/react | React | 82.2 | Both are list boxes. Both have a list box that can show content. | Only this one can appear elsewhere on the page, respond to keys and take focus. Only SelectList has a list box that can be read-only, scroll and take several choices. |
 | [ComboboxOptions](../rhodist-pilot-headlessui/headlessui-vue-comboboxoptions.md) | @headlessui/vue | Vue | 79.3 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one can appear elsewhere on the page, respond to keys and take focus. Only ComboboxOptions has a list box that can be pressed, take several choices and carry a label. |
 | [Carousel](../rhodist-pilot-naive-ui/naive-ui-carousel.md) | naive-ui | Vue | 59.2 | Both are list boxes. Both can respond to keys, take focus and appear only sometimes, and have a list box. | Only this one can appear elsewhere on the page, and has a list box that can show content. Only Carousel has a button that can be selected, react to hover and be pressed. |
-| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one can appear elsewhere on the page, respond to keys and take focus. Only RefOptionList · @rc-component/select can be selected, has a list box that can be pressed, and has a group that can carry a label. |
+| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 69.6 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one can appear elsewhere on the page, respond to keys and take focus. Only RefOptionList · @rc-component/select can be selected, has a list box that can be pressed, and has a group that can carry a label. |
 | [AlertDialogContent](radix-ui-react-alert-dialog-alertdialogcontent.md) | @radix-ui/react-alert-dialog | React | 78.4 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | This one is a list box and AlertDialogContent is an alert dialog. Only this one can appear elsewhere on the page. |

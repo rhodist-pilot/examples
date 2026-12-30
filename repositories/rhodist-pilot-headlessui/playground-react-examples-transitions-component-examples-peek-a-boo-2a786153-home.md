@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Home
@@ -118,8 +118,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Home · playground-react](playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md) | playground-react | React | 54.7 | Both have a button that can show content and be pressed, and have a button in text and text. | Not found in either: what it is for. |
-| [Home · playground-react](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | playground-react | React | 54.7 | Both have a button that can show content and be pressed, and have a button in text and text. | Not found in either: what it is for. |
+| [Home · playground-react](playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md) | playground-react | React | 54.9 | Both have a button that can show content and be pressed, and have a button in text and text. | Not found in either: what it is for. |
+| [Home · playground-react](playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | playground-react | React | 54.9 | Both have a button that can show content and be pressed, and have a button in text and text. | Not found in either: what it is for. |
 | [AppearExample](playground-react-appearexample.md) | playground-react | React | 52.7 | Both have a button that can show content and be pressed, and have text. | Only this one has a button in text. Only AppearExample can appear only sometimes, and has a button. Not found in either: what it is for. |
 | [AlertDialog.Action](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-action.md) | @spark-ui/components | React | 80.5 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only AlertDialog.Action has a button. Not found in this one: what it is for. |
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both have a button that can show content and be pressed. | Only this one has a button in text, text and room for content. Only AlertDialog.Cancel has a button. Not found in this one: what it is for. |

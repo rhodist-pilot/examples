@@ -5,7 +5,7 @@ source: documentation/helpers/ComponentDecisionTree/ComponentDecisionGuide.tsx
 framework: React
 written or installed: written
 owner: none
-score: 56.45
+score: 57.01
 findings:
   - component description
   - composed content
@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComponentDecisionGuide
@@ -45,7 +45,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ComponentDecisionGuide
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentDecisionGuide"]{1.0000, 1.0000, 0.7500, 0.0714, 0.0000, 0.4286, 0.7667, 0.6486, 0.3429, 0.0000, 0.3750, 0.8696}
+  curve c["ComponentDecisionGuide"]{1.0000, 1.0000, 0.7500, 0.0714, 0.0000, 0.4286, 0.7667, 0.6486, 0.4800, 0.0000, 0.3750, 0.8696}
   max 1
   min 0
   showLegend false
@@ -73,11 +73,6 @@ Does not apply to this component: Versioning & Stability.
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
 
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 2 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Composition & Integration
 
 - **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
@@ -86,6 +81,11 @@ Does not apply to this component: Versioning & Stability.
 #### Performance
 
 - **Runtime dependencies.** The component needs 7 other packages to run, and each one adds size, risk and upkeep. Remove the ones it can do without. _Effort: large._
+
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
+- **Translatable text.** The component has 2 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Dependencies
 
@@ -131,13 +131,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ComponentDecisionGuide: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yLinkBox: [0.43, 0.55]
-    A11yPagination: [0.40, 0.60]
+    A11yPagination: [0.40, 0.59]
     ComponentGuide: [0.39, 0.49]
-    Pagination.FirstPageTrigger: [0.38, 0.94]
-    Pagination.LastPageTrigger: [0.38, 0.94]
-    Pagination.NextTrigger: [0.38, 0.94]
-    Pagination.PrevTrigger: [0.38, 0.94]
-    Pagination.Item: [0.36, 0.96]
+    Pagination.FirstPageTrigger: [0.38, 0.93]
+    Pagination.LastPageTrigger: [0.38, 0.93]
+    Pagination.NextTrigger: [0.38, 0.93]
+    Pagination.PrevTrigger: [0.38, 0.93]
+    Pagination.Item: [0.36, 0.95]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -146,7 +146,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [A11yLinkBox](spark-a11ylinkbox.md) | spark | React | 59.7 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has a link that can mark the current item and be disabled, and has a navigation that can carry a label. Not found in this one: what it is for. |
 | [A11yPagination](spark-a11ypagination.md) | spark | React | 62.5 | Both have a list that can show content, have a button that can announce changes and show that it is busy, and have a link that can show content. | Only this one has a link that can mark the current item, has a navigation that can carry a label, and has an image that can show an image or media. Not found in this one: what it is for. |
-| [ComponentGuide](spark-componentguide.md) | spark | React | 56.0 | Both have a navigation that can carry a label, have a button that can announce changes and show that it is busy, and have a link that can show content. | Only this one has a link that can mark the current item and be disabled, and has a list that can show content. Only ComponentGuide has text that can be hidden. Not found in either: what it is for. |
+| [ComponentGuide](spark-componentguide.md) | spark | React | 56.3 | Both have a navigation that can carry a label, have a button that can announce changes and show that it is busy, and have a link that can show content. | Only this one has a link that can mark the current item and be disabled, and has a list that can show content. Only ComponentGuide has text that can be hidden. Not found in either: what it is for. |
 | [Pagination.FirstPageTrigger](spark-ui-components-pagination-firstpagetrigger.md) | @spark-ui/components | React | 82.9 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, has a navigation that can carry a label, and has an image that can show an image or media. Not found in this one: what it is for. |
 | [Pagination.LastPageTrigger](spark-ui-components-pagination-lastpagetrigger.md) | @spark-ui/components | React | 82.9 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, has a navigation that can carry a label, and has an image that can show an image or media. Not found in this one: what it is for. |
 | [Pagination.NextTrigger](spark-ui-components-pagination-nexttrigger.md) | @spark-ui/components | React | 82.9 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has a link that can mark the current item, has a navigation that can carry a label, and has an image that can show an image or media. Not found in this one: what it is for. |

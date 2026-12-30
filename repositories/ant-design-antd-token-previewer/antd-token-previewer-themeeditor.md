@@ -5,7 +5,7 @@ source: es/ThemeEditor.js
 framework: React
 written or installed: installed
 owner: none
-score: 74.74
+score: 75.26
 findings:
   - component description
   - few inputs
@@ -16,11 +16,10 @@ findings:
   - input naming
   - null tolerance
   - simple functions
-  - translatable text
 very similar components: none
 component version: 3.0.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ThemeEditor
@@ -35,7 +34,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ThemeEditor
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ThemeEditor"]{1.0000, 1.0000, 0.7857, 0.0000, 0.5000, 0.7792, 1.0000, 0.8889, 0.0769, 1.0000, 1.0000}
+  curve c["ThemeEditor"]{1.0000, 1.0000, 0.7857, 0.0000, 0.5000, 0.7792, 1.0000, 1.0000, 0.0769, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -74,10 +73,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 - **Input count.** The component takes 13 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
 - **Input naming.** Inputs that don't follow the organization's naming convention: actions (slot). Rename them to match. _Effort: large._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 ### Impact
 
 ```mermaid
@@ -103,27 +98,27 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ThemeEditor: [0.93, 0.50] radius: 8, color: #1a7f37
-    Overlay: [0.47, 0.54]
-    BackTop: [0.45, 0.55]
+    Overlay: [0.47, 0.55]
+    BackTop: [0.45, 0.54]
     FloatButton: [0.45, 0.63]
-    Input.Search: [0.45, 0.53]
-    ConfirmContent: [0.44, 0.44]
+    Input.Search: [0.45, 0.52]
+    ConfirmContent: [0.44, 0.45]
     PurePanel: [0.44, 0.49]
-    TourPanel: [0.44, 0.53]
-    Button: [0.44, 0.67]
+    TourPanel: [0.44, 0.55]
+    Button: [0.44, 0.66]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Overlay](../rhodist-pilot-ant-design/antd-components-popconfirm-purepanel-overlay.md) | antd | React | 76.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Not found in either: what it is for. |
+| [Overlay](../rhodist-pilot-ant-design/antd-components-popconfirm-purepanel-overlay.md) | antd | React | 78.5 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Not found in either: what it is for. |
 | [BackTop](../rhodist-pilot-ant-design/antd-components-float-button-backtop-backtop.md) | antd | React | 77.8 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Only BackTop has text that can carry a label. Not found in this one: what it is for. |
 | [FloatButton](../rhodist-pilot-ant-design/antd-floatbutton.md) | antd | React | 82.8 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Only FloatButton has text that can carry a label. Not found in this one: what it is for. |
 | [Input.Search](../rhodist-pilot-ant-design/antd-input-search.md) | antd | React | 76.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Not found in either: what it is for. |
-| [ConfirmContent](../rhodist-pilot-ant-design/antd-confirmcontent.md) | antd | React | 71.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Not found in either: what it is for. |
+| [ConfirmContent](../rhodist-pilot-ant-design/antd-confirmcontent.md) | antd | React | 72.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Not found in either: what it is for. |
 | [PurePanel](../rhodist-pilot-ant-design/antd-components-tour-purepanel-purepanel.md) | antd | React | 74.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Only PurePanel has a button that can carry a label. Not found in either: what it is for. |
-| [TourPanel](../rhodist-pilot-ant-design/antd-tourpanel.md) | antd | React | 76.3 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Only TourPanel has a button that can carry a label. Not found in either: what it is for. |
+| [TourPanel](../rhodist-pilot-ant-design/antd-tourpanel.md) | antd | React | 78.5 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Only TourPanel has a button that can carry a label. Not found in either: what it is for. |
 | [Button](../rhodist-pilot-ant-design/antd-button.md) | antd | React | 84.8 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has text that can go somewhere, open somewhere else and be disabled. Not found in this one: what it is for. |
 
 ## What could not be checked

@@ -30,7 +30,7 @@ very similar components:
   - RepeatableIconButton
 component version: 2.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # IconButton
@@ -108,8 +108,8 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     IconButton · acme/react: [0.93, 0.50] radius: 8, color: #1a7f37
     RepeatableIconButton: [0.76, 0.73]
-    AddButton: [0.66, 0.68]
-    CalendarDay: [0.65, 0.50]
+    AddButton: [0.66, 0.74]
+    CalendarDay: [0.65, 0.55]
     CalendarNextButton: [0.65, 0.58]
     CalendarPrevButton: [0.65, 0.58]
     ChipDashed: [0.64, 0.96]
@@ -122,8 +122,8 @@ The most similar is RepeatableIconButton. Further right is more similar; higher 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [RepeatableIconButton](../rhodist-pilot-spark-android/spark-repeatableiconbutton.md) | spark | Jetpack Compose | 75.8 | Both are buttons. Both have a button that can carry a label, be disabled and be pressed. | Only this one has a button that can show content. |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has a button that can be disabled. Only AddButton can appear only sometimes. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only CalendarDay can appear only sometimes, has a button that can take focus, and has room for content in a button. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has a button that can be disabled. Only AddButton can appear only sometimes. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only CalendarDay can appear only sometimes, has a button that can take focus, and has room for content in a button. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only CalendarNextButton can appear only sometimes, has a button that can take focus, and has room for content in a button. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only CalendarPrevButton can appear only sometimes, has a button that can take focus, and has room for content in a button. |
 | [ChipDashed](../rhodist-pilot-spark-android/spark-chipdashed.md) | spark | Jetpack Compose | 89.4 | Both are buttons. Both have a button that can be disabled, show content and be pressed. | Only this one has a button that can carry a label. Only ChipDashed has room for content in a button. |

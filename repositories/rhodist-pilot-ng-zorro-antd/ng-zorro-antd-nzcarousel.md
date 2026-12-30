@@ -25,7 +25,6 @@ findings:
   - simple functions
   - small files
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -34,7 +33,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzCarousel
@@ -60,7 +59,6 @@ radar-beta
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -135,3 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Cascader](../react-component-cascader/rc-component-cascader-cascader.md) | @rc-component/cascader | React | 70.3 | Both can take focus, and have a button that can carry a label, show content and be pressed. | Only Cascader has a button that can respond to keys. Not found in either: what it is for. |
 | [GenericTreeSelect](../react-component-tree-select/rc-component-tree-select-generictreeselect.md) | @rc-component/tree-select | React | 68.5 | Both can take focus, and have a button that can carry a label, show content and be pressed. | Only GenericTreeSelect has a button that can respond to keys. Not found in either: what it is for. |
 | [SelectInput](../react-component-select/rc-component-select-selectinput.md) | @rc-component/select | React | 74.3 | Both can take focus, and have a button that can carry a label, show content and be pressed. | Only SelectInput has a button that can respond to keys. Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

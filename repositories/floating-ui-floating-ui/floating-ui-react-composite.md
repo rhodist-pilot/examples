@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 0.26.16
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Composite
@@ -184,7 +184,7 @@ quadrantChart
     ContextMenuArea: [0.51, 0.57]
     DatePickerDialog: [0.51, 0.29]
     DockedSearchBar: [0.51, 0.43]
-    Field: [0.51, 0.32]
+    Field: [0.51, 0.38]
     FloatingOverlay: [0.51, 0.61]
 ```
 
@@ -198,7 +198,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ContextMenuArea](../compose-foundation/foundation-compose-foundation-contextmenu-contextmenuarea-a766ac9f-contextmenuarea.md) | foundation | Jetpack Compose | 88.1 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. Not found in ContextMenuArea: what it is for. |
 | [DatePickerDialog](../compose-material3/material3-datepickerdialog.md) | material3 | Jetpack Compose | 71.5 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. |
 | [DockedSearchBar](../compose-material3/material3-dockedsearchbar.md) | material3 | Jetpack Compose | 79.6 | Both can appear elsewhere on the page and show content. | Not found in this one: what it is for and what it is made of. |
-| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 73.2 | Both can appear elsewhere on the page and show content. | Not found in either: what it is for and what it is made of. |
+| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 76.8 | Both can appear elsewhere on the page and show content. | Not found in either: what it is for and what it is made of. |
 | [FloatingOverlay](floating-ui-react-floatingoverlay.md) | @floating-ui/react | React | 90.4 | Both can appear elsewhere on the page and show content. | Not found in either: what it is for and what it is made of. |
 
 ## What could not be checked

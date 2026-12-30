@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NIcon
@@ -98,28 +98,28 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    CellSignalNone: [0.42, 0.52]
-    CellSignalNoneIcon: [0.42, 0.52]
-    WifiNone: [0.42, 0.52]
-    WifiNoneIcon: [0.42, 0.52]
-    Acorn: [0.42, 0.52]
-    AcornIcon: [0.42, 0.52]
-    AddressBook: [0.42, 0.52]
-    AddressBookIcon: [0.42, 0.52]
+    CellSignalNone: [0.42, 0.58]
+    CellSignalNoneIcon: [0.42, 0.58]
+    WifiNone: [0.42, 0.58]
+    WifiNoneIcon: [0.42, 0.58]
+    Acorn: [0.42, 0.58]
+    AcornIcon: [0.42, 0.58]
+    AddressBook: [0.42, 0.58]
+    AddressBookIcon: [0.42, 0.58]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CellSignalNone](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only CellSignalNone has an image that can draw a picture. |
-| [CellSignalNoneIcon](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only CellSignalNoneIcon has an image that can draw a picture. |
-| [WifiNone](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only WifiNone has an image that can draw a picture. |
-| [WifiNoneIcon](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only WifiNoneIcon has an image that can draw a picture. |
-| [Acorn](../haruaki07-phosphor-svelte/a/phosphor-svelte-acorn.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only Acorn has an image that can draw a picture. |
-| [AcornIcon](../haruaki07-phosphor-svelte/a/phosphor-svelte-acornicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only AcornIcon has an image that can draw a picture. |
-| [AddressBook](../haruaki07-phosphor-svelte/a/phosphor-svelte-addressbook.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only AddressBook has an image that can draw a picture. |
-| [AddressBookIcon](../haruaki07-phosphor-svelte/a/phosphor-svelte-addressbookicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only AddressBookIcon has an image that can draw a picture. |
+| [CellSignalNone](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only CellSignalNone has an image that can draw a picture. |
+| [CellSignalNoneIcon](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only CellSignalNoneIcon has an image that can draw a picture. |
+| [WifiNone](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only WifiNone has an image that can draw a picture. |
+| [WifiNoneIcon](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinoneicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only WifiNoneIcon has an image that can draw a picture. |
+| [Acorn](../haruaki07-phosphor-svelte/a/phosphor-svelte-acorn.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only Acorn has an image that can draw a picture. |
+| [AcornIcon](../haruaki07-phosphor-svelte/a/phosphor-svelte-acornicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only AcornIcon has an image that can draw a picture. |
+| [AddressBook](../haruaki07-phosphor-svelte/a/phosphor-svelte-addressbook.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only AddressBook has an image that can draw a picture. |
+| [AddressBookIcon](../haruaki07-phosphor-svelte/a/phosphor-svelte-addressbookicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes, have an image that can show content, and have room for content in an image. | Only AddressBookIcon has an image that can draw a picture. |
 
 ## What could not be checked
 

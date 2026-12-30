@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CopyBtn
@@ -103,7 +103,7 @@ quadrantChart
     Combobox.ClearButton: [0.59, 0.72]
     InputGroup.ClearButton: [0.59, 0.74]
     TextareaGroup.ClearButton: [0.59, 0.61]
-    CalendarDay: [0.57, 0.40]
+    CalendarDay: [0.57, 0.44]
     CalendarNextButton: [0.57, 0.48]
     CalendarPrevButton: [0.57, 0.48]
     CopyCodeButton: [0.53, 0.48]
@@ -117,7 +117,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Combobox.ClearButton](../rhodist-pilot-spark-web/spark-ui-components-combobox-clearbutton.md) | @spark-ui/components | React | 81.4 | Both are buttons. Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has a button that can carry a label, and has room for content in text and text. Only Combobox.ClearButton has an icon that can show content, and has an icon in a button and text in a button. |
 | [InputGroup.ClearButton](../rhodist-pilot-spark-web/spark-ui-components-inputgroup-clearbutton.md) | @spark-ui/components | React | 82.4 | Both are buttons. Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has a button that can carry a label, and has room for content in text and text. Only InputGroup.ClearButton has an icon that can show content, and has an icon in a button and text in a button. |
 | [TextareaGroup.ClearButton](../rhodist-pilot-spark-web/spark-ui-components-textareagroup-clearbutton.md) | @spark-ui/components | React | 74.7 | Both are buttons. Both can appear only sometimes, have a button that can take focus and be pressed, and have text that can show content. | Only this one has a button that can carry a label, and has room for content in text and text. Only TextareaGroup.ClearButton has an icon that can show content, and has an icon in a button and text in a button. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both can appear only sometimes, and have a button that can take focus, carry a label and be pressed. | Only this one has text that can show content, and has room for content in text. Only CalendarDay has a button that can be disabled and show content, and has room for content in a button. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both can appear only sometimes, and have a button that can take focus, carry a label and be pressed. | Only this one has text that can show content, and has room for content in text. Only CalendarDay has a button that can be disabled and show content, and has room for content in a button. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, and have a button that can take focus, carry a label and be pressed. | Only this one has text that can show content, and has room for content in text. Only CalendarNextButton has a button that can be disabled and show content, and has room for content in a button. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, and have a button that can take focus, carry a label and be pressed. | Only this one has text that can show content, and has room for content in text. Only CalendarPrevButton has a button that can be disabled and show content, and has room for content in a button. |
 | [CopyCodeButton](../rhodist-pilot-bits-ui/docs-copycodebutton.md) | docs | Svelte | 67.1 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only this one has a button that can take focus, has text that can show content, and has room for content in text. |

@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CardSound
@@ -103,7 +103,7 @@ quadrantChart
     CardSound: [0.93, 0.50] radius: 8, color: #1a7f37
     AnimatedHero: [0.13, 0.53]
     CardTimer: [0.13, 0.42]
-    FormField.CharactersCount: [0.13, 0.92]
+    FormField.CharactersCount: [0.13, 0.95]
     NzHighlight: [0.13, 0.63]
     NzTableSorters: [0.13, 0.60]
     Page: [0.13, 0.49]
@@ -117,7 +117,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AnimatedHero](../rhodist-pilot-spark-web/spark-animatedhero.md) | spark | React | 57.3 | Both have text. | Not found in this one: what it is for. |
 | [CardTimer](docs-cardtimer.md) | docs | Svelte | 50.7 | Both have text. | Only CardTimer can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
-| [FormField.CharactersCount](../rhodist-pilot-spark-web/spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 80.7 | Both have text. | Only FormField.CharactersCount has text that can announce changes, be hidden and show content. Not found in this one: what it is for. |
+| [FormField.CharactersCount](../rhodist-pilot-spark-web/spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 82.1 | Both have text. | Only FormField.CharactersCount has text that can announce changes, be hidden and show content. Not found in this one: what it is for. |
 | [NzHighlight](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) | ng-zorro-antd | Angular | 62.9 | Both have text. | Only NzHighlight has text that can show content. Not found in this one: what it is for. |
 | [NzTableSorters](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztablesorters.md) | ng-zorro-antd | Angular | 61.6 | Both have text. | Only NzTableSorters can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-rsc-page-page.md) | @repo/ssr-testing | React | 54.5 | Both have text. | Only Page has text that can show content. Not found in either: what it is for. |

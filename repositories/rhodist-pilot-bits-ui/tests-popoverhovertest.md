@@ -27,7 +27,7 @@ very similar components:
   - PopoverForceMountTest
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PopoverHoverTest
@@ -107,9 +107,9 @@ quadrantChart
     PopoverHoverTest: [0.93, 0.50] radius: 8, color: #1a7f37
     PopoverForceMountTest: [0.84, 0.51]
     LinkPreviewTest: [0.51, 0.50]
-    MeterTest: [0.51, 0.57]
-    ProgressTest: [0.51, 0.58]
-    SwitchTest: [0.51, 0.58]
+    MeterTest: [0.51, 0.63]
+    ProgressTest: [0.51, 0.63]
+    SwitchTest: [0.51, 0.63]
     ToggleTest: [0.51, 0.58]
     TooltipTest: [0.51, 0.50]
     LinkPreviewForceMountTest: [0.50, 0.52]
@@ -121,9 +121,9 @@ The most similar is PopoverForceMountTest. Further right is more similar; higher
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [PopoverForceMountTest](tests-popoverforcemounttest.md) | tests | Svelte | 71.3 | Both are mains. Both have a text field that can show a hint, have a button that can show content and be pressed, and have a text field in a main. | Only PopoverForceMountTest can appear only sometimes. |
 | [LinkPreviewTest](tests-linkpreviewtest.md) | tests | Svelte | 70.8 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
-| [MeterTest](tests-metertest.md) | tests | Svelte | 75.2 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
-| [ProgressTest](tests-progresstest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
-| [SwitchTest](tests-switchtest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
+| [MeterTest](tests-metertest.md) | tests | Svelte | 78.5 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
+| [ProgressTest](tests-progresstest.md) | tests | Svelte | 78.9 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
+| [SwitchTest](tests-switchtest.md) | tests | Svelte | 78.9 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
 | [ToggleTest](tests-toggletest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
 | [TooltipTest](tests-tooltiptest.md) | tests | Svelte | 70.8 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. |
 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) | tests | Svelte | 72.0 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only this one has a text field that can show a hint, and has a text field in a main. Only LinkPreviewForceMountTest can appear only sometimes. |

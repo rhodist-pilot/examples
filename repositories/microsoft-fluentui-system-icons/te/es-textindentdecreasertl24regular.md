@@ -13,7 +13,7 @@ findings:
 very similar components: none
 component version: unknown
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TextIndentDecreaseRtl24Regular

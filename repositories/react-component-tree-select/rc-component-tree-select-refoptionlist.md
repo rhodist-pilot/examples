@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.19.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RefOptionList
@@ -91,9 +91,9 @@ quadrantChart
     RefOptionList · rc-component/tree-select: [0.93, 0.50] radius: 8, color: #1a7f37
     ComboboxOptions: [0.38, 0.61]
     SelectContent: [0.36, 0.53]
-    RefOptionList · rc-component/select: [0.34, 0.40]
+    RefOptionList · rc-component/select: [0.34, 0.45]
     CommandList: [0.31, 0.33]
-    FormField.CharactersCount: [0.30, 0.63]
+    FormField.CharactersCount: [0.30, 0.66]
     SelectList: [0.28, 0.66]
     ListboxOptions: [0.27, 0.66]
     Carousel: [0.22, 0.27]
@@ -105,9 +105,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ComboboxOptions](../rhodist-pilot-headlessui/headlessui-vue-comboboxoptions.md) | @headlessui/vue | Vue | 79.3 | Both are list boxes. Both can appear only sometimes, and have a list box that can be pressed and show content. | Only this one can be hidden, and has text that can announce changes and show content. Only ComboboxOptions has a list box that can take several choices and carry a label, and has room for content in a list box. |
 | [SelectContent](../rhodist-pilot-primitives/radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one can be hidden, has text that can announce changes, and has a list box that can be pressed. Only SelectContent can appear elsewhere on the page, respond to keys and take focus. |
-| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both are list boxes. Both can appear only sometimes, and have a list box that can be pressed and show content. | Only this one can be hidden, and has text that can announce changes. Only RefOptionList · @rc-component/select can be selected and scroll, and has a group that can carry a label. |
+| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 69.6 | Both are list boxes. Both can appear only sometimes, and have a list box that can be pressed and show content. | Only this one can be hidden, and has text that can announce changes. Only RefOptionList · @rc-component/select can be selected and scroll, and has a group that can carry a label. |
 | [CommandList](../rhodist-pilot-bits-ui/bits-ui-commandlist.md) | bits-ui | Svelte | 62.7 | Both are list boxes. Both can appear only sometimes, and have a list box that can show content. | Only this one has text that can announce changes and show content, and has a list box that can be pressed. Only CommandList has a list box that can carry a label, and has room for content in a list box. |
-| [FormField.CharactersCount](../rhodist-pilot-spark-web/spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 80.7 | Both can be hidden and appear only sometimes, and have text that can announce changes and show content. | This one is a list box and FormField.CharactersCount is text. Only this one has a list box that can be pressed and show content, and has a tree. Only FormField.CharactersCount has text that can be hidden. |
+| [FormField.CharactersCount](../rhodist-pilot-spark-web/spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 82.1 | Both can be hidden and appear only sometimes, and have text that can announce changes and show content. | This one is a list box and FormField.CharactersCount is text. Only this one has a list box that can be pressed and show content, and has a tree. Only FormField.CharactersCount has text that can be hidden. |
 | [SelectList](../mui-base-ui/base-ui-react-selectlist.md) | @base-ui/react | React | 82.2 | Both are list boxes. Both have a list box that can show content. | Only this one has text that can announce changes and show content, and has a list box that can be pressed. Only SelectList has a list box that can be read-only, scroll and take several choices. |
 | [ListboxOptions](../rhodist-pilot-headlessui/headlessui-vue-listboxoptions.md) | @headlessui/vue | Vue | 82.1 | Both are list boxes. Both have a list box that can show content. | Only this one has text that can announce changes and show content, and has a list box that can be pressed. Only ListboxOptions has a list box that can track an active item, run in a set direction and respond to keys. |
 | [Carousel](../rhodist-pilot-naive-ui/naive-ui-carousel.md) | naive-ui | Vue | 59.2 | Both are list boxes. Both can be pressed, appear only sometimes and show content, and have a list box. | Only this one has text that can announce changes, and has a list box that can be pressed and show content. Only Carousel has a button that can be selected, react to hover and respond to keys. |

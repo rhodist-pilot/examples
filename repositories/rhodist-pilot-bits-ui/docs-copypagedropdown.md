@@ -5,7 +5,7 @@ source: docs/src/lib/components/copy-page-dropdown.svelte
 framework: Svelte
 written or installed: written
 owner: none
-score: 61.62
+score: 64.42
 findings:
   - changelog
   - component description
@@ -16,14 +16,13 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
   - validated urls
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CopyPageDropdown
@@ -37,14 +36,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title CopyPageDropdown
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Composition & Integration"], a10["Security"]
-  curve c["CopyPageDropdown"]{1.0000, 1.0000, 0.5000, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.0000, 0.3750, 0.8696}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Composition & Integration"], a9["Security"]
+  curve c["CopyPageDropdown"]{1.0000, 1.0000, 0.5000, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.3750, 0.8696}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Resilience & Error Handling, Versioning & Stability.
+Does not apply to this component: Resilience & Error Handling, Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
 
@@ -55,10 +54,6 @@ Does not apply to this component: Resilience & Error Handling, Versioning & Stab
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -111,14 +106,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CopyPageDropdown: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContributorsList: [0.59, 0.54]
-    A: [0.56, 0.53]
-    Card: [0.52, 0.59]
-    Menu.LinkItem: [0.51, 0.88]
-    SidebarNavMainItems: [0.48, 0.54]
-    FooterItem: [0.48, 0.61]
-    SidebarNavItems: [0.47, 0.54]
-    ComponentMeta: [0.46, 0.37]
+    ContributorsList: [0.59, 0.49]
+    A: [0.56, 0.49]
+    Card: [0.52, 0.54]
+    Menu.LinkItem: [0.51, 0.83]
+    SidebarNavMainItems: [0.48, 0.49]
+    FooterItem: [0.48, 0.56]
+    SidebarNavItems: [0.47, 0.49]
+    ComponentMeta: [0.46, 0.33]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -132,4 +127,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SidebarNavMainItems](docs-sidebarnavmainitems.md) | docs | Svelte | 64.1 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only SidebarNavMainItems has a link that can show content, has text that can show content, and has text in a link. Not found in this one: what it is for. |
 | [FooterItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-footeritem.md) | ng-zorro-antd | Angular | 68.2 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only FooterItem can appear only sometimes, has a link that can show content, and has text that can show content. Not found in either: what it is for. |
 | [SidebarNavItems](docs-sidebarnavitems.md) | docs | Svelte | 64.1 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only SidebarNavItems has a link that can show content, has text that can show content, and has text in a link. Not found in either: what it is for. |
-| [ComponentMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 53.8 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only ComponentMeta has a button that can be pressed, has text that can show content, and has text in a link. Not found in either: what it is for. |
+| [ComponentMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 54.1 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only ComponentMeta has a button that can be pressed, has text that can show content, and has text in a link. Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

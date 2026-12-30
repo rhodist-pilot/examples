@@ -5,7 +5,7 @@ source: packages/webawesome/src/components/select/select.ts
 framework: Lit
 written or installed: written
 author: Web Awesome
-score: 72.4
+score: 73.2
 findings:
   - boolean input hygiene
   - changelog
@@ -22,7 +22,6 @@ findings:
   - small files
   - ssr compatibility
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -31,7 +30,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaSelect
@@ -46,7 +45,7 @@ rhodist version: source-104857db1256
 radar-beta
   title WaSelect
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaSelect"]{0.9570, 1.0000, 0.8090, 0.2857, 0.8615, 0.1667, 0.5283, 0.5000, 0.8000, 0.5000, 0.7000, 1.0000, 1.0000}
+  curve c["WaSelect"]{0.9570, 1.0000, 0.8090, 0.2857, 0.8615, 0.1667, 0.5283, 0.5000, 1.0000, 0.5000, 0.7000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -89,10 +88,6 @@ radar-beta
 
 - **Server rendering.** The component can crash when a page is built on a server. Check that browser-only features are available before using them. _Effort: medium._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### API Design
 
 - **Input count.** The component takes 17 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
@@ -116,14 +111,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaSelect: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxCountries: [0.29, 0.27]
-    ComboboxOpenOnFocus: [0.29, 0.27]
-    ComboboxWithPureTailwind: [0.29, 0.27]
-    VirtualExample: [0.28, 0.19]
-    ComboboxVirtualWithEmptyStates: [0.28, 0.24]
-    MultiSelect: [0.27, 0.24]
-    ComboboxVirtualized: [0.27, 0.21]
-    CommandPalette: [0.25, 0.17]
+    ComboboxCountries: [0.29, 0.26]
+    ComboboxOpenOnFocus: [0.29, 0.26]
+    ComboboxWithPureTailwind: [0.29, 0.26]
+    VirtualExample: [0.28, 0.17]
+    ComboboxVirtualWithEmptyStates: [0.28, 0.22]
+    MultiSelect: [0.27, 0.23]
+    ComboboxVirtualized: [0.27, 0.20]
+    CommandPalette: [0.25, 0.15]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

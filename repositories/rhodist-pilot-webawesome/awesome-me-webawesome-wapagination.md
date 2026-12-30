@@ -31,7 +31,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaPagination
@@ -115,10 +115,10 @@ quadrantChart
     WaPagination: [0.93, 0.50] radius: 8, color: #1a7f37
     A11yBreadcrumb: [0.33, 0.23]
     PurePanel: [0.31, 0.47]
-    TourPanel: [0.31, 0.50]
-    ComponentDecisionGuide: [0.31, 0.17]
-    Overlay: [0.29, 0.52]
-    FloatButtonGroup: [0.27, 0.45]
+    TourPanel: [0.31, 0.54]
+    ComponentDecisionGuide: [0.31, 0.18]
+    Overlay: [0.29, 0.54]
+    FloatButtonGroup: [0.27, 0.50]
     Input.Search: [0.27, 0.51]
     ComponentGuide: [0.27, 0.17]
 ```
@@ -129,9 +129,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [A11yBreadcrumb](../rhodist-pilot-spark-web/spark-a11ybreadcrumb.md) | spark | React | 59.7 | Both have a link that can mark the current item, be disabled and show content, and have a navigation that can carry a label. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can carry a label. Only A11yBreadcrumb can be hidden, has a list that can show content, and has a list item that can show content. Not found in this one: what it is for. |
 | [PurePanel](../rhodist-pilot-ant-design/antd-components-tour-purepanel-purepanel.md) | antd | React | 74.4 | Both have a link that can be disabled, show content and go somewhere, and have a button that can carry a label. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only PurePanel has a link that can take focus and be pressed, and has text in a link. Not found in either: what it is for. |
-| [TourPanel](../rhodist-pilot-ant-design/antd-tourpanel.md) | antd | React | 76.3 | Both have a link that can be disabled, show content and go somewhere, and have a button that can carry a label. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only TourPanel has a link that can take focus and be pressed, and has text in a link. Not found in either: what it is for. |
-| [ComponentDecisionGuide](../rhodist-pilot-spark-web/spark-componentdecisionguide.md) | spark | React | 56.5 | Both have a link that can mark the current item, be disabled and show content, and have a navigation that can carry a label. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can carry a label. Only ComponentDecisionGuide has a list that can show content, has a button that can announce changes, and has a list item that can show content. Not found in either: what it is for. |
-| [Overlay](../rhodist-pilot-ant-design/antd-components-popconfirm-purepanel-overlay.md) | antd | React | 76.9 | Both have a link that can be disabled, show content and go somewhere, and have a button that can be disabled. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only Overlay has a link that can take focus and be pressed, and has text in a link. Not found in either: what it is for. |
-| [FloatButtonGroup](../rhodist-pilot-ant-design/antd-floatbuttongroup.md) | antd | React | 73.0 | Both have a link that can be disabled, show content and go somewhere, and have a button that can be disabled. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only FloatButtonGroup has a link that can take focus and be pressed, and has text that can carry a label. Not found in either: what it is for. |
+| [TourPanel](../rhodist-pilot-ant-design/antd-tourpanel.md) | antd | React | 78.5 | Both have a link that can be disabled, show content and go somewhere, and have a button that can carry a label. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only TourPanel has a link that can take focus and be pressed, and has text in a link. Not found in either: what it is for. |
+| [ComponentDecisionGuide](../rhodist-pilot-spark-web/spark-componentdecisionguide.md) | spark | React | 57.0 | Both have a link that can mark the current item, be disabled and show content, and have a navigation that can carry a label. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can carry a label. Only ComponentDecisionGuide has a list that can show content, has a button that can announce changes, and has a list item that can show content. Not found in either: what it is for. |
+| [Overlay](../rhodist-pilot-ant-design/antd-components-popconfirm-purepanel-overlay.md) | antd | React | 78.5 | Both have a link that can be disabled, show content and go somewhere, and have a button that can be disabled. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only Overlay has a link that can take focus and be pressed, and has text in a link. Not found in either: what it is for. |
+| [FloatButtonGroup](../rhodist-pilot-ant-design/antd-floatbuttongroup.md) | antd | React | 76.0 | Both have a link that can be disabled, show content and go somewhere, and have a button that can be disabled. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only FloatButtonGroup has a link that can take focus and be pressed, and has text that can carry a label. Not found in either: what it is for. |
 | [Input.Search](../rhodist-pilot-ant-design/antd-input-search.md) | antd | React | 76.4 | Both have a link that can be disabled, show content and go somewhere, and have a button that can be disabled. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only Input.Search has a link that can take focus and be pressed, and has text in a link. Not found in either: what it is for. |
-| [ComponentGuide](../rhodist-pilot-spark-web/spark-componentguide.md) | spark | React | 56.0 | Both have a navigation that can carry a label, have a link that can show content and go somewhere, and have a button that can be disabled. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only ComponentGuide has a button that can announce changes and show that it is busy, and has text that can be hidden. Not found in either: what it is for. |
+| [ComponentGuide](../rhodist-pilot-spark-web/spark-componentguide.md) | spark | React | 56.3 | Both have a navigation that can carry a label, have a link that can show content and go somewhere, and have a button that can be disabled. | Only this one has text that can mark the current item, has a button that can mark the current item, and has a link that can mark the current item. Only ComponentGuide has a button that can announce changes and show that it is busy, and has text that can be hidden. Not found in either: what it is for. |

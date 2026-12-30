@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RatingGroupItem
@@ -89,7 +89,7 @@ quadrantChart
     App: [0.33, 0.24]
     ContextMenuTrigger: [0.32, 0.60]
     Group: [0.32, 0.58]
-    Transfer.List: [0.32, 0.58]
+    Transfer.List: [0.32, 0.59]
     Popup: [0.31, 0.38]
     Mermaid: [0.30, 0.55]
     Cell: [0.29, 0.40]
@@ -103,7 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
 | [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Only this one has room for content. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
-| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 75.5 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) | @ant-design/x | React | 73.3 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Not found in either: what it is for. |
 | [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can react to hover, be pressed and appear only sometimes, and have room for content. | Only Cell can appear elsewhere on the page. Not found in this one: what it is for. |

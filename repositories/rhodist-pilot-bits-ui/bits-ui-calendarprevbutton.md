@@ -25,7 +25,7 @@ very similar components:
   - CalendarNextButton
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CalendarPrevButton
@@ -90,11 +90,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CalendarPrevButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    CalendarDay: [0.88, 0.43]
+    CalendarDay: [0.88, 0.47]
     CalendarNextButton: [0.88, 0.50]
     NzButton: [0.69, 0.70]
     Chip.ClearButton: [0.66, 0.77]
-    RangeCalendarDay: [0.66, 0.43]
+    RangeCalendarDay: [0.66, 0.47]
     DialogClose: [0.66, 0.50]
     ToolbarButton: [0.66, 0.58]
     IconButton: [0.65, 0.42]
@@ -104,11 +104,11 @@ The most similar is CalendarDay. Further right is more similar; higher scores mo
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CalendarDay](bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | — |
+| [CalendarDay](bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | — |
 | [CalendarNextButton](bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | — |
 | [NzButton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbutton.md) | ng-zorro-antd | Angular | 78.8 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can carry a label, and has room for content. Only NzButton has text in a button. |
 | [Chip.ClearButton](../rhodist-pilot-spark-web/spark-ui-components-chip-clearbutton.md) | @spark-ui/components | React | 82.8 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only this one has a button that can be pressed, and has room for content. Only Chip.ClearButton has text that can be pressed, and has a button in text. |
-| [RangeCalendarDay](bits-ui-rangecalendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only RangeCalendarDay has a button that can react to hover and react to focus. |
+| [RangeCalendarDay](bits-ui-rangecalendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only RangeCalendarDay has a button that can react to hover and react to focus. |
 | [DialogClose](bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can carry a label. Only DialogClose has a button that can respond to keys. |
 | [ToolbarButton](bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can carry a label. Only ToolbarButton has a button that can respond to keys. |
 | [IconButton](../rhodist-pilot-acme-design-system/acme-react-iconbutton.md) | @acme/react | React | 62.0 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can appear only sometimes, has a button that can take focus, and has room for content in a button. |

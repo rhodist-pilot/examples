@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzThSelection
@@ -122,6 +122,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) | ng-zorro-antd | Angular | 69.2 | Both can react to hover, have text that can change a value and hold a value, and have a list item that can be pressed. | Only this one has text that can carry a label, and has room for content in a column header and text in a column header. Only NzTableFilter has a button that can be disabled and be pressed, and has text in a list item. Not found in NzTableFilter: what it is for. |
 | [NzTdAddOn](ng-zorro-antd-nztdaddon.md) | ng-zorro-antd | Angular | 68.0 | Both can appear only sometimes, and have text that can change a value, hold a value and carry a label. | This one is a column header and NzTdAddOn is a cell. Only this one has a column header that can show content, and has a list item that can be pressed and show content. Only NzTdAddOn has a button in a cell, room for content in a cell and text in a cell. |
 | [NzCheckList](ng-zorro-antd-nzchecklist.md) | ng-zorro-antd | Angular | 70.2 | Both can be pressed and appear only sometimes, and have text that can change a value and hold a value. | Only this one can react to hover, has text that can carry a label, and has room for content in a column header. Only NzCheckList has a button that can be pressed, and has a heading. Not found in NzCheckList: what it is for. |
-| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.0 | Both can be pressed and appear only sometimes, and have text that can change a value and hold a value. | Only this one can react to hover, has text that can carry a label, and has room for content in a column header. Only NzCheckListContent has a button that can be pressed, and has a heading. Not found in NzCheckListContent: what it is for. |
+| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.2 | Both can be pressed and appear only sometimes, and have text that can change a value and hold a value. | Only this one can react to hover, has text that can carry a label, and has room for content in a column header. Only NzCheckListContent has a button that can be pressed, and has a heading. Not found in NzCheckListContent: what it is for. |
 | [CalendarHeadCell](../rhodist-pilot-bits-ui/bits-ui-calendarheadcell.md) | bits-ui | Svelte | 60.2 | Both are column headers. Both can appear only sometimes, have a column header that can show content, and have room for content in a column header. | Only this one has text that can change a value and hold a value, and has a list item that can be pressed. Only CalendarHeadCell has room for content. |
 | [TableHead](../rhodist-pilot-bits-ui/docs-tablehead.md) | docs | Svelte | 55.4 | Both are column headers. Both have a column header that can show content, and have room for content in a column header. | Only this one has text that can change a value and hold a value, and has a list item that can be pressed. |

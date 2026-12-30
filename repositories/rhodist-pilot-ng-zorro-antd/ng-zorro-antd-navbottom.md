@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NavBottom
@@ -102,7 +102,7 @@ quadrantChart
     SiteHeader: [0.40, 0.39]
     Footer: [0.36, 0.51]
     Card.Type: [0.33, 0.79]
-    ColorView: [0.33, 0.62]
+    ColorView: [0.33, 0.67]
     DocsPager: [0.32, 0.43]
     MenuLinkItem: [0.32, 0.85]
 ```
@@ -116,6 +116,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SiteHeader](../rhodist-pilot-bits-ui/docs-siteheader.md) | docs | Svelte | 59.2 | Both are regions. Both can go somewhere, appear only sometimes and show content, and have a region. | Only SiteHeader has a link that can be pressed, and has room for content in a link. |
 | [Footer](ng-zorro-antd-footer.md) | ng-zorro-antd | Angular | 66.8 | Both are regions. Both can go somewhere, appear only sometimes and show content, and have a region. | Only Footer can carry a label, and has a link that can open somewhere else. |
 | [Card.Type](../rhodist-pilot-spark-web/spark-ui-components-card-type.md) | @spark-ui/components | React | 83.3 | Both are regions. Both can appear only sometimes and show content, and have a region. | Only this one can go somewhere. |
-| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both can go somewhere and appear only sometimes, and have a region. | This one is a region and ColorView is a list. Only this one can show content. Only ColorView has a list in a link, a link in a list and a region in a list. |
+| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both can go somewhere and appear only sometimes, and have a region. | This one is a region and ColorView is a list. Only this one can show content. Only ColorView has a list in a link, a link in a list and a region in a list. |
 | [DocsPager](../rhodist-pilot-bits-ui/docs-docspager.md) | docs | Svelte | 61.6 | Both can go somewhere, appear only sometimes and show content. | Only this one has a region. Only DocsPager has text in a link and a link. Not found in DocsPager: what it is for. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both can go somewhere, appear only sometimes and show content. | This one is a region and MenuLinkItem is a link. |

@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzQRCode
@@ -100,7 +100,7 @@ quadrantChart
     NzQRCode: [0.93, 0.50] radius: 8, color: #1a7f37
     NzAvatar: [0.44, 0.38]
     NzListItemMetaAvatar: [0.44, 0.30]
-    Avatar.Group: [0.44, 0.38]
+    Avatar.Group: [0.44, 0.40]
     Avatar: [0.43, 0.49]
     QRCode: [0.41, 0.56]
     NzListItemMeta: [0.39, 0.33]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzAvatar](ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one can go somewhere, has a button that can be pressed, and has an image that can draw a picture. Not found in either: what it is for. |
 | [NzListItemMetaAvatar](ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one can go somewhere, has a button that can be pressed, and has an image that can draw a picture. Not found in either: what it is for. |
-| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one can go somewhere, has a button that can be pressed, and has an image that can draw a picture. Only Avatar.Group has an image in text and room for content in text. Not found in either: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.9 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one can go somewhere, has a button that can be pressed, and has an image that can draw a picture. Only Avatar.Group has an image in text and room for content in text. Not found in either: what it is for. |
 | [Avatar](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one can go somewhere, has a button that can be pressed, and has an image that can draw a picture. Only Avatar has an image in text and room for content in text. Not found in this one: what it is for. |
 | [QRCode](../rhodist-pilot-ant-design/antd-qrcode.md) | antd | React | 83.4 | Both can go somewhere, and have an image that can load something, show an image or media and carry a label. | Only this one has a button that can be pressed, has text that can show content, and has text in a button. Only QRCode has an image that can show content. Not found in either: what it is for. |
 | [NzListItemMeta](ng-zorro-antd-nzlistitemmeta.md) | ng-zorro-antd | Angular | 69.6 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one can go somewhere, has a button that can be pressed, and has an image that can draw a picture. Only NzListItemMeta has a heading that can show content, and has room for content in a heading. Not found in either: what it is for. |

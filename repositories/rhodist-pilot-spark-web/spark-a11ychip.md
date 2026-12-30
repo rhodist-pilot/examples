@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # A11yChip
@@ -107,7 +107,7 @@ quadrantChart
     A11yChip: [0.93, 0.50] radius: 8, color: #1a7f37
     Chip.ClearButton: [0.60, 0.97]
     BaseInput: [0.47, 0.89]
-    CalendarDay: [0.46, 0.65]
+    CalendarDay: [0.46, 0.70]
     CalendarNextButton: [0.46, 0.73]
     CalendarPrevButton: [0.46, 0.73]
     OneSlidePerMove: [0.42, 0.69]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Chip.ClearButton](spark-ui-components-chip-clearbutton.md) | @spark-ui/components | React | 82.8 | Both have a button that can take focus, carry a label and be disabled, and have text that can be pressed. | This one is a region and Chip.ClearButton is a button. Only this one has text that can show content, and has text in a region and room for content in text. Only Chip.ClearButton has text. |
 | [BaseInput](../react-component-input/rc-component-input-baseinput.md) | @rc-component/input | React | 76.1 | Both have a button that can take focus, carry a label and show content, and have text that can show content. | Only this one has text that can be pressed, and has a button that can be disabled. Only BaseInput has a button that can be pressed. Not found in BaseInput: what it is for. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both have a button that can take focus, carry a label, be disabled and show content. | This one is a region and CalendarDay is a button. Only this one has text that can be pressed and show content, and has a button in text. Only CalendarDay has a button that can be pressed, and has room for content. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both have a button that can take focus, carry a label, be disabled and show content. | This one is a region and CalendarDay is a button. Only this one has text that can be pressed and show content, and has a button in text. Only CalendarDay has a button that can be pressed, and has room for content. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both have a button that can take focus, carry a label, be disabled and show content. | This one is a region and CalendarNextButton is a button. Only this one has text that can be pressed and show content, and has a button in text. Only CalendarNextButton has a button that can be pressed, and has room for content. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both have a button that can take focus, carry a label, be disabled and show content. | This one is a region and CalendarPrevButton is a button. Only this one has text that can be pressed and show content, and has a button in text. Only CalendarPrevButton has a button that can be pressed, and has room for content. |
 | [OneSlidePerMove](spark-oneslidepermove.md) | spark | React | 64.0 | Both are regions. Both have a button that can carry a label, be disabled and show content, and have text that can show content. | Only this one has a button that can take focus, has text that can be pressed, and has a button in text. Only OneSlidePerMove has a region that can show content, and has a button that can announce changes and show that it is busy. |

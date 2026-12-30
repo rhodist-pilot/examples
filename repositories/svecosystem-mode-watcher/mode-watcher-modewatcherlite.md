@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ModeWatcherLite
@@ -83,7 +83,7 @@ quadrantChart
     CollapseItemContent: [0.28, 0.42]
     CollapseTransition: [0.28, 0.38]
     SlotMachine: [0.23, 0.43]
-    Error: [0.22, 0.30]
+    Error: [0.22, 0.36]
     FadeInExpandTransition: [0.22, 0.40]
     Document: [0.21, 0.25]
 ```
@@ -97,7 +97,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CollapseItemContent](../rhodist-pilot-naive-ui/naive-ui-collapseitemcontent.md) | naive-ui | Vue | 69.5 | Both can work in a form and appear only sometimes. | Only CollapseItemContent can show content. Not found in either: what it is for. |
 | [CollapseTransition](../rhodist-pilot-naive-ui/naive-ui-collapsetransition.md) | naive-ui | Vue | 67.6 | Both can work in a form and appear only sometimes. | Only CollapseTransition can show content. Not found in either: what it is for. |
 | [SlotMachine](../rhodist-pilot-naive-ui/naive-ui-slotmachine.md) | naive-ui | Vue | 70.4 | Both can work in a form and appear only sometimes. | Only SlotMachine has text that can show content. Not found in this one: what it is for. |
-| [Error](../vercel-next-js/next-error.md) | next | React | 62.3 | Both can work in a form and appear only sometimes. | Only Error has a heading that can show content. Not found in either: what it is for. |
+| [Error](../vercel-next-js/next-error.md) | next | React | 66.0 | Both can work in a form and appear only sometimes. | Only Error has a heading that can show content. Not found in either: what it is for. |
 | [FadeInExpandTransition](../rhodist-pilot-naive-ui/naive-ui-fadeinexpandtransition.md) | naive-ui | Vue | 68.7 | Both can work in a form. | Only this one can appear only sometimes. Only FadeInExpandTransition can show content. Not found in either: what it is for. |
 | [Document](../vercel-next-js/next-document.md) | next | React | 59.3 | Both can work in a form and appear only sometimes. | Only Document can show an image or media and show content. Not found in either: what it is for. |
 

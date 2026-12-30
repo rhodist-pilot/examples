@@ -5,7 +5,7 @@ source: packages/webawesome/src/components/slider/slider.ts
 framework: Lit
 written or installed: written
 author: Web Awesome
-score: 70.86
+score: 72
 findings:
   - boolean input hygiene
   - changelog
@@ -22,7 +22,6 @@ findings:
   - simple functions
   - small files
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -31,7 +30,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaSlider
@@ -46,7 +45,7 @@ rhodist version: source-104857db1256
 radar-beta
   title WaSlider
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaSlider"]{0.8800, 1.0000, 0.8161, 0.2857, 0.8308, 0.1667, 0.5392, 0.5000, 0.3809, 0.5000, 1.0000, 1.0000, 1.0000}
+  curve c["WaSlider"]{0.8800, 1.0000, 0.8161, 0.2857, 0.8308, 0.1667, 0.5392, 0.5000, 0.6667, 0.5000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -70,11 +69,6 @@ radar-beta
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
 
-#### Internationalization
-
-- **Local formats.** Dates, numbers or currency appear in one format for every reader. Format them for the reader's language and region. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Dependencies
 
 - **Known vulnerabilities.** Packages the component depends on have known security problems: nanoid 5.1.5 (high, GHSA-28wg-ghj8-5hjv, fixed in 5.1.16); nanoid 5.1.5 (high, GHSA-2v37-7h3g-55p8, fixed in 5.1.6); nanoid 5.1.5 (high, GHSA-xwg4-73v4-xw9w, fixed in 5.1.11). Update or replace them, critical ones first. _Effort: medium._
@@ -91,6 +85,10 @@ radar-beta
 - **Import structure.** The code has 3 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
 - **Coding rules.** The code breaks the organization's coding rules, with 1 error. Fix each one. This does not affect the score. _Effort: medium._
   - `slider.ts:144`: Unexpected constant nullishness on the left-hand side of a "??" expression
+
+#### Internationalization
+
+- **Local formats.** Dates, numbers or currency appear in one format for every reader. Format them for the reader's language and region. _Effort: medium._
 
 #### API Design
 
@@ -115,14 +113,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaSlider: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaRating: [0.52, 0.54]
-    Slider · naive-ui: [0.51, 0.29]
-    RatingGroup: [0.48, 0.49]
-    WaColorPicker: [0.44, 0.52]
-    SliderThumbTrigger: [0.44, 0.53]
-    RangeSlider: [0.34, 0.77]
-    Slider · spark: [0.34, 0.73]
-    SparkRangeSlider: [0.34, 0.67]
+    WaRating: [0.52, 0.52]
+    Slider · naive-ui: [0.51, 0.27]
+    RatingGroup: [0.48, 0.47]
+    WaColorPicker: [0.44, 0.50]
+    SliderThumbTrigger: [0.44, 0.51]
+    RangeSlider: [0.34, 0.76]
+    Slider · spark: [0.34, 0.71]
+    SparkRangeSlider: [0.34, 0.65]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

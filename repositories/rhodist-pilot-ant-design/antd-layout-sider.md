@@ -5,7 +5,7 @@ source: components/layout/Sider.tsx
 framework: React
 written or installed: written
 owner: none
-score: 69.57
+score: 71.57
 findings:
   - component description
   - edge case coverage
@@ -19,13 +19,12 @@ findings:
   - null tolerance
   - semantic elements
   - simple functions
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Layout.Sider
@@ -40,7 +39,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Layout.Sider
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Layout.Sider"]{0.3333, 1.0000, 0.7786, 0.2143, 0.8462, 0.5000, 0.7417, 1.0000, 0.5000, 0.6111, 1.0000, 1.0000, 1.0000}
+  curve c["Layout.Sider"]{0.3333, 1.0000, 0.7786, 0.2143, 0.8462, 0.5000, 0.7417, 1.0000, 1.0000, 0.6111, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -59,10 +58,6 @@ radar-beta
 
 - **Keyboard use.** Some controls can't be used with a keyboard. Make every control work from the keyboard: Enter and Space to activate, arrow keys in menus, Escape to close. _Effort: medium._
 - **Built-in elements.** Some parts are generic containers made to act like a built-in element, such as a button or a heading. Use the built-in element instead. _Effort: medium._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -106,14 +101,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Layout.Sider: [0.93, 0.50] radius: 8, color: #1a7f37
-    FieldLabel: [0.38, 0.70]
-    FormLabel: [0.38, 0.54]
-    Label: [0.38, 0.62]
-    NzSelectItem: [0.35, 0.47]
-    LayoutSider: [0.34, 0.52]
-    NzCascaderOption: [0.27, 0.54]
-    SidebarNav: [0.27, 0.35]
-    ContextMenuTrigger: [0.26, 0.61]
+    FieldLabel: [0.38, 0.67]
+    FormLabel: [0.38, 0.51]
+    Label: [0.38, 0.59]
+    NzSelectItem: [0.35, 0.43]
+    LayoutSider: [0.34, 0.48]
+    NzCascaderOption: [0.27, 0.51]
+    SidebarNav: [0.27, 0.32]
+    ContextMenuTrigger: [0.26, 0.57]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

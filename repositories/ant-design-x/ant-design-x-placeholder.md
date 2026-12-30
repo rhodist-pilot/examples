@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 2.10.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Placeholder
@@ -97,7 +97,7 @@ quadrantChart
     Upload.Dragger: [0.44, 0.50]
     Typography.Link: [0.42, 0.52]
     Base: [0.38, 0.34]
-    Prompts: [0.38, 0.47]
+    Prompts: [0.38, 0.51]
     Typography.Paragraph: [0.38, 0.48]
 ```
 
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Upload.Dragger](../rhodist-pilot-ant-design/antd-upload-dragger.md) | antd | React | 76.8 | Both can take drag and drop, have a link that can carry a label, and have text that can react to focus and respond to keys. | Only this one has an article that can show content, has text that can react to hover, and has a text field that can show content. Not found in this one: what it is for. |
 | [Typography.Link](../rhodist-pilot-ant-design/antd-typography-link.md) | antd | React | 78.0 | Both have an article that can show content, have text that can react to hover, have a text field that can show content, and have a link that can show content. | Only this one can take drag and drop, has a link that can carry a label, and has text that can react to focus. Not found in this one: what it is for. |
 | [Base](../rhodist-pilot-ant-design/antd-base.md) | antd | React | 67.3 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only this one can take drag and drop, has a link that can carry a label, and has text that can react to focus. Not found in this one: what it is for. |
-| [Prompts](ant-design-x-prompts.md) | @ant-design/x | React | 74.8 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only this one can take drag and drop, has a link that can carry a label, and has text that can react to focus. Not found in either: what it is for. |
+| [Prompts](ant-design-x-prompts.md) | @ant-design/x | React | 77.0 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only this one can take drag and drop, has a link that can carry a label, and has text that can react to focus. Not found in either: what it is for. |
 | [Typography.Paragraph](../rhodist-pilot-ant-design/antd-typography-paragraph.md) | antd | React | 75.5 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only this one can take drag and drop, has a link that can carry a label, and has text that can react to focus. Not found in this one: what it is for. |
 
 ## What could not be checked

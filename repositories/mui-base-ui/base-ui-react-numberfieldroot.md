@@ -19,7 +19,7 @@ very similar components:
   - Stepper
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NumberFieldRoot
@@ -93,7 +93,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NumberFieldRoot: [0.93, 0.50] radius: 8, color: #1a7f37
     Stepper: [0.92, 0.38]
-    InputNumber: [0.49, 0.25]
+    InputNumber: [0.49, 0.26]
     WaNumberInput: [0.48, 0.28]
     StepperConfigurationItemView: [0.45, 0.28]
     NzInputNumber: [0.44, 0.21]
@@ -107,7 +107,7 @@ The most similar is Stepper. Further right is more similar; higher scores more t
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Stepper](../rhodist-pilot-spark-web/spark-ui-components-stepper.md) | @spark-ui/components | React | 82.7 | Both are number fields. Both have a number field that can be hidden, react to focus, take focus and work in a form. | Not found in this one: what it is made of. |
-| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can be hidden, take focus and work in a form. Only InputNumber has a number field that can suggest entries, and has a button that can respond to keys and take focus. Not found in this one: what it is made of. |
+| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 75.3 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can be hidden, take focus and work in a form. Only InputNumber has a number field that can suggest entries, and has a button that can respond to keys and take focus. Not found in this one: what it is made of. |
 | [WaNumberInput](../rhodist-pilot-webawesome/awesome-me-webawesome-wanumberinput.md) | @awesome.me/webawesome | Lit | 76.5 | Both are number fields. Both have a number field that can work in a form, be required, be disabled and be read-only. | Only this one has a number field that can be hidden, react to focus and take focus. Only WaNumberInput has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Not found in this one: what it is made of. |
 | [StepperConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-stepperconfigurationitemview.md) | SparkDemo | SwiftUI | 76.7 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only this one has a number field that can be hidden, react to focus and take focus. Only StepperConfigurationItemView can appear only sometimes. Not found in this one: what it is made of. |
 | [NzInputNumber](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both are number fields. Both have a number field that can be disabled, be read-only, move in steps and keep a value within limits. | Only this one has a number field that can be hidden, react to focus and take focus. Only NzInputNumber has a number field that can scroll, show a hint and suggest entries. Not found in this one: what it is made of. |

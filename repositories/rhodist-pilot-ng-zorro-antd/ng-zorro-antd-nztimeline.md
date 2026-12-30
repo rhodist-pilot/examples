@@ -5,7 +5,7 @@ source: components/timeline/timeline.component.ts
 framework: Angular
 written or installed: written
 owner: "@simplejason"
-score: 68.63
+score: 70.47
 findings:
   - accessibility tests
   - changelog
@@ -21,7 +21,6 @@ findings:
   - null tolerance
   - pluralization
   - state coverage
-  - translatable text
   - tree shakability
   - usage examples
   - usage guidance
@@ -29,7 +28,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTimeline
@@ -44,7 +43,7 @@ rhodist version: source-104857db1256
 radar-beta
   title NzTimeline
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["NzTimeline"]{1.0000, 0.9000, 0.0000, 0.4000, 0.5952, 0.9167, 1.0000, 0.4000, 0.2000, 1.0000, 1.0000, 1.0000}
+  curve c["NzTimeline"]{1.0000, 0.9000, 0.0000, 0.4000, 0.5952, 0.9167, 1.0000, 0.8000, 0.2000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -70,11 +69,6 @@ Does not apply to this component: Accessibility.
 - **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
 - **Optional inputs left out.** The component uses 2 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
 
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Testing
 
 - **Accessibility tests.** The tests don't check accessibility. Add automated accessibility checks, and find elements by their role and name. _Effort: medium._
@@ -88,6 +82,10 @@ Does not apply to this component: Accessibility.
 - **Bundle size.** The component's code is 45.2 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
 - **Compressed bundle size.** The component's compressed code is 8.5 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
 - **Dependency weight.** The component brings in 4.9 KB of code from outside its repository, mostly from @angular/cdk. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
+
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
 
 #### API Design
 
@@ -105,14 +103,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzTimeline: [0.93, 0.50] radius: 8, color: #1a7f37
-    NavigationMenuList: [0.71, 0.43]
-    List: [0.70, 0.55]
-    Legend: [0.62, 0.59]
-    Dropdown.Items: [0.61, 0.63]
-    Ol · docs: [0.61, 0.28]
-    Ol · naive-ui: [0.61, 0.57]
-    Ul · docs: [0.61, 0.28]
-    Ul · naive-ui: [0.61, 0.57]
+    NavigationMenuList: [0.71, 0.40]
+    List: [0.70, 0.51]
+    Legend: [0.62, 0.56]
+    Dropdown.Items: [0.61, 0.60]
+    Ol · docs: [0.61, 0.25]
+    Ol · naive-ui: [0.61, 0.54]
+    Ul · docs: [0.61, 0.25]
+    Ul · naive-ui: [0.61, 0.54]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

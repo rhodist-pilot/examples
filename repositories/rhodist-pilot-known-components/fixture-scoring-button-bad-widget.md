@@ -43,7 +43,7 @@ findings:
 very similar components: none
 component version: 0.3.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Widget
@@ -160,7 +160,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzBreadCrumb](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbreadcrumb.md) | ng-zorro-antd | Angular | 77.7 | Both can be pressed, have a link that can go somewhere, and have text that can show content. | Only NzBreadCrumb can appear only sometimes, has a link that can show content, and has room for content in text. Not found in either: what it is for. |
 | [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-linkslottable.md) | @repo/ssr-testing | React | 55.5 | Both can show content, have a link that can go somewhere, and have text. | Only this one can be pressed, and has text that can show content. Not found in this one: what it is for. |
 | [LinkSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-linkslottable.md) | @repo/ssr-testing | React | 55.5 | Both can show content, have a link that can go somewhere, and have text. | Only this one can be pressed, and has text that can show content. Not found in this one: what it is for. |
-| [ComponentMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 53.8 | Both can be pressed, have a link that can go somewhere, and have text that can show content. | Only ComponentMeta has a link that can open somewhere else. Not found in either: what it is for. |
+| [ComponentMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 54.1 | Both can be pressed, have a link that can go somewhere, and have text that can show content. | Only ComponentMeta has a link that can open somewhere else. Not found in either: what it is for. |
 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-page-page.md) | @repo/ssr-testing | React | 53.0 | Both can be pressed, have a link that can go somewhere, and have text that can show content. | Only Page has a link that can show content, and has a button that can show content. Not found in either: what it is for. |
 | [A11yTextLink](../rhodist-pilot-spark-web/spark-a11ytextlink.md) | spark | React | 54.6 | Both have a link that can go somewhere, and have text that can show content. | Only this one can be pressed. Only A11yTextLink can appear only sometimes, has a link that can show content, and has room for content in a link. Not found in this one: what it is for. |
 | [MobileLink](../rhodist-pilot-bits-ui/docs-mobilelink.md) | docs | Svelte | 69.4 | Both can be pressed and show content, and have a link that can go somewhere. | Only this one has text that can show content. Only MobileLink has a link that can show content, and has room for content in a link. Not found in this one: what it is for. |

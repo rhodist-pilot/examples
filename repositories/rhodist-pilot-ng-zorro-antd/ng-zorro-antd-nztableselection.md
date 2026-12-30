@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTableSelection
@@ -132,6 +132,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzThAddOn](ng-zorro-antd-nzthaddon.md) | ng-zorro-antd | Angular | 61.0 | Both can react to hover, have text that can change a value and hold a value, and have a list item that can be pressed. | Only this one has text that can carry a label. Only NzThAddOn has a column header that can be pressed, and has a button that can be disabled and be pressed. Not found in this one: what it is for. |
 | [NzTdAddOn](ng-zorro-antd-nztdaddon.md) | ng-zorro-antd | Angular | 68.0 | Both can appear only sometimes, and have text that can change a value, hold a value and carry a label. | Only this one can react to hover, and has a list item that can be pressed and show content. Only NzTdAddOn has a button in a cell, room for content in a cell and text in a cell. Not found in this one: what it is for. |
 | [NzCheckList](ng-zorro-antd-nzchecklist.md) | ng-zorro-antd | Angular | 70.2 | Both can be pressed and appear only sometimes, and have text that can change a value and hold a value. | Only this one can react to hover, has text that can carry a label, and has a list item in a list. Only NzCheckList has a button that can be pressed, and has an icon that can draw a picture. Not found in either: what it is for. |
-| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.0 | Both can be pressed and appear only sometimes, and have text that can change a value and hold a value. | Only this one can react to hover, has text that can carry a label, and has a list item in a list. Only NzCheckListContent has a button that can be pressed, and has an icon that can draw a picture. Not found in either: what it is for. |
+| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.2 | Both can be pressed and appear only sometimes, and have text that can change a value and hold a value. | Only this one can react to hover, has text that can carry a label, and has a list item in a list. Only NzCheckListContent has a button that can be pressed, and has an icon that can draw a picture. Not found in either: what it is for. |
 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) | ng-zorro-antd | Angular | 74.8 | Both can react to hover, have a list item that can be pressed and show content, and have a list item in a list. | Only this one has text that can change a value, hold a value and carry a label. Only NzTabNavOperation has a button that can be hidden, take focus and be pressed. Not found in this one: what it is for. |
 | [NzCarousel](ng-zorro-antd-nzcarousel.md) | ng-zorro-antd | Angular | 73.2 | Both can carry a label, have a list item that can be pressed and show content, and have a list item in a list. | Only this one has text that can change a value, hold a value and carry a label. Only NzCarousel can take focus, and has a button that can carry a label and be pressed. Not found in either: what it is for. |

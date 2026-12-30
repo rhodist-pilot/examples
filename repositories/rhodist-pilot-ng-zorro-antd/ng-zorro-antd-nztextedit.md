@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTextEdit
@@ -119,25 +119,25 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzTextEdit: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTypography: [0.55, 0.55]
+    NzTypography: [0.55, 0.60]
     Searchbar: [0.44, 0.45]
     ChipSuggestion: [0.43, 0.14]
     Home: [0.39, 0.10]
     PasswordToggleFieldInput: [0.36, 0.59]
     TextFieldView: [0.36, 0.52]
     TextFieldViewInternal: [0.36, 0.61]
-    TextField: [0.36, 0.66]
+    TextField: [0.36, 0.70]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NzTypography](ng-zorro-antd-nztypography.md) | ng-zorro-antd | Angular | 72.6 | Both can appear only sometimes, have a text field that can react to focus, and have a button that can be pressed. | Only NzTypography can show content, and has text and room for content. Not found in NzTypography: what it is for. |
+| [NzTypography](ng-zorro-antd-nztypography.md) | ng-zorro-antd | Angular | 75.6 | Both can appear only sometimes, have a text field that can react to focus, and have a button that can be pressed. | Only NzTypography can show content, and has text and room for content. Not found in NzTypography: what it is for. |
 | [Searchbar](ng-zorro-antd-searchbar.md) | ng-zorro-antd | Angular | 66.9 | Both are text fields. Both have a text field that can react to focus. | Only this one can appear only sometimes, and has a button that can be pressed. Only Searchbar has a text field that can show a hint. |
 | [ChipSuggestion](../rhodist-pilot-spark-android/spark-catalog-chipsuggestion.md) | spark-catalog | Jetpack Compose | 48.2 | Both are text fields. Both have a text field that can react to focus, and have a button that can be pressed. | Only this one can appear only sometimes. Only ChipSuggestion has a text field that can change a value and hold a value, and has an image that can show an image or media. |
 | [Home](../rhodist-pilot-headlessui/playground-react-page-examples-dialog-scrollable-page-with-dialog-eef25832-home.md) | playground-react | React | 45.5 | Both are text fields. Both can react to focus and appear only sometimes, have a button that can be pressed, and have a text field. | Only this one has a text field that can react to focus. Only Home can appear elsewhere on the page, has a button that can react to focus, and has text that can be hidden. |
 | [PasswordToggleFieldInput](../rhodist-pilot-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldinput.md) | @radix-ui/react-password-toggle-field | React | 74.9 | Both are text fields. Both have a text field that can react to focus. | Only this one can appear only sometimes, and has a button that can be pressed. Only PasswordToggleFieldInput has a text field that can suggest entries, change a value and hold a value. |
 | [TextFieldView](../rhodist-pilot-spark-ios/sparkcomponenttextinput-textfieldview.md) | SparkComponentTextInput | SwiftUI | 70.8 | Both are text fields. Both can react to focus and appear only sometimes, have a button that can be pressed, and have a text field. | Only TextFieldView has a text field that can show content and change a value, and has a button that can carry a label. |
 | [TextFieldViewInternal](../rhodist-pilot-spark-ios/sparkcomponenttextinput-textfieldviewinternal.md) | SparkComponentTextInput | SwiftUI | 76.5 | Both are text fields. Both can react to focus and appear only sometimes, have a button that can be pressed, and have a text field. | Only TextFieldViewInternal has a text field that can show content and change a value, and has a button that can carry a label. |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can react to focus. | Only this one can appear only sometimes, and has a button that can be pressed. Only TextField has a text field that can ask for a kind of keyboard, change a value and hold a value. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can react to focus. | Only this one can appear only sometimes, and has a button that can be pressed. Only TextField has a text field that can ask for a kind of keyboard, change a value and hold a value. |

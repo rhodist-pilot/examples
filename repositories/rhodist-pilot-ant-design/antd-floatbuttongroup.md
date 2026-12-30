@@ -5,7 +5,7 @@ source: components/float-button/FloatButtonGroup.tsx
 framework: React
 written or installed: written
 owner: none
-score: 72.95
+score: 75.99
 findings:
   - accessibility tests
   - component description
@@ -19,13 +19,12 @@ findings:
   - input naming
   - null tolerance
   - simple functions
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FloatButtonGroup
@@ -39,18 +38,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title FloatButtonGroup
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["FloatButtonGroup"]{1.0000, 1.0000, 0.6389, 0.2143, 0.6769, 0.5000, 0.7917, 1.0000, 0.0000, 0.2917, 1.0000, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["FloatButtonGroup"]{1.0000, 1.0000, 0.6389, 0.2143, 0.6769, 0.5000, 0.7917, 1.0000, 0.2917, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
+Could not be checked: Internationalization.
+
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -112,14 +109,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FloatButtonGroup: [0.93, 0.50] radius: 8, color: #1a7f37
-    PurePanel: [0.68, 0.42]
-    BackTop: [0.66, 0.58]
-    FloatButton: [0.66, 0.66]
-    Button: [0.60, 0.70]
-    ActionButton · ant-design/x: [0.59, 0.57]
-    ActionButton · antd: [0.59, 0.60]
-    ClearButton: [0.59, 0.55]
-    ConfirmCancelBtn: [0.59, 0.35]
+    PurePanel: [0.68, 0.37]
+    BackTop: [0.66, 0.53]
+    FloatButton: [0.66, 0.61]
+    Button: [0.60, 0.65]
+    ActionButton · ant-design/x: [0.59, 0.52]
+    ActionButton · antd: [0.59, 0.55]
+    ClearButton: [0.59, 0.50]
+    ConfirmCancelBtn: [0.59, 0.30]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -137,4 +134,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

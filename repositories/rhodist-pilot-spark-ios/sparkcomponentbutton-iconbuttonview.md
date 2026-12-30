@@ -26,7 +26,7 @@ very similar components:
   - SparkStepper
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # IconButtonView
@@ -102,7 +102,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     IconButtonView: [0.93, 0.50] radius: 8, color: #1a7f37
     ButtonView: [0.79, 0.45]
-    SparkStepper: [0.75, 0.52]
+    SparkStepper: [0.75, 0.53]
     ButtonContainerView: [0.75, 0.70]
     ChipOutlined: [0.75, 0.77]
     ChipTinted: [0.75, 0.77]
@@ -116,7 +116,7 @@ The most similar is ButtonView. Further right is more similar; higher scores mor
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ButtonView](sparkcomponentbutton-buttonview.md) | SparkComponentButton | SwiftUI | 65.7 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only ButtonView has text. |
-| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only SparkStepper can be hidden. |
+| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only SparkStepper can be hidden. |
 | [ButtonContainerView](sparkcomponentbutton-buttoncontainerview.md) | SparkComponentButton | SwiftUI | 80.2 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can appear only sometimes, and has room for content. |
 | [ChipOutlined](../rhodist-pilot-spark-android/spark-chipoutlined.md) | spark | Jetpack Compose | 85.0 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can appear only sometimes, and has room for content. |
 | [ChipTinted](../rhodist-pilot-spark-android/spark-chiptinted.md) | spark | Jetpack Compose | 85.0 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can appear only sometimes, and has room for content. |

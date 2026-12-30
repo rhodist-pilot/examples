@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzOptionContainer
@@ -127,7 +127,7 @@ quadrantChart
     NzList: [0.37, 0.59]
     CloseIconButton: [0.32, 0.64]
     DisplayModeToggle: [0.32, 0.82]
-    NzEmpty: [0.31, 0.57]
+    NzEmpty: [0.31, 0.61]
     NzTbody: [0.31, 0.56]
     RatingInput: [0.30, 0.64]
 ```
@@ -141,6 +141,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzList](ng-zorro-antd-nzlist.md) | ng-zorro-antd | Angular | 71.6 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can react to hover and be pressed. Not found in either: what it is for. |
 | [CloseIconButton](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-dialog-modalscaffold-f93cdaf2-closeiconbutton.md) | spark | Jetpack Compose | 75.0 | Both can appear elsewhere on the page and be pressed, and have an image that can show an image or media and carry a label. | Only this one can react to hover and appear only sometimes, and has text that can show content. Only CloseIconButton has an image in a button. Not found in this one: what it is for. |
 | [DisplayModeToggle](../compose-material3/material3-displaymodetoggle.md) | material3 | Jetpack Compose | 85.8 | Both can appear elsewhere on the page and be pressed, and have an image that can show an image or media and carry a label. | Only this one can react to hover and appear only sometimes, and has text that can show content. Only DisplayModeToggle has an image in a button. Not found in this one: what it is for. |
-| [NzEmpty](ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 71.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can react to hover, appear elsewhere on the page and be pressed. Not found in either: what it is for. |
+| [NzEmpty](ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 73.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can react to hover, appear elsewhere on the page and be pressed. Not found in either: what it is for. |
 | [NzTbody](ng-zorro-antd-nztbody.md) | ng-zorro-antd | Angular | 70.0 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can react to hover and be pressed, and has text. Only NzTbody has a row group that can show content, and has an icon in a row and an image in a row. Not found in this one: what it is for. |
 | [RatingInput](../rhodist-pilot-known-components/acmeratingkit-ratinginput.md) | AcmeRatingKit | UIKit | 74.9 | Both can be pressed and appear only sometimes, and have an image that can show an image or media and carry a label. | Only this one can react to hover and appear elsewhere on the page, and has text that can show content. Not found in either: what it is for. |

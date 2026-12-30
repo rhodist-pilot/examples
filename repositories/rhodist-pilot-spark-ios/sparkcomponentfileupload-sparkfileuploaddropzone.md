@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkFileUploadDropzone
@@ -103,8 +103,8 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SparkFileUploadDropzone: [0.93, 0.50] radius: 8, color: #1a7f37
     Affix: [0.50, 0.64]
-    Anchor: [0.50, 0.53]
-    CalendarHeading: [0.50, 0.41]
+    Anchor: [0.50, 0.55]
+    CalendarHeading: [0.50, 0.45]
     CommandGroup: [0.50, 0.50]
     CommandSeparator: [0.50, 0.48]
     DateRangeFieldDemo: [0.50, 0.31]
@@ -117,8 +117,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Affix](../rhodist-pilot-ant-design/antd-affix.md) | antd | React | 79.3 | Both can be hidden and appear only sometimes. | Only Affix can show content. Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |
-| [Anchor](../rhodist-pilot-ant-design/antd-anchor.md) | antd | React | 73.0 | Both can be hidden and appear only sometimes. | Only Anchor can show content. Not found in this one: what it is for and what it is made of. Not found in Anchor: what it is for. |
-| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 65.3 | Both can be hidden and appear only sometimes. | Only CalendarHeading can show content. Not found in this one: what it is for and what it is made of. Not found in CalendarHeading: what it is for. |
+| [Anchor](../rhodist-pilot-ant-design/antd-anchor.md) | antd | React | 74.2 | Both can be hidden and appear only sometimes. | Only Anchor can show content. Not found in this one: what it is for and what it is made of. Not found in Anchor: what it is for. |
+| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 68.1 | Both can be hidden and appear only sometimes. | Only CalendarHeading can show content. Not found in this one: what it is for and what it is made of. Not found in CalendarHeading: what it is for. |
 | [CommandGroup](../rhodist-pilot-bits-ui/bits-ui-commandgroup.md) | bits-ui | Svelte | 70.9 | Both can be hidden and appear only sometimes. | Only CommandGroup can show content. Not found in this one: what it is for and what it is made of. Not found in CommandGroup: what it is for. |
 | [CommandSeparator](../rhodist-pilot-bits-ui/bits-ui-commandseparator.md) | bits-ui | Svelte | 69.8 | Both can be hidden and appear only sometimes. | Only CommandSeparator can show content. Not found in this one: what it is for and what it is made of. Not found in CommandSeparator: what it is for. |
 | [DateRangeFieldDemo](../rhodist-pilot-bits-ui/docs-daterangefielddemo.md) | docs | Svelte | 59.7 | Both can be hidden and appear only sometimes. | Only DateRangeFieldDemo can show content. Not found in either: what it is for and what it is made of. |

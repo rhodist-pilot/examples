@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComboboxInternalDismissButton
@@ -85,7 +85,7 @@ quadrantChart
     FormLabel: [0.50, 0.34]
     Label: [0.50, 0.42]
     FocusGuard: [0.48, 0.40]
-    FormItemLabel: [0.46, 0.30]
+    FormItemLabel: [0.46, 0.35]
     PriceTag: [0.46, 0.34]
     ScrollNumber: [0.46, 0.39]
 ```
@@ -99,7 +99,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FormLabel](../rhodist-pilot-primitives/radix-ui-react-form-formlabel.md) | @radix-ui/react-form | React | 72.0 | Both are text. Both have text that can be pressed and show content. | Only this one has text that can take focus and carry a label. |
 | [Label](../rhodist-pilot-primitives/radix-ui-react-label-label.md) | @radix-ui/react-label | React | 76.9 | Both are text. Both have text that can be pressed and show content. | Only this one has text that can take focus and carry a label. |
 | [FocusGuard](base-ui-react-focusguard.md) | @base-ui/react | React | 76.0 | Both are text. Both have text that can take focus and show content. | Only this one has text that can carry a label and be pressed. Only FocusGuard has text that can be hidden. |
-| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 69.6 | Both have text that can take focus, carry a label and show content. | Only this one has text that can be pressed. Only FormItemLabel can appear only sometimes, and has room for content in text. Not found in FormItemLabel: what it is for. |
+| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 73.0 | Both have text that can take focus, carry a label and show content. | Only this one has text that can be pressed. Only FormItemLabel can appear only sometimes, and has room for content in text. Not found in FormItemLabel: what it is for. |
 | [PriceTag](../rhodist-pilot-known-components/fixture-installed-storefront-pricetag.md) | @fixture/installed-storefront | React | 72.3 | Both are text. Both have text that can carry a label and show content. | Only this one has text that can take focus and be pressed. Only PriceTag can appear only sometimes. |
 | [ScrollNumber](../rhodist-pilot-ant-design/antd-scrollnumber.md) | antd | React | 75.1 | Both are text. Both have text that can carry a label and show content. | Only this one has text that can take focus and be pressed. Only ScrollNumber can appear only sometimes. |
 

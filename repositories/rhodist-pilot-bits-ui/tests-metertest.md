@@ -5,7 +5,7 @@ source: tests/src/tests/meter/meter-test.svelte
 framework: Svelte
 written or installed: written
 owner: none
-score: 75.24
+score: 78.47
 findings:
   - changelog
   - component description
@@ -14,7 +14,6 @@ findings:
   - element access
   - input documentation
   - state coverage
-  - translatable text
   - typed inputs
   - usage examples
   - usage guidance
@@ -30,7 +29,7 @@ very similar components:
   - TooltipTest
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # MeterTest
@@ -44,14 +43,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title MeterTest
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["MeterTest"]{1.0000, 1.0000, 0.4000, 0.0000, 0.7692, 1.0000, 1.0000, 1.0000, 0.0000, 1.0000, 0.7500, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
+  curve c["MeterTest"]{1.0000, 1.0000, 0.4000, 0.0000, 0.7692, 1.0000, 1.0000, 1.0000, 1.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Versioning & Stability.
+Does not apply to this component: Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
 
@@ -63,10 +62,6 @@ Does not apply to this component: Versioning & Stability.
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### API Design
 
@@ -97,14 +92,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MeterTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    LinkPreviewTest: [0.82, 0.43]
+    LinkPreviewTest: [0.82, 0.37]
     ProgressTest: [0.82, 0.51]
     SwitchTest: [0.82, 0.51]
-    ToggleTest: [0.82, 0.51]
-    TooltipTest: [0.82, 0.43]
-    LinkPreviewForceMountTest: [0.76, 0.45]
-    PopoverOverlayTest: [0.76, 0.47]
-    PopoverTest: [0.76, 0.44]
+    ToggleTest: [0.82, 0.45]
+    TooltipTest: [0.82, 0.37]
+    LinkPreviewForceMountTest: [0.76, 0.39]
+    PopoverOverlayTest: [0.76, 0.42]
+    PopoverTest: [0.76, 0.39]
 ```
 
 The most similar is LinkPreviewTest. Further right is more similar; higher scores more than this component.
@@ -112,10 +107,14 @@ The most similar is LinkPreviewTest. Further right is more similar; higher score
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [LinkPreviewTest](tests-linkpreviewtest.md) | tests | Svelte | 70.8 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
-| [ProgressTest](tests-progresstest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
-| [SwitchTest](tests-switchtest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
+| [ProgressTest](tests-progresstest.md) | tests | Svelte | 78.9 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
+| [SwitchTest](tests-switchtest.md) | tests | Svelte | 78.9 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
 | [ToggleTest](tests-toggletest.md) | tests | Svelte | 75.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
 | [TooltipTest](tests-tooltiptest.md) | tests | Svelte | 70.8 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | — |
 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) | tests | Svelte | 72.0 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only LinkPreviewForceMountTest can appear only sometimes. |
 | [PopoverOverlayTest](tests-popoveroverlaytest.md) | tests | Svelte | 73.6 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only PopoverOverlayTest can appear only sometimes. |
 | [PopoverTest](tests-popovertest.md) | tests | Svelte | 71.7 | Both are mains. Both have a button that can show content and be pressed, and have a button in a main and a main. | Only PopoverTest can appear only sometimes. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Dialog
@@ -103,8 +103,8 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Dialog: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaDialog: [0.42, 0.38]
-    WaDrawer: [0.42, 0.38]
+    WaDialog: [0.42, 0.43]
+    WaDrawer: [0.42, 0.43]
     NDialog: [0.41, 0.32]
     NDialogEnvironment: [0.38, 0.14]
     NDialogProvider: [0.38, 0.21]
@@ -117,8 +117,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [WaDialog](../rhodist-pilot-webawesome/awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 73.7 | Both are dialogs. Both can be hidden and be pressed, have a dialog that can carry a label, and have a heading that can show content. | Only this one has a dialog that can respond to keys, has a button that can show that it is busy, and has text that can be hidden. Only WaDialog has a dialog that can be pressed, and has room for content in a heading. |
-| [WaDrawer](../rhodist-pilot-webawesome/awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 73.8 | Both are dialogs. Both can be hidden and be pressed, have a dialog that can carry a label, and have a heading that can show content. | Only this one has a dialog that can respond to keys, has a button that can show that it is busy, and has text that can be hidden. Only WaDrawer has a dialog that can be pressed, and has room for content in a heading. |
+| [WaDialog](../rhodist-pilot-webawesome/awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 76.8 | Both are dialogs. Both can be hidden and be pressed, have a dialog that can carry a label, and have a heading that can show content. | Only this one has a dialog that can respond to keys, has a button that can show that it is busy, and has text that can be hidden. Only WaDialog has a dialog that can be pressed, and has room for content in a heading. |
+| [WaDrawer](../rhodist-pilot-webawesome/awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 76.9 | Both are dialogs. Both can be hidden and be pressed, have a dialog that can carry a label, and have a heading that can show content. | Only this one has a dialog that can respond to keys, has a button that can show that it is busy, and has text that can be hidden. Only WaDrawer has a dialog that can be pressed, and has room for content in a heading. |
 | [NDialog](../rhodist-pilot-naive-ui/naive-ui-ndialog.md) | naive-ui | Vue | 70.2 | Both are dialogs. Both can respond to keys, have text that can be hidden, and have a button that can be disabled and be pressed. | Only this one has a dialog that can respond to keys and carry a label, and has a button that can show that it is busy. Only NDialog has a button that can react to focus and respond to keys, and has text that can be disabled. |
 | [NDialogEnvironment](../rhodist-pilot-naive-ui/naive-ui-ndialogenvironment.md) | naive-ui | Vue | 59.6 | Both are dialogs. Both can respond to keys, have a heading that can show content, have text that can be hidden, and have a button that can be disabled. | Only this one has a dialog that can respond to keys and carry a label, and has a button that can show that it is busy. Only NDialogEnvironment has a button that can react to focus and respond to keys, and has text that can be disabled. |
 | [NDialogProvider](../rhodist-pilot-naive-ui/naive-ui-ndialogprovider.md) | naive-ui | Vue | 63.9 | Both are dialogs. Both can respond to keys, have a heading that can show content, have text that can be hidden, and have a button that can be disabled. | Only this one has a dialog that can respond to keys and carry a label, and has a button that can show that it is busy. Only NDialogProvider has a button that can react to focus and respond to keys, and has text that can be disabled. |

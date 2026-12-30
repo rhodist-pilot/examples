@@ -14,12 +14,11 @@ findings:
   - input documentation
   - style overrides
   - text overflow handling
-  - translatable text
   - usage examples
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TextFieldSideView
@@ -51,7 +50,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -105,3 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ButtonIntentScenario](../rhodist-pilot-spark-android/spark-catalog-buttonintentscenario.md) | spark-catalog | Jetpack Compose | 60.6 | Both are buttons. Both can appear only sometimes, have an image that can show an image or media, and have a button that can be disabled and be pressed. | Only this one can appear elsewhere on the page, and has text and an image. Only ButtonIntentScenario has an image that can carry a label, and has a progress bar in a button and an image in a button. |
 | [ButtonLoadingScenario](../rhodist-pilot-spark-android/spark-catalog-buttonloadingscenario.md) | spark-catalog | Jetpack Compose | 60.6 | Both are buttons. Both can appear only sometimes, have an image that can show an image or media, and have a button that can be disabled and be pressed. | Only this one can appear elsewhere on the page, and has text and an image. Only ButtonLoadingScenario has an image that can carry a label, and has a progress bar in a button and an image in a button. |
 | [ButtonOutlined](../rhodist-pilot-spark-android/spark-buttonoutlined.md) | spark | Jetpack Compose | 83.8 | Both are buttons. Both can appear only sometimes, have an image that can show an image or media, and have a button that can be disabled and be pressed. | Only this one can appear elsewhere on the page, and has text and an image. Only ButtonOutlined has an image that can carry a label, and has a progress bar in a button and an image in a button. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

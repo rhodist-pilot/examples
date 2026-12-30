@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Rate
@@ -97,7 +97,7 @@ quadrantChart
     App: [0.28, 0.31]
     Checkbox: [0.28, 0.73]
     Group: [0.28, 0.65]
-    Transfer.List: [0.28, 0.65]
+    Transfer.List: [0.28, 0.66]
     Mermaid: [0.26, 0.62]
     Popup: [0.26, 0.45]
     Cell: [0.25, 0.47]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
-| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 75.5 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) | @ant-design/x | React | 73.3 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed, appear only sometimes and show content. | Not found in either: what it is for. |
 | [Cell](naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can react to hover, be pressed, appear only sometimes and show content. | Only Cell can appear elsewhere on the page. Not found in this one: what it is for. |

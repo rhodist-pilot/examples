@@ -21,7 +21,7 @@ very similar components:
   - TextLink
 component version: 1.12.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ClickableText
@@ -82,7 +82,7 @@ quadrantChart
     TextLink: [0.82, 0.41]
     PreviewFileTexts: [0.67, 0.44]
     AvatarLetterState: [0.55, 0.37]
-    DropShadowItemView: [0.55, 0.24]
+    DropShadowItemView: [0.55, 0.27]
 ```
 
 The most similar is SparkText. Further right is more similar; higher scores more than this component.
@@ -96,7 +96,7 @@ The most similar is SparkText. Further right is more similar; higher scores more
 | [TextLink](../rhodist-pilot-spark-android/spark-textlink.md) | spark | Jetpack Compose | 80.7 | Both are text. Both have text that can set how many lines it shows and show content. | — |
 | [PreviewFileTexts](../rhodist-pilot-spark-android/spark-previewfiletexts.md) | spark | Jetpack Compose | 82.3 | Both have text that can set how many lines it shows and show content. | Not found in PreviewFileTexts: what it is for. |
 | [AvatarLetterState](../rhodist-pilot-spark-android/spark-avatarletterstate.md) | spark | Jetpack Compose | 78.1 | Both have text that can set how many lines it shows. | Only this one has text that can show content. Not found in AvatarLetterState: what it is for. |
-| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 70.5 | Both have text that can set how many lines it shows. | Only this one has text that can show content. Not found in DropShadowItemView: what it is for. |
+| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 72.2 | Both have text that can set how many lines it shows. | Only this one has text that can show content. Not found in DropShadowItemView: what it is for. |
 
 ## What could not be checked
 

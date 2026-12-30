@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Group
@@ -109,7 +109,7 @@ quadrantChart
     CalendarHeader: [0.50, 0.56]
     Checkbox: [0.40, 0.61]
     Group · antd: [0.40, 0.53]
-    Transfer.List: [0.40, 0.52]
+    Transfer.List: [0.40, 0.53]
     Cell: [0.39, 0.34]
     Ellipsis: [0.39, 0.25]
 ```
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CalendarHeader](antd-calendarheader.md) | antd | React | 77.0 | Both can react to focus, and have text that can react to hover, carry a label and be pressed. | Not found in either: what it is for. |
 | [Checkbox](antd-checkbox.md) | antd | React | 80.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can react to focus, and has text that can carry a label. Not found in either: what it is for. |
 | [Group · antd](antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can react to focus, and has text that can carry a label. Not found in either: what it is for. |
-| [Transfer.List](antd-transfer-list.md) | antd | React | 74.9 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can react to focus, and has text that can carry a label. Not found in either: what it is for. |
+| [Transfer.List](antd-transfer-list.md) | antd | React | 75.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can react to focus, and has text that can carry a label. Not found in either: what it is for. |
 | [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can react to focus, and has text that can carry a label. Only Cell can appear elsewhere on the page. Not found in this one: what it is for. |
 | [Ellipsis](../rhodist-pilot-naive-ui/naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can react to focus, and has text that can carry a label. Only Ellipsis can appear elsewhere on the page. Not found in this one: what it is for. |
 

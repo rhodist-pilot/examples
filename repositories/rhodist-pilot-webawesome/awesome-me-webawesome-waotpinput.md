@@ -5,7 +5,7 @@ source: packages/webawesome/src/components/otp-input/otp-input.ts
 framework: Lit
 written or installed: written
 author: Web Awesome
-score: 73.89
+score: 74.69
 findings:
   - changelog
   - edge case coverage
@@ -22,7 +22,6 @@ findings:
   - simple functions
   - small files
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -31,7 +30,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaOtpInput
@@ -46,7 +45,7 @@ rhodist version: source-104857db1256
 radar-beta
   title WaOtpInput
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["WaOtpInput"]{0.8400, 1.0000, 0.8429, 0.5000, 0.8308, 0.1667, 0.7695, 0.5000, 0.6000, 0.4000, 0.8000, 1.0000, 1.0000}
+  curve c["WaOtpInput"]{0.8400, 1.0000, 0.8429, 0.5000, 0.8308, 0.1667, 0.7695, 0.5000, 0.8000, 0.4000, 0.8000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -77,11 +76,6 @@ radar-beta
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
 
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Code Quality
 
 - **Import structure.** The code has 3 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
@@ -91,6 +85,10 @@ radar-beta
 #### Composition & Integration
 
 - **Use in forms.** The component doesn't work in a form the way built-in controls do. Support a name, a value and a change event. _Effort: medium._
+
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
 
 #### Testing
 
@@ -114,14 +112,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaOtpInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    InputOTP: [0.61, 0.64]
-    OTPFieldRoot: [0.51, 0.66]
-    WaTextarea: [0.44, 0.48]
-    A11yInputOTP: [0.44, 0.26]
-    NumberFieldInput: [0.36, 0.59]
-    Stepper.Input: [0.36, 0.52]
-    WaTagInput: [0.36, 0.54]
-    WaInput: [0.36, 0.54]
+    InputOTP: [0.61, 0.63]
+    OTPFieldRoot: [0.51, 0.65]
+    WaTextarea: [0.44, 0.47]
+    A11yInputOTP: [0.44, 0.25]
+    NumberFieldInput: [0.36, 0.58]
+    Stepper.Input: [0.36, 0.51]
+    WaTagInput: [0.36, 0.52]
+    WaInput: [0.36, 0.52]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

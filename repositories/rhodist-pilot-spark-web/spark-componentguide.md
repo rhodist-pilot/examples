@@ -5,7 +5,7 @@ source: documentation/helpers/ComponentDecisionTree/ComponentGuide.tsx
 framework: React
 written or installed: written
 owner: none
-score: 56.05
+score: 56.27
 findings:
   - component description
   - composed content
@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComponentGuide
@@ -45,7 +45,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ComponentGuide
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentGuide"]{1.0000, 1.0000, 0.7500, 0.0714, 0.0000, 0.4286, 0.8167, 0.6486, 0.1454, 0.0000, 0.3750, 0.8696}
+  curve c["ComponentGuide"]{1.0000, 1.0000, 0.7500, 0.0714, 0.0000, 0.4286, 0.8167, 0.6486, 0.2000, 0.0000, 0.3750, 0.8696}
   max 1
   min 0
   showLegend false
@@ -122,12 +122,12 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     ComponentGuide: [0.93, 0.50] radius: 8, color: #1a7f37
     Pagination.Item: [0.54, 0.97]
-    Pagination.FirstPageTrigger: [0.50, 0.95]
-    Pagination.LastPageTrigger: [0.50, 0.95]
-    Pagination.NextTrigger: [0.50, 0.95]
-    Pagination.PrevTrigger: [0.50, 0.95]
+    Pagination.FirstPageTrigger: [0.50, 0.94]
+    Pagination.LastPageTrigger: [0.50, 0.94]
+    Pagination.NextTrigger: [0.50, 0.94]
+    Pagination.PrevTrigger: [0.50, 0.94]
     A11yLinkBox: [0.47, 0.56]
-    A11yPagination: [0.47, 0.61]
+    A11yPagination: [0.47, 0.60]
     A11yPopover: [0.46, 0.56]
 ```
 

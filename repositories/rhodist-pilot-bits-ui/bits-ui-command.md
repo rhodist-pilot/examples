@@ -5,7 +5,7 @@ source: packages/bits-ui/src/lib/bits/command/components/command.svelte
 framework: Svelte
 written or installed: written
 author: Hunter Johnston
-score: 73.11
+score: 76.16
 findings:
   - boolean input hygiene
   - controlled uncontrolled support
@@ -19,13 +19,12 @@ findings:
   - null tolerance
   - state coverage
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Command
@@ -39,18 +38,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title Command
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Command"]{1.0000, 1.0000, 0.6899, 0.4952, 0.0000, 0.7857, 0.9167, 1.0000, 0.0000, 0.8000, 1.0000, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["Command"]{1.0000, 1.0000, 0.6899, 0.4952, 0.0000, 0.7857, 0.9167, 1.0000, 0.8000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
+Could not be checked: Internationalization.
+
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -101,14 +98,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Command: [0.93, 0.50] radius: 8, color: #1a7f37
-    FocusScope: [0.27, 0.51]
-    NzSlider: [0.26, 0.31]
-    CollapsePanel: [0.25, 0.46]
-    PopoverContent: [0.24, 0.57]
-    Menu.SubmenuTrigger: [0.24, 0.62]
-    DialogContent: [0.23, 0.58]
-    SelectContent: [0.20, 0.52]
-    AlertDialogContent: [0.18, 0.59]
+    FocusScope: [0.27, 0.46]
+    NzSlider: [0.26, 0.26]
+    CollapsePanel: [0.25, 0.41]
+    PopoverContent: [0.24, 0.52]
+    Menu.SubmenuTrigger: [0.24, 0.56]
+    DialogContent: [0.23, 0.53]
+    SelectContent: [0.20, 0.47]
+    AlertDialogContent: [0.18, 0.54]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -123,3 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DialogContent](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogcontent.md) | @radix-ui/react-dialog | React | 77.9 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one has room for content in an application, text in an application and room for content in text. Only DialogContent has a dialog that can show content. Not found in DialogContent: what it is for. |
 | [SelectContent](../rhodist-pilot-primitives/radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | This one is an application and SelectContent is a list box. Only this one has room for content in an application, text in an application and room for content in text. Only SelectContent can appear elsewhere on the page, and has a list box that can show content. |
 | [AlertDialogContent](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogcontent.md) | @radix-ui/react-alert-dialog | React | 78.4 | Both can respond to keys, take focus and appear only sometimes, and have room for content. | This one is an application and AlertDialogContent is an alert dialog. Only this one has room for content in an application, text in an application and room for content in text. Only AlertDialogContent has an alert dialog that can show content, and has a dialog that can show content. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

@@ -19,7 +19,7 @@ very similar components:
   - InternalTypography
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Typography
@@ -86,9 +86,9 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Typography: [0.93, 0.50] radius: 8, color: #1a7f37
     InternalTypography: [0.79, 0.47]
-    ProductCard: [0.18, 0.24]
+    ProductCard: [0.18, 0.26]
     Base: [0.09, 0.26]
-    Prompts: [0.09, 0.39]
+    Prompts: [0.09, 0.43]
     Typography.Paragraph: [0.09, 0.40]
     Typography.Text: [0.09, 0.40]
     Typography.Title: [0.09, 0.41]
@@ -100,9 +100,9 @@ The most similar is InternalTypography. Further right is more similar; higher sc
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [InternalTypography](antd-internaltypography.md) | antd | React | 79.3 | Both are articles. Both have an article that can show content, and have room for content in an article. | — |
-| [ProductCard](../rhodist-pilot-acme-storefront/acme-storefront-productcard.md) | @acme/storefront | Vue | 65.6 | Both are articles. Both can show content, and have an article. | Only this one has room for content in an article. Only ProductCard has a heading that can show content, has an image that can show an image or media, and has a button that can be disabled. |
+| [ProductCard](../rhodist-pilot-acme-storefront/acme-storefront-productcard.md) | @acme/storefront | Vue | 67.0 | Both are articles. Both can show content, and have an article. | Only this one has room for content in an article. Only ProductCard has a heading that can show content, has an image that can show an image or media, and has a button that can be disabled. |
 | [Base](antd-base.md) | antd | React | 67.3 | Both have an article that can show content. | This one is an article and Base is a text field. Only this one has room for content in an article. Only Base has text that can react to hover, and has a text field that can show content and be disabled. |
-| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 74.8 | Both have an article that can show content. | Only this one has room for content in an article. Only Prompts has text that can react to hover, and has a text field that can show content and be disabled. Not found in Prompts: what it is for. |
+| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 77.0 | Both have an article that can show content. | Only this one has room for content in an article. Only Prompts has text that can react to hover, and has a text field that can show content and be disabled. Not found in Prompts: what it is for. |
 | [Typography.Paragraph](antd-typography-paragraph.md) | antd | React | 75.5 | Both have an article that can show content. | This one is an article and Typography.Paragraph is a text field. Only this one has room for content in an article. Only Typography.Paragraph has text that can react to hover, and has a text field that can show content and be disabled. |
 | [Typography.Text](antd-typography-text.md) | antd | React | 75.5 | Both have an article that can show content. | This one is an article and Typography.Text is a text field. Only this one has room for content in an article. Only Typography.Text has text that can react to hover, and has a text field that can show content and be disabled. |
 | [Typography.Title](antd-typography-title.md) | antd | React | 75.8 | Both have an article that can show content. | This one is an article and Typography.Title is a text field. Only this one has room for content in an article. Only Typography.Title has text that can react to hover, and has a text field that can show content and be disabled. |

@@ -21,7 +21,7 @@ very similar components:
   - BadgeItem
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Avatar.OnlineBadge
@@ -100,7 +100,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Avatar.OnlineBadge: [0.93, 0.50] radius: 8, color: #1a7f37
     Badge: [0.83, 0.44]
-    BadgeItem: [0.81, 0.43]
+    BadgeItem: [0.81, 0.49]
     Toast: [0.45, 0.42]
     Banner: [0.42, 0.52]
     ComboboxEmpty: [0.42, 0.57]
@@ -114,7 +114,7 @@ The most similar is Badge. Further right is more similar; higher scores more tha
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Badge](spark-ui-components-badge.md) | @spark-ui/components | React | 78.9 | Both are statuses. Both can appear only sometimes, and have a status that can carry a label and show content. | Only Badge has room for content. |
-| [BadgeItem](spark-ui-components-badgeitem.md) | @spark-ui/components | React | 78.0 | Both are statuses. Both have a status that can carry a label and show content. | Only this one can appear only sometimes. |
+| [BadgeItem](spark-ui-components-badgeitem.md) | @spark-ui/components | React | 81.4 | Both are statuses. Both have a status that can carry a label and show content. | Only this one can appear only sometimes. |
 | [Toast](../rhodist-pilot-known-components/fixture-feature-markdown-outliers-toast.md) | @fixture/feature-markdown-outliers | React | 77.5 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, and has a status that can carry a label. Only Toast has room for content in a status. |
 | [Banner](../rhodist-pilot-known-components/fixture-feature-rhodist-ignore-banner.md) | @fixture/feature-rhodist-ignore | Vue | 83.5 | Both are statuses. Both can appear only sometimes and show content, and have a status that can carry a label. | Only this one has a status that can show content. Only Banner has a button that can carry a label and be pressed, and has text that can show content. |
 | [ComboboxEmpty](../mui-base-ui/base-ui-react-comboboxempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one can appear only sometimes, and has a status that can carry a label. Only ComboboxEmpty has a status that can announce changes. |

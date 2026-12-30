@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Alert
@@ -89,7 +89,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Alert · docs: [0.93, 0.50] radius: 8, color: #1a7f37
     NzFormControl: [0.53, 0.60]
-    Alert · antd: [0.20, 0.75]
+    Alert · antd: [0.20, 0.77]
     Alert.ErrorBoundary: [0.20, 0.38]
     Alert · fixture/feature-vue-jsx: [0.20, 0.85]
     TextField: [0.12, 0.80]
@@ -103,7 +103,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzFormControl](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzformcontrol.md) | ng-zorro-antd | Angular | 73.4 | Both have an alert that can show content. | Only this one has room for content in an alert. Only NzFormControl can appear only sometimes, and has room for content. Not found in NzFormControl: what it is for. |
-| [Alert · antd](../rhodist-pilot-ant-design/antd-alert.md) | antd | React | 82.6 | Both are alerts. Both can show content, and have an alert. | Only this one has an alert that can show content, and has room for content in an alert. Only Alert · antd has an alert that can react to hover and be pressed, and has a button that can be disabled. |
+| [Alert · antd](../rhodist-pilot-ant-design/antd-alert.md) | antd | React | 83.4 | Both are alerts. Both can show content, and have an alert. | Only this one has an alert that can show content, and has room for content in an alert. Only Alert · antd has an alert that can react to hover and be pressed, and has a button that can be disabled. |
 | [Alert.ErrorBoundary](../rhodist-pilot-ant-design/antd-alert-errorboundary.md) | antd | React | 60.1 | Both are alerts. Both can show content, and have an alert. | Only this one has an alert that can show content, and has room for content in an alert. Only Alert.ErrorBoundary has an alert that can react to hover and be pressed, and has a button that can be disabled. |
 | [Alert · @fixture/feature-vue-jsx](../rhodist-pilot-known-components/fixture-feature-vue-jsx-alert.md) | @fixture/feature-vue-jsx | Vue | 88.2 | Both are alerts. Both can show content, and have an alert. | Only this one has an alert that can show content, and has room for content in an alert. Only Alert · @fixture/feature-vue-jsx has an alert that can announce changes, and has a button that can respond to keys and carry a label. |
 | [TextField](../rhodist-pilot-acme-design-system/acme-react-textfield.md) | @acme/react | React | 85.1 | Both have an alert that can show content. | This one is an alert and TextField is a text field. Only this one has room for content in an alert. Only TextField has a text field that can be required, carry a description and be marked invalid. |

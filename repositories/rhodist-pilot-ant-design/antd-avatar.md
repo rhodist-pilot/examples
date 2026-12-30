@@ -23,7 +23,7 @@ very similar components:
   - Avatar · naive-ui
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Avatar
@@ -102,7 +102,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Avatar · antd: [0.93, 0.50] radius: 8, color: #1a7f37
     Avatar · naive-ui: [0.78, 0.18]
-    Avatar.Group: [0.71, 0.39]
+    Avatar.Group: [0.71, 0.41]
     NzAvatar: [0.63, 0.39]
     NzListItemMetaAvatar: [0.63, 0.31]
     FileUpload.PreviewImage: [0.54, 0.55]
@@ -116,7 +116,7 @@ The most similar is Avatar · naive-ui. Further right is more similar; higher sc
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Avatar · naive-ui](../rhodist-pilot-naive-ui/naive-ui-avatar.md) | naive-ui | Vue | 60.6 | Both are text. Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | Only this one has an image that can carry a label. |
-| [Avatar.Group](antd-avatar-group.md) | antd | React | 73.0 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only Avatar.Group has room for content. Not found in Avatar.Group: what it is for. |
+| [Avatar.Group](antd-avatar-group.md) | antd | React | 73.9 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only Avatar.Group has room for content. Not found in Avatar.Group: what it is for. |
 | [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has an image in text and room for content in text. Only NzAvatar has room for content and an image. Not found in NzAvatar: what it is for. |
 | [NzListItemMetaAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has an image in text and room for content in text. Only NzListItemMetaAvatar has room for content and an image. Not found in NzListItemMetaAvatar: what it is for. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has text that can show content, and has an image in text. Only FileUpload.PreviewImage has an image. Not found in FileUpload.PreviewImage: what it is for. |

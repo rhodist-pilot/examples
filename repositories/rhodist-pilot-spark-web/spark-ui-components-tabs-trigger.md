@@ -5,7 +5,7 @@ source: packages/components/src/tabs/TabsTrigger.tsx
 framework: React
 written or installed: written
 owner: none
-score: 83.83
+score: 85.17
 findings:
   - component description
   - controlled uncontrolled support
@@ -16,14 +16,13 @@ findings:
   - input documentation
   - null tolerance
   - small dependency tree
-  - translatable text
   - tree shakability
   - visual regression baseline
 very similar components:
   - TabsTab
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Tabs.Trigger
@@ -38,7 +37,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Tabs.Trigger
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Tabs.Trigger"]{1.0000, 1.0000, 0.8125, 0.6875, 0.8308, 0.1667, 0.9167, 0.8819, 0.6667, 0.5714, 1.0000, 1.0000, 1.0000}
+  curve c["Tabs.Trigger"]{1.0000, 1.0000, 0.8125, 0.6875, 0.8308, 0.1667, 0.9167, 0.8819, 1.0000, 0.5714, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -55,10 +54,6 @@ radar-beta
 #### Resilience & Error Handling
 
 - **Optional inputs left out.** The component uses 3 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -105,14 +100,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Tabs.Trigger: [0.93, 0.50] radius: 8, color: #1a7f37
-    TabsTab: [0.87, 0.50]
-    Tab · acme/react: [0.63, 0.14]
-    TabsTrigger · bits-ui: [0.62, 0.30]
-    Tab · headlessui/vue: [0.58, 0.52]
-    TabsTrigger · radix-ui/react-tabs: [0.50, 0.43]
-    CatalogTab: [0.46, 0.13]
-    Tab · spark: [0.46, 0.59]
-    Tab · material3: [0.45, 0.53]
+    TabsTab: [0.87, 0.48]
+    Tab · acme/react: [0.63, 0.11]
+    TabsTrigger · bits-ui: [0.62, 0.27]
+    Tab · headlessui/vue: [0.58, 0.50]
+    TabsTrigger · radix-ui/react-tabs: [0.50, 0.41]
+    CatalogTab: [0.46, 0.11]
+    Tab · spark: [0.46, 0.57]
+    Tab · material3: [0.45, 0.50]
 ```
 
 The most similar is TabsTab. Further right is more similar; higher scores more than this component.

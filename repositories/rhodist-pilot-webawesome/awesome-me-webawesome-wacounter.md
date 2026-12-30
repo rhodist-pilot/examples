@@ -26,7 +26,7 @@ very similar components:
   - WaNumberTicker
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaCounter
@@ -104,7 +104,7 @@ quadrantChart
     SelectItemIndicator: [0.64, 0.53]
     CssVarsDetailsMobile: [0.62, 0.27]
     EllipsisMeasure: [0.62, 0.15]
-    InputOTP.Slot: [0.62, 0.43]
+    InputOTP.Slot: [0.62, 0.48]
     CssVarsTable: [0.60, 0.19]
 ```
 
@@ -118,5 +118,5 @@ The most similar is WaNumberTicker. Further right is more similar; higher scores
 | [SelectItemIndicator](../mui-base-ui/base-ui-react-selectitemindicator.md) | @base-ui/react | React | 80.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in SelectItemIndicator: what it is for and what it is made of. |
 | [CssVarsDetailsMobile](../rhodist-pilot-bits-ui/docs-cssvarsdetailsmobile.md) | docs | Svelte | 64.3 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has room for content. Not found in CssVarsDetailsMobile: what it is for. |
 | [EllipsisMeasure](../rhodist-pilot-ant-design/antd-ellipsismeasure.md) | antd | React | 57.4 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has room for content. Not found in EllipsisMeasure: what it is for. |
-| [InputOTP.Slot](../rhodist-pilot-spark-web/spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 74.0 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has room for content. Not found in InputOTP.Slot: what it is for. |
+| [InputOTP.Slot](../rhodist-pilot-spark-web/spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 77.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has room for content. Not found in InputOTP.Slot: what it is for. |
 | [CssVarsTable](../rhodist-pilot-bits-ui/docs-cssvarstable.md) | docs | Svelte | 59.8 | Both can appear only sometimes, and have text that can be hidden and show content. | Only this one has room for content. Only CssVarsTable has room for content in text. Not found in CssVarsTable: what it is for. |

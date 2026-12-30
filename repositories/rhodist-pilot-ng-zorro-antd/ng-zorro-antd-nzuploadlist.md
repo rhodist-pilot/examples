@@ -34,7 +34,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzUploadList
@@ -138,7 +138,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzUploadList: [0.93, 0.50] radius: 8, color: #1a7f37
     NzUpload: [0.65, 0.33]
-    ListItem: [0.44, 0.38]
+    ListItem: [0.44, 0.39]
     UploadList: [0.44, 0.23]
     SilentUploader: [0.42, 0.50]
     Upload: [0.42, 0.66]
@@ -152,7 +152,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzUpload](ng-zorro-antd-nzupload.md) | ng-zorro-antd | Angular | 62.8 | Both have a link that can download a file, carry a label, open somewhere else and be pressed. | Only NzUpload can take drag and drop, and has room for content. Not found in either: what it is for. |
-| [ListItem](../rhodist-pilot-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.6 | Both have a link that can carry a label, open somewhere else, be pressed and show content. | Only this one has a link that can download a file, and has a button that can carry a label and show content. Only ListItem has text that can respond to keys and take focus, and has a link. Not found in either: what it is for. |
+| [ListItem](../rhodist-pilot-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.9 | Both have a link that can carry a label, open somewhere else, be pressed and show content. | Only this one has a link that can download a file, and has a button that can carry a label and show content. Only ListItem has text that can respond to keys and take focus, and has a link. Not found in either: what it is for. |
 | [UploadList](../rhodist-pilot-ant-design/antd-uploadlist.md) | antd | React | 56.4 | Both have a link that can carry a label, open somewhere else, be pressed and show content. | Only this one has a link that can download a file, and has a button that can carry a label and show content. Only UploadList has text that can respond to keys and take focus, and has a link. Not found in either: what it is for. |
 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) | @ant-design/x | React | 72.5 | Both have a link that can carry a label, open somewhere else, be pressed and show content. | Only this one has a link that can download a file, and has a button that can carry a label and show content. Only SilentUploader can take drag and drop, and has text that can react to focus and respond to keys. Not found in this one: what it is for. |
 | [Upload](../rhodist-pilot-ant-design/antd-upload.md) | antd | React | 82.5 | Both have a link that can carry a label, open somewhere else, be pressed and show content. | Only this one has a link that can download a file, and has a button that can carry a label and show content. Only Upload can take drag and drop, and has text that can react to focus and respond to keys. Not found in this one: what it is for. |

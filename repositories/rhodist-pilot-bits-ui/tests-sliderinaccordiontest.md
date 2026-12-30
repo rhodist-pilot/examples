@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SliderInAccordionTest
@@ -108,7 +108,7 @@ quadrantChart
     SliderDemoCustomSteps: [0.39, 0.32]
     SliderDemoThumbLabels: [0.39, 0.32]
     SliderDemoTickLabels: [0.39, 0.32]
-    Callout: [0.36, 0.40]
+    Callout: [0.36, 0.45]
     Menu: [0.36, 0.20]
     NzSpace: [0.36, 0.54]
 ```
@@ -122,6 +122,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SliderDemoCustomSteps](docs-sliderdemocustomsteps.md) | docs | Svelte | 54.9 | Both can appear only sometimes and show content, and have text. | Not found in either: what it is for. |
 | [SliderDemoThumbLabels](docs-sliderdemothumblabels.md) | docs | Svelte | 54.9 | Both can appear only sometimes and show content, and have text. | Not found in either: what it is for. |
 | [SliderDemoTickLabels](docs-sliderdemoticklabels.md) | docs | Svelte | 54.9 | Both can appear only sometimes and show content, and have text. | Not found in either: what it is for. |
-| [Callout](docs-callout.md) | docs | Svelte | 59.6 | Both can appear only sometimes and show content, and have text. | Only Callout has room for content. Not found in either: what it is for. |
+| [Callout](docs-callout.md) | docs | Svelte | 62.6 | Both can appear only sometimes and show content, and have text. | Only Callout has room for content. Not found in either: what it is for. |
 | [Menu](../rhodist-pilot-naive-ui/naive-ui-menu.md) | naive-ui | Vue | 47.3 | Both can appear only sometimes and show content, and have text. | Only Menu has room for content. Not found in either: what it is for. |
 | [NzSpace](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzspace.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes and show content, and have text. | Only NzSpace has room for content. Not found in either: what it is for. |

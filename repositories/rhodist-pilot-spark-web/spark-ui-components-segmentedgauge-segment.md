@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SegmentedGauge.Segment
@@ -85,7 +85,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SegmentedGauge.Segment: [0.93, 0.50] radius: 8, color: #1a7f37
     Affix: [0.53, 0.45]
-    CalendarHeading: [0.53, 0.22]
+    CalendarHeading: [0.53, 0.26]
     CommandGroup: [0.53, 0.31]
     CommandSeparator: [0.53, 0.29]
     DateRangeFieldDemo: [0.52, 0.12]
@@ -99,7 +99,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Affix](../rhodist-pilot-ant-design/antd-affix.md) | antd | React | 79.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
-| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 65.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 68.1 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 | [CommandGroup](../rhodist-pilot-bits-ui/bits-ui-commandgroup.md) | bits-ui | Svelte | 70.9 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 | [CommandSeparator](../rhodist-pilot-bits-ui/bits-ui-commandseparator.md) | bits-ui | Svelte | 69.8 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 | [DateRangeFieldDemo](../rhodist-pilot-bits-ui/docs-daterangefielddemo.md) | docs | Svelte | 59.7 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in DateRangeFieldDemo: what it is for and what it is made of. |

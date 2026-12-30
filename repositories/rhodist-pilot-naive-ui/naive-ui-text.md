@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Text
@@ -85,7 +85,7 @@ quadrantChart
     Dropdown.Value: [0.71, 0.63]
     TableHeaderSelectionCheckbox: [0.71, 0.38]
     TableSelectionCheckbox: [0.71, 0.42]
-    SelectValue: [0.70, 0.32]
+    SelectValue: [0.70, 0.37]
     PriceTag: [0.68, 0.15]
     SingleNumber: [0.68, 0.57]
 ```
@@ -99,7 +99,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Dropdown.Value](../rhodist-pilot-spark-web/spark-ui-components-dropdown-value.md) | @spark-ui/components | React | 79.3 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has room for content. |
 | [TableHeaderSelectionCheckbox](../rhodist-pilot-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) | @spark-ui/components | React | 64.4 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has room for content. |
 | [TableSelectionCheckbox](../rhodist-pilot-spark-web/spark-ui-components-tableselectioncheckbox.md) | @spark-ui/components | React | 67.2 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has room for content. |
-| [SelectValue](../rhodist-pilot-bits-ui/bits-ui-selectvalue.md) | bits-ui | Svelte | 60.9 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | — |
+| [SelectValue](../rhodist-pilot-bits-ui/bits-ui-selectvalue.md) | bits-ui | Svelte | 63.8 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | — |
 | [PriceTag](../rhodist-pilot-acme-storefront/acme-storefront-pricetag.md) | @acme/storefront | Vue | 50.8 | Both are text. Both can appear only sometimes, and have text that can show content. | Only this one has room for content in text and room for content. |
 | [SingleNumber](../rhodist-pilot-ant-design/antd-singlenumber.md) | antd | React | 75.9 | Both are text. Both can appear only sometimes, and have text that can show content. | Only this one has room for content in text and room for content. |
 

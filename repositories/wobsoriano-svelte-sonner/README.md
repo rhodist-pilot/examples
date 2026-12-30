@@ -6,7 +6,7 @@
 | :--- | :--- | ---: | ---: |
 | [Loader](svelte-sonner-loader.md) | `svelte-sonner` | 67.0 | 9 |
 | [Toaster](svelte-sonner-toaster.md) | `svelte-sonner` | 67.4 | 23 |
-| [Toast](svelte-sonner-toast.md) | `svelte-sonner` | 69.7 | 15 |
+| [Toast](svelte-sonner-toast.md) | `svelte-sonner` | 69.7 | 14 |
 | [CloseIcon](svelte-sonner-closeicon.md) | `svelte-sonner` | 76.9 | 4 |
 | [ErrorIcon](svelte-sonner-erroricon.md) | `svelte-sonner` | 76.9 | 4 |
 | [InfoIcon](svelte-sonner-infoicon.md) | `svelte-sonner` | 76.9 | 4 |

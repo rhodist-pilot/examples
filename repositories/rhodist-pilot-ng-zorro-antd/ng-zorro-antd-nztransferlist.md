@@ -5,7 +5,7 @@ source: components/transfer/transfer-list.component.ts
 framework: Angular
 written or installed: written
 owner: "@Ricbet"
-score: 71.41
+score: 72.21
 findings:
   - accessibility tests
   - changelog
@@ -25,7 +25,6 @@ findings:
   - pluralization
   - semantic elements
   - state coverage
-  - translatable text
   - tree shakability
   - typed inputs
   - usage examples
@@ -34,7 +33,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTransferList
@@ -49,7 +48,7 @@ rhodist version: source-104857db1256
 radar-beta
   title NzTransferList
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzTransferList"]{0.8077, 1.0000, 0.7786, 0.0000, 0.6000, 0.5952, 0.9167, 1.0000, 0.6000, 0.5200, 0.6000, 1.0000, 1.0000}
+  curve c["NzTransferList"]{0.8077, 1.0000, 0.7786, 0.0000, 0.6000, 0.5952, 0.9167, 1.0000, 0.8000, 0.5200, 0.6000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -84,11 +83,6 @@ radar-beta
 - **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
 - **Use in forms.** The component doesn't work in a form the way built-in controls do. Support a name, a value and a change event. _Effort: medium._
 
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Testing
 
 - **Accessibility tests.** The tests don't check accessibility. Add automated accessibility checks, and find elements by their role and name. _Effort: medium._
@@ -100,6 +94,10 @@ radar-beta
 - **Input count.** The component takes 20 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
 - **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 - **Typed inputs.** Inputs that don't say what kind of value they accept: titleText, showSelectAll, filter. Add a type to each one. _Effort: medium._
+
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
 
 #### Accessibility
 
@@ -133,14 +131,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzTransferList: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTransfer: [0.58, 0.55]
-    NzTimePicker: [0.50, 0.49]
-    InputForm: [0.49, 0.72]
-    Input: [0.49, 0.74]
-    SparkStepperInput: [0.49, 0.53]
-    Editable: [0.49, 0.54]
-    Input.TextArea: [0.49, 0.55]
-    TextArea: [0.49, 0.58]
+    NzTransfer: [0.58, 0.53]
+    NzTimePicker: [0.50, 0.48]
+    InputForm: [0.49, 0.71]
+    Input: [0.49, 0.73]
+    SparkStepperInput: [0.49, 0.51]
+    Editable: [0.49, 0.58]
+    Input.TextArea: [0.49, 0.54]
+    TextArea: [0.49, 0.56]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -152,6 +150,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [InputForm](../rhodist-pilot-spark-android/spark-inputform.md) | spark | Jetpack Compose | 84.7 | Both are text fields. Both have a text field that can be disabled, change a value and hold a value, and have an image that can show an image or media. | Only this one has a list item that can show content, has a text field that can show a hint, and has a button that can take focus. Only InputForm has text in a text field and a text field. |
 | [Input](../rhodist-pilot-spark-android/spark-input.md) | spark | Jetpack Compose | 85.9 | Both are text fields. Both have a text field that can be disabled, change a value and hold a value, and have an image that can show an image or media. | Only this one has a list item that can show content, has a text field that can show a hint, and has a button that can take focus. Only Input has text in a text field and a text field. |
 | [SparkStepperInput](../rhodist-pilot-spark-android/spark-sparkstepperinput.md) | spark | Jetpack Compose | 73.0 | Both are text fields. Both have a text field that can be disabled, change a value and hold a value, and have an image that can show an image or media. | Only this one has a list item that can show content, has a text field that can show a hint, and has a button that can take focus. Only SparkStepperInput has text in a text field and a text field. |
-| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 73.9 | Both are text fields. Both have a text field that can be disabled, change a value and hold a value, and have a button that can take focus. | Only this one has a list item that can be pressed, has a text field that can show a hint, and has an image that can show an image or media. Only Editable has a text field that can show content, and has a button that can carry a label. |
+| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 77.0 | Both are text fields. Both have a text field that can be disabled, change a value and hold a value, and have a button that can take focus. | Only this one has a list item that can be pressed, has a text field that can show a hint, and has an image that can show an image or media. Only Editable has a text field that can show content, and has a button that can carry a label. |
 | [Input.TextArea](../rhodist-pilot-ant-design/antd-input-textarea.md) | antd | React | 74.6 | Both are text fields. Both have a text field that can be disabled, change a value and hold a value, and have a button that can take focus. | Only this one has a list item that can be pressed, has a text field that can show a hint, and has an image that can show an image or media. Only Input.TextArea has a text field that can show content, and has a button that can carry a label. |
 | [TextArea](../react-component-input/rc-component-input-textarea.md) | @rc-component/input | React | 76.1 | Both are text fields. Both have a text field that can be disabled, change a value and hold a value, and have a button that can take focus. | Only this one has a list item that can be pressed, has a text field that can show a hint, and has an image that can show an image or media. Only TextArea has a text field that can show content, and has a button that can carry a label. |

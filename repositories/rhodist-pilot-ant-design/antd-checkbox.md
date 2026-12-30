@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Checkbox
@@ -104,7 +104,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Checkbox: [0.93, 0.50] radius: 8, color: #1a7f37
     Group: [0.59, 0.42]
-    Transfer.List: [0.59, 0.41]
+    Transfer.List: [0.59, 0.43]
     ContextMenuTrigger: [0.58, 0.43]
     Cell: [0.56, 0.24]
     Ellipsis: [0.56, 0.14]
@@ -118,7 +118,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Group](antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Group has room for content. Not found in either: what it is for. |
-| [Transfer.List](antd-transfer-list.md) | antd | React | 74.9 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Transfer.List has room for content. Not found in either: what it is for. |
+| [Transfer.List](antd-transfer-list.md) | antd | React | 75.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Transfer.List has room for content. Not found in either: what it is for. |
 | [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has room for content in text. Not found in either: what it is for. |
 | [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Cell can appear elsewhere on the page, and has room for content. Not found in this one: what it is for. |
 | [Ellipsis](../rhodist-pilot-naive-ui/naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only Ellipsis can appear elsewhere on the page, and has room for content. Not found in this one: what it is for. |

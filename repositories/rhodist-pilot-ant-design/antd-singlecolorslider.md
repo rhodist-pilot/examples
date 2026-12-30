@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SingleColorSlider
@@ -118,7 +118,7 @@ quadrantChart
     Accordion: [0.03, 0.81]
     Accordion.Item: [0.03, 0.76]
     Accordion.ItemHeader: [0.03, 0.77]
-    AccordionDemoCustomItem: [0.03, 0.38]
+    AccordionDemoCustomItem: [0.03, 0.42]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -132,7 +132,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.ItemHeader](../rhodist-pilot-spark-web/spark-ui-components-accordion-itemheader.md) | @spark-ui/components | React | 80.1 | Both can show content. | Not found in this one: what it is for and what it is made of. |
-| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
+| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 59.5 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
 
 ## What could not be checked
 

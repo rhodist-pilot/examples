@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkUIDivider
@@ -82,7 +82,7 @@ quadrantChart
     FocusScope: [0.48, 0.59]
     CssVarsDetailsMobile: [0.45, 0.22]
     EllipsisMeasure: [0.45, 0.10]
-    InputOTP.Slot: [0.45, 0.38]
+    InputOTP.Slot: [0.45, 0.43]
     WaNumberTicker: [0.45, 0.41]
     ComboboxIcon: [0.44, 0.56]
 ```
@@ -96,6 +96,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FocusScope](../adobe-react-spectrum/react-aria-focus-focusscope.md) | @react-aria/focus | React | 87.0 | Both have text that can be hidden. | Only this one has text. Only FocusScope can show content, and has room for content. Not found in either: what it is for. |
 | [CssVarsDetailsMobile](../rhodist-pilot-bits-ui/docs-cssvarsdetailsmobile.md) | docs | Svelte | 64.3 | Both have text that can be hidden. | Only CssVarsDetailsMobile can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [EllipsisMeasure](../rhodist-pilot-ant-design/antd-ellipsismeasure.md) | antd | React | 57.4 | Both have text that can be hidden. | Only EllipsisMeasure can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
-| [InputOTP.Slot](../rhodist-pilot-spark-web/spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 74.0 | Both have text that can be hidden. | Only InputOTP.Slot can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
+| [InputOTP.Slot](../rhodist-pilot-spark-web/spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 77.2 | Both have text that can be hidden. | Only InputOTP.Slot can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [WaNumberTicker](../rhodist-pilot-webawesome/awesome-me-webawesome-wanumberticker.md) | @awesome.me/webawesome | Lit | 75.8 | Both have text that can be hidden. | Only WaNumberTicker can appear only sometimes, and has text that can show content. Not found in this one: what it is for. |
 | [ComboboxIcon](../mui-base-ui/base-ui-react-comboboxicon.md) | @base-ui/react | React | 84.6 | Both have text that can be hidden. | Only ComboboxIcon has text that can show content. Not found in this one: what it is for. Not found in ComboboxIcon: what it is for and what it is made of. |

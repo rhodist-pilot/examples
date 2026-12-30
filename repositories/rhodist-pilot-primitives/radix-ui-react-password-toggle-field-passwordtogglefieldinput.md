@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 0.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PasswordToggleFieldInput
@@ -107,7 +107,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PasswordToggleFieldInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextField: [0.60, 0.57]
+    TextField: [0.60, 0.61]
     NzCronExpressionInput: [0.56, 0.38]
     Input: [0.55, 0.22]
     TextFieldMandatoryWithHelper: [0.55, 0.18]
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can suggest entries. Only TextField has a text field that can ask for a kind of keyboard. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can suggest entries. Only TextField has a text field that can ask for a kind of keyboard. |
 | [NzCronExpressionInput](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcronexpressioninput.md) | ng-zorro-antd | Angular | 67.7 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can suggest entries. Only NzCronExpressionInput has a text field that can work in a form and be disabled. |
 | [Input](../rhodist-pilot-headlessui/playground-react-input.md) | playground-react | React | 58.0 | Both are text fields. Both have a text field that can change a value and hold a value. | Only this one has a text field that can suggest entries and react to focus. |
 | [TextFieldMandatoryWithHelper](../rhodist-pilot-spark-android/spark-catalog-textfieldmandatorywithhelper.md) | spark-catalog | Jetpack Compose | 55.5 | Both are text fields. Both have a text field that can change a value and hold a value. | Only this one has a text field that can suggest entries and react to focus. |

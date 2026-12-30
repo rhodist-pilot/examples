@@ -28,7 +28,7 @@ very similar components:
   - Icon · @ant-design/icons
 component version: 6.3.4
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Icon

@@ -5,7 +5,7 @@ source: playgrounds/react/page-examples/combobox/combobox-virtualized.tsx
 framework: React
 written or installed: written
 owner: none
-score: 44.7
+score: 44.76
 findings:
   - changelog
   - component description
@@ -32,7 +32,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Home
@@ -47,7 +47,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Home
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Home"]{0.6111, 1.0000, 0.5000, 0.0000, 0.0000, 0.0000, 0.9500, 0.3708, 0.3736, 0.0000, 0.3000, 1.0000}
+  curve c["Home"]{0.6111, 1.0000, 0.5000, 0.0000, 0.0000, 0.0000, 0.9500, 0.3708, 0.3896, 0.0000, 0.3000, 1.0000}
   max 1
   min 0
   showLegend false

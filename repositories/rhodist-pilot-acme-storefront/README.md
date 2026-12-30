@@ -1,6 +1,6 @@
 # rhodist-pilot/acme-storefront
 
-[← all components](../../README.md) · 5 components the organization wrote, average score 61.0
+[← all components](../../README.md) · 5 components the organization wrote, average score 61.2
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
@@ -8,4 +8,4 @@
 | [PromoBanner](acme-storefront-promobanner.md) | `@acme/storefront` | 57.9 | 22 |
 | [CartBadge](acme-storefront-cartbadge.md) | `@acme/storefront` | 65.1 | 16 |
 | [AppButton](acme-storefront-appbutton.md) | `@acme/storefront` | 65.4 | 17 |
-| [ProductCard](acme-storefront-productcard.md) | `@acme/storefront` | 65.6 | 21 |
+| [ProductCard](acme-storefront-productcard.md) | `@acme/storefront` | 67.0 | 20 |

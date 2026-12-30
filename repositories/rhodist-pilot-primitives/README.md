@@ -130,7 +130,6 @@
 | [SelectScrollUpButton](radix-ui-react-select-selectscrollupbutton.md) | `@radix-ui/react-select` | 69.0 | 16 |
 | [MenubarMenu](radix-ui-react-menubar-menubarmenu.md) | `@radix-ui/react-menubar` | 69.0 | 13 |
 | [ScrollAreaContent](radix-ui-react-scroll-area-scrollareacontent.md) | `@radix-ui/react-scroll-area` | 69.2 | 15 |
-| [PasswordToggleFieldIcon](radix-ui-react-password-toggle-field-passwordtogglefieldicon.md) | `@radix-ui/react-password-toggle-field` | 69.2 | 17 |
 | [HoverCardContent](radix-ui-react-hover-card-hovercardcontent.md) | `@radix-ui/react-hover-card` | 69.3 | 14 |
 | [DropdownMenuPortal](radix-ui-react-dropdown-menu-dropdownmenuportal.md) | `@radix-ui/react-dropdown-menu` | 69.4 | 14 |
 | [MenubarArrow](radix-ui-react-menubar-menubararrow.md) | `@radix-ui/react-menubar` | 69.8 | 13 |
@@ -181,7 +180,6 @@
 | [SelectBubbleInput](radix-ui-react-select-selectbubbleinput.md) | `@radix-ui/react-select` | 71.4 | 16 |
 | [Toast](radix-ui-react-toast-toast.md) | `@radix-ui/react-toast` | 71.5 | 16 |
 | [Tooltip](radix-ui-react-tooltip-tooltip.md) | `@radix-ui/react-tooltip` | 71.7 | 16 |
-| [FormMessage](radix-ui-react-form-formmessage.md) | `@radix-ui/react-form` | 71.7 | 17 |
 | [SliderBubbleInput](radix-ui-react-slider-sliderbubbleinput.md) | `@radix-ui/react-slider` | 71.9 | 14 |
 | [DropdownMenuArrow](radix-ui-react-dropdown-menu-dropdownmenuarrow.md) | `@radix-ui/react-dropdown-menu` | 71.9 | 13 |
 | [DropdownMenuCheckboxItem](radix-ui-react-dropdown-menu-dropdownmenucheckboxitem.md) | `@radix-ui/react-dropdown-menu` | 71.9 | 13 |
@@ -198,6 +196,7 @@
 | [MenubarSub](radix-ui-react-menubar-menubarsub.md) | `@radix-ui/react-menubar` | 72.0 | 14 |
 | [FormLabel](radix-ui-react-form-formlabel.md) | `@radix-ui/react-form` | 72.0 | 16 |
 | [Slider](radix-ui-react-slider-slider.md) | `@radix-ui/react-slider` | 72.3 | 17 |
+| [PasswordToggleFieldIcon](radix-ui-react-password-toggle-field-passwordtogglefieldicon.md) | `@radix-ui/react-password-toggle-field` | 72.3 | 16 |
 | [ToolbarSeparator](radix-ui-react-toolbar-toolbarseparator.md) | `@radix-ui/react-toolbar` | 72.4 | 11 |
 | [ToolbarToggleGroup](radix-ui-react-toolbar-toolbartogglegroup.md) | `@radix-ui/react-toolbar` | 72.4 | 11 |
 | [ToolbarToggleItem](radix-ui-react-toolbar-toolbartoggleitem.md) | `@radix-ui/react-toolbar` | 72.4 | 11 |
@@ -218,6 +217,7 @@
 | [AlertDialogOverlay](radix-ui-react-alert-dialog-alertdialogoverlay.md) | `@radix-ui/react-alert-dialog` | 73.3 | 11 |
 | [AlertDialogTitle](radix-ui-react-alert-dialog-alertdialogtitle.md) | `@radix-ui/react-alert-dialog` | 73.3 | 11 |
 | [AlertDialogTrigger](radix-ui-react-alert-dialog-alertdialogtrigger.md) | `@radix-ui/react-alert-dialog` | 73.3 | 11 |
+| [FormMessage](radix-ui-react-form-formmessage.md) | `@radix-ui/react-form` | 73.3 | 16 |
 | [NavigationMenuSub](radix-ui-react-navigation-menu-navigationmenusub.md) | `@radix-ui/react-navigation-menu` | 73.3 | 13 |
 | [RadioGroupIndicator](radix-ui-react-radio-group-radiogroupindicator.md) | `@radix-ui/react-radio-group` | 73.3 | 11 |
 | [RadioGroupItemBubbleInput](radix-ui-react-radio-group-radiogroupitembubbleinput.md) | `@radix-ui/react-radio-group` | 73.3 | 11 |

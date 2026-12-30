@@ -20,7 +20,7 @@ very similar components:
   - Ellipsis
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NPerformantEllipsis
@@ -91,7 +91,7 @@ quadrantChart
     Cell: [0.87, 0.40]
     Ellipsis: [0.87, 0.31]
     Group: [0.59, 0.59]
-    Transfer.List: [0.59, 0.58]
+    Transfer.List: [0.59, 0.59]
     Checkbox: [0.56, 0.67]
     ContextMenuTrigger: [0.54, 0.60]
     Radio: [0.47, 0.68]
@@ -105,7 +105,7 @@ The most similar is Cell. Further right is more similar; higher scores more than
 | [Cell](naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both are text. Both can appear elsewhere on the page, and have text that can react to hover, be pressed and show content. | — |
 | [Ellipsis](naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both are text. Both can appear elsewhere on the page, and have text that can react to hover, be pressed and show content. | — |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page. Not found in Group: what it is for. |
-| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page. Not found in Transfer.List: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 75.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page. Not found in Transfer.List: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content. Not found in Checkbox: what it is for. |
 | [ContextMenuTrigger](../rhodist-pilot-primitives/radix-ui-react-context-menu-contextmenutrigger.md) | @radix-ui/react-context-menu | React | 76.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content in text. Not found in ContextMenuTrigger: what it is for. |
 | [Radio](../rhodist-pilot-ant-design/antd-radio.md) | antd | React | 80.8 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one can appear elsewhere on the page, and has room for content. Only Radio has text that can carry a label. Not found in Radio: what it is for. |

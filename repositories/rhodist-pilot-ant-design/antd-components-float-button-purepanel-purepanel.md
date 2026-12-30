@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PurePanel
@@ -104,13 +104,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PurePanel · antd: [0.93, 0.50] radius: 8, color: #1a7f37
-    FloatButtonGroup: [0.68, 0.58]
+    FloatButtonGroup: [0.68, 0.63]
     BackTop: [0.67, 0.66]
     FloatButton: [0.67, 0.74]
     Button: [0.59, 0.77]
     Input.Search: [0.59, 0.63]
-    ConfirmContent: [0.59, 0.54]
-    Overlay: [0.58, 0.64]
+    ConfirmContent: [0.59, 0.56]
+    Overlay: [0.58, 0.67]
     PurePanel · antd: [0.58, 0.60]
 ```
 
@@ -118,13 +118,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FloatButtonGroup](antd-floatbuttongroup.md) | antd | React | 73.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
+| [FloatButtonGroup](antd-floatbuttongroup.md) | antd | React | 76.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
 | [BackTop](antd-components-float-button-backtop-backtop.md) | antd | React | 77.8 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover. Not found in this one: what it is for. |
 | [FloatButton](antd-floatbutton.md) | antd | React | 82.8 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover. Not found in this one: what it is for. |
 | [Button](antd-button.md) | antd | React | 84.8 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover, and has text that can carry a label. Not found in this one: what it is for. |
 | [Input.Search](antd-input-search.md) | antd | React | 76.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover, and has text that can carry a label. Not found in either: what it is for. |
-| [ConfirmContent](antd-confirmcontent.md) | antd | React | 71.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover, and has text that can carry a label. Not found in either: what it is for. |
-| [Overlay](antd-components-popconfirm-purepanel-overlay.md) | antd | React | 76.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover, and has text that can carry a label. Not found in either: what it is for. |
+| [ConfirmContent](antd-confirmcontent.md) | antd | React | 72.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover, and has text that can carry a label. Not found in either: what it is for. |
+| [Overlay](antd-components-popconfirm-purepanel-overlay.md) | antd | React | 78.5 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover, and has text that can carry a label. Not found in either: what it is for. |
 | [PurePanel · antd](antd-components-tour-purepanel-purepanel.md) | antd | React | 74.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one can react to hover, and has text that can carry a label. Only PurePanel · antd has a button that can carry a label. Not found in either: what it is for. |
 
 ## What could not be checked

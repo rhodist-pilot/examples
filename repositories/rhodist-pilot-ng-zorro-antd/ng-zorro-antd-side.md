@@ -5,7 +5,7 @@ source: scripts/site/doc/app/side/side.component.ts
 framework: Angular
 written or installed: written
 owner: none
-score: 65.9
+score: 66.41
 findings:
   - component description
   - composed content
@@ -16,13 +16,12 @@ findings:
   - pluralization
   - state coverage
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Side
@@ -37,7 +36,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Side
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Side"]{1.0000, 1.0000, 0.1000, 0.0000, 1.0000, 0.9167, 1.0000, 0.6934, 0.0000, 0.7500, 1.0000}
+  curve c["Side"]{1.0000, 1.0000, 0.1000, 0.0000, 1.0000, 0.9167, 1.0000, 0.8000, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
@@ -64,14 +63,13 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
 
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Composition & Integration
 
 - **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
+
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
 
 #### Code Quality
 
@@ -100,21 +98,21 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Side: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorView: [0.43, 0.62]
-    Navigation: [0.41, 0.61]
-    DocsPager: [0.39, 0.43]
-    A11yTextLink: [0.39, 0.31]
-    TagList: [0.38, 0.43]
-    Conversations: [0.35, 0.66]
-    TocTree: [0.35, 0.47]
-    TypographyView: [0.32, 0.70]
+    ColorView: [0.43, 0.66]
+    Navigation: [0.41, 0.60]
+    DocsPager: [0.39, 0.42]
+    A11yTextLink: [0.39, 0.30]
+    TagList: [0.38, 0.42]
+    Conversations: [0.35, 0.65]
+    TocTree: [0.35, 0.46]
+    TypographyView: [0.32, 0.69]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both are lists. Both can go somewhere and appear only sometimes, and have a list and text. | Only this one has text that can show content, and has a list in a list item and a list item in a list. Only ColorView has a list in a link, a link in a list and a region in a list. |
+| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both are lists. Both can go somewhere and appear only sometimes, and have a list and text. | Only this one has text that can show content, and has a list in a list item and a list item in a list. Only ColorView has a list in a link, a link in a list and a region in a list. |
 | [Navigation](ng-zorro-antd-navigation.md) | ng-zorro-antd | Angular | 72.6 | Both are lists. Both can go somewhere, have text that can show content, and have a list in a list item and a list item in a list. | Only Navigation can be pressed, and has a link that can open somewhere else. |
 | [DocsPager](../rhodist-pilot-bits-ui/docs-docspager.md) | docs | Svelte | 61.6 | Both can go somewhere and appear only sometimes, and have text that can show content. | Only this one has a list in a list item, a list item in a list and a list. Only DocsPager has a link. Not found in DocsPager: what it is for. |
 | [A11yTextLink](../rhodist-pilot-spark-web/spark-a11ytextlink.md) | spark | React | 54.6 | Both can go somewhere and appear only sometimes, and have text that can show content. | This one is a list and A11yTextLink is a region. Only this one has a list in a list item and a list item in a list. Only A11yTextLink has a link in text and room for content in a link. |

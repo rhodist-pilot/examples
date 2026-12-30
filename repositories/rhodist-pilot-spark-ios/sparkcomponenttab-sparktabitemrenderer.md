@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkTabItemRenderer
@@ -80,7 +80,7 @@ quadrantChart
     TagView: [0.34, 0.32]
     SparkCircularMeter: [0.34, 0.37]
     AvatarLetterState: [0.32, 0.29]
-    DropShadowItemView: [0.32, 0.16]
+    DropShadowItemView: [0.32, 0.19]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -94,4 +94,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TagView](sparkcomponenttag-tagview.md) | SparkComponentTag | SwiftUI | 80.3 | Both can set how many lines it shows and appear only sometimes. | Not found in either: what it is for. |
 | [SparkCircularMeter](sparkcomponentcircularmeter-sparkcircularmeter.md) | SparkComponentCircularMeter | SwiftUI | 83.4 | Both can set how many lines it shows and appear only sometimes. | Only SparkCircularMeter can show content. Not found in either: what it is for. |
 | [AvatarLetterState](../rhodist-pilot-spark-android/spark-avatarletterstate.md) | spark | Jetpack Compose | 78.1 | Both can set how many lines it shows. | Only this one can appear only sometimes. Not found in either: what it is for. |
-| [DropShadowItemView](sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 70.5 | Both can set how many lines it shows. | Only this one can appear only sometimes. Not found in either: what it is for. |
+| [DropShadowItemView](sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 72.2 | Both can set how many lines it shows. | Only this one can appear only sometimes. Not found in either: what it is for. |

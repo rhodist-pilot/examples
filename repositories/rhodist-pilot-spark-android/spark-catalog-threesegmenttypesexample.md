@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ThreeSegmentTypesExample
@@ -107,7 +107,7 @@ quadrantChart
     Item: [0.18, 0.77]
     PriceLevelExample: [0.18, 0.50]
     SizesExample: [0.18, 0.54]
-    Callout: [0.16, 0.78]
+    Callout: [0.16, 0.83]
     Menu: [0.16, 0.57]
 ```
 
@@ -121,7 +121,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Item](../rhodist-pilot-bits-ui/docs-docs-src-lib-components-examples-command-raycast-item-item.md) | docs | Svelte | 59.4 | Both can show content, and have text and room for content. | Not found in either: what it is for. |
 | [PriceLevelExample](spark-catalog-pricelevelexample.md) | spark-catalog | Jetpack Compose | 43.0 | Both can show content, and have text and room for content. | Not found in either: what it is for. |
 | [SizesExample](spark-catalog-sizesexample.md) | spark-catalog | Jetpack Compose | 45.1 | Both can show content, and have text and room for content. | Not found in either: what it is for. |
-| [Callout](../rhodist-pilot-bits-ui/docs-callout.md) | docs | Svelte | 59.6 | Both can show content, and have text and room for content. | Only Callout can appear only sometimes. Not found in either: what it is for. |
+| [Callout](../rhodist-pilot-bits-ui/docs-callout.md) | docs | Svelte | 62.6 | Both can show content, and have text and room for content. | Only Callout can appear only sometimes. Not found in either: what it is for. |
 | [Menu](../rhodist-pilot-naive-ui/naive-ui-menu.md) | naive-ui | Vue | 47.3 | Both can show content, and have text and room for content. | Only Menu can appear only sometimes. Not found in either: what it is for. |
 
 ## What could not be checked

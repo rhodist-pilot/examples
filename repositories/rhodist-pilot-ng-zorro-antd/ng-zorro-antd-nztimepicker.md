@@ -34,7 +34,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTimePicker
@@ -129,7 +129,7 @@ quadrantChart
     Input: [0.53, 0.58]
     Selection: [0.51, 0.39]
     OneTimePasswordFieldInput: [0.50, 0.56]
-    NzTransferList: [0.50, 0.51]
+    NzTransferList: [0.50, 0.52]
     Combobox.Input: [0.48, 0.64]
     ComboboxInput: [0.46, 0.64]
 ```
@@ -143,6 +143,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Input](../react-component-input/rc-component-input-input.md) | @rc-component/input | React | 75.7 | Both are text fields. Both have a text field that can suggest entries, respond to keys, react to focus and change a value. | Only this one has a list item that can be pressed, and has a text field that can be read-only and show a hint. Only Input has a button that can carry a label. |
 | [Selection](../rhodist-pilot-naive-ui/naive-ui-selection.md) | naive-ui | Vue | 64.8 | Both are text fields. Both have a text field that can respond to keys, react to focus, be read-only and show a hint. | Only this one has a text field that can suggest entries. Only Selection has a text field that can take focus when shown, and has text that can be disabled and carry a label. |
 | [OneTimePasswordFieldInput](../rhodist-pilot-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) | @radix-ui/react-one-time-password-field | React | 74.6 | Both are text fields. Both have a text field that can suggest entries, respond to keys, react to focus and be read-only. | Only this one can appear elsewhere on the page, has a list item that can be pressed, and has a button that can show content. Only OneTimePasswordFieldInput has a text field that can check a pattern, carry a label and ask for a kind of keyboard. |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both are text fields. Both have a list item that can be pressed, and have a text field that can show a hint, be disabled and change a value. | Only this one has a text field that can suggest entries, respond to keys and react to focus. Only NzTransferList has an image that can show an image or media and carry a label, and has an icon that can draw a picture. |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both are text fields. Both have a list item that can be pressed, and have a text field that can show a hint, be disabled and change a value. | Only this one has a text field that can suggest entries, respond to keys and react to focus. Only NzTransferList has an image that can show an image or media and carry a label, and has an icon that can draw a picture. |
 | [Combobox.Input](../rhodist-pilot-spark-web/spark-ui-components-combobox-input.md) | @spark-ui/components | React | 79.7 | Both are text fields. Both have a text field that can respond to keys, react to focus, be read-only and show a hint. | Only this one has a list item that can be pressed, has a text field that can suggest entries, and has text that can be pressed. Only Combobox.Input has a text field that can carry a label, carry a description and be marked invalid. |
 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) | @base-ui/react | React | 79.7 | Both are text fields. Both have a text field that can respond to keys, react to focus, be read-only and be disabled. | Only this one has a list item that can be pressed, and has a text field that can suggest entries and show a hint. Only ComboboxInput has a text field that can carry a label, work in a form and be required. |

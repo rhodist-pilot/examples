@@ -22,14 +22,13 @@ findings:
   - style overrides
   - text overflow handling
   - theme compatibility
-  - translatable text
   - usage examples
   - usage guidance
   - visual regression baseline
 very similar components: none
 component version: unknown
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # QuantityStepper
@@ -57,7 +56,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Design Token Compliance
 
@@ -124,3 +122,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [UpNavigationIcon](../rhodist-pilot-spark-android/spark-upnavigationicon.md) | spark | Jetpack Compose | 80.0 | Both have an image that can show an image or media, have a button that can be pressed, and have an image in a button. | Only this one has text. Only UpNavigationIcon has an image that can carry a label. Not found in this one: what it is for. |
 | [SnackbarUIView](../rhodist-pilot-spark-ios/spark-snackbaruiview.md) | Spark | UIKit | 82.3 | Both have an image that can show an image or media, have a button that can be pressed, and have text. | Only this one has an image in a button. Only SnackbarUIView can be hidden. Not found in either: what it is for. |
 | [SparkSelectTrailingIcon](../rhodist-pilot-spark-android/spark-sparkselecttrailingicon.md) | spark | Jetpack Compose | 79.8 | Both have an image that can show an image or media, have a button that can be pressed, and have an image in a button. | Only this one has text. Only SparkSelectTrailingIcon can appear only sometimes, and has an image that can carry a label. Not found in this one: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

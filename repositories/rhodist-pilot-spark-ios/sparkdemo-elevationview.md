@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ElevationView
@@ -79,7 +79,7 @@ quadrantChart
     DropShadowView: [0.63, 0.43]
     SparkAvatarUser: [0.55, 0.48]
     AvatarLetterState: [0.50, 0.42]
-    DropShadowItemView: [0.50, 0.30]
+    DropShadowItemView: [0.50, 0.32]
     SwitchView: [0.50, 0.25]
     TagView: [0.42, 0.46]
     ClickableText: [0.41, 0.55]
@@ -93,7 +93,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropShadowView](sparkdemo-dropshadowview.md) | SparkDemo | SwiftUI | 78.8 | Both can appear only sometimes, have text that can set how many lines it shows, and have a list in a region and text in a list. | This one is a list and DropShadowView is a region. Only this one has a region in a list. |
 | [SparkAvatarUser](../rhodist-pilot-spark-android/spark-sparkavataruser.md) | spark | Jetpack Compose | 81.4 | Both can appear only sometimes, and have text that can set how many lines it shows. | Only this one has a region in a list, a list in a region and text in a list. Only SparkAvatarUser can show content, and has text and room for content. Not found in SparkAvatarUser: what it is for. |
 | [AvatarLetterState](../rhodist-pilot-spark-android/spark-avatarletterstate.md) | spark | Jetpack Compose | 78.1 | Both have text that can set how many lines it shows. | Only this one has a region in a list, a list in a region and text in a list. Only AvatarLetterState has text. Not found in AvatarLetterState: what it is for. |
-| [DropShadowItemView](sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 70.5 | Both have text that can set how many lines it shows. | Only this one has a region in a list, a list in a region and text in a list. Only DropShadowItemView has text. Not found in DropShadowItemView: what it is for. |
+| [DropShadowItemView](sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 72.2 | Both have text that can set how many lines it shows. | Only this one has a region in a list, a list in a region and text in a list. Only DropShadowItemView has text. Not found in DropShadowItemView: what it is for. |
 | [SwitchView](sparkcomponentswitch-switchview.md) | SparkComponentSwitch | SwiftUI | 67.6 | Both are lists. Both can appear only sometimes, have text that can set how many lines it shows, and have text in a list and a list. | Only SwitchView can describe its value in words, be disabled and be hidden. |
 | [TagView](sparkcomponenttag-tagview.md) | SparkComponentTag | SwiftUI | 80.3 | Both can set how many lines it shows and appear only sometimes, and have text. | Only this one has a region in a list and a list in a region. Not found in TagView: what it is for. |
 | [ClickableText](../compose-foundation/foundation-clickabletext.md) | foundation | Jetpack Compose | 85.9 | Both have text that can set how many lines it shows. | This one is a list and ClickableText is text. Only this one has a region in a list, a list in a region and text in a list. Only ClickableText has text that can show content. |

@@ -5,7 +5,7 @@ source: es/thought-chain/index.js
 framework: React
 written or installed: installed
 owner: none
-score: 66.14
+score: 70.14
 findings:
   - component description
   - composed content
@@ -16,11 +16,10 @@ findings:
   - input documentation
   - null tolerance
   - required input defaults
-  - translatable text
 very similar components: none
 component version: 2.10.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ThoughtChain
@@ -34,14 +33,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title ThoughtChain
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Internationalization"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
-  curve c["ThoughtChain"]{1.0000, 0.8500, 0.0000, 0.5000, 0.9167, 1.0000, 0.0000, 0.2424, 0.7500, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Performance"], a4["Code Quality"], a5["Dependencies"], a6["Resilience & Error Handling"], a7["Composition & Integration"], a8["Security"]
+  curve c["ThoughtChain"]{1.0000, 0.8500, 0.0000, 0.5000, 0.9167, 1.0000, 0.2424, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing.
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Testing, Internationalization.
 
 ### Findings
 
@@ -49,10 +48,6 @@ Does not apply to this component: Accessibility, Versioning & Stability. Could n
 
 - **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
 - **Input documentation.** Undocumented inputs: Item, prefixCls, className, items, defaultExpandedKeys, expandedKeys, onExpand, rootClassName, styles, classNames, line, style. Say what each one controls, which values it accepts and its default. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -93,14 +88,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ThoughtChain: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.06, 0.61]
-    Accordion: [0.06, 0.77]
-    Accordion.Item: [0.06, 0.72]
-    AccordionDemoCustomItem: [0.06, 0.34]
-    AccordionItem · base-ui/react: [0.06, 0.77]
-    AccordionItem · radix-ui/react-accordion: [0.06, 0.69]
-    AccordionRoot: [0.06, 0.74]
-    Affix: [0.06, 0.49]
+    A: [0.06, 0.54]
+    Accordion: [0.06, 0.71]
+    Accordion.Item: [0.06, 0.65]
+    AccordionDemoCustomItem: [0.06, 0.32]
+    AccordionItem · base-ui/react: [0.06, 0.70]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.62]
+    AccordionRoot: [0.06, 0.67]
+    Affix: [0.06, 0.43]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -110,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in A: what it is for. |
 | [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
-| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
+| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 59.5 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
 | [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
@@ -118,6 +113,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

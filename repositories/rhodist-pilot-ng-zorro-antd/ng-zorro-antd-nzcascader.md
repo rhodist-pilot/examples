@@ -35,7 +35,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzCascader
@@ -140,7 +140,7 @@ quadrantChart
     NzPaginationOptions: [0.46, 0.50]
     NzTreeSelect: [0.40, 0.52]
     NzSelectTopControl: [0.37, 0.48]
-    NzTransferList: [0.34, 0.55]
+    NzTransferList: [0.34, 0.56]
     NzTransfer: [0.32, 0.59]
 ```
 
@@ -154,5 +154,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzPaginationOptions](ng-zorro-antd-nzpaginationoptions.md) | ng-zorro-antd | Angular | 68.3 | Both have a text field that can suggest entries, take focus when shown, be disabled and change a value. | This one is a menu checkbox and NzPaginationOptions is a list item. Only this one can take focus. Only NzPaginationOptions has a text field that can respond to keys. |
 | [NzTreeSelect](ng-zorro-antd-nztreeselect.md) | ng-zorro-antd | Angular | 69.6 | Both have a text field that can suggest entries, take focus when shown, be disabled and change a value. | Only this one can take focus, and has a list item that can react to hover. Only NzTreeSelect can take drag and drop, respond to keys and be hidden. Not found in NzTreeSelect: what it is for. |
 | [NzSelectTopControl](ng-zorro-antd-nzselecttopcontrol.md) | ng-zorro-antd | Angular | 67.6 | Both have a text field that can suggest entries, take focus when shown, be disabled and change a value. | Only this one can appear elsewhere on the page, has a list item that can react to hover, and has an image that can show an image or media. Only NzSelectTopControl can respond to keys. Not found in NzSelectTopControl: what it is for. |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both have a list item that can be pressed, and have a text field that can be disabled, change a value and hold a value. | This one is a menu checkbox and NzTransferList is a text field. Only this one has a list item that can react to hover, and has a text field that can suggest entries and take focus when shown. Only NzTransferList has a text field that can show a hint. |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both have a list item that can be pressed, and have a text field that can be disabled, change a value and hold a value. | This one is a menu checkbox and NzTransferList is a text field. Only this one has a list item that can react to hover, and has a text field that can suggest entries and take focus when shown. Only NzTransferList has a text field that can show a hint. |
 | [NzTransfer](ng-zorro-antd-nztransfer.md) | ng-zorro-antd | Angular | 74.2 | Both have a list item that can be pressed, and have a text field that can be disabled, change a value and hold a value. | Only this one has a list item that can react to hover, and has a text field that can suggest entries and take focus when shown. Only NzTransfer has a text field that can show a hint, and has a button that can be disabled. Not found in NzTransfer: what it is for. |

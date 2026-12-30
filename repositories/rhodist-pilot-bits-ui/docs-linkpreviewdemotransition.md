@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # LinkPreviewDemoTransition
@@ -105,7 +105,7 @@ quadrantChart
     LinkPreviewDemoTransition: [0.93, 0.50] radius: 8, color: #1a7f37
     CollapsibleDemoTransitions: [0.34, 0.50]
     Skeleton: [0.32, 0.97]
-    BadgeView: [0.30, 0.96]
+    BadgeView: [0.30, 0.97]
     ComboboxDemo: [0.30, 0.44]
     ComboboxDemoAutoScrollDelay: [0.30, 0.44]
     ComboboxDemoTransition: [0.30, 0.44]
@@ -119,7 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CollapsibleDemoTransitions](docs-collapsibledemotransitions.md) | docs | Svelte | 57.5 | Both can appear only sometimes, and have a heading. | Only this one has text. Not found in either: what it is for. |
 | [Skeleton](../rhodist-pilot-ant-design/antd-skeleton.md) | antd | React | 85.9 | Both can appear only sometimes, and have a heading and text. | Only Skeleton has a list item in a list and a list. Not found in either: what it is for. |
-| [BadgeView](../rhodist-pilot-spark-ios/sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 85.4 | Both can appear only sometimes, and have text. | Only this one has a heading. Not found in this one: what it is for. |
+| [BadgeView](../rhodist-pilot-spark-ios/sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 88.5 | Both can appear only sometimes, and have text. | Only this one has a heading. Not found in this one: what it is for. |
 | [ComboboxDemo](docs-comboboxdemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Only this one has a heading. Not found in either: what it is for. |
 | [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Only this one has a heading. Not found in either: what it is for. |
 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Only this one has a heading. Not found in either: what it is for. |

@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TextareaGroup.TrailingIcon
@@ -94,7 +94,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TextareaGroup.TrailingIcon: [0.93, 0.50] radius: 8, color: #1a7f37
-    CheckboxInput: [0.56, 0.46]
+    CheckboxInput: [0.56, 0.53]
     Combobox.LeadingIcon: [0.56, 0.56]
     Dropdown.LeadingIcon: [0.56, 0.55]
     FormItem: [0.56, 0.23]
@@ -108,7 +108,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CheckboxInput](spark-ui-components-checkboxinput.md) | @spark-ui/components | React | 75.5 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |
+| [CheckboxInput](spark-ui-components-checkboxinput.md) | @spark-ui/components | React | 79.2 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |
 | [Combobox.LeadingIcon](spark-ui-components-combobox-leadingicon.md) | @spark-ui/components | React | 81.0 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |
 | [Dropdown.LeadingIcon](spark-ui-components-dropdown-leadingicon.md) | @spark-ui/components | React | 80.4 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |
 | [FormItem](../rhodist-pilot-naive-ui/naive-ui-formitem.md) | naive-ui | Vue | 61.3 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |

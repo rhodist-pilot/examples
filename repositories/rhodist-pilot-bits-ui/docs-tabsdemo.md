@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TabsDemo
@@ -100,7 +100,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TabsDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    Error: [0.11, 0.58]
+    Error: [0.11, 0.64]
     ExpandedFullScreenSearchBar: [0.10, 0.91]
     ComboboxPopup: [0.09, 0.71]
     SwitchUIView: [0.09, 0.58]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Error](../vercel-next-js/next-error.md) | next | React | 62.3 | Both have a heading. | Only Error can work in a form and appear only sometimes, and has a heading that can show content. Not found in either: what it is for. |
+| [Error](../vercel-next-js/next-error.md) | next | React | 66.0 | Both have a heading. | Only Error can work in a form and appear only sometimes, and has a heading that can show content. Not found in either: what it is for. |
 | [ExpandedFullScreenSearchBar](../compose-material3/material3-expandedfullscreensearchbar.md) | material3 | Jetpack Compose | 81.9 | Both have a separator. | Only ExpandedFullScreenSearchBar can react to focus and appear elsewhere on the page, and has room for content. Not found in either: what it is for. |
 | [ComboboxPopup](../mui-base-ui/base-ui-react-comboboxpopup.md) | @base-ui/react | React | 70.2 | Both have text. | Only ComboboxPopup has text that can take focus, carry a label and be pressed. Not found in either: what it is for. |
 | [SwitchUIView](../rhodist-pilot-spark-ios/spark-switchuiview.md) | Spark | UIKit | 62.2 | Both have text. | Only SwitchUIView can take drag and drop and describe its value in words, and has an image that can show an image or media. Not found in either: what it is for. |

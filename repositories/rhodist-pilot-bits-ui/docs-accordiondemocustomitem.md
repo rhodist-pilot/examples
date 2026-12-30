@@ -5,7 +5,7 @@ source: docs/src/lib/components/demos/accordion-demo-custom-item.svelte
 framework: Svelte
 written or installed: written
 owner: none
-score: 56.65
+score: 59.48
 findings:
   - changelog
   - component description
@@ -18,13 +18,12 @@ findings:
   - null tolerance
   - state coverage
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AccordionDemoCustomItem
@@ -38,14 +37,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title AccordionDemoCustomItem
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["AccordionDemoCustomItem"]{1.0000, 0.6000, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.0000, 0.0000, 0.7500, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["AccordionDemoCustomItem"]{1.0000, 0.6000, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.0000, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility, Versioning & Stability.
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
 
@@ -57,10 +56,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -112,14 +107,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     AccordionDemoCustomItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    Skeleton.Avatar: [0.17, 0.83]
-    Skeleton.Button: [0.17, 0.84]
-    Skeleton.Input: [0.17, 0.83]
-    TooltipDemoGroup: [0.17, 0.54]
-    AccordionDemoTransitions: [0.15, 0.46]
-    CalendarDemoPresets: [0.15, 0.46]
-    SliderDemoCustomSteps: [0.15, 0.47]
-    SliderDemoThumbLabels: [0.15, 0.47]
+    Skeleton.Avatar: [0.17, 0.79]
+    Skeleton.Button: [0.17, 0.80]
+    Skeleton.Input: [0.17, 0.78]
+    TooltipDemoGroup: [0.17, 0.49]
+    AccordionDemoTransitions: [0.15, 0.41]
+    CalendarDemoPresets: [0.15, 0.41]
+    SliderDemoCustomSteps: [0.15, 0.42]
+    SliderDemoThumbLabels: [0.15, 0.42]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -134,3 +129,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CalendarDemoPresets](docs-calendardemopresets.md) | docs | Svelte | 54.1 | Both can show content, and have text. | Only CalendarDemoPresets can appear only sometimes. Not found in either: what it is for. |
 | [SliderDemoCustomSteps](docs-sliderdemocustomsteps.md) | docs | Svelte | 54.9 | Both can show content, and have text. | Only SliderDemoCustomSteps can appear only sometimes. Not found in either: what it is for. |
 | [SliderDemoThumbLabels](docs-sliderdemothumblabels.md) | docs | Svelte | 54.9 | Both can show content, and have text. | Only SliderDemoThumbLabels can appear only sometimes. Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

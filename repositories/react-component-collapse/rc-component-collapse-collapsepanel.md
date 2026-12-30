@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CollapsePanel
@@ -112,7 +112,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ToolbarLink](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbarlink.md) | @radix-ui/react-toolbar | React | 76.3 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToolbarLink has text that can react to focus, and has a link that can go somewhere. Not found in this one: what it is for. |
 | [ToggleGroupItem](../rhodist-pilot-primitives/radix-ui-react-toggle-group-togglegroupitem.md) | @radix-ui/react-toggle-group | React | 76.3 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToggleGroupItem has a button that can stay pressed, and has text that can react to focus. Not found in either: what it is for. |
 | [ToolbarToggleItem](../rhodist-pilot-primitives/radix-ui-react-toolbar-toolbartoggleitem.md) | @radix-ui/react-toolbar | React | 72.4 | Both have text that can respond to keys, take focus, be pressed and show content. | Only this one has room for content. Only ToolbarToggleItem has a button that can stay pressed, and has text that can react to focus. Not found in this one: what it is for. |
-| [ListItem](../rhodist-pilot-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.6 | Both have text that can respond to keys, take focus, be pressed and show content. | Only ListItem has a link that can carry a label and open somewhere else, and has text that can carry a label. Not found in either: what it is for. |
+| [ListItem](../rhodist-pilot-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.9 | Both have text that can respond to keys, take focus, be pressed and show content. | Only ListItem has a link that can carry a label and open somewhere else, and has text that can carry a label. Not found in either: what it is for. |
 | [UploadList](../rhodist-pilot-ant-design/antd-uploadlist.md) | antd | React | 56.4 | Both have text that can respond to keys, take focus, be pressed and show content. | Only UploadList has a link that can carry a label and open somewhere else, and has text that can carry a label. Not found in either: what it is for. |
 
 ## What could not be checked

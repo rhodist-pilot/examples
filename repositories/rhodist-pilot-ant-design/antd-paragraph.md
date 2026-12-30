@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Paragraph
@@ -109,7 +109,7 @@ quadrantChart
     ProgressTrackerHorizontalView: [0.45, 0.50]
     BorderView: [0.44, 0.62]
     ColorSectionView: [0.43, 0.43]
-    NzTimeline: [0.37, 0.45]
+    NzTimeline: [0.37, 0.48]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ProgressTrackerHorizontalView](../rhodist-pilot-spark-ios/sparkcomponentprogresstracker-progresstrackerhorizontalview.md) | SparkComponentProgressTracker | SwiftUI | 71.7 | Both are lists. Both can appear only sometimes, and have a list. | Only this one has a list item in a list. Only ProgressTrackerHorizontalView has text in a list. |
 | [BorderView](../rhodist-pilot-spark-ios/sparkdemo-borderview.md) | SparkDemo | SwiftUI | 78.8 | Both are lists. Both can appear only sometimes, and have a list. | Only this one has a list item in a list. Only BorderView has a region in a list, a list in a region and text in a list. |
 | [ColorSectionView](../rhodist-pilot-spark-ios/sparkdemo-colorsectionview.md) | SparkDemo | SwiftUI | 67.6 | Both are lists. Both can appear only sometimes, and have a list. | Only this one has a list item in a list. Only ColorSectionView has a region in a list, a list in a region and text in a list. |
-| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 68.6 | Both are lists. Both can appear only sometimes, and have a list item in a list and a list. | Only NzTimeline has a list that can show content, and has room for content. |
+| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 70.5 | Both are lists. Both can appear only sometimes, and have a list item in a list and a list. | Only NzTimeline has a list that can show content, and has room for content. |
 
 ## What could not be checked
 

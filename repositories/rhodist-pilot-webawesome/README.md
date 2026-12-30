@@ -1,6 +1,6 @@
 # rhodist-pilot/webawesome
 
-[← all components](../../README.md) · 83 components the organization wrote, average score 73.6
+[← all components](../../README.md) · 83 components the organization wrote, average score 73.7
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
@@ -17,17 +17,15 @@
 | [WaCopyButton](awesome-me-webawesome-wacopybutton.md) | `@awesome.me/webawesome` | 70.5 | 19 |
 | [WaRandomContent](awesome-me-webawesome-warandomcontent.md) | `@awesome.me/webawesome` | 70.6 | 17 |
 | [WaCard](awesome-me-webawesome-wacard.md) | `@awesome.me/webawesome` | 70.7 | 13 |
-| [WaSlider](awesome-me-webawesome-waslider.md) | `@awesome.me/webawesome` | 70.9 | 21 |
 | [WaCarousel](awesome-me-webawesome-wacarousel.md) | `@awesome.me/webawesome` | 71.1 | 21 |
 | [WaIcon](awesome-me-webawesome-waicon.md) | `@awesome.me/webawesome` | 71.4 | 19 |
 | [WaPopup](awesome-me-webawesome-wapopup.md) | `@awesome.me/webawesome` | 71.4 | 17 |
 | [WaTooltip](awesome-me-webawesome-watooltip.md) | `@awesome.me/webawesome` | 71.6 | 17 |
 | [WaTree](awesome-me-webawesome-watree.md) | `@awesome.me/webawesome` | 71.7 | 17 |
 | [WaSkeleton](awesome-me-webawesome-waskeleton.md) | `@awesome.me/webawesome` | 71.8 | 13 |
+| [WaSlider](awesome-me-webawesome-waslider.md) | `@awesome.me/webawesome` | 72.0 | 20 |
 | [WaToast](awesome-me-webawesome-watoast.md) | `@awesome.me/webawesome` | 72.0 | 15 |
 | [WaColorPicker](awesome-me-webawesome-wacolorpicker.md) | `@awesome.me/webawesome` | 72.2 | 22 |
-| [WaLightbox](awesome-me-webawesome-walightbox.md) | `@awesome.me/webawesome` | 72.3 | 21 |
-| [WaSelect](awesome-me-webawesome-waselect.md) | `@awesome.me/webawesome` | 72.4 | 21 |
 | [WaFormatDate](awesome-me-webawesome-waformatdate.md) | `@awesome.me/webawesome` | 72.6 | 14 |
 | [WaToastItem](awesome-me-webawesome-watoastitem.md) | `@awesome.me/webawesome` | 72.6 | 15 |
 | [WaPopover](awesome-me-webawesome-wapopover.md) | `@awesome.me/webawesome` | 72.7 | 14 |
@@ -37,18 +35,17 @@
 | [WaBreadcrumb](awesome-me-webawesome-wabreadcrumb.md) | `@awesome.me/webawesome` | 73.0 | 14 |
 | [WaRelativeTime](awesome-me-webawesome-warelativetime.md) | `@awesome.me/webawesome` | 73.1 | 13 |
 | [WaButton](awesome-me-webawesome-wabutton.md) | `@awesome.me/webawesome` | 73.1 | 19 |
+| [WaSelect](awesome-me-webawesome-waselect.md) | `@awesome.me/webawesome` | 73.2 | 20 |
 | [WaQrCode](awesome-me-webawesome-waqrcode.md) | `@awesome.me/webawesome` | 73.2 | 17 |
 | [WaDropdown](awesome-me-webawesome-wadropdown.md) | `@awesome.me/webawesome` | 73.3 | 16 |
 | [WaMutationObserver](awesome-me-webawesome-wamutationobserver.md) | `@awesome.me/webawesome` | 73.3 | 12 |
 | [WaAccordion](awesome-me-webawesome-waaccordion.md) | `@awesome.me/webawesome` | 73.4 | 14 |
 | [WaRating](awesome-me-webawesome-warating.md) | `@awesome.me/webawesome` | 73.4 | 19 |
 | [WaTimeInput](awesome-me-webawesome-watimeinput.md) | `@awesome.me/webawesome` | 73.6 | 20 |
-| [WaDialog](awesome-me-webawesome-wadialog.md) | `@awesome.me/webawesome` | 73.7 | 16 |
+| [WaLightbox](awesome-me-webawesome-walightbox.md) | `@awesome.me/webawesome` | 73.6 | 20 |
 | [WaProgressRing](awesome-me-webawesome-waprogressring.md) | `@awesome.me/webawesome` | 73.8 | 14 |
-| [WaDrawer](awesome-me-webawesome-wadrawer.md) | `@awesome.me/webawesome` | 73.8 | 16 |
 | [WaCodeHighlighter](awesome-me-webawesome-wacodehighlighter.md) | `@awesome.me/webawesome` | 73.8 | 14 |
 | [WebAwesomeElement](awesome-me-webawesome-webawesomeelement.md) | `@awesome.me/webawesome` | 73.8 | 13 |
-| [WaOtpInput](awesome-me-webawesome-waotpinput.md) | `@awesome.me/webawesome` | 73.9 | 21 |
 | [WaFormatNumber](awesome-me-webawesome-waformatnumber.md) | `@awesome.me/webawesome` | 74.0 | 13 |
 | [WaOption](awesome-me-webawesome-waoption.md) | `@awesome.me/webawesome` | 74.0 | 17 |
 | [WebAwesomeFormAssociatedElement](awesome-me-webawesome-webawesomeformassociatedelement.md) | `@awesome.me/webawesome` | 74.1 | 15 |
@@ -57,6 +54,7 @@
 | [WaSplitPanel](awesome-me-webawesome-wasplitpanel.md) | `@awesome.me/webawesome` | 74.2 | 15 |
 | [WaRadioGroup](awesome-me-webawesome-waradiogroup.md) | `@awesome.me/webawesome` | 74.4 | 18 |
 | [WaProgressBar](awesome-me-webawesome-waprogressbar.md) | `@awesome.me/webawesome` | 74.5 | 14 |
+| [WaOtpInput](awesome-me-webawesome-waotpinput.md) | `@awesome.me/webawesome` | 74.7 | 20 |
 | [WaTimeline](awesome-me-webawesome-watimeline.md) | `@awesome.me/webawesome` | 75.1 | 14 |
 | [WaCarouselItem](awesome-me-webawesome-wacarouselitem.md) | `@awesome.me/webawesome` | 75.1 | 11 |
 | [WaButtonGroup](awesome-me-webawesome-wabuttongroup.md) | `@awesome.me/webawesome` | 75.2 | 12 |
@@ -74,6 +72,8 @@
 | [WaKnownDate](awesome-me-webawesome-waknowndate.md) | `@awesome.me/webawesome` | 76.2 | 18 |
 | [WaNumberInput](awesome-me-webawesome-wanumberinput.md) | `@awesome.me/webawesome` | 76.5 | 18 |
 | [WaAvatar](awesome-me-webawesome-waavatar.md) | `@awesome.me/webawesome` | 76.5 | 14 |
+| [WaDialog](awesome-me-webawesome-wadialog.md) | `@awesome.me/webawesome` | 76.8 | 15 |
+| [WaDrawer](awesome-me-webawesome-wadrawer.md) | `@awesome.me/webawesome` | 76.9 | 15 |
 | [WaLightboxItem](awesome-me-webawesome-walightboxitem.md) | `@awesome.me/webawesome` | 77.0 | 14 |
 | [WaSwitch](awesome-me-webawesome-waswitch.md) | `@awesome.me/webawesome` | 77.2 | 17 |
 | [WaAccordionItem](awesome-me-webawesome-waaccordionitem.md) | `@awesome.me/webawesome` | 77.2 | 16 |

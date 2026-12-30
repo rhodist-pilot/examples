@@ -5,7 +5,7 @@ source: Demo/Sources/Core/Scene/Iconography/View/IconographyView.swift
 framework: SwiftUI
 written or installed: written
 owner: none
-score: 75.58
+score: 77.4
 findings:
   - component description
   - composed content
@@ -16,13 +16,12 @@ findings:
   - pluralization
   - style overrides
   - theme compatibility
-  - translatable text
   - typography tokens
   - usage examples
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # IconographyView
@@ -37,7 +36,7 @@ rhodist version: source-104857db1256
 radar-beta
   title IconographyView
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["IconographyView"]{0.7613, 1.0000, 0.4000, 0.9200, 1.0000, 1.0000, 1.0000, 0.2857, 0.0000, 0.3750, 1.0000}
+  curve c["IconographyView"]{0.7613, 1.0000, 0.4000, 0.9200, 1.0000, 1.0000, 1.0000, 0.6667, 0.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
@@ -52,11 +51,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 - **Empty state.** The component shows nothing helpful when it has no data. Show a message or a next step instead. _Effort: medium._
 - **Error containment.** If something fails inside this component, it could break what's around it too. Catch the error and show a fallback. _Effort: medium._
 
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Composition & Integration
 
 - **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
@@ -66,6 +60,10 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 
 - **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
+
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
 
 #### Design Token Compliance
 
@@ -96,14 +94,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     IconographyView: [0.93, 0.50] radius: 8, color: #1a7f37
-    MainView: [0.37, 0.61]
-    CodeSyntaxView: [0.30, 0.46]
-    BottomBarPortrait: [0.27, 0.51]
-    ComponentDisplayView: [0.26, 0.49]
-    ComponentViewable: [0.26, 0.62]
-    ElevationView: [0.24, 0.62]
-    DropShadowView: [0.24, 0.55]
-    ComponentsView: [0.24, 0.38]
+    MainView: [0.37, 0.58]
+    CodeSyntaxView: [0.30, 0.43]
+    BottomBarPortrait: [0.27, 0.48]
+    ComponentDisplayView: [0.26, 0.46]
+    ComponentViewable: [0.26, 0.59]
+    ElevationView: [0.24, 0.59]
+    DropShadowView: [0.24, 0.52]
+    ComponentsView: [0.24, 0.35]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -118,3 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ElevationView](sparkdemo-elevationview.md) | SparkDemo | SwiftUI | 82.7 | Both can appear only sometimes, have text that can set how many lines it shows, and have text in a list and a list. | This one is a navigation and ElevationView is a list. Only this one can show an image or media and appear elsewhere on the page, and has a navigation that can open a popup. Only ElevationView has a list in a region. |
 | [DropShadowView](sparkdemo-dropshadowview.md) | SparkDemo | SwiftUI | 78.8 | Both can appear only sometimes, have text that can set how many lines it shows, and have text in a list and a list. | This one is a navigation and DropShadowView is a region. Only this one can show an image or media and appear elsewhere on the page, and has a navigation that can open a popup. Only DropShadowView has a list in a region. |
 | [ComponentsView](sparkdemo-componentsview.md) | SparkDemo | SwiftUI | 68.5 | Both are navigations. Both can show an image or media and appear only sometimes, and have a navigation and a list. | Only this one can appear elsewhere on the page, has a navigation that can open a popup, and has text that can set how many lines it shows. Only ComponentsView has a list that can go somewhere, and has a link that can hold a value and go somewhere. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

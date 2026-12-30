@@ -26,7 +26,7 @@ very similar components:
   - ToastAction
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AlertDialogCancel

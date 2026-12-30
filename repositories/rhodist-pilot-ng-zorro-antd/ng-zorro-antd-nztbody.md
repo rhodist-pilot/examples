@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTbody
@@ -96,7 +96,7 @@ quadrantChart
     NzEmbedEmpty: [0.41, 0.45]
     NzListEmpty: [0.41, 0.45]
     NzList: [0.41, 0.53]
-    NzEmpty: [0.34, 0.52]
+    NzEmpty: [0.34, 0.55]
     NzTfootSummary: [0.33, 0.60]
     CalendarGridBody: [0.33, 0.34]
     CalendarGridHead: [0.33, 0.34]
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzEmbedEmpty](ng-zorro-antd-nzembedempty.md) | ng-zorro-antd | Angular | 67.3 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a row group that can show content, and has an icon in a row and an image in a row. Only NzEmbedEmpty has text, an image and an icon. Not found in NzEmbedEmpty: what it is for. |
 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) | ng-zorro-antd | Angular | 67.3 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a row group that can show content, and has an icon in a row and an image in a row. Only NzListEmpty has text, an image and an icon. Not found in NzListEmpty: what it is for. |
 | [NzList](ng-zorro-antd-nzlist.md) | ng-zorro-antd | Angular | 71.6 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a row group that can show content, and has an icon in a row and an image in a row. Only NzList has text and room for content. Not found in NzList: what it is for. |
-| [NzEmpty](ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 71.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can appear elsewhere on the page, has a row group that can show content, and has an icon in a row. Only NzEmpty has text, an image and an icon. Not found in NzEmpty: what it is for. |
+| [NzEmpty](ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 73.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can appear elsewhere on the page, has a row group that can show content, and has an icon in a row. Only NzEmpty has text, an image and an icon. Not found in NzEmpty: what it is for. |
 | [NzTfootSummary](ng-zorro-antd-nztfootsummary.md) | ng-zorro-antd | Angular | 76.0 | Both are row groups. Both can appear only sometimes, have a row group that can show content, and have room for content in a row group. | Only this one can appear elsewhere on the page, has an image that can show an image or media, and has text that can show content. |
 | [CalendarGridBody](../rhodist-pilot-bits-ui/bits-ui-calendargridbody.md) | bits-ui | Svelte | 60.2 | Both are row groups. Both can appear only sometimes, have a row group that can show content, and have room for content in a row group. | Only this one can appear elsewhere on the page, has an image that can show an image or media, and has text that can show content. Only CalendarGridBody has room for content. |
 | [CalendarGridHead](../rhodist-pilot-bits-ui/bits-ui-calendargridhead.md) | bits-ui | Svelte | 60.2 | Both are row groups. Both can appear only sometimes, have a row group that can show content, and have room for content in a row group. | Only this one can appear elsewhere on the page, has an image that can show an image or media, and has text that can show content. Only CalendarGridHead has room for content. |

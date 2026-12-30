@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzSpin
@@ -111,7 +111,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzSpin: [0.93, 0.50] radius: 8, color: #1a7f37
     NzCodeEditor: [0.41, 0.36]
-    Callout: [0.36, 0.29]
+    Callout: [0.36, 0.34]
     Menu: [0.36, 0.09]
     NzSpace: [0.36, 0.44]
     NzTreeNode: [0.36, 0.38]
@@ -125,7 +125,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzCodeEditor](ng-zorro-antd-nzcodeeditor.md) | ng-zorro-antd | Angular | 63.8 | Both can appear only sometimes, and have text and room for content. | Not found in either: what it is for. |
-| [Callout](../rhodist-pilot-bits-ui/docs-callout.md) | docs | Svelte | 59.6 | Both can appear only sometimes and show content, and have text and room for content. | Not found in either: what it is for. |
+| [Callout](../rhodist-pilot-bits-ui/docs-callout.md) | docs | Svelte | 62.6 | Both can appear only sometimes and show content, and have text and room for content. | Not found in either: what it is for. |
 | [Menu](../rhodist-pilot-naive-ui/naive-ui-menu.md) | naive-ui | Vue | 47.3 | Both can appear only sometimes and show content, and have text and room for content. | Not found in either: what it is for. |
 | [NzSpace](ng-zorro-antd-nzspace.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes and show content, and have text and room for content. | Not found in either: what it is for. |
 | [NzTreeNode](ng-zorro-antd-nztreenode.md) | ng-zorro-antd | Angular | 64.5 | Both can appear only sometimes and show content, and have text and room for content. | Not found in either: what it is for. |

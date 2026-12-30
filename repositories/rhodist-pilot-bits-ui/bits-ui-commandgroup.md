@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CommandGroup
@@ -87,7 +87,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     CommandGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Affix: [0.53, 0.64]
-    CalendarHeading: [0.53, 0.41]
+    CalendarHeading: [0.53, 0.45]
     CommandSeparator: [0.53, 0.48]
     SegmentedGauge.Segment: [0.53, 0.69]
     DateRangeFieldDemo: [0.52, 0.31]
@@ -101,7 +101,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Affix](../rhodist-pilot-ant-design/antd-affix.md) | antd | React | 79.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
-| [CalendarHeading](bits-ui-calendarheading.md) | bits-ui | Svelte | 65.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
+| [CalendarHeading](bits-ui-calendarheading.md) | bits-ui | Svelte | 68.1 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 | [CommandSeparator](bits-ui-commandseparator.md) | bits-ui | Svelte | 69.8 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 | [SegmentedGauge.Segment](../rhodist-pilot-spark-web/spark-ui-components-segmentedgauge-segment.md) | @spark-ui/components | React | 82.3 | Both can be hidden, appear only sometimes and show content, and have room for content. | Not found in either: what it is for. |
 | [DateRangeFieldDemo](docs-daterangefielddemo.md) | docs | Svelte | 59.7 | Both can be hidden, appear only sometimes and show content. | Not found in this one: what it is for. Not found in DateRangeFieldDemo: what it is for and what it is made of. |

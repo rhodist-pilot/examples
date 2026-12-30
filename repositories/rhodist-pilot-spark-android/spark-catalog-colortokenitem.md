@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ColorTokenItem
@@ -113,9 +113,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ColorTokenItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextLinkView: [0.52, 0.94]
+    TextLinkView: [0.52, 0.97]
     AvatarLetterState: [0.48, 0.90]
-    DropShadowItemView: [0.48, 0.77]
+    DropShadowItemView: [0.48, 0.80]
     SparkAvatarUser: [0.45, 0.95]
     DropShadowView: [0.42, 0.91]
     ClickableText: [0.41, 0.97]
@@ -127,9 +127,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [TextLinkView](../rhodist-pilot-spark-ios/sparkcomponenttextlink-textlinkview.md) | SparkComponentTextLink | SwiftUI | 80.9 | Both can be pressed, and have text that can set how many lines it shows. | Only TextLinkView can appear only sometimes. Not found in this one: what it is for. |
+| [TextLinkView](../rhodist-pilot-spark-ios/sparkcomponenttextlink-textlinkview.md) | SparkComponentTextLink | SwiftUI | 83.5 | Both can be pressed, and have text that can set how many lines it shows. | Only TextLinkView can appear only sometimes. Not found in this one: what it is for. |
 | [AvatarLetterState](spark-avatarletterstate.md) | spark | Jetpack Compose | 78.1 | Both have text that can set how many lines it shows. | Only this one can be pressed. Not found in either: what it is for. |
-| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 70.5 | Both have text that can set how many lines it shows. | Only this one can be pressed. Not found in either: what it is for. |
+| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 72.2 | Both have text that can set how many lines it shows. | Only this one can be pressed. Not found in either: what it is for. |
 | [SparkAvatarUser](spark-sparkavataruser.md) | spark | Jetpack Compose | 81.4 | Both have text that can set how many lines it shows. | Only this one can be pressed. Only SparkAvatarUser can appear only sometimes and show content. Not found in either: what it is for. |
 | [DropShadowView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowview.md) | SparkDemo | SwiftUI | 78.8 | Both have text that can set how many lines it shows. | Only this one can be pressed. Only DropShadowView can appear only sometimes, and has a list in a region. Not found in this one: what it is for. |
 | [ClickableText](../compose-foundation/foundation-clickabletext.md) | foundation | Jetpack Compose | 85.9 | Both have text that can set how many lines it shows. | Only this one can be pressed. Only ClickableText has text that can show content. Not found in this one: what it is for. |

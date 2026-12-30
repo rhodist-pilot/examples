@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 1.4.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TooltipTrigger
@@ -104,7 +104,7 @@ quadrantChart
     TooltipTrigger · radix-ui/react-tooltip: [0.93, 0.50] radius: 8, color: #1a7f37
     TooltipTrigger · bits-ui: [0.67, 0.46]
     Button: [0.54, 0.07]
-    RangeCalendarDay: [0.51, 0.31]
+    RangeCalendarDay: [0.51, 0.35]
     ToastClose: [0.49, 0.70]
     TabGroup: [0.43, 0.61]
     ToastAction: [0.43, 0.70]
@@ -118,7 +118,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [TooltipTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tooltiptrigger.md) | bits-ui | Svelte | 71.4 | Both are buttons. Both have a button that can carry a description, react to hover, react to focus and show content. | Only TooltipTrigger · bits-ui has a button that can take focus and be disabled, and has room for content in a button. |
 | [Button](repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 47.7 | Both are buttons. Both have a button that can react to focus, show content and be pressed. | Only this one can appear only sometimes, and has a button that can carry a description and react to hover. |
-| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can react to hover, react to focus, show content and be pressed. | Only this one has a button that can carry a description. Only RangeCalendarDay has a button that can take focus, carry a label and be disabled. |
+| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can react to hover, react to focus, show content and be pressed. | Only this one has a button that can carry a description. Only RangeCalendarDay has a button that can take focus, carry a label and be disabled. |
 | [ToastClose](../mui-base-ui/base-ui-react-toastclose.md) | @base-ui/react | React | 85.5 | Both are buttons. Both have a button that can react to focus, show content and be pressed. | Only this one can appear only sometimes, and has a button that can carry a description and react to hover. Only ToastClose has a button that can be hidden. |
 | [TabGroup](../rhodist-pilot-headlessui/headlessui-react-tabgroup.md) | @headlessui/react | React | 80.0 | Both are buttons. Both can appear only sometimes and show content, and have a button that can react to focus. | Only this one has a button that can carry a description, react to hover and show content. |
 | [ToastAction](../mui-base-ui/base-ui-react-toastaction.md) | @base-ui/react | React | 85.5 | Both are buttons. Both can appear only sometimes, and have a button that can show content and be pressed. | Only this one has a button that can carry a description, react to hover and react to focus. |

@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ContributorsList
@@ -107,13 +107,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ContributorsList: [0.93, 0.50] radius: 8, color: #1a7f37
-    CopyPageDropdown: [0.59, 0.46]
+    CopyPageDropdown: [0.59, 0.51]
     Navigation: [0.51, 0.64]
     Card: [0.49, 0.55]
     A: [0.49, 0.49]
     Menu.LinkItem: [0.47, 0.84]
-    ColorView: [0.45, 0.65]
-    ThemeView: [0.44, 0.63]
+    ColorView: [0.45, 0.70]
+    ThemeView: [0.44, 0.68]
     ComponentMeta: [0.43, 0.33]
 ```
 
@@ -121,11 +121,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CopyPageDropdown](../rhodist-pilot-bits-ui/docs-copypagedropdown.md) | docs | Svelte | 61.6 | Both have a link that can open somewhere else and go somewhere. | Only this one has a link in a list and a list. Only CopyPageDropdown can show content, and has a link. Not found in CopyPageDropdown: what it is for. |
+| [CopyPageDropdown](../rhodist-pilot-bits-ui/docs-copypagedropdown.md) | docs | Svelte | 64.4 | Both have a link that can open somewhere else and go somewhere. | Only this one has a link in a list and a list. Only CopyPageDropdown can show content, and has a link. Not found in CopyPageDropdown: what it is for. |
 | [Navigation](ng-zorro-antd-navigation.md) | ng-zorro-antd | Angular | 72.6 | Both are lists. Both have a link that can open somewhere else and go somewhere, and have a list. | Only this one has a link in a list. Only Navigation can be pressed, has a list that can show content, and has text that can show content. |
 | [Card](../rhodist-pilot-spark-web/spark-documentation-helpers-card-index-card.md) | spark | React | 66.9 | Both have a link that can open somewhere else and go somewhere. | This one is a list and Card is a link. Only this one has a link in a list. Only Card has text that can show content, and has a separator in a link and room for content in a link. |
 | [A](../rhodist-pilot-bits-ui/docs-a.md) | docs | Svelte | 63.6 | Both have a link that can open somewhere else and go somewhere. | This one is a list and A is a link. Only this one has a link in a list. Only A has a link that can show content, and has room for content in a link. |
 | [Menu.LinkItem](../rhodist-pilot-spark-web/spark-ui-components-menu-linkitem.md) | @spark-ui/components | React | 84.1 | Both have a link that can open somewhere else and go somewhere. | This one is a list and Menu.LinkItem is a link. Only this one has a link in a list. Only Menu.LinkItem has text that can show content, and has an icon in a link and text in a link. |
-| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both are lists. Both have a link that can go somewhere, and have a link in a list and a list. | Only this one has a link that can open somewhere else. Only ColorView has a list in a link, a region in a list and a list in a region. |
-| [ThemeView](../rhodist-pilot-spark-ios/sparkdemo-themeview.md) | SparkDemo | SwiftUI | 71.8 | Both are lists. Both have a link that can go somewhere, and have a link in a list and a list. | Only this one has a link that can open somewhere else. Only ThemeView has a list that can go somewhere, and has a link that can hold a value. |
-| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 53.8 | Both have a link that can open somewhere else and go somewhere. | Only this one has a link in a list and a list. Only ComponentMeta has a button that can be pressed, has text that can show content, and has text in a link. Not found in ComponentMeta: what it is for. |
+| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both are lists. Both have a link that can go somewhere, and have a link in a list and a list. | Only this one has a link that can open somewhere else. Only ColorView has a list in a link, a region in a list and a list in a region. |
+| [ThemeView](../rhodist-pilot-spark-ios/sparkdemo-themeview.md) | SparkDemo | SwiftUI | 74.8 | Both are lists. Both have a link that can go somewhere, and have a link in a list and a list. | Only this one has a link that can open somewhere else. Only ThemeView has a list that can go somewhere, and has a link that can hold a value. |
+| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 54.1 | Both have a link that can open somewhere else and go somewhere. | Only this one has a link in a list and a list. Only ComponentMeta has a button that can be pressed, has text that can show content, and has text in a link. Not found in ComponentMeta: what it is for. |

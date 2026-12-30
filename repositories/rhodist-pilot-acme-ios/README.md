@@ -4,5 +4,5 @@
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
-| [QuantityStepper](acmeui-quantitystepper.md) | `AcmeUI` | 64.0 | 19 |
+| [QuantityStepper](acmeui-quantitystepper.md) | `AcmeUI` | 64.0 | 18 |
 | [AcmeButton](acmeui-acmebutton.md) | `AcmeUI` | 83.9 | 11 |

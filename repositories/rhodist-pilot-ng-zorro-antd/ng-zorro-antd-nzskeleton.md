@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzSkeleton
@@ -113,7 +113,7 @@ quadrantChart
     NzSkeleton: [0.93, 0.50] radius: 8, color: #1a7f37
     ConfirmDialogWrapper: [0.42, 0.56]
     Drawer: [0.42, 0.74]
-    DrawerPanel: [0.42, 0.57]
+    DrawerPanel: [0.42, 0.59]
     HookModal: [0.42, 0.42]
     Modal: [0.42, 0.65]
     Skeleton: [0.38, 0.81]
@@ -127,7 +127,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ConfirmDialogWrapper](../rhodist-pilot-ant-design/antd-confirmdialogwrapper.md) | antd | React | 70.9 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [Drawer](../rhodist-pilot-ant-design/antd-drawer.md) | antd | React | 81.7 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
-| [DrawerPanel](../rhodist-pilot-ant-design/antd-drawerpanel.md) | antd | React | 71.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
+| [DrawerPanel](../rhodist-pilot-ant-design/antd-drawerpanel.md) | antd | React | 72.8 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [HookModal](../rhodist-pilot-ant-design/antd-hookmodal.md) | antd | React | 62.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [Modal](../rhodist-pilot-ant-design/antd-modal.md) | antd | React | 76.5 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Not found in either: what it is for. |
 | [Skeleton](../rhodist-pilot-ant-design/antd-skeleton.md) | antd | React | 85.9 | Both can appear only sometimes, and have a list item in a list, a heading and a list. | Only this one can show content, and has room for content. Not found in either: what it is for. |

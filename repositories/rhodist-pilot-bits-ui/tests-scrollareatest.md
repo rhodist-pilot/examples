@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ScrollAreaTest
@@ -127,7 +127,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Home](../rhodist-pilot-headlessui/playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.7 | Both have an option that can hold a value, have a combo box that can change a value and hold a value, and have an option in a combo box. | Only this one has a checkbox that can be on or off, and has a number field. Only Home can be read-only and appear elsewhere on the page, and has text that can show content. Not found in this one: what it is for. |
+| [Home](../rhodist-pilot-headlessui/playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.8 | Both have an option that can hold a value, have a combo box that can change a value and hold a value, and have an option in a combo box. | Only this one has a checkbox that can be on or off, and has a number field. Only Home can be read-only and appear elsewhere on the page, and has text that can show content. Not found in this one: what it is for. |
 | [FileUploadFilesConfigurationView](../rhodist-pilot-spark-ios/sparkdemo-fileuploadfilesconfigurationview.md) | SparkDemo | SwiftUI | 82.3 | Both have a number field that can change a value and hold a value, and have a combo box that can change a value and hold a value. | Only this one has an option that can hold a value, and has a checkbox that can change a value and be on or off. Only FileUploadFilesConfigurationView has a number field that can move in steps and keep a value within limits, and has a switch that can change a value. Not found in this one: what it is for. |
 | [PopoverDemoTransition](docs-popoverdemotransition.md) | docs | Svelte | 58.3 | Both can appear only sometimes, and have a number field that can change a value and hold a value. | Only this one has an option that can hold a value, and has a combo box that can change a value and hold a value. Only PopoverDemoTransition has text that can be hidden, and has a heading. Not found in this one: what it is for. |
 | [OptionalEnumConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-optionalenumconfigurationitemview.md) | SparkDemo | SwiftUI | 75.0 | Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has an option that can hold a value, and has a number field that can change a value and hold a value. Only OptionalEnumConfigurationItemView has text in a combo box and a list in a combo box. Not found in this one: what it is for. |

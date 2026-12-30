@@ -5,7 +5,7 @@ source: Modules/Components/Stepper/Sources/Core/View/SparkStepper.swift
 framework: SwiftUI
 written or installed: written
 owner: none
-score: 69.48
+score: 70.48
 findings:
   - accessibility tests
   - composed content
@@ -20,13 +20,12 @@ findings:
   - null tolerance
   - style overrides
   - text overflow handling
-  - translatable text
   - usage examples
 very similar components:
   - IconButtonView
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkStepper
@@ -41,18 +40,13 @@ rhodist version: source-104857db1256
 radar-beta
   title SparkStepper
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["SparkStepper"]{0.5000, 1.0000, 0.6905, 0.5816, 0.4154, 1.0000, 1.0000, 1.0000, 0.2500, 0.4800, 0.3750, 1.0000, 1.0000}
+  curve c["SparkStepper"]{0.5000, 1.0000, 0.6905, 0.5816, 0.4154, 1.0000, 1.0000, 1.0000, 0.5000, 0.4800, 0.3750, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
 ### Findings
-
-#### Internationalization
-
-- **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Composition & Integration
 
@@ -73,6 +67,10 @@ radar-beta
 #### Accessibility
 
 - **Keyboard use.** Some controls can't be used with a keyboard. Make every control work from the keyboard: Enter and Space to activate, arrow keys in menus, Escape to close. _Effort: medium._
+
+#### Internationalization
+
+- **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
 
 #### Documentation
 
@@ -100,14 +98,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SparkStepper: [0.93, 0.50] radius: 8, color: #1a7f37
-    IconButtonView: [0.75, 0.48]
-    ButtonView: [0.71, 0.44]
-    ButtonContainerView: [0.67, 0.68]
-    ChipOutlined: [0.67, 0.76]
-    ChipTinted: [0.67, 0.76]
-    AppButton: [0.59, 0.43]
-    ChipDashed: [0.57, 0.83]
-    FilledIconButton: [0.57, 0.79]
+    IconButtonView: [0.75, 0.47]
+    ButtonView: [0.71, 0.42]
+    ButtonContainerView: [0.67, 0.66]
+    ChipOutlined: [0.67, 0.74]
+    ChipTinted: [0.67, 0.74]
+    AppButton: [0.59, 0.41]
+    ChipDashed: [0.57, 0.82]
+    FilledIconButton: [0.57, 0.77]
 ```
 
 The most similar is IconButtonView. Further right is more similar; higher scores more than this component.
@@ -122,3 +120,7 @@ The most similar is IconButtonView. Further right is more similar; higher scores
 | [AppButton](../rhodist-pilot-acme-storefront/acme-storefront-appbutton.md) | @acme/storefront | Vue | 65.4 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only this one can be hidden, and has room for content. Only AppButton has a button that can show content, and has text in a button and room for content in a button. |
 | [ChipDashed](../rhodist-pilot-spark-android/spark-chipdashed.md) | spark | Jetpack Compose | 89.4 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can be hidden and appear only sometimes, and has room for content. Only ChipDashed has a button that can show content, and has room for content in a button. |
 | [FilledIconButton](../rhodist-pilot-spark-android/spark-fillediconbutton.md) | spark | Jetpack Compose | 86.9 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can be hidden and appear only sometimes, and has room for content. Only FilledIconButton has a button that can show content, and has room for content in a button. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

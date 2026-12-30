@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ScrollingList
@@ -100,7 +100,7 @@ quadrantChart
     Form.Item: [0.31, 0.11]
     ItemHolder: [0.31, 0.10]
     SliderThumb: [0.30, 0.20]
-    FormItemLabel: [0.28, 0.25]
+    FormItemLabel: [0.28, 0.31]
     ComboboxInternalDismissButton: [0.27, 0.46]
     SliderImpl: [0.27, 0.23]
     VerticalSlider: [0.27, 0.43]
@@ -114,7 +114,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Form.Item](../rhodist-pilot-ant-design/antd-form-item.md) | antd | React | 60.9 | Both can show content, have text that can take focus, and have room for content. | Only Form.Item can appear only sometimes, and has text that can carry a label and show content. Not found in either: what it is for. |
 | [ItemHolder](../rhodist-pilot-ant-design/antd-itemholder.md) | antd | React | 60.5 | Both can show content, have text that can take focus, and have room for content. | Only ItemHolder can appear only sometimes, and has text that can carry a label and show content. Not found in either: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can show content, have text that can take focus, and have room for content. | Only SliderThumb can appear only sometimes, and has text that can respond to keys and show content. Not found in either: what it is for. |
-| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 69.6 | Both can show content, and have text that can take focus. | Only this one has room for content. Only FormItemLabel can appear only sometimes, and has text that can carry a label and show content. Not found in either: what it is for. |
+| [FormItemLabel](../rhodist-pilot-ant-design/antd-formitemlabel.md) | antd | React | 73.0 | Both can show content, and have text that can take focus. | Only this one has room for content. Only FormItemLabel can appear only sometimes, and has text that can carry a label and show content. Not found in either: what it is for. |
 | [ComboboxInternalDismissButton](../mui-base-ui/base-ui-react-comboboxinternaldismissbutton.md) | @base-ui/react | React | 81.8 | Both can show content, and have text that can take focus. | Only this one has room for content. Only ComboboxInternalDismissButton has text that can carry a label, be pressed and show content. Not found in this one: what it is for. |
 | [SliderImpl](../compose-material3/material3-sliderimpl.md) | material3 | Jetpack Compose | 68.0 | Both can take focus and show content. | Not found in either: what it is for. |
 | [VerticalSlider](../compose-material3/material3-verticalslider.md) | material3 | Jetpack Compose | 80.2 | Both can take focus and show content. | Not found in either: what it is for. |

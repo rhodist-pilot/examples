@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ProgressTrackerUIControl
@@ -72,9 +72,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ProgressTrackerUIControl: [0.93, 0.50] radius: 8, color: #1a7f37
-    CheckboxView: [0.55, 0.41]
+    CheckboxView: [0.55, 0.44]
     ToggleItem: [0.54, 0.22]
-    AddButton: [0.51, 0.28]
+    AddButton: [0.51, 0.34]
     Button: [0.49, 0.60]
     IconButton: [0.48, 0.10]
     Carousel.PageIndicator: [0.48, 0.45]
@@ -86,9 +86,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both are buttons. Both can be selected, and have a button that can describe its value in words and be pressed. | Only this one has a button that can carry a label and show content. Only CheckboxView can appear elsewhere on the page and appear only sometimes, and has text in a button. |
+| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both are buttons. Both can be selected, and have a button that can describe its value in words and be pressed. | Only this one has a button that can carry a label and show content. Only CheckboxView can appear elsewhere on the page and appear only sometimes, and has text in a button. |
 | [ToggleItem](../compose-material3/material3-toggleitem.md) | material3 | Jetpack Compose | 69.1 | Both are buttons. Both have a button that can be selected, show content and be pressed. | Only this one has a button that can describe its value in words and carry a label. Only ToggleItem has room for content in a button. |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has a button that can describe its value in words and be selected. Only AddButton can appear only sometimes. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has a button that can describe its value in words and be selected. Only AddButton can appear only sometimes. |
 | [Button](../rhodist-pilot-known-components/acmebutton-button.md) | AcmeButton | SwiftUI | 92.0 | Both are buttons. Both have a button that can describe its value in words, carry a label and be pressed. | Only this one has a button that can be selected and show content. Only Button can appear only sometimes, has a progress bar that can be hidden, and has a button that can be disabled. |
 | [IconButton](../rhodist-pilot-acme-design-system/acme-react-iconbutton.md) | @acme/react | React | 62.0 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has a button that can describe its value in words and be selected. Only IconButton has a button that can be disabled. |
 | [Carousel.PageIndicator](../rhodist-pilot-spark-web/spark-ui-components-carousel-pageindicator.md) | @spark-ui/components | React | 83.1 | Both are buttons. Both have a button that can carry a label, show content and be pressed. | Only this one has a button that can describe its value in words and be selected. Only Carousel.PageIndicator has room for content in a button. |

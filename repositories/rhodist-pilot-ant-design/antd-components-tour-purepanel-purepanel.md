@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PurePanel
@@ -91,9 +91,9 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     PurePanel: [0.93, 0.50] radius: 8, color: #1a7f37
-    TourPanel: [0.72, 0.53]
+    TourPanel: [0.72, 0.57]
     Button: [0.66, 0.67]
-    ConfirmContent: [0.65, 0.44]
+    ConfirmContent: [0.65, 0.46]
     Input.Search: [0.65, 0.53]
     ActionButton · ant-design/x: [0.64, 0.54]
     ActionButton · antd: [0.64, 0.58]
@@ -105,9 +105,9 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [TourPanel](antd-tourpanel.md) | antd | React | 76.3 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
+| [TourPanel](antd-tourpanel.md) | antd | React | 78.5 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
 | [Button](antd-button.md) | antd | React | 84.8 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a button that can carry a label, and has text. Not found in this one: what it is for. |
-| [ConfirmContent](antd-confirmcontent.md) | antd | React | 71.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a button that can carry a label. Not found in either: what it is for. |
+| [ConfirmContent](antd-confirmcontent.md) | antd | React | 72.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a button that can carry a label. Not found in either: what it is for. |
 | [Input.Search](antd-input-search.md) | antd | React | 76.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a button that can carry a label. Not found in either: what it is for. |
 | [ActionButton · @ant-design/x](../ant-design-x/ant-design-x-actionbutton.md) | @ant-design/x | React | 77.1 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a button that can carry a label, and has text. Not found in this one: what it is for. |
 | [ActionButton · antd](antd-actionbutton.md) | antd | React | 79.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Only this one has a button that can carry a label, and has text. Not found in this one: what it is for. |

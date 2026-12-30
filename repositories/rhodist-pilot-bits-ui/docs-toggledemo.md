@@ -5,7 +5,7 @@ source: docs/src/lib/components/demos/toggle-demo.svelte
 framework: Svelte
 written or installed: written
 owner: none
-score: 57.54
+score: 60.61
 findings:
   - changelog
   - component description
@@ -16,13 +16,12 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ToggleDemo
@@ -36,14 +35,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title ToggleDemo
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["ToggleDemo"]{1.0000, 0.5000, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.0000, 0.3750, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
+  curve c["ToggleDemo"]{1.0000, 0.5000, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility, Resilience & Error Handling, Versioning & Stability.
+Does not apply to this component: Accessibility, Resilience & Error Handling, Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
 
@@ -54,10 +53,6 @@ Does not apply to this component: Accessibility, Resilience & Error Handling, Ve
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -97,14 +92,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ToggleDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.06, 0.75]
-    Accordion: [0.06, 0.92]
-    Accordion.Item: [0.06, 0.86]
-    AccordionDemoCustomItem: [0.06, 0.49]
-    AccordionItem · base-ui/react: [0.06, 0.91]
-    AccordionItem · radix-ui/react-accordion: [0.06, 0.83]
-    AccordionRoot: [0.06, 0.88]
-    Affix: [0.06, 0.64]
+    A: [0.06, 0.70]
+    Accordion: [0.06, 0.86]
+    Accordion.Item: [0.06, 0.81]
+    AccordionDemoCustomItem: [0.06, 0.48]
+    AccordionItem · base-ui/react: [0.06, 0.86]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.78]
+    AccordionRoot: [0.06, 0.83]
+    Affix: [0.06, 0.58]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -114,8 +109,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in A: what it is for. |
 | [Accordion](../rhodist-pilot-spark-web/spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](../rhodist-pilot-spark-web/spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
-| [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
+| [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) | docs | Svelte | 59.5 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
 | [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

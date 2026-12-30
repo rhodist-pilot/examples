@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RadioGroup.Radio
@@ -92,7 +92,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RadioGroup.Radio: [0.93, 0.50] radius: 8, color: #1a7f37
-    BadgeView: [0.47, 0.54]
+    BadgeView: [0.47, 0.59]
     DatePickerTitle: [0.47, 0.40]
     DateRangePickerTitle: [0.47, 0.41]
     SwitcherIconCom: [0.47, 0.11]
@@ -106,7 +106,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [BadgeView](../rhodist-pilot-spark-ios/sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 85.4 | Both are text. Both can appear only sometimes, and have text. | Only this one can show content, and has room for content in text. |
+| [BadgeView](../rhodist-pilot-spark-ios/sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 88.5 | Both are text. Both can appear only sometimes, and have text. | Only this one can show content, and has room for content in text. |
 | [DatePickerTitle](../compose-material3/material3-datepickertitle.md) | material3 | Jetpack Compose | 77.3 | Both are text. Both can appear only sometimes, and have text. | Only this one can show content, and has room for content in text. |
 | [DateRangePickerTitle](../compose-material3/material3-daterangepickertitle.md) | material3 | Jetpack Compose | 77.6 | Both are text. Both can appear only sometimes, and have text. | Only this one can show content, and has room for content in text. |
 | [SwitcherIconCom](../rhodist-pilot-ant-design/antd-switchericoncom.md) | antd | React | 60.0 | Both are text. Both can appear only sometimes, and have text. | Only this one can show content, and has room for content in text. |

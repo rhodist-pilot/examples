@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkInputOTP
@@ -97,7 +97,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SparkInputOTP: [0.93, 0.50] radius: 8, color: #1a7f37
     InputField: [0.46, 0.55]
-    TextField: [0.46, 0.50]
+    TextField: [0.46, 0.54]
     PasswordToggleFieldInput: [0.46, 0.43]
     WaTextarea: [0.45, 0.40]
     NumberFieldInput: [0.45, 0.50]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [InputField](../compose-material3/material3-inputfield.md) | material3 | Jetpack Compose | 82.2 | Both are text fields. Both have a text field that can ask for a kind of keyboard, react to focus, be disabled and change a value. | Only this one can describe its value in words and carry a description, and has a text field that can suggest entries. Only InputField can appear elsewhere on the page, and has a text field that can respond to keys and be read-only. |
-| [TextField](sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can ask for a kind of keyboard, react to focus, change a value and hold a value. | Only this one can describe its value in words and carry a description, and has a text field that can suggest entries. |
+| [TextField](sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can ask for a kind of keyboard, react to focus, change a value and hold a value. | Only this one can describe its value in words and carry a description, and has a text field that can suggest entries. |
 | [PasswordToggleFieldInput](../rhodist-pilot-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldinput.md) | @radix-ui/react-password-toggle-field | React | 74.9 | Both are text fields. Both have a text field that can suggest entries, react to focus, change a value and hold a value. | Only this one can describe its value in words and carry a description, and has a text field that can ask for a kind of keyboard. |
 | [WaTextarea](../rhodist-pilot-webawesome/awesome-me-webawesome-watextarea.md) | @awesome.me/webawesome | Lit | 72.9 | Both are text fields. Both can carry a description, and have a text field that can ask for a kind of keyboard, suggest entries and react to focus. | Only this one can describe its value in words, and has text in a list. Only WaTextarea has a text field that can work in a form, be required and set how many lines it shows. |
 | [NumberFieldInput](../mui-base-ui/base-ui-react-numberfieldinput.md) | @base-ui/react | React | 79.4 | Both are text fields. Both have a text field that can ask for a kind of keyboard, suggest entries, react to focus and be disabled. | Only this one can describe its value in words, carry a description and announce changes. Only NumberFieldInput has a text field that can react to pasting, be required and be marked invalid. |

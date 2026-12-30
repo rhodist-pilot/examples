@@ -5,7 +5,7 @@ source: components/result/index.tsx
 framework: React
 written or installed: written
 owner: none
-score: 79.83
+score: 80.6
 findings:
   - component description
   - edge case coverage
@@ -16,12 +16,11 @@ findings:
   - input documentation
   - input naming
   - null tolerance
-  - translatable text
   - visual regression baseline
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Result
@@ -36,7 +35,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Result
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Result"]{1.0000, 0.6905, 0.7083, 0.7400, 0.5000, 0.9167, 1.0000, 0.8333, 0.0833, 1.0000, 1.0000, 1.0000}
+  curve c["Result"]{1.0000, 0.6905, 0.7083, 0.7400, 0.5000, 0.9167, 1.0000, 1.0000, 0.0833, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -73,10 +72,6 @@ Does not apply to this component: Accessibility.
 - **Visual tests.** No test catches a change to how the component looks. Add visual tests that compare it with a saved image. _Effort: medium._
 - **Edge-case tests.** Edge cases the tests don't cover: empty, disabled, overflow, boundary. Add a test for each one, with the edge case in its name. _Effort: medium._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Code Quality
 
 - **Import structure.** The code has 4 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
@@ -97,14 +92,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Result: [0.93, 0.50] radius: 8, color: #1a7f37
-    Accordion: [0.36, 0.21]
-    AccordionContent: [0.36, 0.30]
-    AccordionItem: [0.36, 0.31]
-    AlertDialogContent: [0.36, 0.23]
-    AlertDialogOverlay: [0.36, 0.39]
-    AnchorAdapter: [0.36, 0.37]
-    AnimatedNavigationItem: [0.36, 0.42]
-    AnimatedNavigationItemLayout: [0.36, 0.26]
+    Accordion: [0.36, 0.19]
+    AccordionContent: [0.36, 0.29]
+    AccordionItem: [0.36, 0.30]
+    AlertDialogContent: [0.36, 0.22]
+    AlertDialogOverlay: [0.36, 0.38]
+    AnchorAdapter: [0.36, 0.36]
+    AnimatedNavigationItem: [0.36, 0.41]
+    AnimatedNavigationItemLayout: [0.36, 0.25]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

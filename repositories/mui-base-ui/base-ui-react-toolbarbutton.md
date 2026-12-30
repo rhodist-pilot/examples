@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ToolbarButton
@@ -82,7 +82,7 @@ quadrantChart
     AccordionSingleTestControlled: [0.28, 0.22]
     AccordionTrigger · base-ui/react: [0.28, 0.36]
     AccordionTrigger · radix-ui/react-accordion: [0.28, 0.22]
-    AddButton: [0.28, 0.17]
+    AddButton: [0.28, 0.23]
     AlertDialog.Action: [0.28, 0.31]
     AlertDialog.Cancel: [0.28, 0.31]
     AlertDialogAction: [0.28, 0.19]
@@ -96,7 +96,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AccordionSingleTestControlled](../rhodist-pilot-bits-ui/tests-accordionsingletestcontrolled.md) | tests | Svelte | 75.2 | Both are buttons. Both have a button. | Only AccordionSingleTestControlled can appear only sometimes and show content, and has a button that can be pressed. |
 | [AccordionTrigger · @base-ui/react](base-ui-react-accordiontrigger.md) | @base-ui/react | React | 83.5 | Both are buttons. Both have a button. | Only AccordionTrigger · @base-ui/react has a button that can control another part, open and close and show content. |
 | [AccordionTrigger · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordiontrigger.md) | @radix-ui/react-accordion | React | 75.1 | Both are buttons. Both have a button. | Only AccordionTrigger · @radix-ui/react-accordion has a button that can control another part, open and close and be disabled. |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both have a button. | Only AddButton has a button that can carry a label, show content and be pressed. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both are buttons. Both have a button. | Only AddButton has a button that can carry a label, show content and be pressed. |
 | [AlertDialog.Action](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-action.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button. | Only AlertDialog.Action has a button that can show content and be pressed. |
 | [AlertDialog.Cancel](../rhodist-pilot-spark-web/spark-ui-components-alertdialog-cancel.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both have a button. | Only AlertDialog.Cancel has a button that can show content and be pressed. |
 | [AlertDialogAction](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogaction.md) | @radix-ui/react-alert-dialog | React | 73.3 | Both are buttons. Both have a button. | Only AlertDialogAction has a button that can show content and be pressed. |

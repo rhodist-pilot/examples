@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: unknown
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AcmeButton
@@ -83,11 +83,11 @@ quadrantChart
     Button · AcmeButton: [0.68, 0.63]
     Button · AcmeButtonUIKit: [0.67, 0.62]
     Button · acme-button: [0.58, 0.67]
-    CheckboxView: [0.51, 0.44]
+    CheckboxView: [0.51, 0.47]
     SparkUIRadioButton: [0.49, 0.43]
     Button · acme/react: [0.48, 0.66]
     Dropdown.Trigger: [0.47, 0.44]
-    SparkStepper: [0.46, 0.26]
+    SparkStepper: [0.46, 0.28]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -97,8 +97,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Button · AcmeButton](../rhodist-pilot-known-components/acmebutton-button.md) | AcmeButton | SwiftUI | 92.0 | Both are buttons. Both have a progress bar that can be hidden, and have a button that can describe its value in words, be disabled and be pressed. | Only this one has text that can show content, and has text in a button. Only Button · AcmeButton has a button that can carry a label, and has room for content in a button. |
 | [Button · AcmeButtonUIKit](../rhodist-pilot-known-components/acmebuttonuikit-button.md) | AcmeButtonUIKit | UIKit | 91.1 | Both are buttons. Both have a progress bar that can be hidden, and have a button that can describe its value in words, be disabled and be pressed. | Only this one can appear only sometimes. Only Button · AcmeButtonUIKit has an image that can be hidden and show an image or media, and has a button that can carry a label. |
 | [Button · acme-button](../rhodist-pilot-known-components/acme-button-button.md) | acme-button | Jetpack Compose | 94.1 | Both are buttons. Both have a progress bar that can be hidden, and have a button that can describe its value in words, be disabled and be pressed. | Only this one has text that can show content, and has text in a button. Only Button · acme-button has a button that can carry a label, and has an image that can show an image or media and carry a label. |
-| [CheckboxView](../rhodist-pilot-spark-ios/sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both are buttons. Both can appear only sometimes, have a button that can describe its value in words and be pressed, and have text in a button. | Only this one has a progress bar that can be hidden, has a button that can be disabled, and has text that can show content. Only CheckboxView can be selected and appear elsewhere on the page. |
+| [CheckboxView](../rhodist-pilot-spark-ios/sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both are buttons. Both can appear only sometimes, have a button that can describe its value in words and be pressed, and have text in a button. | Only this one has a progress bar that can be hidden, has a button that can be disabled, and has text that can show content. Only CheckboxView can be selected and appear elsewhere on the page. |
 | [SparkUIRadioButton](../rhodist-pilot-spark-ios/spark-sparkuiradiobutton.md) | Spark | UIKit | 80.0 | Both are buttons. Both can describe its value in words and be hidden, have a button that can be pressed, and have text in a button. | Only this one has a progress bar that can be hidden, has a button that can be disabled, and has text that can show content. Only SparkUIRadioButton has text that can be hidden. |
 | [Button · @acme/react](../rhodist-pilot-acme-design-system/acme-react-button.md) | @acme/react | React | 93.3 | Both are buttons. Both can be hidden, have a button that can be disabled and be pressed, and have text that can show content. | Only this one has a progress bar that can be hidden, and has a button that can describe its value in words. Only Button · @acme/react has a button that can show that it is busy, has text that can be hidden, and has room for content in text. |
 | [Dropdown.Trigger](../rhodist-pilot-spark-web/spark-ui-components-dropdown-trigger.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both can appear only sometimes, have a button that can be disabled and be pressed, and have text that can show content. | Only this one has a progress bar that can be hidden, and has a button that can describe its value in words. Only Dropdown.Trigger has an icon in a button, room for content in text and text. |
-| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both are buttons. Both can be hidden and appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has a progress bar that can be hidden, has a button that can describe its value in words, and has text that can show content. Only SparkStepper has room for content. |
+| [SparkStepper](../rhodist-pilot-spark-ios/sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both are buttons. Both can be hidden and appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has a progress bar that can be hidden, has a button that can describe its value in words, and has text that can show content. Only SparkStepper has room for content. |

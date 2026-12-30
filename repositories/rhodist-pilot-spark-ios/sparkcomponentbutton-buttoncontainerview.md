@@ -20,7 +20,7 @@ very similar components:
   - IconButtonView
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ButtonContainerView
@@ -89,7 +89,7 @@ quadrantChart
     ChipTinted: [0.82, 0.58]
     IconButtonView: [0.75, 0.30]
     ButtonView: [0.72, 0.26]
-    SparkStepper: [0.67, 0.32]
+    SparkStepper: [0.67, 0.34]
     ChipDashed: [0.66, 0.65]
     FilledIconButton: [0.66, 0.61]
     IconButton: [0.66, 0.61]
@@ -103,7 +103,7 @@ The most similar is ChipOutlined. Further right is more similar; higher scores m
 | [ChipTinted](../rhodist-pilot-spark-android/spark-chiptinted.md) | spark | Jetpack Compose | 85.0 | Both are buttons. Both have a button that can be disabled and be pressed. | — |
 | [IconButtonView](sparkcomponentbutton-iconbuttonview.md) | SparkComponentButton | SwiftUI | 68.5 | Both are buttons. Both have a button that can be disabled and be pressed. | Only IconButtonView can appear only sometimes, and has room for content. |
 | [ButtonView](sparkcomponentbutton-buttonview.md) | SparkComponentButton | SwiftUI | 65.7 | Both are buttons. Both have a button that can be disabled and be pressed. | Only ButtonView can appear only sometimes, and has text and room for content. |
-| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both are buttons. Both have a button that can be disabled and be pressed. | Only SparkStepper can be hidden and appear only sometimes, and has room for content. |
+| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both are buttons. Both have a button that can be disabled and be pressed. | Only SparkStepper can be hidden and appear only sometimes, and has room for content. |
 | [ChipDashed](../rhodist-pilot-spark-android/spark-chipdashed.md) | spark | Jetpack Compose | 89.4 | Both are buttons. Both have a button that can be disabled and be pressed. | Only ChipDashed has a button that can show content, and has room for content in a button. |
 | [FilledIconButton](../rhodist-pilot-spark-android/spark-fillediconbutton.md) | spark | Jetpack Compose | 86.9 | Both are buttons. Both have a button that can be disabled and be pressed. | Only FilledIconButton has a button that can show content, and has room for content in a button. |
 | [IconButton](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-icons-iconbutton-5a530bd4-iconbutton.md) | spark | Jetpack Compose | 86.9 | Both are buttons. Both have a button that can be disabled and be pressed. | Only IconButton has a button that can show content, and has room for content in a button. |

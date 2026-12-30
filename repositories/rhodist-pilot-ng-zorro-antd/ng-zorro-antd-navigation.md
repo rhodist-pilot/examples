@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Navigation
@@ -84,7 +84,7 @@ quadrantChart
     NzFloatButton: [0.44, 0.44]
     NzFloatButtonTop: [0.44, 0.31]
     ComponentMeta: [0.42, 0.19]
-    Side: [0.41, 0.39]
+    Side: [0.41, 0.40]
     SidebarNavMainItems: [0.40, 0.36]
     SidebarNavItems: [0.40, 0.36]
     FooterItem: [0.40, 0.43]
@@ -97,8 +97,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ContributorsList](ng-zorro-antd-contributorslist.md) | ng-zorro-antd | Angular | 64.0 | Both are lists. Both have a link that can open somewhere else and go somewhere, and have a list. | Only this one can be pressed, has a list that can show content, and has text that can show content. Only ContributorsList has a link in a list. |
 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) | ng-zorro-antd | Angular | 68.9 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list in a list item, a link in a list item and a list item in a list. Only NzFloatButton can carry a label, and has a link and a button. Not found in NzFloatButton: what it is for. |
 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) | ng-zorro-antd | Angular | 61.3 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list in a list item, a link in a list item and a list item in a list. Only NzFloatButtonTop can carry a label, and has a link and a button. Not found in NzFloatButtonTop: what it is for. |
-| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 53.8 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list that can show content, and has a list in a list item and a link in a list item. Only ComponentMeta has a link and a button. Not found in ComponentMeta: what it is for. |
-| [Side](ng-zorro-antd-side.md) | ng-zorro-antd | Angular | 65.9 | Both are lists. Both can go somewhere, have text that can show content, and have a list in a list item and a list item in a list. | Only this one can be pressed, and has a link that can open somewhere else. |
+| [ComponentMeta](ng-zorro-antd-componentmeta.md) | ng-zorro-antd | Angular | 54.1 | Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a list that can show content, and has a list in a list item and a link in a list item. Only ComponentMeta has a link and a button. Not found in ComponentMeta: what it is for. |
+| [Side](ng-zorro-antd-side.md) | ng-zorro-antd | Angular | 66.4 | Both are lists. Both can go somewhere, have text that can show content, and have a list in a list item and a list item in a list. | Only this one can be pressed, and has a link that can open somewhere else. |
 | [SidebarNavMainItems](../rhodist-pilot-bits-ui/docs-sidebarnavmainitems.md) | docs | Svelte | 64.1 | Both can appear only sometimes, have a link that can open somewhere else and go somewhere, and have text that can show content. | This one is a list and SidebarNavMainItems is a link. Only this one can be pressed, has a list that can show content, and has a list in a list item. |
 | [SidebarNavItems](../rhodist-pilot-bits-ui/docs-sidebarnavitems.md) | docs | Svelte | 64.1 | Both can appear only sometimes, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one can be pressed, has a list that can show content, and has a list in a list item. Only SidebarNavItems has a link and text. Not found in SidebarNavItems: what it is for. |
 | [FooterItem](ng-zorro-antd-footeritem.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one can be pressed, has a list that can show content, and has a list in a list item. Only FooterItem has a link, text and room for content. Not found in FooterItem: what it is for. |

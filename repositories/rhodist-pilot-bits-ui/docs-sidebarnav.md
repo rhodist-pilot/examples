@@ -20,13 +20,12 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SidebarNav
@@ -63,7 +62,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -135,3 +133,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Card](../rhodist-pilot-spark-web/spark-documentation-helpers-card-index-card.md) | spark | React | 66.9 | Both have a link that can open somewhere else and go somewhere, have text that can show content, and have text in a link. | This one is a complementary and Card is a link. Only this one has a heading that can show content, has a link that can show content, and has a heading in a navigation. Only Card has a separator in a link and room for content in a link. |
 | [Menu.LinkItem](../rhodist-pilot-spark-web/spark-ui-components-menu-linkitem.md) | @spark-ui/components | React | 84.1 | Both have a link that can open somewhere else and go somewhere, have text that can show content, and have text in a link. | This one is a complementary and Menu.LinkItem is a link. Only this one has a heading that can show content, has a link that can show content, and has a heading in a navigation. Only Menu.LinkItem has an icon that can show content, and has an icon in a link and room for content in text. |
 | [WaBreadcrumbItem](../rhodist-pilot-webawesome/awesome-me-webawesome-wabreadcrumbitem.md) | @awesome.me/webawesome | Lit | 78.8 | Both have a link that can open somewhere else, show content and go somewhere, and have text that can show content. | This one is a complementary and WaBreadcrumbItem is a link. Only this one has a heading that can show content, and has a heading in a navigation and a link in a navigation. Only WaBreadcrumbItem has text that can be hidden, has a button that can show content, and has room for content in a link. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

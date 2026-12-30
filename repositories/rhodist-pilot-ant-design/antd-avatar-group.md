@@ -5,7 +5,7 @@ source: components/avatar/AvatarGroup.tsx
 framework: React
 written or installed: written
 owner: none
-score: 72.99
+score: 73.91
 findings:
   - accessibility tests
   - component description
@@ -15,13 +15,12 @@ findings:
   - input defaults
   - input documentation
   - null tolerance
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Avatar.Group
@@ -36,7 +35,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Avatar.Group
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Avatar.Group"]{1.0000, 0.8000, 0.2381, 0.5000, 0.5000, 1.0000, 1.0000, 0.8000, 0.0833, 1.0000, 1.0000, 1.0000}
+  curve c["Avatar.Group"]{1.0000, 0.8000, 0.2381, 0.5000, 0.5000, 1.0000, 1.0000, 1.0000, 0.0833, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -74,10 +73,6 @@ Does not apply to this component: Accessibility.
 - **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 - **Input count.** The component takes 12 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 ### Impact
 
 ```mermaid
@@ -96,14 +91,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Avatar.Group: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar · antd: [0.71, 0.61]
-    NzAvatar: [0.64, 0.50]
-    NzListItemMetaAvatar: [0.64, 0.42]
-    Avatar · naive-ui: [0.61, 0.29]
-    NzListItemMeta: [0.54, 0.44]
-    FileUpload.PreviewImage: [0.54, 0.66]
-    NzQrcodeCanvas: [0.53, 0.22]
-    WaAvatar: [0.52, 0.56]
+    Avatar · antd: [0.71, 0.59]
+    NzAvatar: [0.64, 0.48]
+    NzListItemMetaAvatar: [0.64, 0.40]
+    Avatar · naive-ui: [0.61, 0.28]
+    NzListItemMeta: [0.54, 0.43]
+    FileUpload.PreviewImage: [0.54, 0.64]
+    NzQrcodeCanvas: [0.53, 0.20]
+    WaAvatar: [0.52, 0.54]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

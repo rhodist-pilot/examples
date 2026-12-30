@@ -5,18 +5,17 @@ source: Modules/Components/Badge/Sources/Core/View/Deprecated/BadgeView.swift
 framework: SwiftUI
 written or installed: written
 owner: none
-score: 85.42
+score: 88.49
 findings:
   - accessibility tests
   - composed content
   - edge case coverage
   - style overrides
-  - translatable text
   - usage examples
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # BadgeView
@@ -31,7 +30,7 @@ rhodist version: source-104857db1256
 radar-beta
   title BadgeView
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["BadgeView"]{1.0000, 1.0000, 0.7857, 0.5000, 1.0000, 1.0000, 1.0000, 0.3333, 1.0000, 0.3750, 1.0000, 1.0000}
+  curve c["BadgeView"]{1.0000, 1.0000, 0.7857, 0.5000, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.3750, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -40,10 +39,6 @@ radar-beta
 Does not apply to this component: Accessibility.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Composition & Integration
 
@@ -67,14 +62,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     BadgeView: [0.93, 0.50] radius: 8, color: #1a7f37
-    DatePickerTitle: [0.52, 0.36]
-    DateRangePickerTitle: [0.52, 0.37]
-    SwitcherIconCom: [0.52, 0.08]
-    RadioGroup.Radio: [0.47, 0.46]
-    AvatarFallback: [0.40, 0.28]
-    BitsConfigDirectionTest: [0.40, 0.25]
-    CheckboxIndicator: [0.40, 0.49]
-    RadioIndicator: [0.40, 0.49]
+    DatePickerTitle: [0.52, 0.31]
+    DateRangePickerTitle: [0.52, 0.32]
+    SwitcherIconCom: [0.52, 0.03]
+    RadioGroup.Radio: [0.47, 0.41]
+    AvatarFallback: [0.40, 0.23]
+    BitsConfigDirectionTest: [0.40, 0.20]
+    CheckboxIndicator: [0.40, 0.44]
+    RadioIndicator: [0.40, 0.44]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -89,3 +84,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [BitsConfigDirectionTest](../rhodist-pilot-bits-ui/tests-bitsconfigdirectiontest.md) | tests | Svelte | 70.3 | Both are text. Both can appear only sometimes, and have text. | Only BitsConfigDirectionTest has text that can show content. |
 | [CheckboxIndicator](../mui-base-ui/base-ui-react-checkboxindicator.md) | @base-ui/react | React | 84.9 | Both are text. Both can appear only sometimes, and have text. | Only CheckboxIndicator has text that can show content. |
 | [RadioIndicator](../mui-base-ui/base-ui-react-radioindicator.md) | @base-ui/react | React | 84.9 | Both are text. Both can appear only sometimes, and have text. | Only RadioIndicator has text that can show content. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

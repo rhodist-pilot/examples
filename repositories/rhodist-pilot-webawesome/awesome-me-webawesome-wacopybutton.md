@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaCopyButton
@@ -108,7 +108,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaCopyButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    CalendarDay: [0.57, 0.36]
+    CalendarDay: [0.57, 0.40]
     CalendarNextButton: [0.57, 0.44]
     CalendarPrevButton: [0.57, 0.44]
     Chip.ClearButton: [0.57, 0.70]
@@ -122,7 +122,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both can be pressed, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can be hidden. Only CalendarDay has a button that can take focus. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both can be pressed, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can be hidden. Only CalendarDay has a button that can take focus. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can be pressed, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can be hidden. Only CalendarNextButton has a button that can take focus. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can be pressed, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can be hidden. Only CalendarPrevButton has a button that can take focus. |
 | [Chip.ClearButton](../rhodist-pilot-spark-web/spark-ui-components-chip-clearbutton.md) | @spark-ui/components | React | 82.8 | Both are buttons. Both can be pressed, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can be hidden. Only Chip.ClearButton has a button that can take focus. |

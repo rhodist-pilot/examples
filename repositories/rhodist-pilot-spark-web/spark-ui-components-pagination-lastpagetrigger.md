@@ -25,7 +25,7 @@ very similar components:
   - Pagination.PrevTrigger
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Pagination.LastPageTrigger
@@ -109,7 +109,7 @@ quadrantChart
     FileUpload.RejectedFile: [0.71, 0.45]
     A11yPagination: [0.63, 0.16]
     FileUpload.AcceptedFile: [0.52, 0.48]
-    ComponentGuide: [0.50, 0.05]
+    ComponentGuide: [0.50, 0.06]
 ```
 
 The most similar is Pagination.FirstPageTrigger. Further right is more similar; higher scores more than this component.
@@ -123,4 +123,4 @@ The most similar is Pagination.FirstPageTrigger. Further right is more similar; 
 | [FileUpload.RejectedFile](spark-ui-components-fileupload-rejectedfile.md) | @spark-ui/components | React | 80.0 | Both are list items. Both have a button that can announce changes, show that it is busy, be disabled and show content. | Only this one has a link that can go somewhere, and has a link in a list item and an icon in a link. |
 | [A11yPagination](spark-a11ypagination.md) | spark | React | 62.5 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | This one is a list item and A11yPagination is a region. Only A11yPagination has a list item in a region, a link in a button and a navigation in a region. |
 | [FileUpload.AcceptedFile](spark-ui-components-fileupload-acceptedfile.md) | @spark-ui/components | React | 81.7 | Both are list items. Both have a button that can announce changes, show that it is busy, be disabled and show content. | Only this one has a link that can go somewhere, and has a link in a list item and an icon in a link. Only FileUpload.AcceptedFile has a progress bar that can describe its value in words, carry a label and keep a value within limits. |
-| [ComponentGuide](spark-componentguide.md) | spark | React | 56.0 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has an icon in a list item, a link in a list item and an icon in a link. Only ComponentGuide has a navigation that can carry a label, has text that can be hidden, and has text in a navigation. Not found in ComponentGuide: what it is for. |
+| [ComponentGuide](spark-componentguide.md) | spark | React | 56.3 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has an icon in a list item, a link in a list item and an icon in a link. Only ComponentGuide has a navigation that can carry a label, has text that can be hidden, and has text in a navigation. Not found in ComponentGuide: what it is for. |

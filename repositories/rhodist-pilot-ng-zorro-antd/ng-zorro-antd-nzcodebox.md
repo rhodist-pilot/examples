@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzCodeBox
@@ -122,7 +122,7 @@ quadrantChart
     DocPageHeader: [0.43, 0.51]
     NzAnchorLink: [0.38, 0.74]
     NzUploadList: [0.38, 0.70]
-    ListItem: [0.37, 0.58]
+    ListItem: [0.37, 0.59]
     UploadList: [0.37, 0.43]
 ```
 
@@ -136,5 +136,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DocPageHeader](../rhodist-pilot-bits-ui/docs-docpageheader.md) | docs | Svelte | 61.6 | Both are regions. Both can be pressed, have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one can show an image or media and carry a label, and has text that can be pressed. Only DocPageHeader has a button that can react to hover and react to focus, and has text that can be hidden. |
 | [NzAnchorLink](ng-zorro-antd-nzanchorlink.md) | ng-zorro-antd | Angular | 75.3 | Both can carry a label, have a link that can open somewhere else and go somewhere, and have text that can show content. | This one is a region and NzAnchorLink is a link. Only this one can show an image or media, and has text that can be pressed. Only NzAnchorLink has text in a link and room for content. |
 | [NzUploadList](ng-zorro-antd-nzuploadlist.md) | ng-zorro-antd | Angular | 72.7 | Both can show an image or media, have a link that can open somewhere else and go somewhere, and have text that can be pressed. | Only this one has a link in a region and room for content in a region. Only NzUploadList has a link that can download a file, and has a link in text and an image in a link. Not found in NzUploadList: what it is for. |
-| [ListItem](../rhodist-pilot-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.6 | Both can show an image or media, have a link that can open somewhere else and go somewhere, and have text that can be pressed. | Only this one has a link in a region and room for content in a region. Only ListItem has text that can respond to keys and take focus, and has a link in text. Not found in ListItem: what it is for. |
+| [ListItem](../rhodist-pilot-ant-design/antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.9 | Both can show an image or media, have a link that can open somewhere else and go somewhere, and have text that can be pressed. | Only this one has a link in a region and room for content in a region. Only ListItem has text that can respond to keys and take focus, and has a link in text. Not found in ListItem: what it is for. |
 | [UploadList](../rhodist-pilot-ant-design/antd-uploadlist.md) | antd | React | 56.4 | Both can show an image or media, have a link that can open somewhere else and go somewhere, and have text that can be pressed. | Only this one has a link in a region and room for content in a region. Only UploadList has text that can respond to keys and take focus, and has a link in text. Not found in UploadList: what it is for. |

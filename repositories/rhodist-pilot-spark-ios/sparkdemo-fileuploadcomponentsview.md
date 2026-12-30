@@ -16,14 +16,13 @@ findings:
   - link name
   - pluralization
   - style overrides
-  - translatable text
   - usage examples
 very similar components:
   - ThemeView
   - TypographyView
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FileUploadComponentsView
@@ -51,7 +50,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -85,25 +83,29 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FileUploadComponentsView: [0.93, 0.50] radius: 8, color: #1a7f37
-    ThemeView: [0.82, 0.45]
+    ThemeView: [0.82, 0.50]
     TypographyView: [0.81, 0.55]
     OtherView: [0.63, 0.43]
     ComponentsView: [0.47, 0.39]
-    ColorView: [0.41, 0.47]
+    ColorView: [0.41, 0.52]
     ContributorsList: [0.40, 0.32]
     TocTree: [0.33, 0.32]
-    Side: [0.32, 0.35]
+    Side: [0.32, 0.36]
 ```
 
 The most similar is ThemeView. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [ThemeView](sparkdemo-themeview.md) | SparkDemo | SwiftUI | 71.8 | Both are lists. Both have a list that can go somewhere, have a link that can hold a value and go somewhere, and have a link in a list. | Only this one can appear only sometimes. |
+| [ThemeView](sparkdemo-themeview.md) | SparkDemo | SwiftUI | 74.8 | Both are lists. Both have a list that can go somewhere, have a link that can hold a value and go somewhere, and have a link in a list. | Only this one can appear only sometimes. |
 | [TypographyView](sparkdemo-typographyview.md) | SparkDemo | SwiftUI | 77.7 | Both are lists. Both have a list that can go somewhere, have a link that can hold a value and go somewhere, and have a link in a list. | Only TypographyView has a region in a list, a list in a region and text in a list. |
 | [OtherView](sparkdemo-otherview.md) | SparkDemo | SwiftUI | 70.9 | Both have a list that can go somewhere, have a link that can hold a value and go somewhere, and have a link in a list. | This one is a list and OtherView is a navigation. Only OtherView has a region in a list, a list in a navigation and a list in a region. |
 | [ComponentsView](sparkdemo-componentsview.md) | SparkDemo | SwiftUI | 68.5 | Both can appear only sometimes, have a list that can go somewhere, and have a link that can hold a value and go somewhere. | This one is a list and ComponentsView is a navigation. Only this one has a link in a list. Only ComponentsView has an image that can show an image or media, and has a region in a list and a link in a region. |
-| [ColorView](sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both are lists. Both can appear only sometimes, have a link that can go somewhere, and have a link in a list and a list. | Only this one has a list that can go somewhere, and has a link that can hold a value. Only ColorView has a list in a link, a region in a list and a list in a region. |
+| [ColorView](sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both are lists. Both can appear only sometimes, have a link that can go somewhere, and have a link in a list and a list. | Only this one has a list that can go somewhere, and has a link that can hold a value. Only ColorView has a list in a link, a region in a list and a list in a region. |
 | [ContributorsList](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-contributorslist.md) | ng-zorro-antd | Angular | 64.0 | Both are lists. Both have a link that can go somewhere, and have a link in a list and a list. | Only this one has a list that can go somewhere, and has a link that can hold a value. Only ContributorsList has a link that can open somewhere else. |
 | [TocTree](../rhodist-pilot-bits-ui/docs-toctree.md) | docs | Svelte | 64.1 | Both are lists. Both can appear only sometimes, have a link that can go somewhere, and have a list. | Only this one has a list that can go somewhere, has a link that can hold a value, and has a link in a list. Only TocTree has a link that can mark the current item and show content, and has a link in a list item. |
-| [Side](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-side.md) | ng-zorro-antd | Angular | 65.9 | Both are lists. Both can go somewhere and appear only sometimes, and have a list. | Only this one has a link that can hold a value, and has a link in a list. Only Side has text that can show content, and has a list in a list item and a list item in a list. |
+| [Side](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-side.md) | ng-zorro-antd | Angular | 66.4 | Both are lists. Both can go somewhere and appear only sometimes, and have a list. | Only this one has a link that can hold a value, and has a link in a list. Only Side has text that can show content, and has a list in a list item and a list item in a list. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

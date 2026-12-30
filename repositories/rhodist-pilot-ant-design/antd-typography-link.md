@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Typography.Link
@@ -87,13 +87,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Typography.Link: [0.93, 0.50] radius: 8, color: #1a7f37
     Base: [0.67, 0.32]
-    Prompts: [0.67, 0.45]
+    Prompts: [0.67, 0.48]
     Typography.Paragraph: [0.67, 0.46]
     Typography.Text: [0.67, 0.46]
     Typography.Title: [0.67, 0.46]
     Welcome: [0.66, 0.46]
     Mentions: [0.51, 0.39]
-    Editable: [0.50, 0.43]
+    Editable: [0.50, 0.48]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -101,13 +101,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Base](antd-base.md) | antd | React | 67.3 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | This one is a link and Base is a text field. Only this one has a link that can go somewhere. |
-| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 74.8 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only this one has a link that can go somewhere. Not found in Prompts: what it is for. |
+| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 77.0 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only this one has a link that can go somewhere. Not found in Prompts: what it is for. |
 | [Typography.Paragraph](antd-typography-paragraph.md) | antd | React | 75.5 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | This one is a link and Typography.Paragraph is a text field. Only this one has a link that can go somewhere. |
 | [Typography.Text](antd-typography-text.md) | antd | React | 75.5 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | This one is a link and Typography.Text is a text field. Only this one has a link that can go somewhere. |
 | [Typography.Title](antd-typography-title.md) | antd | React | 75.8 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | This one is a link and Typography.Title is a text field. Only this one has a link that can go somewhere. |
 | [Welcome](../ant-design-x/ant-design-x-welcome.md) | @ant-design/x | React | 75.6 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Only this one has a link that can go somewhere. Not found in Welcome: what it is for. |
 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) | @rc-component/mentions | React | 71.4 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only this one has text that can react to hover and be hidden, and has a link that can go somewhere. Not found in Mentions: what it is for. |
-| [Editable](antd-editable.md) | antd | React | 73.9 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | This one is a link and Editable is a text field. Only this one has text that can react to hover and be hidden, and has a link that can go somewhere. |
+| [Editable](antd-editable.md) | antd | React | 77.0 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | This one is a link and Editable is a text field. Only this one has text that can react to hover and be hidden, and has a link that can go somewhere. |
 
 ## What could not be checked
 

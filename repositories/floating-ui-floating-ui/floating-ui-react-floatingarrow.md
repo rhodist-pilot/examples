@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.26.16
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FloatingArrow
@@ -186,7 +186,7 @@ quadrantChart
     AccordionDemoCustom: [0.35, 0.16]
     AccordionDemoMultiple: [0.35, 0.16]
     AccordionDemoSingle: [0.35, 0.16]
-    CheckboxDemoCustom: [0.35, 0.18]
+    CheckboxDemoCustom: [0.35, 0.23]
     DemoContainer: [0.35, 0.22]
 ```
 
@@ -200,7 +200,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AccordionDemoCustom](../rhodist-pilot-bits-ui/docs-accordiondemocustom.md) | docs | Svelte | 61.5 | Both can appear only sometimes, and have an icon that can be hidden and draw a picture. | Only this one can appear elsewhere on the page. Only AccordionDemoCustom can show content. Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustom: what it is for. |
 | [AccordionDemoMultiple](../rhodist-pilot-bits-ui/docs-accordiondemomultiple.md) | docs | Svelte | 61.5 | Both can appear only sometimes, and have an icon that can be hidden and draw a picture. | Only this one can appear elsewhere on the page. Only AccordionDemoMultiple can show content. Not found in this one: what it is for and what it is made of. Not found in AccordionDemoMultiple: what it is for. |
 | [AccordionDemoSingle](../rhodist-pilot-bits-ui/docs-accordiondemosingle.md) | docs | Svelte | 61.5 | Both can appear only sometimes, and have an icon that can be hidden and draw a picture. | Only this one can appear elsewhere on the page. Only AccordionDemoSingle can show content. Not found in this one: what it is for and what it is made of. Not found in AccordionDemoSingle: what it is for. |
-| [CheckboxDemoCustom](../rhodist-pilot-bits-ui/docs-checkboxdemocustom.md) | docs | Svelte | 62.7 | Both can appear only sometimes, and have an icon that can be hidden and draw a picture. | Only this one can appear elsewhere on the page. Only CheckboxDemoCustom can show content. Not found in either: what it is for and what it is made of. |
+| [CheckboxDemoCustom](../rhodist-pilot-bits-ui/docs-checkboxdemocustom.md) | docs | Svelte | 65.9 | Both can appear only sometimes, and have an icon that can be hidden and draw a picture. | Only this one can appear elsewhere on the page. Only CheckboxDemoCustom can show content. Not found in either: what it is for and what it is made of. |
 | [DemoContainer](../rhodist-pilot-bits-ui/docs-democontainer.md) | docs | Svelte | 65.4 | Both can appear only sometimes, and have an icon that can be hidden and draw a picture. | Only this one can appear elsewhere on the page. Only DemoContainer can show content. Not found in this one: what it is for and what it is made of. Not found in DemoContainer: what it is for. |
 
 ## What could not be checked

@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PinInput
@@ -102,7 +102,7 @@ quadrantChart
     InputField: [0.50, 0.67]
     OneTimePasswordFieldInput: [0.49, 0.54]
     SlotTextArea: [0.48, 0.47]
-    TextField: [0.45, 0.62]
+    TextField: [0.45, 0.66]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -116,4 +116,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [InputField](../compose-material3/material3-inputfield.md) | material3 | Jetpack Compose | 82.2 | Both are text fields. Both have a text field that can ask for a kind of keyboard, respond to keys, react to focus and be disabled. | Only this one has a text field that can react to hover, check a pattern and react to pasting. Only InputField can appear elsewhere on the page, and has a text field that can carry a label and be read-only. |
 | [OneTimePasswordFieldInput](../rhodist-pilot-primitives/radix-ui-react-one-time-password-field-onetimepasswordfieldinput.md) | @radix-ui/react-one-time-password-field | React | 74.6 | Both are text fields. Both have a text field that can check a pattern, ask for a kind of keyboard, suggest entries and limit its length. | Only this one has a text field that can react to hover and react to pasting. Only OneTimePasswordFieldInput has a text field that can be pressed and carry a label, and has text that can react to focus. |
 | [SlotTextArea](../ant-design-x/ant-design-x-slottextarea.md) | @ant-design/x | React | 70.3 | Both are text fields. Both have a text field that can react to pasting, respond to keys, react to focus and change a value. | Only this one has a text field that can react to hover, check a pattern and ask for a kind of keyboard. Only SlotTextArea can appear elsewhere on the page, and has a text field that can show content and take focus. |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can ask for a kind of keyboard, react to focus, change a value and hold a value. | Only this one has a text field that can react to hover, check a pattern and react to pasting. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can ask for a kind of keyboard, react to focus, change a value and hold a value. | Only this one has a text field that can react to hover, check a pattern and react to pasting. |

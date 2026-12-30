@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Chip.ClearButton
@@ -101,13 +101,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Chip.ClearButton: [0.93, 0.50] radius: 8, color: #1a7f37
-    CalendarDay: [0.66, 0.16]
+    CalendarDay: [0.66, 0.20]
     CalendarNextButton: [0.66, 0.23]
     CalendarPrevButton: [0.66, 0.23]
     A11yChip: [0.60, 0.03]
     WaCopyButton: [0.57, 0.30]
     NzButton: [0.56, 0.43]
-    RangeCalendarDay: [0.51, 0.16]
+    RangeCalendarDay: [0.51, 0.20]
     IconButton: [0.51, 0.15]
 ```
 
@@ -115,11 +115,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only this one has text that can be pressed, and has a button in text. Only CalendarDay has a button that can be pressed, and has room for content. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only this one has text that can be pressed, and has a button in text. Only CalendarDay has a button that can be pressed, and has room for content. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only this one has text that can be pressed, and has a button in text. Only CalendarNextButton has a button that can be pressed, and has room for content. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only this one has text that can be pressed, and has a button in text. Only CalendarPrevButton has a button that can be pressed, and has room for content. |
 | [A11yChip](spark-a11ychip.md) | spark | React | 52.9 | Both have a button that can take focus, carry a label and be disabled, and have text that can be pressed. | This one is a button and A11yChip is a region. Only this one has text. Only A11yChip has text that can show content, and has text in a region and room for content in text. |
 | [WaCopyButton](../rhodist-pilot-webawesome/awesome-me-webawesome-wacopybutton.md) | @awesome.me/webawesome | Lit | 70.5 | Both are buttons. Both can be pressed, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can take focus. Only WaCopyButton has a button that can be hidden. |
 | [NzButton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbutton.md) | ng-zorro-antd | Angular | 78.8 | Both are buttons. Both can be pressed, and have a button that can take focus, be disabled and show content. | Only this one has a button that can carry a label, has text that can be pressed, and has a button in text. Only NzButton has a button that can be pressed, and has text in a button. |
-| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only this one has text that can be pressed, and has a button in text. Only RangeCalendarDay has a button that can react to hover, react to focus and be pressed. |
+| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can take focus, carry a label, be disabled and show content. | Only this one has text that can be pressed, and has a button in text. Only RangeCalendarDay has a button that can react to hover, react to focus and be pressed. |
 | [IconButton](../rhodist-pilot-acme-design-system/acme-react-iconbutton.md) | @acme/react | React | 62.0 | Both are buttons. Both can be pressed, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can take focus, has text that can be pressed, and has a button in text. Only IconButton has a button that can be pressed. |

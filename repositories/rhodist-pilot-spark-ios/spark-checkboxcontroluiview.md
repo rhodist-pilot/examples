@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CheckboxControlUIView
@@ -74,7 +74,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CheckboxControlUIView: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkStepper: [0.23, 0.48]
+    SparkStepper: [0.23, 0.50]
     NavProgressBar: [0.22, 0.28]
     NzTreeIndent: [0.22, 0.51]
     SegmentedGaugeSegmentUIView: [0.22, 0.71]
@@ -88,7 +88,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both can be disabled and be hidden. | Only SparkStepper can appear only sometimes, and has a button that can be pressed. Not found in this one: what it is for. |
+| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both can be disabled and be hidden. | Only SparkStepper can appear only sometimes, and has a button that can be pressed. Not found in this one: what it is for. |
 | [NavProgressBar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-navprogressbar.md) | ng-zorro-antd | Angular | 57.4 | Both can be hidden. | Only this one can be disabled. Not found in this one: what it is for. Not found in NavProgressBar: what it is for and what it is made of. |
 | [NzTreeIndent](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztreeindent.md) | ng-zorro-antd | Angular | 71.1 | Both can be hidden. | Only this one can be disabled. Not found in this one: what it is for. Not found in NzTreeIndent: what it is for and what it is made of. |
 | [SegmentedGaugeSegmentUIView](spark-segmentedgaugesegmentuiview.md) | Spark | UIKit | 82.9 | Both can be hidden. | Only this one can be disabled. Not found in this one: what it is for. Not found in SegmentedGaugeSegmentUIView: what it is for and what it is made of. |

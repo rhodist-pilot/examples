@@ -18,14 +18,13 @@ findings:
   - null tolerance
   - style overrides
   - text overflow handling
-  - translatable text
   - usage examples
 very similar components:
   - LabelledSlider
   - SparkSlider
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SliderConfigurationItemView
@@ -53,7 +52,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -128,3 +126,7 @@ The most similar is LabelledSlider. Further right is more similar; higher scores
 | [RangeSlider · spark](../rhodist-pilot-spark-android/spark-rangeslider.md) | spark | Jetpack Compose | 87.3 | Both are sliders. Both have a slider that can move in steps, change a value, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has text. Only RangeSlider · spark has a slider that can show content and be disabled, and has room for content in a slider. |
 | [Slider · spark](../rhodist-pilot-spark-android/spark-slider.md) | spark | Jetpack Compose | 84.5 | Both are sliders. Both have a slider that can move in steps, change a value, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has text. Only Slider · spark has a slider that can show content and be disabled, and has room for content in a slider. |
 | [SparkRangeSlider](../rhodist-pilot-spark-android/spark-sparkrangeslider.md) | spark | Jetpack Compose | 81.0 | Both are sliders. Both have a slider that can move in steps, change a value, keep a value within limits and hold a value. | Only this one can appear only sometimes, and has text. Only SparkRangeSlider has a slider that can show content and be disabled, and has room for content in a slider. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

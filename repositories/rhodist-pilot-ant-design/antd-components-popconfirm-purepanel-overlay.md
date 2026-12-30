@@ -5,7 +5,7 @@ source: components/popconfirm/PurePanel.tsx
 framework: React
 written or installed: written
 owner: none
-score: 76.9
+score: 78.5
 findings:
   - accessibility tests
   - component description
@@ -18,13 +18,12 @@ findings:
   - input documentation
   - input naming
   - null tolerance
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Overlay
@@ -39,7 +38,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Overlay
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["Overlay"]{1.0000, 1.0000, 0.5190, 0.2143, 0.6769, 0.5000, 0.9167, 1.0000, 0.6000, 0.6429, 1.0000, 1.0000, 1.0000}
+  curve c["Overlay"]{1.0000, 1.0000, 0.5190, 0.2143, 0.6769, 0.5000, 0.9167, 1.0000, 1.0000, 0.6429, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -67,10 +66,6 @@ radar-beta
 - **Input defaults.** Some optional inputs have no default, so it's unclear what happens when they're left out. Give each one a sensible default. _Effort: medium._
 - **Input count.** The component takes 16 inputs, which makes it hard to learn. Split it into smaller components, or group related inputs together. _Effort: large._
 - **Input naming.** Inputs that don't follow the organization's naming convention: close (event), okText (slot), cancelText (slot), icon (slot). Rename them to match. _Effort: large._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -101,14 +96,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Overlay: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button: [0.70, 0.63]
-    ActionButton · ant-design/x: [0.69, 0.50]
-    ActionButton · antd: [0.69, 0.54]
-    ClearButton: [0.69, 0.49]
-    ConfirmCancelBtn: [0.69, 0.28]
+    Button: [0.70, 0.60]
+    ActionButton · ant-design/x: [0.69, 0.48]
+    ActionButton · antd: [0.69, 0.51]
+    ClearButton: [0.69, 0.46]
+    ConfirmCancelBtn: [0.69, 0.26]
     ConfirmContent: [0.69, 0.40]
-    ConfirmOkBtn: [0.69, 0.28]
-    Footer: [0.69, 0.44]
+    ConfirmOkBtn: [0.69, 0.26]
+    Footer: [0.69, 0.41]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -120,7 +115,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ActionButton · antd](antd-actionbutton.md) | antd | React | 79.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
 | [ClearButton](../ant-design-x/ant-design-x-clearbutton.md) | @ant-design/x | React | 76.1 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
 | [ConfirmCancelBtn](antd-confirmcancelbtn.md) | antd | React | 63.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
-| [ConfirmContent](antd-confirmcontent.md) | antd | React | 71.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
+| [ConfirmContent](antd-confirmcontent.md) | antd | React | 72.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
 | [ConfirmOkBtn](antd-confirmokbtn.md) | antd | React | 63.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
 | [Footer](antd-footer.md) | antd | React | 73.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
 

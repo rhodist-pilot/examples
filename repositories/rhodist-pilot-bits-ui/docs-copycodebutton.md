@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CopyCodeButton
@@ -102,7 +102,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     CopyCodeButton: [0.93, 0.50] radius: 8, color: #1a7f37
     NzModalClose: [0.72, 0.74]
-    AddButton: [0.71, 0.59]
+    AddButton: [0.71, 0.65]
     SparkTextLink: [0.69, 0.77]
     Carousel.PageIndicator: [0.63, 0.77]
     RepeatableIconButton: [0.62, 0.64]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzModalClose](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmodalclose.md) | ng-zorro-antd | Angular | 81.6 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one can appear only sometimes. Only NzModalClose has text in a button. |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only AddButton has a button that can show content. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only AddButton has a button that can show content. |
 | [SparkTextLink](../rhodist-pilot-spark-ios/sparkcomponenttextlink-sparktextlink.md) | SparkComponentTextLink | SwiftUI | 83.1 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label and be pressed. | Only SparkTextLink can be hidden, and has text in a button. |
 | [Carousel.PageIndicator](../rhodist-pilot-spark-web/spark-ui-components-carousel-pageindicator.md) | @spark-ui/components | React | 83.1 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one can appear only sometimes. Only Carousel.PageIndicator has a button that can show content, and has room for content in a button. |
 | [RepeatableIconButton](../rhodist-pilot-spark-android/spark-repeatableiconbutton.md) | spark | Jetpack Compose | 75.8 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one can appear only sometimes. Only RepeatableIconButton has a button that can be disabled. |

@@ -35,7 +35,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzSlider
@@ -131,7 +131,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NzSlider: [0.93, 0.50] radius: 8, color: #1a7f37
     SliderThumb: [0.34, 0.58]
-    Command: [0.26, 0.69]
+    Command: [0.26, 0.74]
     Countdown: [0.25, 0.68]
     NzMessage: [0.25, 0.69]
     NzMessageContainer: [0.25, 0.58]
@@ -145,7 +145,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus and appear only sometimes, and have text that can show content. | Only this one can react to hover. Not found in either: what it is for. |
-| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 73.1 | Both can respond to keys, take focus and appear only sometimes, and have text that can show content. | Only this one can react to hover. Only Command has an application that can show content. Not found in this one: what it is for. |
+| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 76.2 | Both can respond to keys, take focus and appear only sometimes, and have text that can show content. | Only this one can react to hover. Only Command has an application that can show content. Not found in this one: what it is for. |
 | [Countdown](../rhodist-pilot-ant-design/antd-countdown.md) | antd | React | 72.2 | Both can react to hover and appear only sometimes, and have text that can show content. | Only this one can respond to keys and take focus. Not found in either: what it is for. |
 | [NzMessage](ng-zorro-antd-nzmessage.md) | ng-zorro-antd | Angular | 73.0 | Both can react to hover and appear only sometimes, and have text that can show content. | Only this one can respond to keys and take focus. Not found in either: what it is for. |
 | [NzMessageContainer](ng-zorro-antd-nzmessagecontainer.md) | ng-zorro-antd | Angular | 66.5 | Both can react to hover and appear only sometimes, and have text that can show content. | Only this one can respond to keys and take focus. Not found in either: what it is for. |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SsrIdsTest
@@ -109,7 +109,7 @@ quadrantChart
     PurePanel: [0.29, 0.54]
     NavigationMenuLink: [0.28, 0.60]
     NavigationMenuTrigger: [0.28, 0.59]
-    FloatButtonGroup: [0.27, 0.61]
+    FloatButtonGroup: [0.27, 0.66]
     Breadcrumb: [0.26, 0.73]
     WaBreadcrumb: [0.25, 0.61]
     WaStepper: [0.25, 0.66]
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [PurePanel](../rhodist-pilot-ant-design/antd-components-float-button-purepanel-purepanel.md) | antd | React | 68.4 | Both have a link that can take focus, be pressed, show content and go somewhere. | Only this one has a link that can react to focus, respond to keys and mark the current item. Only PurePanel has a link that can be disabled, has text that can carry a label, and has text in a link. Not found in PurePanel: what it is for. |
 | [NavigationMenuLink](bits-ui-navigationmenulink.md) | bits-ui | Svelte | 72.0 | Both have a link that can react to focus, respond to keys, react to hover and mark the current item. | This one is a navigation and NavigationMenuLink is a link. Only this one has a navigation that can carry a label, has a button that can react to hover, and has text that can control another part. |
 | [NavigationMenuTrigger](bits-ui-navigationmenutrigger.md) | bits-ui | Svelte | 71.3 | Both have a button that can react to hover, control another part and open and close, and have text that can control another part. | This one is a navigation and NavigationMenuTrigger is a button. Only this one has a link that can react to focus, respond to keys and react to hover. |
-| [FloatButtonGroup](../rhodist-pilot-ant-design/antd-floatbuttongroup.md) | antd | React | 73.0 | Both have a link that can take focus, be pressed, show content and go somewhere. | Only this one has a link that can react to focus, respond to keys and mark the current item. Only FloatButtonGroup has a link that can be disabled, has text that can carry a label, and has text in a link. Not found in FloatButtonGroup: what it is for. |
+| [FloatButtonGroup](../rhodist-pilot-ant-design/antd-floatbuttongroup.md) | antd | React | 76.0 | Both have a link that can take focus, be pressed, show content and go somewhere. | Only this one has a link that can react to focus, respond to keys and mark the current item. Only FloatButtonGroup has a link that can be disabled, has text that can carry a label, and has text in a link. Not found in FloatButtonGroup: what it is for. |
 | [Breadcrumb](../rhodist-pilot-ant-design/antd-breadcrumb.md) | antd | React | 79.8 | Both are navigations. Both have a list that can show content, have a list item that can show content, have text that can show content, and have room for content in a list. | Only this one has a link that can react to focus, respond to keys and react to hover. Only Breadcrumb has a list in a navigation, text in a list item and a list item in a list. |
 | [WaBreadcrumb](../rhodist-pilot-webawesome/awesome-me-webawesome-wabreadcrumb.md) | @awesome.me/webawesome | Lit | 73.0 | Both are navigations. Both have a navigation that can carry a label and show content, have text that can show content, and have room for content in a navigation. | Only this one has a link that can react to focus, respond to keys and react to hover. Only WaBreadcrumb has text that can be hidden. |
 | [WaStepper](../rhodist-pilot-webawesome/awesome-me-webawesome-wastepper.md) | @awesome.me/webawesome | Lit | 75.9 | Both are navigations. Both can be pressed, have a navigation that can carry a label, have a list that can show content, and have text that can show content. | Only this one has a link that can react to focus, respond to keys and react to hover. Only WaStepper has a navigation that can be pressed, and has a group that can be pressed and carry a label. |

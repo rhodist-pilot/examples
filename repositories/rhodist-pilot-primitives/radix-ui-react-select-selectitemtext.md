@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.4.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SelectItemText
@@ -109,7 +109,7 @@ quadrantChart
     SelectItemText: [0.93, 0.50] radius: 8, color: #1a7f37
     Title: [0.39, 0.61]
     Composite: [0.34, 0.78]
-    Field: [0.34, 0.59]
+    Field: [0.34, 0.66]
     FloatingOverlay: [0.34, 0.88]
     FormFieldsProvider: [0.34, 0.44]
     NavigationMenuSub: [0.34, 0.60]
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Title](../compose-material3/material3-title.md) | material3 | Jetpack Compose | 74.3 | Both can appear elsewhere on the page, and have text. | Only this one has text that can show content. Not found in this one: what it is for. |
 | [Composite](../floating-ui-floating-ui/floating-ui-react-composite.md) | @floating-ui/react | React | 84.0 | Both can appear elsewhere on the page and show content. | Only this one has text that can show content. Not found in this one: what it is for. Not found in Composite: what it is for and what it is made of. |
-| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 73.2 | Both can appear elsewhere on the page and show content. | Only this one has text that can show content. Not found in this one: what it is for. Not found in Field: what it is for and what it is made of. |
+| [Field](../rhodist-pilot-headlessui/headlessui-react-field.md) | @headlessui/react | React | 76.8 | Both can appear elsewhere on the page and show content. | Only this one has text that can show content. Not found in this one: what it is for. Not found in Field: what it is for and what it is made of. |
 | [FloatingOverlay](../floating-ui-floating-ui/floating-ui-react-floatingoverlay.md) | @floating-ui/react | React | 90.4 | Both can appear elsewhere on the page and show content. | Only this one has text that can show content. Not found in this one: what it is for. Not found in FloatingOverlay: what it is for and what it is made of. |
 | [FormFieldsProvider](../rhodist-pilot-headlessui/headlessui-react-formfieldsprovider.md) | @headlessui/react | React | 63.8 | Both can appear elsewhere on the page and show content. | Only this one has text that can show content. Not found in this one: what it is for. Not found in FormFieldsProvider: what it is for and what it is made of. |
 | [NavigationMenuSub](radix-ui-react-navigation-menu-navigationmenusub.md) | @radix-ui/react-navigation-menu | React | 73.3 | Both can appear elsewhere on the page and show content. | Only this one has text that can show content. Not found in this one: what it is for. Not found in NavigationMenuSub: what it is for and what it is made of. |

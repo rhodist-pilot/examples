@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.6.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SliderThumbTrigger
@@ -98,7 +98,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SliderThumbTrigger: [0.93, 0.50] radius: 8, color: #1a7f37
     Slider · naive-ui: [0.54, 0.26]
-    WaSlider: [0.44, 0.47]
+    WaSlider: [0.44, 0.49]
     SliderConfigurationItemView: [0.42, 0.53]
     WaRating: [0.41, 0.51]
     LabelledSlider: [0.41, 0.36]
@@ -112,7 +112,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Slider · naive-ui](../rhodist-pilot-naive-ui/naive-ui-slider.md) | naive-ui | Vue | 58.0 | Both are sliders. Both have a slider that can react to focus, run in a set direction, take focus and show content. | Only this one has a slider that can carry a label and change a value. Only Slider · naive-ui can appear elsewhere on the page, and has a slider that can react to hover and be disabled. |
-| [WaSlider](../rhodist-pilot-webawesome/awesome-me-webawesome-waslider.md) | @awesome.me/webawesome | Lit | 70.9 | Both are sliders. Both have a slider that can react to focus, run in a set direction, carry a label and take focus. | Only this one has a slider that can show content and change a value, and has a slider in text. Only WaSlider has a slider that can carry a description, be read-only and describe its value in words. |
+| [WaSlider](../rhodist-pilot-webawesome/awesome-me-webawesome-waslider.md) | @awesome.me/webawesome | Lit | 72.0 | Both are sliders. Both have a slider that can react to focus, run in a set direction, carry a label and take focus. | Only this one has a slider that can show content and change a value, and has a slider in text. Only WaSlider has a slider that can carry a description, be read-only and describe its value in words. |
 | [SliderConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-sliderconfigurationitemview.md) | SparkDemo | SwiftUI | 74.1 | Both are sliders. Both have a slider that can change a value, keep a value within limits and hold a value. | Only this one has a slider that can react to focus, run in a set direction and carry a label. Only SliderConfigurationItemView can appear only sometimes, and has a slider that can move in steps. |
 | [WaRating](../rhodist-pilot-webawesome/awesome-me-webawesome-warating.md) | @awesome.me/webawesome | Lit | 73.4 | Both are sliders. Both have a slider that can carry a label, take focus, change a value and keep a value within limits. | Only this one has a slider that can react to focus, run in a set direction and show content. Only WaRating has a slider that can be pressed, be read-only and react to hover. |
 | [LabelledSlider](../rhodist-pilot-spark-android/spark-catalog-labelledslider.md) | spark-catalog | Jetpack Compose | 64.1 | Both are sliders. Both have a slider that can change a value, keep a value within limits and hold a value. | Only this one has a slider that can react to focus, run in a set direction and carry a label. Only LabelledSlider has a slider that can move in steps, and has text that can show content. |

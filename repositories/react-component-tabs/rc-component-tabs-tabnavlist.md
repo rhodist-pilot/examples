@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TabNavList
@@ -111,7 +111,7 @@ quadrantChart
     TabList · headlessui/vue: [0.39, 0.75]
     TabList · acme/react: [0.38, 0.39]
     CarouselDots: [0.36, 0.45]
-    PaginationPage: [0.28, 0.49]
+    PaginationPage: [0.28, 0.54]
     Notification: [0.27, 0.64]
     PurePanel: [0.27, 0.49]
 ```
@@ -125,7 +125,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [TabList · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tablist.md) | @headlessui/vue | Vue | 83.6 | Both are tab lists. Both can show content, and have a tab list that can run in a set direction. | Only this one has a tab list that can respond to keys, and has a button that can carry a label and show content. Only TabList · @headlessui/vue has a tab list that can show content. |
 | [TabList · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tablist.md) | @acme/react | React | 62.1 | Both are tab lists. Both can carry a label and show content, and have a tab list that can respond to keys. | Only this one has a tab list that can run in a set direction, and has a button that can carry a label and show content. Only TabList · @acme/react has a tab list that can carry a label and show content. |
 | [CarouselDots](../rhodist-pilot-naive-ui/naive-ui-carouseldots.md) | naive-ui | Vue | 65.4 | Both are tab lists. Both can respond to keys, have a button that can be pressed, and have a button in a tab list and a tab list. | Only this one has a tab list that can respond to keys and run in a set direction, and has a button that can carry a label. Only CarouselDots has a button that can be selected, react to hover and respond to keys. |
-| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both can respond to keys, and have a button that can carry a label, show content and be pressed. | This one is a tab list and PaginationPage is a button. Only this one has a tab list that can run in a set direction, and has a button in a tab list. Only PaginationPage has room for content in a button and room for content. |
+| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 70.8 | Both can respond to keys, and have a button that can carry a label, show content and be pressed. | This one is a tab list and PaginationPage is a button. Only this one has a tab list that can run in a set direction, and has a button in a tab list. Only PaginationPage has room for content in a button and room for content. |
 | [Notification](../react-component-notification/rc-component-notification-notification.md) | @rc-component/notification | React | 76.7 | Both can appear only sometimes, and have a button that can carry a label, show content and be pressed. | Only this one has a tab list that can respond to keys and run in a set direction. Only Notification can react to hover. Not found in Notification: what it is for. |
 | [PurePanel](../rhodist-pilot-ant-design/antd-components-message-purepanel-purepanel.md) | antd | React | 67.9 | Both can appear only sometimes, and have a button that can carry a label, show content and be pressed. | Only this one has a tab list that can respond to keys and run in a set direction. Only PurePanel can react to hover. Not found in PurePanel: what it is for. |
 

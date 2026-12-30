@@ -5,7 +5,7 @@ source: components/upload/UploadList/ListItem.tsx
 framework: React
 written or installed: written
 owner: none
-score: 65.58
+score: 65.94
 findings:
   - component description
   - edge case coverage
@@ -22,7 +22,6 @@ findings:
   - simple functions
   - small files
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
   - validated urls
@@ -30,7 +29,7 @@ very similar components:
   - UploadList
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ListItem
@@ -45,7 +44,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ListItem
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["ListItem"]{0.9625, 1.0000, 0.6000, 0.2143, 0.0000, 0.5000, 0.6628, 1.0000, 0.7111, 0.3750, 1.0000, 1.0000, 0.8696}
+  curve c["ListItem"]{0.9625, 1.0000, 0.6000, 0.2143, 0.0000, 0.5000, 0.6628, 1.0000, 0.8000, 0.3750, 1.0000, 1.0000, 0.8696}
   max 1
   min 0
   showLegend false
@@ -95,7 +94,6 @@ radar-beta
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Security
 
@@ -129,14 +127,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ListItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    UploadList: [0.76, 0.35]
+    UploadList: [0.76, 0.34]
     SilentUploader: [0.62, 0.61]
     Upload: [0.62, 0.78]
-    Upload.Dragger: [0.62, 0.69]
-    NzUploadList: [0.44, 0.62]
+    Upload.Dragger: [0.62, 0.68]
+    NzUploadList: [0.44, 0.61]
     NzUpload: [0.43, 0.45]
     NzAnchorLink: [0.40, 0.66]
-    NzCodeBox: [0.37, 0.42]
+    NzCodeBox: [0.37, 0.41]
 ```
 
 The most similar is UploadList. Further right is more similar; higher scores more than this component.

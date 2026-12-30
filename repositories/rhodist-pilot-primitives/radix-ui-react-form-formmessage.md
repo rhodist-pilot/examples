@@ -5,7 +5,7 @@ source: packages/react/form/src/form.tsx
 framework: React
 written or installed: written
 owner: none
-score: 71.73
+score: 73.31
 findings:
   - component description
   - composed content
@@ -20,14 +20,13 @@ findings:
   - simple functions
   - small files
   - state coverage
-  - translatable text
   - usage examples
   - usage guidance
   - visual regression baseline
 very similar components: none
 component version: 0.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FormMessage
@@ -42,7 +41,7 @@ rhodist version: source-104857db1256
 radar-beta
   title FormMessage
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["FormMessage"]{1.0000, 0.8000, 0.0714, 0.7000, 0.7857, 0.7550, 1.0000, 0.6667, 0.2500, 0.7500, 1.0000}
+  curve c["FormMessage"]{1.0000, 0.8000, 0.0714, 0.7000, 0.7857, 0.7550, 1.0000, 1.0000, 0.2500, 0.7500, 1.0000}
   max 1
   min 0
   showLegend false
@@ -65,10 +64,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 - **Error containment.** If something fails inside this component, it could break what's around it too. Catch the error and show a fallback. _Effort: medium._
 - **Loading state.** The component doesn't show that content is loading. Show a loading state while people wait. _Effort: medium._
 - **Optional inputs left out.** The component uses 2 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -115,14 +110,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FormMessage: [0.93, 0.50] radius: 8, color: #1a7f37
-    AccordionDemo: [0.55, 0.21]
-    AvatarFallback: [0.55, 0.51]
-    BackgroundColorPreview: [0.55, 0.13]
-    BitsConfigDirectionTest: [0.55, 0.48]
-    Cell · rc-component/table: [0.55, 0.44]
-    Cell · antd: [0.55, 0.55]
-    CheckboxIndicator: [0.55, 0.72]
-    Combobox: [0.55, 0.27]
+    AccordionDemo: [0.55, 0.18]
+    AvatarFallback: [0.55, 0.49]
+    BackgroundColorPreview: [0.55, 0.10]
+    BitsConfigDirectionTest: [0.55, 0.45]
+    Cell · rc-component/table: [0.55, 0.41]
+    Cell · antd: [0.55, 0.53]
+    CheckboxIndicator: [0.55, 0.69]
+    Combobox: [0.55, 0.24]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

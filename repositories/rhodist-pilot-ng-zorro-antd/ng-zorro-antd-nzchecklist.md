@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzCheckList
@@ -108,7 +108,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzCheckList: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzCheckListContent: [0.56, 0.51]
+    NzCheckListContent: [0.56, 0.52]
     NzTableFilter: [0.42, 0.48]
     NzThAddOn: [0.39, 0.35]
     NzTableSelection: [0.34, 0.47]
@@ -122,7 +122,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.0 | Both have text that can change a value and hold a value, have a heading that can show content, and have a button that can show content. | Not found in either: what it is for. |
+| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.2 | Both have text that can change a value and hold a value, have a heading that can show content, and have a button that can show content. | Not found in either: what it is for. |
 | [NzTableFilter](ng-zorro-antd-nztablefilter.md) | ng-zorro-antd | Angular | 69.2 | Both have text that can change a value and hold a value, and have a button that can show content and be pressed. | Only this one has an icon that can draw a picture. Only NzTableFilter can react to hover, has a button that can be disabled, and has text in a list item. Not found in either: what it is for. |
 | [NzThAddOn](ng-zorro-antd-nzthaddon.md) | ng-zorro-antd | Angular | 61.0 | Both have text that can change a value and hold a value, and have a button that can show content and be pressed. | Only this one has a heading, a button and text. Only NzThAddOn can react to hover, has a button that can be disabled, and has room for content in a column header. Not found in this one: what it is for. |
 | [NzTableSelection](ng-zorro-antd-nztableselection.md) | ng-zorro-antd | Angular | 68.3 | Both can be pressed and appear only sometimes, and have text that can change a value and hold a value. | Only this one has a button that can be pressed, and has an icon that can draw a picture. Only NzTableSelection can react to hover, has text that can carry a label, and has a list item in a list. Not found in either: what it is for. |

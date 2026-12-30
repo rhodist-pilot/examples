@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.2.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Chip
@@ -78,7 +78,7 @@ quadrantChart
     Chip · fixture/feature-npm-peers: [0.93, 0.50] radius: 8, color: #1a7f37
     Chip · fixture/feature-vue-indirection: [0.65, 0.63]
     Tag: [0.65, 0.43]
-    PaginationPage: [0.46, 0.29]
+    PaginationPage: [0.46, 0.34]
     ColorPicker: [0.44, 0.52]
     ColorTrigger: [0.43, 0.21]
     SelectDemoCustomValue: [0.43, 0.15]
@@ -92,7 +92,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Chip · @fixture/feature-vue-indirection](fixture-feature-vue-indirection-chip.md) | @fixture/feature-vue-indirection | Vue | 88.2 | Both are text. Both have a button that can carry a label and be pressed, have text that can show content, and have a button in text. | Only this one has a button that can respond to keys. |
 | [Tag](fixture-feature-unshipped-demo-tag.md) | @fixture/feature-unshipped-demo | React | 76.5 | Both are text. Both have a button that can carry a label and be pressed, have text that can show content, and have a button in text. | Only this one has a button that can respond to keys. |
-| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both can appear only sometimes, and have a button that can respond to keys, carry a label and be pressed. | This one is text and PaginationPage is a button. Only this one has a button in text and room for content in text. Only PaginationPage has room for content in a button and room for content. |
+| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 70.8 | Both can appear only sometimes, and have a button that can respond to keys, carry a label and be pressed. | This one is text and PaginationPage is a button. Only this one has a button in text and room for content in text. Only PaginationPage has room for content in a button and room for content. |
 | [ColorPicker](../rhodist-pilot-ant-design/antd-colorpicker.md) | antd | React | 81.6 | Both have a button that can respond to keys, carry a label and be pressed, and have text that can show content. | Only this one has a button in text. Only ColorPicker has a button that can take focus and be disabled. Not found in ColorPicker: what it is for. |
 | [ColorTrigger](../rhodist-pilot-ant-design/antd-colortrigger.md) | antd | React | 63.1 | Both have a button that can respond to keys, carry a label and be pressed, and have text that can show content. | Only this one has a button in text and room for content in text. Only ColorTrigger has a button that can take focus and be disabled. Not found in ColorTrigger: what it is for. |
 | [SelectDemoCustomValue](../rhodist-pilot-bits-ui/docs-selectdemocustomvalue.md) | docs | Svelte | 59.5 | Both have a button that can respond to keys, carry a label and be pressed, and have text that can show content. | Only this one has a button in text and room for content in text. Only SelectDemoCustomValue has a button that can take focus and be disabled. Not found in SelectDemoCustomValue: what it is for. |

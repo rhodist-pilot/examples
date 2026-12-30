@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComponentsView
@@ -119,11 +119,11 @@ quadrantChart
     OtherView: [0.72, 0.54]
     TypographyView: [0.50, 0.65]
     FileUploadComponentsView: [0.47, 0.61]
-    ThemeView: [0.46, 0.55]
+    ThemeView: [0.46, 0.61]
     MainView: [0.40, 0.73]
-    IconographyView: [0.24, 0.62]
+    IconographyView: [0.24, 0.65]
     SsrIdsTest: [0.22, 0.46]
-    ColorView: [0.22, 0.57]
+    ColorView: [0.22, 0.63]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -133,8 +133,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [OtherView](sparkdemo-otherview.md) | SparkDemo | SwiftUI | 70.9 | Both are navigations. Both have a list that can go somewhere, have a link that can hold a value and go somewhere, and have a region in a list. | Only this one has an image that can show an image or media, and has a link in a region and an image in a link. Only OtherView has a link in a list. |
 | [TypographyView](sparkdemo-typographyview.md) | SparkDemo | SwiftUI | 77.7 | Both have a list that can go somewhere, have a link that can hold a value and go somewhere, and have a region in a list. | This one is a navigation and TypographyView is a list. Only this one has an image that can show an image or media, and has a link in a region and an image in a link. Only TypographyView has a link in a list and text in a list. |
 | [FileUploadComponentsView](sparkdemo-fileuploadcomponentsview.md) | SparkDemo | SwiftUI | 74.8 | Both can appear only sometimes, have a list that can go somewhere, and have a link that can hold a value and go somewhere. | This one is a navigation and FileUploadComponentsView is a list. Only this one has an image that can show an image or media, and has a region in a list and a link in a region. Only FileUploadComponentsView has a link in a list. |
-| [ThemeView](sparkdemo-themeview.md) | SparkDemo | SwiftUI | 71.8 | Both have a list that can go somewhere, and have a link that can hold a value and go somewhere. | This one is a navigation and ThemeView is a list. Only this one has an image that can show an image or media, and has a region in a list and a link in a region. Only ThemeView has a link in a list. |
+| [ThemeView](sparkdemo-themeview.md) | SparkDemo | SwiftUI | 74.8 | Both have a list that can go somewhere, and have a link that can hold a value and go somewhere. | This one is a navigation and ThemeView is a list. Only this one has an image that can show an image or media, and has a region in a list and a link in a region. Only ThemeView has a link in a list. |
 | [MainView](sparkdemo-mainview.md) | SparkDemo | SwiftUI | 82.1 | Both have a list that can go somewhere, have a link that can hold a value and go somewhere, and have an image that can show an image or media. | This one is a navigation and MainView is a tab list. Only MainView can appear elsewhere on the page, has a navigation that can open a popup, and has text that can set how many lines it shows. |
-| [IconographyView](sparkdemo-iconographyview.md) | SparkDemo | SwiftUI | 75.6 | Both are navigations. Both can show an image or media and appear only sometimes, and have a navigation and a list. | Only this one has a list that can go somewhere, and has a link that can hold a value and go somewhere. Only IconographyView can appear elsewhere on the page, has a navigation that can open a popup, and has text that can set how many lines it shows. |
+| [IconographyView](sparkdemo-iconographyview.md) | SparkDemo | SwiftUI | 77.4 | Both are navigations. Both can show an image or media and appear only sometimes, and have a navigation and a list. | Only this one has a list that can go somewhere, and has a link that can hold a value and go somewhere. Only IconographyView can appear elsewhere on the page, has a navigation that can open a popup, and has text that can set how many lines it shows. |
 | [SsrIdsTest](../rhodist-pilot-bits-ui/bits-ui-ssridstest.md) | bits-ui | Svelte | 66.2 | Both are navigations. Both can hold a value and appear only sometimes, have a link that can go somewhere, and have a navigation. | Only this one has a list that can go somewhere, has a link that can hold a value, and has an image that can show an image or media. Only SsrIdsTest has a link that can react to focus, respond to keys and react to hover. |
-| [ColorView](sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both have a link that can go somewhere, and have a region in a list, a list in a region and text in a region. | This one is a navigation and ColorView is a list. Only this one has a list that can go somewhere, has a link that can hold a value, and has an image that can show an image or media. Only ColorView has a list in a link, a link in a list and text in a list. |
+| [ColorView](sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both have a link that can go somewhere, and have a region in a list, a list in a region and text in a region. | This one is a navigation and ColorView is a list. Only this one has a list that can go somewhere, has a link that can hold a value, and has an image that can show an image or media. Only ColorView has a list in a link, a link in a list and text in a list. |

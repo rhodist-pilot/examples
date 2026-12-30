@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzInputOtp
@@ -116,7 +116,7 @@ quadrantChart
     NumberFieldInput: [0.51, 0.66]
     Stepper.Input: [0.51, 0.59]
     PasswordToggleFieldInput: [0.50, 0.58]
-    TextField: [0.50, 0.66]
+    TextField: [0.50, 0.69]
     FieldControl: [0.50, 0.73]
     Input: [0.50, 0.66]
 ```
@@ -130,6 +130,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NumberFieldInput](../mui-base-ui/base-ui-react-numberfieldinput.md) | @base-ui/react | React | 79.4 | Both are text fields. Both have a text field that can react to pasting, respond to keys, react to focus and change a value. | Only this one has a text field that can limit its length. Only NumberFieldInput has a text field that can carry a label, be required and be marked invalid. |
 | [Stepper.Input](../rhodist-pilot-spark-web/spark-ui-components-stepper-input.md) | @spark-ui/components | React | 75.3 | Both are text fields. Both have a text field that can react to pasting, respond to keys, react to focus and change a value. | Only this one has a text field that can limit its length. Only Stepper.Input has a text field that can carry a label, be required and be marked invalid. |
 | [PasswordToggleFieldInput](../rhodist-pilot-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldinput.md) | @radix-ui/react-password-toggle-field | React | 74.9 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, limit its length and respond to keys. Only PasswordToggleFieldInput has a text field that can suggest entries. |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, limit its length and respond to keys. Only TextField has a text field that can ask for a kind of keyboard. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, limit its length and respond to keys. Only TextField has a text field that can ask for a kind of keyboard. |
 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) | @base-ui/react | React | 84.0 | Both are text fields. Both have a text field that can respond to keys, react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting and limit its length. Only FieldControl has a text field that can carry a label, work in a form and take focus when shown. |
 | [Input](../mui-base-ui/base-ui-react-input.md) | @base-ui/react | React | 79.8 | Both are text fields. Both have a text field that can respond to keys, react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting and limit its length. Only Input has a text field that can carry a label, work in a form and take focus when shown. |

@@ -5,7 +5,7 @@ source: src/Avatar/Avatar.tsx
 framework: React
 written or installed: written
 owner: none
-score: 53.65
+score: 54.36
 findings:
   - border tokens
   - component description
@@ -22,7 +22,6 @@ findings:
   - text overflow handling
   - theme compatibility
   - token resolution safety
-  - translatable text
   - typography tokens
   - usage examples
   - usage guidance
@@ -30,7 +29,7 @@ findings:
 very similar components: none
 component version: 2.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Avatar
@@ -45,7 +44,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Avatar
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["Avatar"]{0.0000, 0.6799, 0.7000, 0.2619, 0.0000, 1.0000, 1.0000, 1.0000, 0.0833, 1.0000, 0.3750, 0.8696}
+  curve c["Avatar"]{0.0000, 0.6799, 0.7000, 0.2619, 0.0000, 1.0000, 1.0000, 1.0000, 0.2500, 1.0000, 0.3750, 0.8696}
   max 1
   min 0
   showLegend false
@@ -66,7 +65,6 @@ Does not apply to this component: Versioning & Stability.
 
 #### Internationalization
 
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 - **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
 
 #### Documentation
@@ -107,14 +105,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Avatar · acme/react: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar · naive-ui: [0.53, 0.62]
-    RatingStarsUIStackView: [0.49, 0.83]
-    Avatar · antd: [0.49, 0.93]
-    ButtonUIImageView: [0.43, 0.92]
-    IconUIView: [0.43, 0.77]
+    Avatar · naive-ui: [0.53, 0.60]
+    RatingStarsUIStackView: [0.49, 0.81]
+    Avatar · antd: [0.49, 0.92]
+    ButtonUIImageView: [0.43, 0.91]
+    IconUIView: [0.43, 0.76]
     RatingStarUIView: [0.43, 0.97]
     SparkUIIcon: [0.43, 0.97]
-    UIControlStateImageView: [0.43, 0.90]
+    UIControlStateImageView: [0.43, 0.88]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -129,3 +127,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RatingStarUIView](../rhodist-pilot-spark-ios/spark-ratingstaruiview.md) | Spark | UIKit | 84.7 | Both have an image that can show an image or media. | Only this one can appear only sometimes, and has text that can show content. Not found in RatingStarUIView: what it is for and what it is made of. |
 | [SparkUIIcon](../rhodist-pilot-spark-ios/spark-sparkuiicon.md) | Spark | UIKit | 85.2 | Both have an image that can show an image or media. | Only this one can appear only sometimes, and has text that can show content. Not found in SparkUIIcon: what it is for and what it is made of. |
 | [UIControlStateImageView](../rhodist-pilot-spark-ios/spark-uicontrolstateimageview.md) | Spark | UIKit | 77.4 | Both have an image that can show an image or media. | Only this one can appear only sometimes, and has text that can show content. Not found in UIControlStateImageView: what it is for and what it is made of. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

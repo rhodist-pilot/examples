@@ -20,7 +20,7 @@ very similar components:
   - TabsTrigger
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Tab
@@ -92,7 +92,7 @@ quadrantChart
     TabsTrigger · bits-ui: [0.75, 0.28]
     Tab · acme/react: [0.67, 0.12]
     TabsTab: [0.58, 0.48]
-    Tabs.Trigger: [0.58, 0.48]
+    Tabs.Trigger: [0.58, 0.50]
     TabsTrigger · radix-ui/react-tabs: [0.54, 0.41]
     Tab · spark: [0.53, 0.57]
     WaTab: [0.52, 0.35]
@@ -106,7 +106,7 @@ The most similar is TabsTrigger · bits-ui. Further right is more similar; highe
 | [TabsTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabstrigger.md) | bits-ui | Svelte | 71.7 | Both are tabs. Both have a tab that can respond to keys, take focus, show content and control another part. | Only TabsTrigger · bits-ui can appear only sometimes, has a tab that can react to focus, and has room for content in a tab. |
 | [Tab · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tab.md) | @acme/react | React | 62.0 | Both are tabs. Both have a tab that can take focus, show content, control another part and be pressed. | Only this one has a tab that can respond to keys and be disabled. Only Tab · @acme/react has room for content in a tab. |
 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) | @base-ui/react | React | 83.7 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can respond to keys, take focus and be disabled. Only TabsTab has a tab that can react to focus. |
-| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 83.8 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can respond to keys, take focus and be disabled. Only Tabs.Trigger can appear only sometimes, and has a tab that can react to focus. |
+| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 85.2 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can respond to keys, take focus and be disabled. Only Tabs.Trigger can appear only sometimes, and has a tab that can react to focus. |
 | [TabsTrigger · @radix-ui/react-tabs](../rhodist-pilot-primitives/radix-ui-react-tabs-tabstrigger.md) | @radix-ui/react-tabs | React | 79.5 | Both are tabs. Both have a tab that can respond to keys, show content, control another part and be disabled. | Only this one has a tab that can take focus. Only TabsTrigger · @radix-ui/react-tabs has a tab that can react to focus, and has text that can react to focus and respond to keys. |
 | [Tab · spark](../rhodist-pilot-spark-android/spark-tab.md) | spark | Jetpack Compose | 89.1 | Both are tabs. Both have a tab that can be disabled, be pressed and be selected. | Only this one has a tab that can respond to keys, take focus and control another part. Only Tab · spark has room for content in a tab. |
 | [WaTab](../rhodist-pilot-webawesome/awesome-me-webawesome-watab.md) | @awesome.me/webawesome | Lit | 75.8 | Both are tabs. Both have a tab that can take focus, be disabled and be selected. | Only this one has a tab that can respond to keys, show content and control another part. Only WaTab has room for content in a tab. |

@@ -5,7 +5,7 @@ source: Modules/Components/TextLink/Sources/Core/View/Deprecated/TextLinkView.sw
 framework: SwiftUI
 written or installed: written
 owner: none
-score: 80.86
+score: 83.53
 findings:
   - accessibility tests
   - component description
@@ -15,12 +15,11 @@ findings:
   - input naming
   - interaction tests
   - semantic elements
-  - translatable text
   - usage examples
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TextLinkView
@@ -35,17 +34,13 @@ rhodist version: source-104857db1256
 radar-beta
   title TextLinkView
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["TextLinkView"]{0.9063, 1.0000, 0.7857, 0.5714, 0.3846, 1.0000, 1.0000, 1.0000, 0.3333, 1.0000, 0.7500, 1.0000, 1.0000}
+  curve c["TextLinkView"]{0.9063, 1.0000, 0.7857, 0.5714, 0.3846, 1.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.7500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -79,14 +74,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TextLinkView: [0.93, 0.50] radius: 8, color: #1a7f37
-    ColorTokenItem: [0.52, 0.06]
-    ChipView: [0.47, 0.36]
-    CheckboxUIView: [0.46, 0.44]
-    ClearButton: [0.46, 0.45]
-    ButtonNestedSlottable · repo/ssr-testing: [0.44, 0.06]
-    ButtonNestedSlottable · repo/ssr-testing: [0.44, 0.06]
-    SparkTextLink: [0.43, 0.54]
-    ButtonSlottable: [0.43, 0.13]
+    ColorTokenItem: [0.52, 0.03]
+    ChipView: [0.47, 0.31]
+    CheckboxUIView: [0.46, 0.39]
+    ClearButton: [0.46, 0.40]
+    ButtonNestedSlottable · repo/ssr-testing: [0.44, 0.03]
+    ButtonNestedSlottable · repo/ssr-testing: [0.44, 0.03]
+    SparkTextLink: [0.43, 0.49]
+    ButtonSlottable: [0.43, 0.09]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -101,3 +96,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ButtonNestedSlottable · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-buttonnestedslottable.md) | @repo/ssr-testing | React | 54.3 | Both are buttons. Both have a button that can be pressed, and have text in a button. | Only this one can appear only sometimes, and has text that can set how many lines it shows. Only ButtonNestedSlottable · @repo/ssr-testing has text that can show content. |
 | [SparkTextLink](sparkcomponenttextlink-sparktextlink.md) | SparkComponentTextLink | SwiftUI | 83.1 | Both are buttons. Both can appear only sometimes, have a button that can be pressed, and have text in a button. | Only this one has text that can set how many lines it shows. Only SparkTextLink can be hidden, and has a button that can carry a label. |
 | [ButtonSlottable](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-buttonslottable.md) | @repo/ssr-testing | React | 58.9 | Both are buttons. Both have a button that can be pressed, and have text in a button. | Only this one can appear only sometimes, and has text that can set how many lines it shows. Only ButtonSlottable can show content, and has room for content in a button. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

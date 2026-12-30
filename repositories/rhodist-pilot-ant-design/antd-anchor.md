@@ -5,7 +5,7 @@ source: components/anchor/Anchor.tsx
 framework: React
 written or installed: written
 owner: none
-score: 72.95
+score: 74.2
 findings:
   - accessibility tests
   - component description
@@ -22,11 +22,10 @@ findings:
   - simple functions
   - small files
   - ssr compatibility
-  - translatable text
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Anchor
@@ -41,7 +40,7 @@ rhodist version: source-104857db1256
 radar-beta
   title Anchor
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Anchor"]{1.0000, 0.6125, 0.7599, 0.6462, 0.5000, 0.7311, 1.0000, 0.5334, 0.1842, 0.6250, 1.0000, 1.0000}
+  curve c["Anchor"]{1.0000, 0.6125, 0.7599, 0.6462, 0.5000, 0.7311, 1.0000, 0.8000, 0.1842, 0.6250, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -63,11 +62,6 @@ Does not apply to this component: Accessibility.
 - **Bundle size.** The component's code is 89.0 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
 - **Dependency weight.** The component brings in 312.4 KB of code from outside its repository, mostly from @rc-component/trigger, @ant-design/cssinjs, @rc-component/util. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 - **Compressed bundle size.** The component's compressed code is 15.0 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
-
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### API Design
 
@@ -98,6 +92,10 @@ Does not apply to this component: Accessibility.
 - **Component description.** The component's description is too short to say what it's for. Describe what it does and when to use it. _Effort: small._
 - **Input documentation.** Undocumented inputs: prefixCls, className, rootClassName, style. Say what each one controls, which values it accepts and its default. _Effort: small._
 
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
+
 ### Impact
 
 ```mermaid
@@ -115,14 +113,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Anchor: [0.93, 0.50] radius: 8, color: #1a7f37
-    DateRangeFieldDemo: [0.52, 0.28]
-    DateRangePickerDemo: [0.52, 0.27]
-    Folder: [0.52, 0.36]
-    NzSplitter: [0.52, 0.47]
-    ScrollAreaCorner: [0.52, 0.79]
-    SelectArrow: [0.52, 0.69]
-    Skeleton.Line: [0.52, 0.53]
-    Splitter: [0.52, 0.66]
+    DateRangeFieldDemo: [0.52, 0.26]
+    DateRangePickerDemo: [0.52, 0.25]
+    Folder: [0.52, 0.33]
+    NzSplitter: [0.52, 0.45]
+    ScrollAreaCorner: [0.52, 0.77]
+    SelectArrow: [0.52, 0.67]
+    Skeleton.Line: [0.52, 0.51]
+    Splitter: [0.52, 0.64]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

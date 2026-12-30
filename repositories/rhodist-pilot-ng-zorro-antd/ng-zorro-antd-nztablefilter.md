@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTableFilter
@@ -131,7 +131,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzThAddOn](ng-zorro-antd-nzthaddon.md) | ng-zorro-antd | Angular | 61.0 | Both have text that can change a value and hold a value, have a list item that can be pressed, and have a button that can be disabled. | Only this one has text. Only NzThAddOn has a column header that can be pressed, and has room for content in a column header and text in a column header. Not found in this one: what it is for. |
 | [NzTableSelection](ng-zorro-antd-nztableselection.md) | ng-zorro-antd | Angular | 68.3 | Both can react to hover, have text that can change a value and hold a value, and have a list item that can be pressed. | Only this one has a button that can be disabled and be pressed, and has text in a list item. Only NzTableSelection has text that can carry a label. Not found in either: what it is for. |
 | [NzCheckList](ng-zorro-antd-nzchecklist.md) | ng-zorro-antd | Angular | 70.2 | Both have text that can change a value and hold a value, and have a button that can show content and be pressed. | Only this one can react to hover, has a button that can be disabled, and has text in a list item. Only NzCheckList has an icon that can draw a picture. Not found in either: what it is for. |
-| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.0 | Both have text that can change a value and hold a value, and have a button that can show content and be pressed. | Only this one can react to hover, has a button that can be disabled, and has text in a list item. Only NzCheckListContent has an icon that can draw a picture. Not found in either: what it is for. |
+| [NzCheckListContent](ng-zorro-antd-nzchecklistcontent.md) | ng-zorro-antd | Angular | 71.2 | Both have text that can change a value and hold a value, and have a button that can show content and be pressed. | Only this one can react to hover, has a button that can be disabled, and has text in a list item. Only NzCheckListContent has an icon that can draw a picture. Not found in either: what it is for. |
 | [NzThSelection](ng-zorro-antd-nzthselection.md) | ng-zorro-antd | Angular | 60.9 | Both can react to hover, have text that can change a value and hold a value, and have a list item that can be pressed. | Only this one has a button that can be disabled and be pressed, and has text in a list item. Only NzThSelection has text that can carry a label, and has room for content in a column header and text in a column header. Not found in this one: what it is for. |
 | [DateRangePopup](ng-zorro-antd-daterangepopup.md) | ng-zorro-antd | Angular | 74.3 | Both can react to hover, have a list item that can be pressed, and have a button that can be disabled and show content. | Only this one has text that can change a value and hold a value. Only DateRangePopup can take focus, and has a button that can carry a label. Not found in this one: what it is for. |
 | [InnerPopup](ng-zorro-antd-innerpopup.md) | ng-zorro-antd | Angular | 67.3 | Both can react to hover, have a list item that can be pressed, and have a button that can show content and be pressed. | Only this one has text that can change a value and hold a value, and has a button that can be disabled. Not found in either: what it is for. |

@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FilterDropdownList
@@ -88,7 +88,7 @@ quadrantChart
     FilterDropdownList: [0.93, 0.50] radius: 8, color: #1a7f37
     MenuFilterList: [0.24, 0.69]
     MenuItem: [0.24, 0.75]
-    RangeCalendarDay: [0.20, 0.39]
+    RangeCalendarDay: [0.20, 0.44]
     WaToastItem: [0.20, 0.57]
     HoverCardTrigger: [0.19, 0.52]
     NzRate: [0.19, 0.51]
@@ -102,7 +102,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [MenuFilterList](base-ui-react-menufilterlist.md) | @base-ui/react | React | 80.1 | Both can react to focus, react to hover, take focus and be pressed. | Not found in this one: what it is for. |
 | [MenuItem](../rhodist-pilot-headlessui/headlessui-vue-menuitem.md) | @headlessui/vue | Vue | 83.6 | Both can react to focus, react to hover, take focus and be pressed. | Only MenuItem has a menu item that can be disabled. Not found in this one: what it is for. |
-| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 62.2 | Both can react to focus, react to hover, take focus and be pressed. | Only RangeCalendarDay can appear only sometimes, and has a button that can carry a label and be disabled. Not found in this one: what it is for. |
+| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 64.8 | Both can react to focus, react to hover, take focus and be pressed. | Only RangeCalendarDay can appear only sometimes, and has a button that can carry a label and be disabled. Not found in this one: what it is for. |
 | [WaToastItem](../rhodist-pilot-webawesome/awesome-me-webawesome-watoastitem.md) | @awesome.me/webawesome | Lit | 72.6 | Both can react to focus, react to hover, be pressed and show content. | Only this one can take focus. Only WaToastItem has a button that can carry a label. Not found in either: what it is for. |
 | [HoverCardTrigger](../rhodist-pilot-primitives/radix-ui-react-hover-card-hovercardtrigger.md) | @radix-ui/react-hover-card | React | 69.8 | Both can react to focus, react to hover, be pressed and show content. | Only this one can take focus. Only HoverCardTrigger can appear only sometimes, and has a link that can go somewhere. Not found in this one: what it is for. |
 | [NzRate](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzrate.md) | ng-zorro-antd | Angular | 69.1 | Both can react to focus, react to hover and take focus. | Only this one can be pressed and show content. Only NzRate has a list that can respond to keys, and has a list item in a list. Not found in this one: what it is for. |

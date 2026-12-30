@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.3.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # DialogContent
@@ -117,7 +117,7 @@ quadrantChart
     DialogContent: [0.93, 0.50] radius: 8, color: #1a7f37
     AlertDialogContent: [0.32, 0.51]
     PopoverContent: [0.32, 0.49]
-    Command: [0.23, 0.42]
+    Command: [0.23, 0.47]
     SliderThumb: [0.23, 0.31]
     SelectContent: [0.20, 0.44]
     FocusScope: [0.20, 0.43]
@@ -131,7 +131,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AlertDialogContent](radix-ui-react-alert-dialog-alertdialogcontent.md) | @radix-ui/react-alert-dialog | React | 78.4 | Both can respond to keys, take focus and appear only sometimes, and have a dialog that can show content. | Not found in this one: what it is for. |
 | [PopoverContent](radix-ui-react-popover-popovercontent.md) | @radix-ui/react-popover | React | 77.3 | Both can respond to keys, take focus and appear only sometimes, and have a dialog that can show content. | Not found in either: what it is for. |
-| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 73.1 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one has a dialog that can show content. Only Command has room for content in an application, text in an application and room for content in text. Not found in this one: what it is for. |
+| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 76.2 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one has a dialog that can show content. Only Command has room for content in an application, text in an application and room for content in text. Not found in this one: what it is for. |
 | [SliderThumb](../rhodist-pilot-bits-ui/bits-ui-sliderthumb.md) | bits-ui | Svelte | 66.6 | Both can respond to keys, take focus, appear only sometimes and show content. | Only this one has a dialog that can show content. Only SliderThumb has room for content in text. Not found in either: what it is for. |
 | [SelectContent](radix-ui-react-select-selectcontent.md) | @radix-ui/react-select | React | 74.5 | Both can respond to keys, take focus, appear only sometimes and show content. | Only SelectContent can appear elsewhere on the page. Not found in this one: what it is for. |
 | [FocusScope](radix-ui-react-focus-scope-focusscope.md) | @radix-ui/react-focus-scope | React | 73.7 | Both can respond to keys, take focus and show content. | Only this one can appear only sometimes. Not found in either: what it is for. |

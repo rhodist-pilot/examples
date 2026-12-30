@@ -1,12 +1,12 @@
 # rhodist-pilot/acme-design-system
 
-[← all components](../../README.md) · 13 components the organization wrote, average score 66.5
+[← all components](../../README.md) · 13 components the organization wrote, average score 66.6
 
 | Component | Package | Score | Findings |
 | :--- | :--- | ---: | ---: |
 | [Switch](acme-react-switch.md) | `@acme/react` | 51.2 | 24 |
 | [Badge](acme-react-badge.md) | `@acme/react` | 51.8 | 16 |
-| [Avatar](acme-react-avatar.md) | `@acme/react` | 53.6 | 20 |
+| [Avatar](acme-react-avatar.md) | `@acme/react` | 54.4 | 19 |
 | [IconButton](acme-react-iconbutton.md) | `@acme/react` | 62.0 | 19 |
 | [Tab](acme-react-tab.md) | `@acme/react` | 62.0 | 18 |
 | [TabList](acme-react-tablist.md) | `@acme/react` | 62.1 | 17 |

@@ -5,7 +5,7 @@ source: scripts/site/doc/app/component-meta/component-meta.component.ts
 framework: Angular
 written or installed: written
 owner: none
-score: 53.76
+score: 54.06
 findings:
   - component description
   - composed content
@@ -31,7 +31,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComponentMeta
@@ -46,7 +46,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ComponentMeta
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentMeta"]{1.0000, 0.1760, 0.8000, 0.0714, 0.0000, 1.0000, 0.9167, 1.0000, 0.4074, 0.0000, 0.3750, 0.8696}
+  curve c["ComponentMeta"]{1.0000, 0.1760, 0.8000, 0.0714, 0.0000, 1.0000, 0.9167, 1.0000, 0.4815, 0.0000, 0.3750, 0.8696}
   max 1
   min 0
   showLegend false
@@ -116,13 +116,13 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ComponentMeta: [0.93, 0.50] radius: 8, color: #1a7f37
-    Card: [0.51, 0.72]
+    Card: [0.51, 0.71]
     Menu.LinkItem: [0.50, 0.97]
     SidebarNavMainItems: [0.48, 0.67]
     SidebarNavItems: [0.48, 0.67]
-    CopyPageDropdown: [0.46, 0.63]
+    CopyPageDropdown: [0.46, 0.67]
     NzFloatButton: [0.46, 0.75]
-    NzFloatButtonTop: [0.46, 0.63]
+    NzFloatButtonTop: [0.46, 0.62]
     FooterItem: [0.45, 0.74]
 ```
 
@@ -134,7 +134,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Menu.LinkItem](../rhodist-pilot-spark-web/spark-ui-components-menu-linkitem.md) | @spark-ui/components | React | 84.1 | Both have a link that can open somewhere else and go somewhere, have text that can show content, and have text in a link. | Only this one has a button that can be pressed, and has text in a button. Only Menu.LinkItem can appear only sometimes, and has an icon in a link and room for content in text. Not found in this one: what it is for. |
 | [SidebarNavMainItems](../rhodist-pilot-bits-ui/docs-sidebarnavmainitems.md) | docs | Svelte | 64.1 | Both have a link that can open somewhere else and go somewhere, have text that can show content, and have text in a link. | Only this one has a button that can be pressed, and has text in a button. Only SidebarNavMainItems can appear only sometimes, and has a link that can show content. Not found in this one: what it is for. |
 | [SidebarNavItems](../rhodist-pilot-bits-ui/docs-sidebarnavitems.md) | docs | Svelte | 64.1 | Both have a link that can open somewhere else and go somewhere, have text that can show content, and have text in a link. | Only this one has a button that can be pressed, and has text in a button. Only SidebarNavItems can appear only sometimes, has a link that can show content, and has text. Not found in either: what it is for. |
-| [CopyPageDropdown](../rhodist-pilot-bits-ui/docs-copypagedropdown.md) | docs | Svelte | 61.6 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only this one has a button that can be pressed, has text that can show content, and has text in a link. Not found in either: what it is for. |
+| [CopyPageDropdown](../rhodist-pilot-bits-ui/docs-copypagedropdown.md) | docs | Svelte | 64.4 | Both can show content, and have a link that can open somewhere else and go somewhere. | Only this one has a button that can be pressed, has text that can show content, and has text in a link. Not found in either: what it is for. |
 | [NzFloatButton](ng-zorro-antd-nzfloatbutton.md) | ng-zorro-antd | Angular | 68.9 | Both have a link that can open somewhere else and go somewhere, have a button that can be pressed, and have text that can show content. | Only NzFloatButton has a link that can be pressed and show content, and has a button that can show content. Not found in either: what it is for. |
 | [NzFloatButtonTop](ng-zorro-antd-nzfloatbuttontop.md) | ng-zorro-antd | Angular | 61.3 | Both have a link that can open somewhere else and go somewhere, have a button that can be pressed, and have text that can show content. | Only NzFloatButtonTop has a link that can be pressed and show content, and has a button that can show content. Not found in either: what it is for. |
 | [FooterItem](ng-zorro-antd-footeritem.md) | ng-zorro-antd | Angular | 68.2 | Both have a link that can open somewhere else and go somewhere, and have text that can show content. | Only this one has a button that can be pressed, and has text in a link and text in a button. Only FooterItem can appear only sometimes, has a link that can show content, and has text. Not found in either: what it is for. |

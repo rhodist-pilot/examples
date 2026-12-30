@@ -5,7 +5,7 @@ source: scripts/site/doc/app/components-overview/components-overview.component.t
 framework: Angular
 written or installed: written
 owner: none
-score: 52.32
+score: 52.43
 findings:
   - border tokens
   - color tokens
@@ -34,7 +34,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComponentsOverview
@@ -49,7 +49,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ComponentsOverview
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ComponentsOverview"]{0.8500, 0.0444, 1.0000, 0.1000, 0.0000, 1.0000, 0.9167, 1.0000, 0.1633, 0.0000, 0.6000, 0.8696}
+  curve c["ComponentsOverview"]{0.8500, 0.0444, 1.0000, 0.1000, 0.0000, 1.0000, 0.9167, 1.0000, 0.1905, 0.0000, 0.6000, 0.8696}
   max 1
   min 0
   showLegend false
@@ -121,10 +121,10 @@ quadrantChart
     NzCodeBox: [0.36, 0.64]
     SiteHeader: [0.35, 0.61]
     Footer: [0.35, 0.74]
-    A11YLabel: [0.32, 0.86]
+    A11YLabel: [0.32, 0.85]
     Header: [0.32, 0.60]
     A11yLinkBox: [0.31, 0.62]
-    A11yToast: [0.31, 0.59]
+    A11yToast: [0.31, 0.58]
     NavBottom: [0.31, 0.73]
 ```
 

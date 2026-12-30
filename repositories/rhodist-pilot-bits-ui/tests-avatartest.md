@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AvatarTest
@@ -101,7 +101,7 @@ quadrantChart
     RangeCalendarTest: [0.69, 0.38]
     TimeFieldTest: [0.69, 0.38]
     LinkPreviewTest: [0.60, 0.39]
-    MeterTest: [0.60, 0.47]
+    MeterTest: [0.60, 0.52]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -115,4 +115,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RangeCalendarTest](tests-rangecalendartest.md) | tests | Svelte | 70.1 | Both are mains. Both have a button that can be pressed, and have a button in a main and a main. | Only RangeCalendarTest can appear only sometimes and show content. |
 | [TimeFieldTest](tests-timefieldtest.md) | tests | Svelte | 70.1 | Both are mains. Both have a button that can be pressed, and have a button in a main and a main. | Only TimeFieldTest can appear only sometimes and show content. |
 | [LinkPreviewTest](tests-linkpreviewtest.md) | tests | Svelte | 70.8 | Both are mains. Both have a button that can be pressed, and have a button in a main and a main. | Only LinkPreviewTest has a button that can show content. |
-| [MeterTest](tests-metertest.md) | tests | Svelte | 75.2 | Both are mains. Both have a button that can be pressed, and have a button in a main and a main. | Only MeterTest has a button that can show content. |
+| [MeterTest](tests-metertest.md) | tests | Svelte | 78.5 | Both are mains. Both have a button that can be pressed, and have a button in a main and a main. | Only MeterTest has a button that can show content. |

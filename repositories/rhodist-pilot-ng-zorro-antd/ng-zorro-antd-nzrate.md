@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzRate
@@ -111,7 +111,7 @@ quadrantChart
     NzPaginationDefault: [0.30, 0.47]
     Paragraph: [0.30, 0.54]
     NzTabNavOperation: [0.29, 0.59]
-    NzTimeline: [0.28, 0.49]
+    NzTimeline: [0.28, 0.52]
     NzListItemActions: [0.26, 0.49]
     NzPaginationSimple: [0.25, 0.54]
 ```
@@ -125,6 +125,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzPaginationDefault](ng-zorro-antd-nzpaginationdefault.md) | ng-zorro-antd | Angular | 67.0 | Both are lists. Both have a list item in a list and a list. | Only this one has a list that can react to hover, react to focus and take focus. Only NzPaginationDefault can appear only sometimes, and has a list item that can be disabled and show content. |
 | [Paragraph](../rhodist-pilot-ant-design/antd-paragraph.md) | antd | React | 71.7 | Both are lists. Both have a list item in a list and a list. | Only this one has a list that can react to hover, react to focus and take focus. Only Paragraph can appear only sometimes. |
 | [NzTabNavOperation](ng-zorro-antd-nztabnavoperation.md) | ng-zorro-antd | Angular | 74.8 | Both are lists. Both can react to hover and take focus, and have a list item in a list and a list. | Only this one has a list that can react to focus, take focus and respond to keys. Only NzTabNavOperation has a button that can be hidden and react to hover, and has a list item that can be pressed. |
-| [NzTimeline](ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 68.6 | Both are lists. Both have a list item in a list and a list. | Only this one has a list that can react to hover, react to focus and take focus. Only NzTimeline can appear only sometimes, has a list that can show content, and has room for content. |
+| [NzTimeline](ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 70.5 | Both are lists. Both have a list item in a list and a list. | Only this one has a list that can react to hover, react to focus and take focus. Only NzTimeline can appear only sometimes, has a list that can show content, and has room for content. |
 | [NzListItemActions](ng-zorro-antd-nzlistitemactions.md) | ng-zorro-antd | Angular | 68.8 | Both are lists. Both have a list item in a list and a list. | Only this one has a list that can react to hover, react to focus and take focus. Only NzListItemActions can appear only sometimes, has a list item that can show content, and has text in a list item. |
 | [NzPaginationSimple](ng-zorro-antd-nzpaginationsimple.md) | ng-zorro-antd | Angular | 71.6 | Both are lists. Both can respond to keys, and have a list item in a list and a list. | Only this one has a list that can react to hover, react to focus and take focus. Only NzPaginationSimple has a list item that can be disabled, carry a label and be pressed. |

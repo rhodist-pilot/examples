@@ -19,7 +19,7 @@ very similar components:
   - Tabs.Trigger
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TabsTab
@@ -92,7 +92,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     TabsTab: [0.93, 0.50] radius: 8, color: #1a7f37
-    Tabs.Trigger: [0.87, 0.50]
+    Tabs.Trigger: [0.87, 0.52]
     Tab · acme/react: [0.63, 0.14]
     TabsTrigger · bits-ui: [0.61, 0.30]
     Tab · headlessui/vue: [0.58, 0.52]
@@ -106,7 +106,7 @@ The most similar is Tabs.Trigger. Further right is more similar; higher scores m
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 83.8 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only Tabs.Trigger can appear only sometimes. |
+| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 85.2 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only Tabs.Trigger can appear only sometimes. |
 | [Tab · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tab.md) | @acme/react | React | 62.0 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can react to focus. Only Tab · @acme/react has a tab that can take focus, and has room for content in a tab. |
 | [TabsTrigger · bits-ui](../rhodist-pilot-bits-ui/bits-ui-tabstrigger.md) | bits-ui | Svelte | 71.7 | Both are tabs. Both have a tab that can react to focus, show content, control another part and be pressed. | Only TabsTrigger · bits-ui has a tab that can respond to keys, take focus and be disabled. |
 | [Tab · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-tab.md) | @headlessui/vue | Vue | 84.9 | Both are tabs. Both have a tab that can show content, control another part, be pressed and be selected. | Only this one has a tab that can react to focus. Only Tab · @headlessui/vue has a tab that can respond to keys, take focus and be disabled. |

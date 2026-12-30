@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaNumberInput
@@ -102,7 +102,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     WaNumberInput: [0.93, 0.50] radius: 8, color: #1a7f37
     NzInputNumber: [0.56, 0.43]
-    InputNumber: [0.53, 0.47]
+    InputNumber: [0.53, 0.48]
     NumberFieldRoot: [0.48, 0.72]
     Stepper: [0.41, 0.60]
     StepperConfigurationItemView: [0.37, 0.50]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzInputNumber](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both are number fields. Both have a number field that can show a hint, suggest entries, be disabled and be read-only. | Only this one has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Only NzInputNumber can react to hover, and has a number field that can scroll. |
-| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both are number fields. Both have a number field that can suggest entries, be disabled, be read-only and move in steps. | Only this one has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Only InputNumber can react to focus and react to hover, and has a button that can respond to keys. |
+| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 75.3 | Both are number fields. Both have a number field that can suggest entries, be disabled, be read-only and move in steps. | Only this one has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Only InputNumber can react to focus and react to hover, and has a button that can respond to keys. |
 | [NumberFieldRoot](../mui-base-ui/base-ui-react-numberfieldroot.md) | @base-ui/react | React | 89.9 | Both are number fields. Both have a number field that can work in a form, be required, be disabled and be read-only. | Only this one has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Only NumberFieldRoot has a number field that can be hidden, react to focus and take focus. Not found in NumberFieldRoot: what it is made of. |
 | [Stepper](../rhodist-pilot-spark-web/spark-ui-components-stepper.md) | @spark-ui/components | React | 82.7 | Both are number fields. Both have a number field that can work in a form, be required, be disabled and be read-only. | Only this one has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Only Stepper has a number field that can be hidden, react to focus and take focus. |
 | [StepperConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-stepperconfigurationitemview.md) | SparkDemo | SwiftUI | 76.7 | Both are number fields. Both have a number field that can move in steps, keep a value within limits, change a value and hold a value. | Only this one has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. |

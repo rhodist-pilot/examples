@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Input.Search
@@ -109,7 +109,7 @@ quadrantChart
     ActionButton · antd: [0.71, 0.55]
     ClearButton: [0.71, 0.50]
     ConfirmCancelBtn: [0.71, 0.29]
-    ConfirmContent: [0.71, 0.41]
+    ConfirmContent: [0.71, 0.43]
     ConfirmOkBtn: [0.71, 0.29]
     Footer: [0.71, 0.45]
 ```
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ActionButton · antd](antd-actionbutton.md) | antd | React | 79.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
 | [ClearButton](../ant-design-x/ant-design-x-clearbutton.md) | @ant-design/x | React | 76.1 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
 | [ConfirmCancelBtn](antd-confirmcancelbtn.md) | antd | React | 63.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
-| [ConfirmContent](antd-confirmcontent.md) | antd | React | 71.0 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
+| [ConfirmContent](antd-confirmcontent.md) | antd | React | 72.2 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
 | [ConfirmOkBtn](antd-confirmokbtn.md) | antd | React | 63.9 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in this one: what it is for. |
 | [Footer](antd-footer.md) | antd | React | 73.4 | Both have a link that can take focus, be disabled, be pressed and show content. | Not found in either: what it is for. |
 

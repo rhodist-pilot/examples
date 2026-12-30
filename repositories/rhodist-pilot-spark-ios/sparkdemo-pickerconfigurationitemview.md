@@ -19,7 +19,6 @@ findings:
   - interaction tests
   - pluralization
   - style overrides
-  - translatable text
   - usage examples
 very similar components:
   - ColorTokensConfigurationItemView
@@ -29,7 +28,7 @@ very similar components:
   - ThemeConfigurationItemView
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PickerConfigurationItemView
@@ -57,7 +56,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -132,4 +130,8 @@ The most similar is ColorTokensConfigurationItemView. Further right is more simi
 | [OptionalPickerConfigurationItemView](sparkdemo-optionalpickerconfigurationitemview.md) | SparkDemo | SwiftUI | 72.5 | Both are combo boxes. Both have a combo box that can change a value and hold a value, and have a list in a combo box. | Only OptionalPickerConfigurationItemView has text in a combo box. |
 | [Dropdown](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-textfields-addonscope-bfc770eb-dropdown.md) | spark | Jetpack Compose | 78.6 | Both are combo boxes. Both have a combo box that can change a value and hold a value. | Only this one can appear only sometimes. Only Dropdown has a menu that can open and close and show content, and has a combo box that can open and close. |
 | [TextFieldCommonConfigurationView](sparkdemo-textfieldcommonconfigurationview.md) | SparkDemo | SwiftUI | 87.5 | Both are combo boxes. Both have a combo box that can change a value and hold a value, and have a list in a combo box. | Only TextFieldCommonConfigurationView has a text field that can ask for a kind of keyboard, and has a switch that can change a value and be on or off. |
-| [Home](../rhodist-pilot-headlessui/playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.7 | Both are combo boxes. Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has a list in a combo box and a combo box. Only Home can be read-only and appear elsewhere on the page, and has an option that can hold a value. |
+| [Home](../rhodist-pilot-headlessui/playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.8 | Both are combo boxes. Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has a list in a combo box and a combo box. Only Home can be read-only and appear elsewhere on the page, and has an option that can hold a value. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

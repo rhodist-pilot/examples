@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # InputField
@@ -98,7 +98,7 @@ quadrantChart
     FieldControl: [0.60, 0.53]
     Input: [0.60, 0.46]
     SparkTextEditor: [0.58, 0.52]
-    TextField: [0.58, 0.45]
+    TextField: [0.58, 0.49]
     ComboboxInput: [0.55, 0.46]
     Combobox.Input: [0.54, 0.46]
 ```
@@ -112,7 +112,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) | @base-ui/react | React | 84.0 | Both are text fields. Both have a text field that can carry a label, respond to keys, react to focus and be disabled. | Only this one can appear elsewhere on the page, and has a text field that can ask for a kind of keyboard and be read-only. Only FieldControl has a text field that can work in a form and take focus when shown. |
 | [Input](../mui-base-ui/base-ui-react-input.md) | @base-ui/react | React | 79.8 | Both are text fields. Both have a text field that can carry a label, respond to keys, react to focus and be disabled. | Only this one can appear elsewhere on the page, and has a text field that can ask for a kind of keyboard and be read-only. Only Input can show content, and has a text field that can work in a form and take focus when shown. |
 | [SparkTextEditor](../rhodist-pilot-spark-ios/sparkcomponenttextinput-sparktexteditor.md) | SparkComponentTextInput | SwiftUI | 83.2 | Both are text fields. Both have a text field that can carry a label, react to focus, be disabled and change a value. | Only this one has a text field that can ask for a kind of keyboard, respond to keys and be read-only. Only SparkTextEditor has a text field that can be hidden. |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can ask for a kind of keyboard, react to focus, change a value and hold a value. | Only this one has a text field that can carry a label, respond to keys and be read-only. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can ask for a kind of keyboard, react to focus, change a value and hold a value. | Only this one has a text field that can carry a label, respond to keys and be read-only. |
 | [ComboboxInput](../mui-base-ui/base-ui-react-comboboxinput.md) | @base-ui/react | React | 79.7 | Both are text fields. Both have a text field that can carry a label, respond to keys, react to focus and be read-only. | Only this one can appear elsewhere on the page, and has a text field that can ask for a kind of keyboard. Only ComboboxInput has a text field that can work in a form and be required, and has text that can take focus. |
 | [Combobox.Input](../rhodist-pilot-spark-web/spark-ui-components-combobox-input.md) | @spark-ui/components | React | 79.7 | Both are text fields. Both have a text field that can carry a label, respond to keys, react to focus and be read-only. | Only this one can appear elsewhere on the page, and has a text field that can ask for a kind of keyboard. Only Combobox.Input has a text field that can be pressed, carry a description and be marked invalid. |
 

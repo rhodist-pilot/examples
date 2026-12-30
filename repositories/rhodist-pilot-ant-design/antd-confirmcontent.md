@@ -5,7 +5,7 @@ source: components/modal/ConfirmDialog.tsx
 framework: React
 written or installed: written
 owner: none
-score: 71.04
+score: 72.22
 findings:
   - component description
   - controlled uncontrolled support
@@ -19,13 +19,12 @@ findings:
   - input naming
   - null tolerance
   - simple functions
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ConfirmContent
@@ -40,7 +39,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ConfirmContent
   axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["ConfirmContent"]{1.0000, 0.4063, 0.2367, 0.8769, 0.5000, 0.8042, 1.0000, 0.7500, 0.1000, 1.0000, 1.0000, 1.0000}
+  curve c["ConfirmContent"]{1.0000, 0.4063, 0.2367, 0.8769, 0.5000, 0.8042, 1.0000, 1.0000, 0.1000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -76,10 +75,6 @@ Could not be checked: Accessibility.
 - **Compressed bundle size.** The component's compressed code is 30.5 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
 - **Dependency weight.** The component brings in 484.0 KB of code from outside its repository, mostly from @rc-component/form, @rc-component/trigger, @ant-design/cssinjs. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Code Quality
 
 - **Import structure.** The code has 4 imports from inside another package, which can break when it updates. Import only from a package's public entry points. _Effort: small._
@@ -111,14 +106,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ConfirmContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button: [0.72, 0.73]
-    Input.Search: [0.71, 0.59]
-    ActionButton · ant-design/x: [0.70, 0.60]
-    ActionButton · antd: [0.70, 0.64]
-    ClearButton: [0.70, 0.58]
-    ConfirmCancelBtn: [0.70, 0.38]
-    ConfirmOkBtn: [0.70, 0.38]
-    Footer: [0.70, 0.54]
+    Button: [0.72, 0.71]
+    Input.Search: [0.71, 0.57]
+    ActionButton · ant-design/x: [0.70, 0.58]
+    ActionButton · antd: [0.70, 0.62]
+    ClearButton: [0.70, 0.57]
+    ConfirmCancelBtn: [0.70, 0.36]
+    ConfirmOkBtn: [0.70, 0.36]
+    Footer: [0.70, 0.52]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

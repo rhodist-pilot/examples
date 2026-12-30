@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 1.4.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NavigationMenuList
@@ -106,7 +106,7 @@ quadrantChart
     List: [0.43, 0.57]
     NavigationMenuList · bits-ui: [0.42, 0.45]
     Legend: [0.42, 0.62]
-    NzTimeline: [0.41, 0.53]
+    NzTimeline: [0.41, 0.56]
     Dropdown.Items: [0.37, 0.66]
     Ol · docs: [0.37, 0.31]
     Ol · naive-ui: [0.37, 0.60]
@@ -120,7 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [List](../rhodist-pilot-naive-ui/naive-ui-list.md) | naive-ui | Vue | 71.4 | Both can appear only sometimes, and have a list that can show content. | Only this one can appear elsewhere on the page. Only List has room for content in a list. Not found in this one: what it is for. |
 | [NavigationMenuList · bits-ui](../rhodist-pilot-bits-ui/bits-ui-navigationmenulist.md) | bits-ui | Svelte | 64.2 | Both can appear only sometimes, and have a list that can show content. | Only this one can appear elsewhere on the page. Only NavigationMenuList · bits-ui has room for content in a list and room for content. Not found in this one: what it is for. |
 | [Legend](../vendor-chart-kit/vendor-chart-kit-legend.md) | @vendor/chart-kit | React | 73.9 | Both have a list that can show content. | Only this one can appear elsewhere on the page and appear only sometimes. Not found in this one: what it is for. |
-| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 68.6 | Both can appear only sometimes, and have a list that can show content. | Only this one can appear elsewhere on the page. Only NzTimeline has a list item in a list and room for content. Not found in this one: what it is for. |
+| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 70.5 | Both can appear only sometimes, and have a list that can show content. | Only this one can appear elsewhere on the page. Only NzTimeline has a list item in a list and room for content. Not found in this one: what it is for. |
 | [Dropdown.Items](../rhodist-pilot-spark-web/spark-ui-components-dropdown-items.md) | @spark-ui/components | React | 76.7 | Both have a list that can show content. | Only this one can appear elsewhere on the page and appear only sometimes. Only Dropdown.Items has room for content in a list. Not found in this one: what it is for. |
 | [Ol · docs](../rhodist-pilot-bits-ui/docs-ol.md) | docs | Svelte | 55.4 | Both have a list that can show content. | Only this one can appear elsewhere on the page and appear only sometimes. Only Ol · docs has room for content in a list. Not found in this one: what it is for. |
 | [Ol · naive-ui](../rhodist-pilot-naive-ui/naive-ui-ol.md) | naive-ui | Vue | 73.1 | Both have a list that can show content. | Only this one can appear elsewhere on the page and appear only sometimes. Only Ol · naive-ui has room for content in a list. Not found in this one: what it is for. |

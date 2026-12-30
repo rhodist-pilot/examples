@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.4.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CheckboxIndicator
@@ -108,7 +108,7 @@ quadrantChart
     AvatarFallback: [0.51, 0.95]
     AvatarRoot: [0.51, 0.81]
     BadgeUIView: [0.51, 0.75]
-    BitsConfigTest: [0.51, 0.60]
+    BitsConfigTest: [0.51, 0.66]
     CardContent: [0.51, 0.51]
 ```
 
@@ -122,5 +122,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both have text that can show content. | Not found in this one: what it is for. |
 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 81.4 | Both have text that can show content. | Not found in either: what it is for. |
 | [BadgeUIView](../rhodist-pilot-spark-ios/spark-badgeuiview.md) | Spark | UIKit | 78.2 | Both have text that can show content. | Not found in either: what it is for. |
-| [BitsConfigTest](../rhodist-pilot-bits-ui/tests-bitsconfigtest.md) | tests | Svelte | 69.0 | Both have text that can show content. | Not found in either: what it is for. |
+| [BitsConfigTest](../rhodist-pilot-bits-ui/tests-bitsconfigtest.md) | tests | Svelte | 72.7 | Both have text that can show content. | Not found in either: what it is for. |
 | [CardContent](../rhodist-pilot-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md) | spark-catalog | Jetpack Compose | 63.3 | Both have text that can show content. | Not found in either: what it is for. |

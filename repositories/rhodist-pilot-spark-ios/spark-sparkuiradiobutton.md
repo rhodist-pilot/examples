@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkUIRadioButton
@@ -86,7 +86,7 @@ quadrantChart
     SparkUISwitch: [0.60, 0.44]
     SparkUIButton: [0.53, 0.61]
     AcmeButton: [0.49, 0.57]
-    CheckboxView: [0.47, 0.51]
+    CheckboxView: [0.47, 0.54]
     ProgressTrackerIndicatorUIControl: [0.47, 0.50]
     ChipUIView: [0.47, 0.44]
     ButtonUIView: [0.46, 0.45]
@@ -100,7 +100,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SparkUISwitch](spark-sparkuiswitch.md) | Spark | UIKit | 76.4 | Both are buttons. Both can describe its value in words, have text that can be hidden, have a button that can be pressed, and have text in a button. | Only SparkUISwitch has an image that can show an image or media. |
 | [SparkUIButton](spark-sparkuibutton.md) | Spark | UIKit | 86.5 | Both are buttons. Both have text that can be hidden, have a button that can be pressed, and have text in a button. | Only this one can describe its value in words. Only SparkUIButton has an image that can show an image or media. |
 | [AcmeButton](../rhodist-pilot-acme-ios/acmeui-acmebutton.md) | AcmeUI | SwiftUI | 83.9 | Both are buttons. Both can describe its value in words and be hidden, have a button that can be pressed, and have text in a button. | Only this one has text that can be hidden. Only AcmeButton has a progress bar that can be hidden, has a button that can be disabled, and has text that can show content. |
-| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both are buttons. Both can describe its value in words, have a button that can be pressed, and have text in a button. | Only this one has text that can be hidden. Only CheckboxView can be selected, appear elsewhere on the page and appear only sometimes. |
+| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both are buttons. Both can describe its value in words, have a button that can be pressed, and have text in a button. | Only this one has text that can be hidden. Only CheckboxView can be selected, appear elsewhere on the page and appear only sometimes. |
 | [ProgressTrackerIndicatorUIControl](spark-progresstrackerindicatoruicontrol.md) | Spark | UIKit | 79.7 | Both are buttons. Both have text that can be hidden, have a button that can be pressed, and have text in a button. | Only this one can describe its value in words. Only ProgressTrackerIndicatorUIControl has an image that can be hidden and show an image or media, and has text that can show content. |
 | [ChipUIView](spark-chipuiview.md) | Spark | UIKit | 76.3 | Both are buttons. Both have text that can be hidden, have a button that can be pressed, and have text in a button. | Only this one can describe its value in words. Only ChipUIView has an image that can be hidden and show an image or media, and has a button that can show content. |
 | [ButtonUIView](spark-buttonuiview.md) | Spark | UIKit | 77.2 | Both are buttons. Both can be hidden, have a button that can be pressed, and have text. | Only this one can describe its value in words, has text that can be hidden, and has text in a button. Only ButtonUIView has text. |

@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # MonthHeader
@@ -101,7 +101,7 @@ quadrantChart
     YearHeader: [0.71, 0.51]
     BaseInput: [0.53, 0.57]
     RadioGroupTest: [0.52, 0.49]
-    CalendarDay: [0.48, 0.34]
+    CalendarDay: [0.48, 0.38]
     CalendarNextButton: [0.48, 0.41]
 ```
 
@@ -115,5 +115,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [YearHeader](ng-zorro-antd-yearheader.md) | ng-zorro-antd | Angular | 72.6 | Both have a button that can take focus, carry a label, show content and be pressed. | Not found in either: what it is for. |
 | [BaseInput](../react-component-input/rc-component-input-baseinput.md) | @rc-component/input | React | 76.1 | Both have a button that can take focus, carry a label, show content and be pressed. | Only BaseInput can appear only sometimes, has text that can show content, and has a button in text. Not found in either: what it is for. |
 | [RadioGroupTest](../rhodist-pilot-bits-ui/tests-radiogrouptest.md) | tests | Svelte | 71.1 | Both have a button that can take focus, carry a label, show content and be pressed. | Only this one has text in a button and a button. Only RadioGroupTest has text that can show content, and has text in a main and a button in a main. Not found in this one: what it is for. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both have a button that can take focus, carry a label, show content and be pressed. | Only this one has text in a button. Only CalendarDay can appear only sometimes, has a button that can be disabled, and has room for content in a button. Not found in this one: what it is for. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both have a button that can take focus, carry a label, show content and be pressed. | Only this one has text in a button. Only CalendarDay can appear only sometimes, has a button that can be disabled, and has room for content in a button. Not found in this one: what it is for. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both have a button that can take focus, carry a label, show content and be pressed. | Only this one has text in a button. Only CalendarNextButton can appear only sometimes, has a button that can be disabled, and has room for content in a button. Not found in this one: what it is for. |

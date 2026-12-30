@@ -22,14 +22,13 @@ findings:
   - pluralization
   - state coverage
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components:
   - CalendarMonthSelect
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CalendarYearSelect
@@ -55,7 +54,6 @@ radar-beta
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -122,9 +120,13 @@ The most similar is CalendarMonthSelect. Further right is more similar; higher s
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [CalendarMonthSelect](bits-ui-calendarmonthselect.md) | bits-ui | Svelte | 65.0 | Both are combo boxes. Both have an option that can hold a value and be selected, and have a combo box that can carry a label and show content. | — |
 | [Select.Items](../rhodist-pilot-spark-web/spark-ui-components-select-items.md) | @spark-ui/components | React | 76.4 | Both are combo boxes. Both have a combo box that can carry a label, show content, change a value and hold a value. | Only this one has an option that can hold a value, be selected and show content. Only Select.Items has a combo box that can work in a form, be required and be disabled. |
-| [Home](../rhodist-pilot-headlessui/playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.7 | Both are combo boxes. Both have an option that can hold a value, have a combo box that can change a value and hold a value, and have an option in a combo box. | Only this one has a combo box that can carry a label and show content, and has an option that can be selected. Only Home can be read-only and appear elsewhere on the page, and has text that can show content. |
+| [Home](../rhodist-pilot-headlessui/playground-react-react-page-examples-combobox-combobox-virtualized-cded9e83-home.md) | playground-react | React | 44.8 | Both are combo boxes. Both have an option that can hold a value, have a combo box that can change a value and hold a value, and have an option in a combo box. | Only this one has a combo box that can carry a label and show content, and has an option that can be selected. Only Home can be read-only and appear elsewhere on the page, and has text that can show content. |
 | [ColorTokensConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-colortokensconfigurationitemview.md) | SparkDemo | SwiftUI | 86.7 | Both are combo boxes. Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has an option that can hold a value, and has a combo box that can carry a label and show content. Only ColorTokensConfigurationItemView has a list in a combo box. |
 | [EnumConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-enumconfigurationitemview.md) | SparkDemo | SwiftUI | 77.4 | Both are combo boxes. Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has an option that can hold a value, and has a combo box that can carry a label and show content. Only EnumConfigurationItemView has a list in a combo box. |
 | [PickerConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-pickerconfigurationitemview.md) | SparkDemo | SwiftUI | 70.0 | Both are combo boxes. Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has an option that can hold a value, and has a combo box that can carry a label and show content. Only PickerConfigurationItemView has a list in a combo box. |
 | [ThemeConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-themeconfigurationitemview.md) | SparkDemo | SwiftUI | 77.4 | Both are combo boxes. Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has an option that can hold a value, and has a combo box that can carry a label and show content. Only ThemeConfigurationItemView has a list in a combo box. |
 | [OptionalEnumConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-optionalenumconfigurationitemview.md) | SparkDemo | SwiftUI | 75.0 | Both are combo boxes. Both can appear only sometimes, and have a combo box that can change a value and hold a value. | Only this one has an option that can hold a value, and has a combo box that can carry a label and show content. Only OptionalEnumConfigurationItemView has text in a combo box and a list in a combo box. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

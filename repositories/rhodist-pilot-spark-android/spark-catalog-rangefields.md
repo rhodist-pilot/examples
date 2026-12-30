@@ -27,7 +27,7 @@ very similar components:
   - TextFieldConfigurationItemView
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RangeFields
@@ -104,7 +104,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     RangeFields: [0.93, 0.50] radius: 8, color: #1a7f37
     TextFieldConfigurationItemView: [0.86, 0.89]
-    TextField: [0.64, 0.88]
+    TextField: [0.64, 0.92]
     ChipInput: [0.61, 0.53]
     Field: [0.57, 0.77]
     Input: [0.54, 0.52]
@@ -118,7 +118,7 @@ The most similar is TextFieldConfigurationItemView. Further right is more simila
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [TextFieldConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-textfieldconfigurationitemview.md) | SparkDemo | SwiftUI | 80.0 | Both are text fields. Both have a text field that can ask for a kind of keyboard, show a hint, change a value and hold a value. | Only TextFieldConfigurationItemView can appear only sometimes. |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can show a hint. Only TextField has a text field that can react to focus. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can show a hint. Only TextField has a text field that can react to focus. |
 | [ChipInput](spark-catalog-chipinput.md) | spark-catalog | Jetpack Compose | 58.3 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can show a hint. Only ChipInput has a text field that can submit a form. |
 | [Field](../rhodist-pilot-known-components/acme-field-views-field.md) | acme-field-views | Android Views | 72.7 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can show a hint. Only Field has a text field that can carry a label and set how many lines it shows. |
 | [Input](../rhodist-pilot-headlessui/playground-react-input.md) | playground-react | React | 58.0 | Both are text fields. Both have a text field that can change a value and hold a value. | Only this one has a text field that can ask for a kind of keyboard and show a hint. |

@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RatingGroup
@@ -108,7 +108,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     RatingGroup: [0.93, 0.50] radius: 8, color: #1a7f37
     Slider · naive-ui: [0.51, 0.29]
-    WaSlider: [0.48, 0.51]
+    WaSlider: [0.48, 0.53]
     WaRating: [0.46, 0.55]
     RangeSlider: [0.43, 0.78]
     Slider · spark: [0.43, 0.74]
@@ -122,7 +122,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Slider · naive-ui](../rhodist-pilot-naive-ui/naive-ui-slider.md) | naive-ui | Vue | 58.0 | Both are sliders. Both have a slider that can react to hover, run in a set direction, take focus and show content. | Only this one has a slider that can be required, describe its value in words and carry a label. Only Slider · naive-ui can appear elsewhere on the page and be pressed, and has a slider that can react to focus. |
-| [WaSlider](../rhodist-pilot-webawesome/awesome-me-webawesome-waslider.md) | @awesome.me/webawesome | Lit | 70.9 | Both are sliders. Both have a slider that can describe its value in words, respond to keys, run in a set direction and carry a label. | Only this one has a slider that can be required, react to hover and show content. Only WaSlider has a slider that can carry a description, be read-only and react to focus. |
+| [WaSlider](../rhodist-pilot-webawesome/awesome-me-webawesome-waslider.md) | @awesome.me/webawesome | Lit | 72.0 | Both are sliders. Both have a slider that can describe its value in words, respond to keys, run in a set direction and carry a label. | Only this one has a slider that can be required, react to hover and show content. Only WaSlider has a slider that can carry a description, be read-only and react to focus. |
 | [WaRating](../rhodist-pilot-webawesome/awesome-me-webawesome-warating.md) | @awesome.me/webawesome | Lit | 73.4 | Both are sliders. Both have a slider that can react to hover, respond to keys, carry a label and take focus. | Only this one has a slider that can be required, describe its value in words and run in a set direction. Only WaRating has a slider that can be pressed and be read-only, and has text in a slider. |
 | [RangeSlider](../rhodist-pilot-spark-android/spark-rangeslider.md) | spark | Jetpack Compose | 87.3 | Both are sliders. Both have a slider that can show content, be disabled, change a value and keep a value within limits. | Only this one has a slider that can be required, describe its value in words and react to hover. Only RangeSlider has a slider that can move in steps. |
 | [Slider · spark](../rhodist-pilot-spark-android/spark-slider.md) | spark | Jetpack Compose | 84.5 | Both are sliders. Both have a slider that can show content, be disabled, change a value and keep a value within limits. | Only this one has a slider that can be required, describe its value in words and react to hover. Only Slider · spark has a slider that can move in steps. |

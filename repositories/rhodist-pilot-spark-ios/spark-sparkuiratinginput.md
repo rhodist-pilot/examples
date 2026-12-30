@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkUIRatingInput
@@ -88,7 +88,7 @@ quadrantChart
     SparkUISwitch: [0.49, 0.48]
     Button · acme-button: [0.46, 0.77]
     ProgressTrackerUIControl: [0.46, 0.64]
-    CheckboxView: [0.45, 0.55]
+    CheckboxView: [0.45, 0.58]
     Button · AcmeButtonUIKit: [0.44, 0.72]
     FloatingActionButton: [0.43, 0.60]
     LargeFloatingActionButton: [0.43, 0.60]
@@ -102,7 +102,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SparkUISwitch](spark-sparkuiswitch.md) | Spark | UIKit | 76.4 | Both are buttons. Both can describe its value in words, have an image that can show an image or media, and have a button that can be pressed. | Only this one can appear only sometimes, and has a button that can hold a value. Only SparkUISwitch has text that can be hidden, and has text in a button. |
 | [Button · acme-button](../rhodist-pilot-known-components/acme-button-button.md) | acme-button | Jetpack Compose | 94.1 | Both are buttons. Both can appear only sometimes, have a button that can describe its value in words and be pressed, and have an image that can show an image or media. | Only this one has a button that can hold a value. Only Button · acme-button has a progress bar that can be hidden, and has a button that can carry a label and be disabled. |
 | [ProgressTrackerUIControl](spark-progresstrackeruicontrol.md) | Spark | UIKit | 85.9 | Both are buttons. Both have a button that can describe its value in words and be pressed. | Only this one can appear only sometimes, has a button that can hold a value, and has an image that can show an image or media. Only ProgressTrackerUIControl has a button that can be selected, carry a label and show content. |
-| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both are buttons. Both can appear only sometimes, and have a button that can describe its value in words and be pressed. | Only this one has a button that can hold a value, and has an image that can show an image or media. Only CheckboxView can be selected and appear elsewhere on the page, and has text in a button. |
+| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both are buttons. Both can appear only sometimes, and have a button that can describe its value in words and be pressed. | Only this one has a button that can hold a value, and has an image that can show an image or media. Only CheckboxView can be selected and appear elsewhere on the page, and has text in a button. |
 | [Button · AcmeButtonUIKit](../rhodist-pilot-known-components/acmebuttonuikit-button.md) | AcmeButtonUIKit | UIKit | 91.1 | Both are buttons. Both have a button that can describe its value in words and be pressed, and have an image that can show an image or media. | Only this one can appear only sometimes, and has a button that can hold a value. Only Button · AcmeButtonUIKit has a progress bar that can be hidden, has an image that can be hidden, and has a button that can carry a label. |
 | [FloatingActionButton](../rhodist-pilot-spark-android/spark-floatingactionbutton.md) | spark | Jetpack Compose | 83.7 | Both are buttons. Both have an image that can show an image or media, and have a button that can be pressed. | Only this one can appear only sometimes, and has a button that can hold a value and describe its value in words. Only FloatingActionButton has an image in a button. |
 | [LargeFloatingActionButton](../rhodist-pilot-spark-android/spark-largefloatingactionbutton.md) | spark | Jetpack Compose | 83.7 | Both are buttons. Both have an image that can show an image or media, and have a button that can be pressed. | Only this one can appear only sometimes, and has a button that can hold a value and describe its value in words. Only LargeFloatingActionButton has an image in a button. |

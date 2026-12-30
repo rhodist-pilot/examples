@@ -19,7 +19,6 @@ findings:
   - null tolerance
   - pluralization
   - state coverage
-  - translatable text
   - typed inputs
   - usage examples
   - usage guidance
@@ -33,7 +32,7 @@ very similar components:
   - ToggleGroupTest
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ToggleGroupMultiTest
@@ -70,7 +69,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -131,3 +129,7 @@ The most similar is PinInputTest. Further right is more similar; higher scores m
 | [DropdownMenuTest](tests-dropdownmenutest.md) | tests | Svelte | 74.8 | Both are mains. Both have a button that can carry a label, show content and be pressed, and have a button in a main. | Only DropdownMenuTest has text that can show content, and has text in a main. |
 | [ToolbarTest](tests-toolbartest.md) | tests | Svelte | 68.4 | Both are mains. Both have a button that can carry a label, show content and be pressed, and have a button in a main. | Only this one can appear only sometimes. Only ToolbarTest has text that can show content, and has text in a main. |
 | [LinkPreviewForceMountTest](tests-linkpreviewforcemounttest.md) | tests | Svelte | 72.0 | Both are mains. Both can appear only sometimes, have a button that can show content and be pressed, and have a button in a main. | Only this one has a button that can carry a label. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

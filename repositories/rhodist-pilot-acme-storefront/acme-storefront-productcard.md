@@ -5,7 +5,7 @@ source: src/components/ProductCard.vue
 framework: Vue
 written or installed: written
 owner: none
-score: 65.6
+score: 66.97
 findings:
   - accessibility tests
   - border tokens
@@ -22,7 +22,6 @@ findings:
   - state coverage
   - text overflow handling
   - theme compatibility
-  - translatable text
   - typography tokens
   - usage examples
   - usage guidance
@@ -31,7 +30,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ProductCard
@@ -46,7 +45,7 @@ rhodist version: source-104857db1256
 radar-beta
   title ProductCard
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Security"]
-  curve c["ProductCard"]{1.0000, 0.0850, 0.9167, 0.2857, 0.3077, 1.0000, 1.0000, 1.0000, 0.3333, 0.6667, 0.7500, 0.8696}
+  curve c["ProductCard"]{1.0000, 0.0850, 0.9167, 0.2857, 0.3077, 1.0000, 1.0000, 1.0000, 0.6667, 0.6667, 0.7500, 0.8696}
   max 1
   min 0
   showLegend false
@@ -83,7 +82,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Text overflow.** Long text, such as a translation, may be cut off or break the layout. Let text wrap, shorten or scroll when it doesn't fit. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -117,14 +115,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ProductCard: [0.93, 0.50] radius: 8, color: #1a7f37
-    SparkButtonAi: [0.53, 0.87]
-    SparkButtonBoost: [0.53, 0.85]
-    SparkButtonContrast: [0.53, 0.92]
-    SparkButtonDanger: [0.53, 0.79]
-    SparkButtonGhost: [0.53, 0.92]
-    SparkButtonPrimary: [0.53, 0.90]
-    SparkButtonSecondary: [0.53, 0.90]
-    SparkButtonSuccess: [0.53, 0.79]
+    SparkButtonAi: [0.53, 0.85]
+    SparkButtonBoost: [0.53, 0.82]
+    SparkButtonContrast: [0.53, 0.90]
+    SparkButtonDanger: [0.53, 0.77]
+    SparkButtonGhost: [0.53, 0.90]
+    SparkButtonPrimary: [0.53, 0.88]
+    SparkButtonSecondary: [0.53, 0.88]
+    SparkButtonSuccess: [0.53, 0.77]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

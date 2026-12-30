@@ -24,7 +24,7 @@ very similar components:
   - Pagination.PrevTrigger
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Pagination.Item
@@ -119,5 +119,5 @@ The most similar is Pagination.FirstPageTrigger. Further right is more similar; 
 | [Pagination.PrevTrigger](spark-ui-components-pagination-prevtrigger.md) | @spark-ui/components | React | 82.9 | Both are list items. Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has a link in a button. Only Pagination.PrevTrigger has an icon in a list item, a link in a list item and an icon in a link. |
 | [FileUpload.RejectedFile](spark-ui-components-fileupload-rejectedfile.md) | @spark-ui/components | React | 80.0 | Both are list items. Both have a button that can announce changes, show that it is busy, be disabled and show content. | Only this one has a link that can go somewhere, and has a link in a button and room for content in a link. Only FileUpload.RejectedFile has an icon that can draw a picture, and has an icon in a list item and text in a list item. |
 | [A11yPagination](spark-a11ypagination.md) | spark | React | 62.5 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | This one is a list item and A11yPagination is a region. Only A11yPagination has a list item in a region, an icon in a list item and a link in a list item. |
-| [ComponentGuide](spark-componentguide.md) | spark | React | 56.0 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has a link in a button, a button in a list item and a list item. Only ComponentGuide has a navigation that can carry a label, has text that can be hidden, and has text in a navigation. Not found in ComponentGuide: what it is for. |
+| [ComponentGuide](spark-componentguide.md) | spark | React | 56.3 | Both have a button that can announce changes and show that it is busy, and have a link that can show content and go somewhere. | Only this one has a link in a button, a button in a list item and a list item. Only ComponentGuide has a navigation that can carry a label, has text that can be hidden, and has text in a navigation. Not found in ComponentGuide: what it is for. |
 | [IconButton](spark-ui-components-iconbutton.md) | @spark-ui/components | React | 82.8 | Both have a button that can announce changes, show that it is busy, be disabled and show content. | This one is a list item and IconButton is a button. Only this one has a link that can go somewhere, and has a link in a button and a button in a list item. |

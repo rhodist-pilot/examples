@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 1.4.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Input
@@ -91,7 +91,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Input: [0.93, 0.50] radius: 8, color: #1a7f37
-    Editable: [0.58, 0.47]
+    Editable: [0.58, 0.52]
     Input.TextArea: [0.58, 0.48]
     TextArea: [0.58, 0.51]
     NzTimePicker: [0.53, 0.42]
@@ -105,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 73.9 | Both are text fields. Both have a button that can take focus and carry a label, and have a text field that can change a value and hold a value. | Only this one has a text field that can suggest entries, respond to keys and react to focus. Only Editable has a text field that can be disabled. |
+| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 77.0 | Both are text fields. Both have a button that can take focus and carry a label, and have a text field that can change a value and hold a value. | Only this one has a text field that can suggest entries, respond to keys and react to focus. Only Editable has a text field that can be disabled. |
 | [Input.TextArea](../rhodist-pilot-ant-design/antd-input-textarea.md) | antd | React | 74.6 | Both are text fields. Both have a button that can take focus and carry a label, and have a text field that can change a value and hold a value. | Only this one has a text field that can suggest entries, respond to keys and react to focus. Only Input.TextArea has a text field that can be disabled. |
 | [TextArea](rc-component-input-textarea.md) | @rc-component/input | React | 76.1 | Both are text fields. Both have a button that can take focus and carry a label, and have a text field that can change a value and hold a value. | Only this one has a text field that can suggest entries, respond to keys and react to focus. Only TextArea has a text field that can be disabled. |
 | [NzTimePicker](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimepicker.md) | ng-zorro-antd | Angular | 71.1 | Both are text fields. Both have a text field that can suggest entries, respond to keys, react to focus and change a value. | Only this one has a button that can carry a label. Only NzTimePicker has a list item that can be pressed, and has a text field that can be read-only and show a hint. |

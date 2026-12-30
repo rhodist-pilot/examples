@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaToastItem
@@ -94,7 +94,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaToastItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    RangeCalendarDay: [0.40, 0.33]
+    RangeCalendarDay: [0.40, 0.37]
     Button: [0.35, 0.08]
     Page: [0.35, 0.10]
     Example: [0.34, 0.11]
@@ -108,7 +108,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 62.2 | Both can react to hover, and have a button that can react to focus, carry a label and be pressed. | Only RangeCalendarDay has a button that can take focus, be disabled and show content. Not found in this one: what it is for. |
+| [RangeCalendarDay](../rhodist-pilot-bits-ui/bits-ui-rangecalendarday.md) | bits-ui | Svelte | 64.8 | Both can react to hover, and have a button that can react to focus, carry a label and be pressed. | Only RangeCalendarDay has a button that can take focus, be disabled and show content. Not found in this one: what it is for. |
 | [Button](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-roving-focus-client-button.md) | @repo/ssr-testing | React | 47.7 | Both can show content, and have a button that can react to focus and be pressed. | Only this one can react to hover, and has a button that can carry a label. Only Button has a button that can show content. Not found in this one: what it is for. |
 | [Page](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-roving-focus-group-page-page.md) | @repo/ssr-testing | React | 48.9 | Both can show content, and have a button that can react to focus and be pressed. | Only this one can react to hover, and has a button that can carry a label. Only Page has a button that can show content. Not found in either: what it is for. |
 | [Example](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-dialog-scrollable-dialog-example.md) | playground-react | React | 49.3 | Both can show content, and have a button that can react to focus and be pressed. | Only this one can react to hover, and has a button that can carry a label. Only Example can appear elsewhere on the page and appear only sometimes. Not found in either: what it is for. |

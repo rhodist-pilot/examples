@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: unknown
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Button
@@ -71,7 +71,7 @@ quadrantChart
     AcmeButton: [0.68, 0.37]
     Button · AcmeButtonUIKit: [0.63, 0.49]
     RepeatableIconButton: [0.50, 0.23]
-    CalendarDay: [0.50, 0.03]
+    CalendarDay: [0.50, 0.05]
     CalendarNextButton: [0.50, 0.08]
     CalendarPrevButton: [0.50, 0.08]
     ProgressTrackerUIControl: [0.49, 0.40]
@@ -85,7 +85,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [AcmeButton](../rhodist-pilot-acme-ios/acmeui-acmebutton.md) | AcmeUI | SwiftUI | 83.9 | Both are buttons. Both have a progress bar that can be hidden, and have a button that can describe its value in words, be disabled and be pressed. | Only this one has a button that can carry a label, and has room for content in a button. Only AcmeButton has text that can show content, and has text in a button. |
 | [Button · AcmeButtonUIKit](acmebuttonuikit-button.md) | AcmeButtonUIKit | UIKit | 91.1 | Both are buttons. Both have a progress bar that can be hidden, and have a button that can describe its value in words, carry a label and be disabled. | Only this one can appear only sometimes, and has room for content in a button. Only Button · AcmeButtonUIKit has an image that can be hidden and show an image or media, and has text that can show content. |
 | [RepeatableIconButton](../rhodist-pilot-spark-android/spark-repeatableiconbutton.md) | spark | Jetpack Compose | 75.8 | Both are buttons. Both have a button that can carry a label, be disabled and be pressed. | Only this one can appear only sometimes, has a progress bar that can be hidden, and has a button that can describe its value in words. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label, be disabled and be pressed. | Only this one has a progress bar that can be hidden, and has a button that can describe its value in words. Only CalendarDay has a button that can take focus and show content, and has room for content. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label, be disabled and be pressed. | Only this one has a progress bar that can be hidden, and has a button that can describe its value in words. Only CalendarDay has a button that can take focus and show content, and has room for content. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label, be disabled and be pressed. | Only this one has a progress bar that can be hidden, and has a button that can describe its value in words. Only CalendarNextButton has a button that can take focus and show content, and has room for content. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both can appear only sometimes, and have a button that can carry a label, be disabled and be pressed. | Only this one has a progress bar that can be hidden, and has a button that can describe its value in words. Only CalendarPrevButton has a button that can take focus and show content, and has room for content. |
 | [ProgressTrackerUIControl](../rhodist-pilot-spark-ios/spark-progresstrackeruicontrol.md) | Spark | UIKit | 85.9 | Both are buttons. Both have a button that can describe its value in words, carry a label and be pressed. | Only this one can appear only sometimes, has a progress bar that can be hidden, and has a button that can be disabled. Only ProgressTrackerUIControl has a button that can be selected and show content. |

@@ -20,7 +20,7 @@ very similar components:
   - MenuInput
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FilterDropdownInput
@@ -100,7 +100,7 @@ quadrantChart
     App: [0.18, 0.18]
     ComboboxInput: [0.10, 0.59]
     PinInput: [0.09, 0.52]
-    InputNumber: [0.09, 0.57]
+    InputNumber: [0.09, 0.58]
     NzCalendar: [0.09, 0.41]
     NzCalendarHeader: [0.09, 0.38]
 ```
@@ -114,7 +114,7 @@ The most similar is MenuInput. Further right is more similar; higher scores more
 | [App](../rhodist-pilot-headlessui/playground-react-transitions-full-page-examples-layout-with-sidebar-07624f9d-app.md) | playground-react | React | 51.4 | Both are search fields. Both can be pressed, and have a search field. | Only this one has a search field that can track an active item, control another part and be disabled. Only App has a search field that can show a hint, has a button that can carry a label, and has an image that can show an image or media. |
 | [ComboboxInput](../rhodist-pilot-headlessui/headlessui-vue-comboboxinput.md) | @headlessui/vue | Vue | 76.1 | Both can track an active item, suggest entries, control another part and react to focus. | This one is a search field and ComboboxInput is a combo box. Only this one has a search field that can react to hover, ask for a kind of keyboard and be pressed. Only ComboboxInput has a combo box that can take focus, carry a label and show content. |
 | [PinInput](../rhodist-pilot-bits-ui/bits-ui-pininput.md) | bits-ui | Svelte | 71.9 | Both can ask for a kind of keyboard, suggest entries, react to focus and react to hover. | This one is a search field and PinInput is a text field. Only this one has a search field that can track an active item, control another part and be pressed. Only PinInput has a text field that can check a pattern, react to pasting and limit its length. |
-| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both can suggest entries, react to focus, react to hover and hold a value. | This one is a search field and InputNumber is a number field. Only this one has a search field that can track an active item, control another part and ask for a kind of keyboard. Only InputNumber has a number field that can be read-only, move in steps and keep a value within limits. |
+| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 75.3 | Both can suggest entries, react to focus, react to hover and hold a value. | This one is a search field and InputNumber is a number field. Only this one has a search field that can track an active item, control another part and ask for a kind of keyboard. Only InputNumber has a number field that can be read-only, move in steps and keep a value within limits. |
 | [NzCalendar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcalendar.md) | ng-zorro-antd | Angular | 65.4 | Both can suggest entries, react to hover, hold a value and change a value. | Only this one has a search field that can track an active item, control another part and be disabled. Only NzCalendar has a text field that can suggest entries, take focus when shown and be disabled. Not found in NzCalendar: what it is for. |
 | [NzCalendarHeader](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcalendarheader.md) | ng-zorro-antd | Angular | 63.4 | Both can suggest entries, react to hover, hold a value and change a value. | Only this one has a search field that can track an active item, control another part and be disabled. Only NzCalendarHeader has a text field that can suggest entries, take focus when shown and be disabled. Not found in NzCalendarHeader: what it is for. |
 

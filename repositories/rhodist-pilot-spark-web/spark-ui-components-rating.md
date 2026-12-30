@@ -23,13 +23,12 @@ findings:
   - pluralization
   - simple functions
   - small dependency tree
-  - translatable text
   - tree shakability
   - visual regression baseline
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Rating
@@ -55,7 +54,6 @@ radar-beta
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -144,3 +142,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RadioGroup · @headlessui/vue](../rhodist-pilot-headlessui/headlessui-vue-radiogroup.md) | @headlessui/vue | Vue | 82.3 | Both are radio groups. Both can respond to keys, and have a radio group that can carry a description and carry a label. | Only this one has a radio group that can react to hover and be marked invalid, and has a radio button that can react to hover. Only RadioGroup · @headlessui/vue has a radio group that can respond to keys and show content. |
 | [RadioRoot](../mui-base-ui/base-ui-react-radioroot.md) | @base-ui/react | React | 78.7 | Both have a radio button that can carry a label, respond to keys, show content and take focus. | This one is a radio group and RadioRoot is a radio button. Only this one has a radio group that can react to hover and be marked invalid, and has a radio button that can react to hover. Only RadioRoot has a radio button that can be read-only, react to focus and be disabled. |
 | [RadioGroup · bits-ui](../rhodist-pilot-bits-ui/bits-ui-radiogroup.md) | bits-ui | Svelte | 73.8 | Both are radio groups. Both can be on or off, hold a value and change a value, and have a radio group that can be required. | Only this one has a radio group that can react to hover and be marked invalid, and has a radio button that can react to hover. Only RadioGroup · bits-ui has a radio group that can be read-only, be disabled and show content. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

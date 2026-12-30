@@ -25,7 +25,7 @@ very similar components:
   - Upload
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Upload.Dragger
@@ -106,7 +106,7 @@ quadrantChart
     Upload.Dragger: [0.93, 0.50] radius: 8, color: #1a7f37
     SilentUploader: [0.88, 0.43]
     Upload: [0.88, 0.60]
-    ListItem: [0.62, 0.31]
+    ListItem: [0.62, 0.32]
     UploadList: [0.62, 0.16]
     Placeholder: [0.44, 0.50]
     NzUpload: [0.43, 0.27]
@@ -120,7 +120,7 @@ The most similar is SilentUploader. Further right is more similar; higher scores
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [SilentUploader](../ant-design-x/ant-design-x-silentuploader.md) | @ant-design/x | React | 72.5 | Both are text. Both can take drag and drop, have a link that can carry a label, and have text that can react to focus and respond to keys. | — |
 | [Upload](antd-upload.md) | antd | React | 82.5 | Both are text. Both can take drag and drop, have a link that can carry a label, and have text that can react to focus and respond to keys. | — |
-| [ListItem](antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.6 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Only this one can take drag and drop, and has text that can react to focus. Only ListItem has a link and room for content. Not found in ListItem: what it is for. |
+| [ListItem](antd-components-upload-uploadlist-listitem-listitem.md) | antd | React | 65.9 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Only this one can take drag and drop, and has text that can react to focus. Only ListItem has a link and room for content. Not found in ListItem: what it is for. |
 | [UploadList](antd-uploadlist.md) | antd | React | 56.4 | Both have a link that can carry a label, open somewhere else and be pressed, and have text that can respond to keys. | Only this one can take drag and drop, and has text that can react to focus. Only UploadList has a link and room for content. Not found in UploadList: what it is for. |
 | [Placeholder](../ant-design-x/ant-design-x-placeholder.md) | @ant-design/x | React | 76.6 | Both can take drag and drop, have a link that can carry a label, and have text that can react to focus and respond to keys. | Only Placeholder has an article that can show content, has text that can react to hover, and has a text field that can show content. Not found in Placeholder: what it is for. |
 | [NzUpload](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzupload.md) | ng-zorro-antd | Angular | 62.8 | Both can take drag and drop, and have a link that can carry a label, open somewhere else and be pressed. | Only this one has text that can react to focus, respond to keys and take focus. Only NzUpload has a link that can download a file, and has a button that can carry a label and show content. Not found in NzUpload: what it is for. |

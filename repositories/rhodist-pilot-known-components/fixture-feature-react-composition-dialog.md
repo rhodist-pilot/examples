@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Dialog
@@ -115,8 +115,8 @@ quadrantChart
     PurePanel: [0.43, 0.52]
     Drawer: [0.42, 0.34]
     Dialog · acme/react: [0.36, 0.60]
-    WaDialog: [0.35, 0.48]
-    WaDrawer: [0.35, 0.48]
+    WaDialog: [0.35, 0.53]
+    WaDrawer: [0.35, 0.53]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -129,8 +129,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [PurePanel](../rhodist-pilot-ant-design/antd-components-modal-purepanel-purepanel.md) | antd | React | 76.1 | Both are dialogs. Both have a dialog that can hold focus until dismissed, have a button that can show content and be pressed, and have a button in a dialog. | Only this one has a heading that can show content, and has a heading in a dialog and room for content in a button. Only PurePanel has a dialog that can react to focus, take focus and be pressed. |
 | [Drawer](../rhodist-pilot-naive-ui/naive-ui-drawer.md) | naive-ui | Vue | 65.7 | Both are dialogs. Both can be pressed, have a dialog that can hold focus until dismissed, and have room for content in a dialog. | Only Drawer can scroll, react to focus and react to hover. |
 | [Dialog · @acme/react](../rhodist-pilot-acme-design-system/acme-react-dialog.md) | @acme/react | React | 81.1 | Both are dialogs. Both have a heading that can show content, have a button that can be pressed, and have a heading in a dialog and a button in a dialog. | Only this one has a dialog that can hold focus until dismissed, and has room for content in a button. Only Dialog · @acme/react has a dialog that can respond to keys and carry a label, and has a button that can show that it is busy. |
-| [WaDialog](../rhodist-pilot-webawesome/awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 73.7 | Both are dialogs. Both can be pressed, have a heading that can show content, and have a heading in a dialog and room for content in a dialog. | Only this one has a dialog that can hold focus until dismissed, and has a button that can show content and be pressed. Only WaDialog can be hidden, and has a dialog that can be pressed and carry a label. |
-| [WaDrawer](../rhodist-pilot-webawesome/awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 73.8 | Both are dialogs. Both can be pressed, have a heading that can show content, and have a heading in a dialog and room for content in a dialog. | Only this one has a dialog that can hold focus until dismissed, and has a button that can show content and be pressed. Only WaDrawer can be hidden, and has a dialog that can be pressed and carry a label. |
+| [WaDialog](../rhodist-pilot-webawesome/awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 76.8 | Both are dialogs. Both can be pressed, have a heading that can show content, and have a heading in a dialog and room for content in a dialog. | Only this one has a dialog that can hold focus until dismissed, and has a button that can show content and be pressed. Only WaDialog can be hidden, and has a dialog that can be pressed and carry a label. |
+| [WaDrawer](../rhodist-pilot-webawesome/awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 76.9 | Both are dialogs. Both can be pressed, have a heading that can show content, and have a heading in a dialog and room for content in a dialog. | Only this one has a dialog that can hold focus until dismissed, and has a button that can show content and be pressed. Only WaDrawer can be hidden, and has a dialog that can be pressed and carry a label. |
 
 ## What could not be checked
 

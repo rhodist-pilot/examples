@@ -5,7 +5,7 @@ source: components/list/index.tsx
 framework: React
 written or installed: written
 owner: none
-score: 80.28
+score: 81.08
 findings:
   - accessibility tests
   - component description
@@ -21,11 +21,10 @@ findings:
   - pluralization
   - simple functions
   - small files
-  - translatable text
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # List
@@ -40,7 +39,7 @@ rhodist version: source-104857db1256
 radar-beta
   title List
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["List"]{1.0000, 1.0000, 0.6667, 0.7411, 0.6769, 0.5000, 0.7492, 1.0000, 0.6000, 0.2381, 1.0000, 1.0000, 1.0000}
+  curve c["List"]{1.0000, 1.0000, 0.6667, 0.7411, 0.6769, 0.5000, 0.7492, 1.0000, 0.8000, 0.2381, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -60,11 +59,6 @@ radar-beta
 - **Bundle size.** The component's code is 262.0 KB, over the organization's size budget. Remove unused code, or replace heavy dependencies with lighter ones. This does not affect the score. _Effort: medium._
 - **Compressed bundle size.** The component's compressed code is 35.7 KB, over the organization's size budget. Remove code and dependencies it doesn't need. This does not affect the score. _Effort: medium._
 - **Dependency weight.** The component brings in 679.8 KB of code from outside its repository, mostly from @rc-component/select, @rc-component/form, @rc-component/trigger. Import only what's needed, choose smaller packages, or write small parts yourself. This does not affect the score. _Effort: medium._
-
-#### Internationalization
-
-- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### API Design
 
@@ -95,6 +89,10 @@ radar-beta
   - `index.tsx:306`: Expected the dependency list to be an array of simple expressions (e.g. `x`, `x.y.z`, `x?.y?.z`)
 - **Framework practices.** The code breaks some of its framework's recommended practices. Follow the framework's recommendations. This does not affect the score. _Effort: medium._
 
+#### Internationalization
+
+- **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
+
 ### Impact
 
 ```mermaid
@@ -115,14 +113,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     List: [0.93, 0.50] radius: 8, color: #1a7f37
-    InternalTable: [0.52, 0.34]
-    Mentions: [0.52, 0.44]
-    Spin: [0.52, 0.59]
-    Table: [0.52, 0.36]
-    Indicator: [0.42, 0.18]
-    Looper: [0.42, 0.17]
-    Progress: [0.39, 0.28]
-    ProgressIcon: [0.33, 0.48]
+    InternalTable: [0.52, 0.33]
+    Mentions: [0.52, 0.42]
+    Spin: [0.52, 0.57]
+    Table: [0.52, 0.34]
+    Indicator: [0.42, 0.17]
+    Looper: [0.42, 0.15]
+    Progress: [0.39, 0.27]
+    ProgressIcon: [0.33, 0.47]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

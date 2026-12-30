@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Home
@@ -138,7 +138,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-combobox-multi-select-home.md) | playground-react | React | 47.3 | Both are forms. Both can be read-only and appear elsewhere on the page, have an icon that can be pressed, and have a form that can submit a form. | — |
-| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | playground-react | React | 50.4 | Both are forms. Both can be read-only and appear elsewhere on the page, have a form that can submit a form, and have text that can show content. | Only this one has an icon that can be pressed, and has room for content in a form. Only App has a link that can open somewhere else and go somewhere, and has a link in a group. |
+| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | playground-react | React | 50.5 | Both are forms. Both can be read-only and appear elsewhere on the page, have a form that can submit a form, and have text that can show content. | Only this one has an icon that can be pressed, and has room for content in a form. Only App has a link that can open somewhere else and go somewhere, and has a link in a group. |
 | [Form · naive-ui](../rhodist-pilot-naive-ui/naive-ui-form.md) | naive-ui | Vue | 62.5 | Both are forms. Both can show content, have a form that can submit a form, and have room for content in a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · naive-ui has a form that can show content. |
 | [Form · next](../vercel-next-js/next-form.md) | next | React | 67.2 | Both are forms. Both can appear only sometimes and show content, and have a form that can submit a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · next has a form that can show content. |
 | [Form · @base-ui/react](../mui-base-ui/base-ui-react-form.md) | @base-ui/react | React | 79.6 | Both are forms. Both can show content, and have a form that can submit a form. | Only this one can be read-only and appear elsewhere on the page, and has an icon that can be pressed. Only Form · @base-ui/react has a form that can show content. |

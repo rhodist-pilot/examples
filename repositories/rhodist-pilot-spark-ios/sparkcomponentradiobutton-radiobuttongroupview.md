@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RadioButtonGroupView
@@ -101,7 +101,7 @@ quadrantChart
     RadioButtonGroupView: [0.93, 0.50] radius: 8, color: #1a7f37
     RadioButtonView: [0.33, 0.75]
     ProgressTrackerUIControl: [0.26, 0.78]
-    CheckboxView: [0.22, 0.69]
+    CheckboxView: [0.22, 0.72]
     RatingDisplayView: [0.22, 0.79]
     ProgressTrackerView: [0.20, 0.60]
     SparkCheckboxGroup: [0.20, 0.71]
@@ -115,7 +115,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) | SparkComponentRadioButton | SwiftUI | 84.0 | Both can describe its value in words, be selected, carry a label and appear only sometimes. | Not found in either: what it is for. |
 | [ProgressTrackerUIControl](spark-progresstrackeruicontrol.md) | Spark | UIKit | 85.9 | Both can describe its value in words, be selected and carry a label. | Only this one can appear only sometimes, and has a list. Only ProgressTrackerUIControl has a button that can show content and be pressed. Not found in this one: what it is for. |
-| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both can describe its value in words, be selected and appear only sometimes. | Only this one can carry a label, and has a list. Only CheckboxView can appear elsewhere on the page, and has a button that can be pressed. Not found in this one: what it is for. |
+| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both can describe its value in words, be selected and appear only sometimes. | Only this one can carry a label, and has a list. Only CheckboxView can appear elsewhere on the page, and has a button that can be pressed. Not found in this one: what it is for. |
 | [RatingDisplayView](sparkcomponentrating-ratingdisplayview.md) | SparkComponentRating | SwiftUI | 86.8 | Both can describe its value in words and appear only sometimes, and have a list. | Only this one can be selected and carry a label. Not found in either: what it is for. |
 | [ProgressTrackerView](sparkcomponentprogresstracker-progresstrackerview.md) | SparkComponentProgressTracker | SwiftUI | 75.2 | Both can describe its value in words and appear only sometimes, and have a list. | Only this one can be selected and carry a label. Only ProgressTrackerView can be disabled. Not found in either: what it is for. |
 | [SparkCheckboxGroup](sparkcomponentselectioncontrols-sparkcheckboxgroup.md) | SparkComponentSelectionControls | SwiftUI | 82.0 | Both can describe its value in words and appear only sometimes, and have a list. | Only this one can be selected and carry a label. Only SparkCheckboxGroup has a switch that can change a value and be on or off. Not found in this one: what it is for. |

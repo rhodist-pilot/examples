@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.6.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ScrollBar
@@ -99,7 +99,7 @@ quadrantChart
     Mermaid: [0.23, 0.58]
     Popup: [0.23, 0.41]
     NzRateItem: [0.22, 0.51]
-    ScrollAreaRoot: [0.22, 0.64]
+    ScrollAreaRoot: [0.22, 0.71]
     ScrollAreaThumb: [0.22, 0.83]
     App: [0.22, 0.27]
     Checkbox: [0.22, 0.69]
@@ -113,7 +113,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) | @ant-design/x | React | 73.3 | Both can react to hover and be pressed. | Only Mermaid can appear only sometimes and show content. Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover and be pressed. | Only Popup can appear only sometimes and show content. Not found in either: what it is for. |
 | [NzRateItem](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzrateitem.md) | ng-zorro-antd | Angular | 69.0 | Both can react to hover and be pressed. | Only NzRateItem can show content. Not found in either: what it is for. |
-| [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) | @base-ui/react | React | 77.2 | Both can react to hover and be pressed. | Only ScrollAreaRoot can show content. Not found in either: what it is for. |
+| [ScrollAreaRoot](../mui-base-ui/base-ui-react-scrollarearoot.md) | @base-ui/react | React | 81.2 | Both can react to hover and be pressed. | Only ScrollAreaRoot can show content. Not found in either: what it is for. |
 | [ScrollAreaThumb](../mui-base-ui/base-ui-react-scrollareathumb.md) | @base-ui/react | React | 88.7 | Both can react to hover and be pressed. | Only ScrollAreaThumb can show content. Not found in either: what it is for. |
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover and be pressed. | Only App can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover and be pressed. | Only Checkbox can appear only sometimes, and has text that can show content. Not found in either: what it is for. |

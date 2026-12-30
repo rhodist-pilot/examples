@@ -18,14 +18,13 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
   - validated urls
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AccordionDemoHorizontalCards
@@ -61,7 +60,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -127,3 +125,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [HomeTabBar](../rhodist-pilot-spark-android/spark-catalog-hometabbar.md) | spark-catalog | Jetpack Compose | 57.0 | Both can show content, and have an image that can show an image or media and carry a label. | Only this one can appear only sometimes. Not found in either: what it is for. |
 | [ActiveIcon](../compose-material3/material3-activeicon.md) | material3 | Jetpack Compose | 67.0 | Both have an image that can show an image or media and carry a label. | Only this one can appear only sometimes and show content. Not found in this one: what it is for. |
 | [AppIcon](../rhodist-pilot-spark-android/spark-catalog-appicon.md) | spark-catalog | Jetpack Compose | 48.8 | Both have an image that can show an image or media and carry a label. | Only this one can appear only sometimes and show content. Not found in this one: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

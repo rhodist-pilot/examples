@@ -5,7 +5,7 @@ source: es/OptionList.js
 framework: React
 written or installed: installed
 owner: none
-score: 66.72
+score: 69.58
 findings:
   - component description
   - composed content
@@ -18,12 +18,11 @@ findings:
   - simple functions
   - small files
   - style overrides
-  - translatable text
   - tree shakability
 very similar components: none
 component version: 1.12.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RefOptionList
@@ -38,7 +37,7 @@ rhodist version: source-104857db1256
 radar-beta
   title RefOptionList
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["RefOptionList"]{0.5833, 1.0000, 1.0000, 0.0000, 0.5238, 0.7245, 1.0000, 0.4286, 0.3000, 1.0000}
+  curve c["RefOptionList"]{0.5833, 1.0000, 1.0000, 0.0000, 0.5238, 0.7245, 1.0000, 1.0000, 0.3000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -57,10 +56,6 @@ Does not apply to this component: Resilience & Error Handling, Versioning & Stab
 - **Custom content.** Teams can't put their own content inside the component. Accept content as an input. _Effort: large._
 - **Use in forms.** The component doesn't work in a form the way built-in controls do. Support a name, a value and a change event. _Effort: medium._
 - **Style overrides.** Teams can't adjust how the component looks without editing its code. Accept a class name, a style or a theme override. _Effort: medium._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -115,14 +110,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RefOptionList · rc-component/select: [0.93, 0.50] radius: 8, color: #1a7f37
-    ComboboxOptions: [0.37, 0.71]
-    RefOptionList · rc-component/tree-select: [0.34, 0.60]
-    CommandList: [0.31, 0.43]
-    SelectList: [0.28, 0.76]
-    Carousel: [0.28, 0.37]
-    SelectContent: [0.27, 0.63]
-    ListboxOptions: [0.25, 0.76]
-    ListBody: [0.22, 0.65]
+    ComboboxOptions: [0.37, 0.66]
+    RefOptionList · rc-component/tree-select: [0.34, 0.55]
+    CommandList: [0.31, 0.39]
+    SelectList: [0.28, 0.71]
+    Carousel: [0.28, 0.33]
+    SelectContent: [0.27, 0.58]
+    ListboxOptions: [0.25, 0.71]
+    ListBody: [0.22, 0.60]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

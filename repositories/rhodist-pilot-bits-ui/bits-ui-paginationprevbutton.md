@@ -26,7 +26,7 @@ very similar components:
   - ToolbarButton
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # PaginationPrevButton
@@ -96,7 +96,7 @@ quadrantChart
     ToolbarButton: [0.75, 0.57]
     PopoverClose: [0.72, 0.47]
     AccordionTrigger: [0.65, 0.50]
-    PaginationPage: [0.63, 0.51]
+    PaginationPage: [0.63, 0.56]
     ChipDashed: [0.63, 0.87]
     FilledIconButton: [0.63, 0.83]
 ```
@@ -110,6 +110,6 @@ The most similar is PaginationNextButton. Further right is more similar; higher 
 | [ToolbarButton](bits-ui-toolbarbutton.md) | bits-ui | Svelte | 71.3 | Both are buttons. Both have a button that can respond to keys, be disabled, show content and be pressed. | Only ToolbarButton has a button that can take focus. |
 | [PopoverClose](bits-ui-popoverclose.md) | bits-ui | Svelte | 65.6 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only this one has a button that can be disabled. |
 | [AccordionTrigger](bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, be disabled, show content and be pressed. | Only AccordionTrigger has a button that can open and close and take focus. |
-| [PaginationPage](bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only this one has a button that can be disabled. Only PaginationPage has a button that can carry a label. |
+| [PaginationPage](bits-ui-paginationpage.md) | bits-ui | Svelte | 70.8 | Both are buttons. Both can appear only sometimes, and have a button that can respond to keys, show content and be pressed. | Only this one has a button that can be disabled. Only PaginationPage has a button that can carry a label. |
 | [ChipDashed](../rhodist-pilot-spark-android/spark-chipdashed.md) | spark | Jetpack Compose | 89.4 | Both are buttons. Both have a button that can be disabled, show content and be pressed, and have room for content in a button. | Only this one can appear only sometimes, has a button that can respond to keys, and has room for content. |
 | [FilledIconButton](../rhodist-pilot-spark-android/spark-fillediconbutton.md) | spark | Jetpack Compose | 86.9 | Both are buttons. Both have a button that can be disabled, show content and be pressed, and have room for content in a button. | Only this one can appear only sometimes, has a button that can respond to keys, and has room for content. |

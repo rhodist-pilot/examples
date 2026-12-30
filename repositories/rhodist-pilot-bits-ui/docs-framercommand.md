@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FramerCommand
@@ -106,8 +106,8 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FramerCommand: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzEmpty: [0.29, 0.69]
-    ComponentsOverview: [0.27, 0.38]
+    NzEmpty: [0.29, 0.73]
+    ComponentsOverview: [0.27, 0.39]
     SparkUserAvatar: [0.26, 0.67]
     NzEmbedEmpty: [0.26, 0.63]
     NzListEmpty: [0.26, 0.63]
@@ -120,8 +120,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NzEmpty](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 71.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a radio button that can be on or off, has a text field that can show a hint, and has a radio button in text. Not found in either: what it is for. |
-| [ComponentsOverview](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentsoverview.md) | ng-zorro-antd | Angular | 52.3 | Both can appear only sometimes, have a text field that can show a hint, and have an image that can show an image or media and carry a label. | Only this one has a radio button that can be on or off, has text that can show content, and has a radio button in text. Only ComponentsOverview can go somewhere, has a heading that can show content, and has a text field that can change a value. Not found in this one: what it is for. |
+| [NzEmpty](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 73.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a radio button that can be on or off, has a text field that can show a hint, and has a radio button in text. Not found in either: what it is for. |
+| [ComponentsOverview](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-componentsoverview.md) | ng-zorro-antd | Angular | 52.4 | Both can appear only sometimes, have a text field that can show a hint, and have an image that can show an image or media and carry a label. | Only this one has a radio button that can be on or off, has text that can show content, and has a radio button in text. Only ComponentsOverview can go somewhere, has a heading that can show content, and has a text field that can change a value. Not found in this one: what it is for. |
 | [SparkUserAvatar](../rhodist-pilot-spark-ios/sparkcomponentavatar-sparkuseravatar.md) | SparkComponentAvatar | SwiftUI | 69.5 | Both can show a hint and appear only sometimes, have an image that can show an image or media, and have a button. | Only this one has a radio button that can be on or off, has text that can show content, and has an image that can carry a label. Only SparkUserAvatar has a button that can be pressed. Not found in this one: what it is for. |
 | [NzEmbedEmpty](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzembedempty.md) | ng-zorro-antd | Angular | 67.3 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a radio button that can be on or off, has a text field that can show a hint, and has a radio button in text. Only NzEmbedEmpty can appear elsewhere on the page. Not found in either: what it is for. |
 | [NzListEmpty](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistempty.md) | ng-zorro-antd | Angular | 67.3 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a radio button that can be on or off, has a text field that can show a hint, and has a radio button in text. Only NzListEmpty can appear elsewhere on the page. Not found in either: what it is for. |

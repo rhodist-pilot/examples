@@ -16,7 +16,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SelectItemIndicator
@@ -84,7 +84,7 @@ quadrantChart
     DataAttrsTable: [0.64, 0.16]
     DataAttrsValueContent: [0.64, 0.25]
     EllipsisMeasure: [0.64, 0.12]
-    InputOTP.Slot: [0.64, 0.40]
+    InputOTP.Slot: [0.64, 0.45]
     PropsTable: [0.64, 0.18]
 ```
 
@@ -98,7 +98,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DataAttrsTable](../rhodist-pilot-bits-ui/docs-dataattrstable.md) | docs | Svelte | 59.8 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in DataAttrsTable: what it is for. |
 | [DataAttrsValueContent](../rhodist-pilot-bits-ui/docs-dataattrsvaluecontent.md) | docs | Svelte | 65.1 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in DataAttrsValueContent: what it is for. |
 | [EllipsisMeasure](../rhodist-pilot-ant-design/antd-ellipsismeasure.md) | antd | React | 57.4 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in EllipsisMeasure: what it is for. |
-| [InputOTP.Slot](../rhodist-pilot-spark-web/spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 74.0 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in InputOTP.Slot: what it is for. |
+| [InputOTP.Slot](../rhodist-pilot-spark-web/spark-ui-components-inputotp-slot.md) | @spark-ui/components | React | 77.2 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in InputOTP.Slot: what it is for. |
 | [PropsTable](../rhodist-pilot-bits-ui/docs-propstable.md) | docs | Svelte | 60.9 | Both can appear only sometimes, and have text that can be hidden and show content. | Not found in this one: what it is for and what it is made of. Not found in PropsTable: what it is for. |
 
 ## What could not be checked

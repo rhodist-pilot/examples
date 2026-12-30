@@ -5,7 +5,7 @@ source: es/DrawerPopup.js
 framework: React
 written or installed: installed
 author: 155259966@qq.com
-score: 57.88
+score: 60.74
 findings:
   - component description
   - controlled uncontrolled support
@@ -18,12 +18,11 @@ findings:
   - null tolerance
   - semantic elements
   - simple functions
-  - translatable text
   - tree shakability
 very similar components: none
 component version: 1.4.4
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RefDrawerPopup
@@ -37,20 +36,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title RefDrawerPopup
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["RefDrawerPopup"]{0.3333, 1.0000, 0.6023, 0.0429, 0.5952, 0.7500, 1.0000, 0.0000, 0.1538, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["RefDrawerPopup"]{0.3333, 1.0000, 0.6023, 0.0429, 0.5952, 0.7500, 1.0000, 0.1538, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing, Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -104,14 +99,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     RefDrawerPopup: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzAlert: [0.26, 0.91]
+    NzAlert: [0.26, 0.86]
     ComboboxClear: [0.25, 0.97]
-    NzModalContainer: [0.25, 0.80]
-    Combobox.ClearButton: [0.24, 0.89]
-    InputGroup.ClearButton: [0.24, 0.91]
-    TextareaGroup.ClearButton: [0.24, 0.78]
-    NzPageHeader: [0.23, 0.69]
-    AccountBookFilled: [0.23, 0.71]
+    NzModalContainer: [0.25, 0.76]
+    Combobox.ClearButton: [0.24, 0.84]
+    InputGroup.ClearButton: [0.24, 0.86]
+    TextareaGroup.ClearButton: [0.24, 0.73]
+    NzPageHeader: [0.23, 0.65]
+    AccountBookFilled: [0.23, 0.67]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -129,6 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Tests exist, Interaction tests, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

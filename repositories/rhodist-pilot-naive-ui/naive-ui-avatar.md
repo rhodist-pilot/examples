@@ -26,7 +26,7 @@ very similar components:
   - Avatar · antd
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Avatar
@@ -113,10 +113,10 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Avatar · naive-ui: [0.93, 0.50] radius: 8, color: #1a7f37
     Avatar · antd: [0.78, 0.82]
-    Avatar.Group: [0.61, 0.71]
+    Avatar.Group: [0.61, 0.72]
     AvatarGroup · naive-ui: [0.54, 0.66]
     AvatarGroup · naive-ui: [0.54, 0.67]
-    Avatar · acme/react: [0.53, 0.38]
+    Avatar · acme/react: [0.53, 0.40]
     NzAvatar: [0.53, 0.70]
     NzListItemMetaAvatar: [0.53, 0.63]
     NzListItemMeta: [0.44, 0.65]
@@ -127,10 +127,10 @@ The most similar is Avatar · antd. Further right is more similar; higher scores
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Avatar · antd](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both are text. Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | Only Avatar · antd has an image that can carry a label. |
-| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | Only Avatar.Group has an image that can carry a label, and has room for content. Not found in Avatar.Group: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.9 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | Only Avatar.Group has an image that can carry a label, and has room for content. Not found in Avatar.Group: what it is for. |
 | [AvatarGroup · naive-ui](naive-ui-generic-avatargroup-avatargroup.md) | naive-ui | Vue | 70.3 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | This one is text and AvatarGroup · naive-ui is a group. Only AvatarGroup · naive-ui has a group that can show content, and has text in a group and room for content in a group. |
 | [AvatarGroup · naive-ui](naive-ui-src-avatar-group-src-avatargroup-avatargroup.md) | naive-ui | Vue | 71.0 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | This one is text and AvatarGroup · naive-ui is a group. Only AvatarGroup · naive-ui has a group that can show content, and has text in a group and room for content in a group. |
-| [Avatar · @acme/react](../rhodist-pilot-acme-design-system/acme-react-avatar.md) | @acme/react | React | 53.6 | Both are text. Both can appear only sometimes, have an image that can show an image or media, have text that can show content, and have an image in text. | Only this one has an image that can load something, and has room for content in text. |
+| [Avatar · @acme/react](../rhodist-pilot-acme-design-system/acme-react-avatar.md) | @acme/react | React | 54.4 | Both are text. Both can appear only sometimes, have an image that can show an image or media, have text that can show content, and have an image in text. | Only this one has an image that can load something, and has room for content in text. |
 | [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, have an image that can load something and show an image or media, and have text that can show content. | Only this one has an image in text and room for content in text. Only NzAvatar has an image that can carry a label, and has room for content. Not found in NzAvatar: what it is for. |
 | [NzListItemMetaAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, have an image that can load something and show an image or media, and have text that can show content. | Only this one has an image in text and room for content in text. Only NzListItemMetaAvatar has an image that can carry a label, and has room for content. Not found in NzListItemMetaAvatar: what it is for. |
 | [NzListItemMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmeta.md) | ng-zorro-antd | Angular | 69.6 | Both can appear only sometimes, have an image that can load something and show an image or media, and have text that can show content. | Only this one has an image in text and room for content in text. Only NzListItemMeta has a heading that can show content, has an image that can carry a label, and has room for content in a heading. Not found in NzListItemMeta: what it is for. |

@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.2.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # DatePicker
@@ -93,7 +93,7 @@ quadrantChart
     Modal: [0.18, 0.03]
     NModalEnvironment: [0.18, 0.03]
     NModalProvider: [0.18, 0.03]
-    WaLightbox: [0.17, 0.13]
+    WaLightbox: [0.17, 0.15]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -107,7 +107,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Modal](../rhodist-pilot-naive-ui/naive-ui-modal.md) | naive-ui | Vue | 64.4 | Both can work in a form, have a dialog that can show content, have a heading that can show content, and have text that can be hidden. | Only this one has a date field that can change a value and carry a description, and has a grid cell that can respond to keys. Only Modal has a button that can react to focus and respond to keys, and has text that can be disabled. Not found in Modal: what it is for. |
 | [NModalEnvironment](../rhodist-pilot-naive-ui/naive-ui-nmodalenvironment.md) | naive-ui | Vue | 62.2 | Both can work in a form, have a dialog that can show content, have a heading that can show content, and have text that can be hidden. | Only this one has a date field that can change a value and carry a description, and has a grid cell that can respond to keys. Only NModalEnvironment has a button that can react to focus and respond to keys, and has text that can be disabled. Not found in NModalEnvironment: what it is for. |
 | [NModalProvider](../rhodist-pilot-naive-ui/naive-ui-nmodalprovider.md) | naive-ui | Vue | 57.2 | Both can work in a form, have a dialog that can show content, have a heading that can show content, and have text that can be hidden. | Only this one has a date field that can change a value and carry a description, and has a grid cell that can respond to keys. Only NModalProvider has a button that can react to focus and respond to keys, and has text that can be disabled. Not found in NModalProvider: what it is for. |
-| [WaLightbox](../rhodist-pilot-webawesome/awesome-me-webawesome-walightbox.md) | @awesome.me/webawesome | Lit | 72.3 | Both can control another part, and have a dialog that can respond to keys, take focus and carry a label. | This one is a date field and WaLightbox is a dialog. Only this one has a date field that can change a value, carry a description and work in a form. Only WaLightbox has a tab list that can be hidden, has a tab that can carry a label, and has a dialog that can be pressed. |
+| [WaLightbox](../rhodist-pilot-webawesome/awesome-me-webawesome-walightbox.md) | @awesome.me/webawesome | Lit | 73.6 | Both can control another part, and have a dialog that can respond to keys, take focus and carry a label. | This one is a date field and WaLightbox is a dialog. Only this one has a date field that can change a value, carry a description and work in a form. Only WaLightbox has a tab list that can be hidden, has a tab that can carry a label, and has a dialog that can be pressed. |
 
 ## What could not be checked
 

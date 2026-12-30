@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkAvatarUser
@@ -82,7 +82,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     SparkAvatarUser: [0.93, 0.50] radius: 8, color: #1a7f37
     AvatarLetterState: [0.57, 0.44]
-    DropShadowItemView: [0.57, 0.32]
+    DropShadowItemView: [0.57, 0.35]
     DropShadowView: [0.55, 0.46]
     ElevationView: [0.55, 0.52]
     ClickableText: [0.50, 0.58]
@@ -96,7 +96,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [AvatarLetterState](spark-avatarletterstate.md) | spark | Jetpack Compose | 78.1 | Both have text that can set how many lines it shows. | Only this one can appear only sometimes and show content, and has room for content. Not found in either: what it is for. |
-| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 70.5 | Both have text that can set how many lines it shows. | Only this one can appear only sometimes and show content, and has room for content. Not found in either: what it is for. |
+| [DropShadowItemView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 72.2 | Both have text that can set how many lines it shows. | Only this one can appear only sometimes and show content, and has room for content. Not found in either: what it is for. |
 | [DropShadowView](../rhodist-pilot-spark-ios/sparkdemo-dropshadowview.md) | SparkDemo | SwiftUI | 78.8 | Both can appear only sometimes, and have text that can set how many lines it shows. | Only this one can show content, and has text and room for content. Only DropShadowView has a list in a region, text in a list and a region. Not found in this one: what it is for. |
 | [ElevationView](../rhodist-pilot-spark-ios/sparkdemo-elevationview.md) | SparkDemo | SwiftUI | 82.7 | Both can appear only sometimes, and have text that can set how many lines it shows. | Only this one can show content, and has text and room for content. Only ElevationView has a region in a list, a list in a region and text in a list. Not found in this one: what it is for. |
 | [ClickableText](../compose-foundation/foundation-clickabletext.md) | foundation | Jetpack Compose | 85.9 | Both can show content, and have text that can set how many lines it shows. | Only this one can appear only sometimes, and has room for content. Only ClickableText has text that can show content. Not found in this one: what it is for. |

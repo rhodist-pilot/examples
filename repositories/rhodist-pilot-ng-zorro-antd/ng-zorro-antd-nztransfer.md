@@ -32,7 +32,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzTransfer
@@ -119,25 +119,25 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzTransfer: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTransferList: [0.58, 0.45]
+    NzTransferList: [0.58, 0.47]
     Input: [0.33, 0.70]
     InputForm: [0.33, 0.68]
     SparkStepperInput: [0.33, 0.48]
     NzCascader: [0.32, 0.41]
     NzTimePicker: [0.32, 0.45]
     Mentions: [0.31, 0.45]
-    Editable: [0.31, 0.50]
+    Editable: [0.31, 0.55]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both have a list item that can be pressed and show content, and have a text field that can show a hint and be disabled. | Only this one has a button that can be disabled, and has text in a button. Not found in this one: what it is for. |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both have a list item that can be pressed and show content, and have a text field that can show a hint and be disabled. | Only this one has a button that can be disabled, and has text in a button. Not found in this one: what it is for. |
 | [Input](../rhodist-pilot-spark-android/spark-input.md) | spark | Jetpack Compose | 85.9 | Both have a text field that can be disabled, change a value and hold a value, and have an image that can show an image or media. | Only this one has a list item that can show content, has a text field that can show a hint, and has a button that can take focus. Not found in this one: what it is for. |
 | [InputForm](../rhodist-pilot-spark-android/spark-inputform.md) | spark | Jetpack Compose | 84.7 | Both have a text field that can be disabled, change a value and hold a value, and have an image that can show an image or media. | Only this one has a list item that can show content, has a text field that can show a hint, and has a button that can take focus. Not found in this one: what it is for. |
 | [SparkStepperInput](../rhodist-pilot-spark-android/spark-sparkstepperinput.md) | spark | Jetpack Compose | 73.0 | Both have a text field that can be disabled, change a value and hold a value, and have an image that can show an image or media. | Only this one has a list item that can show content, has a text field that can show a hint, and has a button that can take focus. Not found in this one: what it is for. |
 | [NzCascader](ng-zorro-antd-nzcascader.md) | ng-zorro-antd | Angular | 68.5 | Both have a list item that can be pressed, and have a text field that can be disabled, change a value and hold a value. | Only this one has a text field that can show a hint, and has a button that can be disabled. Only NzCascader has a list item that can react to hover, and has a text field that can suggest entries and take focus when shown. Not found in this one: what it is for. |
 | [NzTimePicker](ng-zorro-antd-nztimepicker.md) | ng-zorro-antd | Angular | 71.1 | Both have a list item that can be pressed, and have a text field that can show a hint, be disabled and change a value. | Only this one has an image that can show an image or media and carry a label, and has a button that can be disabled. Only NzTimePicker has a text field that can suggest entries, respond to keys and react to focus. Not found in this one: what it is for. |
 | [Mentions](../react-component-mentions/rc-component-mentions-mentions.md) | @rc-component/mentions | React | 71.4 | Both have a text field that can be disabled, change a value and hold a value, and have a button that can take focus. | Only this one has a list item that can be pressed, has a text field that can show a hint, and has an image that can show an image or media. Only Mentions has a text field that can show content, and has a button that can carry a label. Not found in either: what it is for. |
-| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 73.9 | Both have a text field that can be disabled, change a value and hold a value, and have a button that can take focus. | Only this one has a list item that can be pressed, has a text field that can show a hint, and has an image that can show an image or media. Only Editable has a text field that can show content, and has a button that can carry a label. Not found in this one: what it is for. |
+| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 77.0 | Both have a text field that can be disabled, change a value and hold a value, and have a button that can take focus. | Only this one has a list item that can be pressed, has a text field that can show a hint, and has an image that can show an image or media. Only Editable has a text field that can show content, and has a button that can carry a label. Not found in this one: what it is for. |

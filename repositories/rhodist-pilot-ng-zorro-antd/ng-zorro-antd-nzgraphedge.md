@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzGraphEdge
@@ -99,7 +99,7 @@ quadrantChart
     DocsPager: [0.32, 0.39]
     MenuLinkItem: [0.32, 0.81]
     RouterLinkStub: [0.32, 0.61]
-    ColorView: [0.31, 0.58]
+    ColorView: [0.31, 0.63]
     A11yCard: [0.26, 0.35]
     Link · repo/ssr-testing: [0.26, 0.32]
     Link · repo/ssr-testing: [0.26, 0.32]
@@ -113,7 +113,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DocsPager](../rhodist-pilot-bits-ui/docs-docspager.md) | docs | Svelte | 61.6 | Both can go somewhere, appear only sometimes and show content. | Only DocsPager has text in a link. Not found in either: what it is for. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both can go somewhere, appear only sometimes and show content. | Not found in this one: what it is for. |
 | [RouterLinkStub](../vuejs-test-utils/vue-test-utils-routerlinkstub.md) | @vue/test-utils | Vue | 74.8 | Both can go somewhere, appear only sometimes and show content. | Not found in this one: what it is for. |
-| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both can go somewhere and appear only sometimes. | Only this one can show content. Only ColorView has a list in a link, a link in a list and a region in a list. Not found in this one: what it is for. |
+| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both can go somewhere and appear only sometimes. | Only this one can show content. Only ColorView has a list in a link, a link in a list and a region in a list. Not found in this one: what it is for. |
 | [A11yCard](../rhodist-pilot-spark-web/spark-a11ycard.md) | spark | React | 59.7 | Both can go somewhere and show content. | Only this one can appear only sometimes. Only A11yCard has a link in a region, a link in text and a button in a region. Not found in this one: what it is for. |
 | [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-client-link.md) | @repo/ssr-testing | React | 57.4 | Both can go somewhere and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. |
 | [Link · @repo/ssr-testing](../rhodist-pilot-primitives/repo-ssr-testing-apps-ssr-testing-app-slot-server-link.md) | @repo/ssr-testing | React | 57.4 | Both can go somewhere and show content. | Only this one can appear only sometimes. Not found in this one: what it is for. |

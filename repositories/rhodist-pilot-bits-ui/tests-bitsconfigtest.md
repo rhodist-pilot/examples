@@ -5,7 +5,7 @@ source: tests/src/tests/utilities/bits-config/bits-config-test.svelte
 framework: Svelte
 written or installed: written
 owner: none
-score: 69.02
+score: 72.7
 findings:
   - changelog
   - component description
@@ -14,14 +14,13 @@ findings:
   - element access
   - state coverage
   - style overrides
-  - translatable text
   - usage examples
   - usage guidance
   - visual regression baseline
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # BitsConfigTest
@@ -35,14 +34,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title BitsConfigTest
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Composition & Integration"], a9["Security"]
-  curve c["BitsConfigTest"]{1.0000, 0.5000, 0.0000, 0.7000, 1.0000, 1.0000, 1.0000, 0.0000, 0.3750, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Composition & Integration"], a8["Security"]
+  curve c["BitsConfigTest"]{1.0000, 0.5000, 0.0000, 0.7000, 1.0000, 1.0000, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility, Resilience & Error Handling, Versioning & Stability.
+Does not apply to this component: Accessibility, Resilience & Error Handling, Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
 
@@ -53,10 +52,6 @@ Does not apply to this component: Accessibility, Resilience & Error Handling, Ve
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Composition & Integration
 
@@ -87,14 +82,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     BitsConfigTest: [0.93, 0.50] radius: 8, color: #1a7f37
-    AlertDialog.Description: [0.51, 0.57]
-    AlertDialogDescription: [0.51, 0.57]
-    Avatar: [0.51, 0.56]
-    AvatarFallback: [0.51, 0.85]
-    AvatarRoot: [0.51, 0.71]
-    BadgeUIView: [0.51, 0.65]
-    CardContent · spark-catalog: [0.51, 0.41]
-    CardContent · spark-catalog: [0.51, 0.41]
+    AlertDialog.Description: [0.51, 0.51]
+    AlertDialogDescription: [0.51, 0.51]
+    Avatar: [0.51, 0.50]
+    AvatarFallback: [0.51, 0.79]
+    AvatarRoot: [0.51, 0.64]
+    BadgeUIView: [0.51, 0.59]
+    CardContent · spark-catalog: [0.51, 0.34]
+    CardContent · spark-catalog: [0.51, 0.34]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -109,3 +104,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [BadgeUIView](../rhodist-pilot-spark-ios/spark-badgeuiview.md) | Spark | UIKit | 78.2 | Both have text that can show content. | Not found in either: what it is for. |
 | [CardContent · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md) | spark-catalog | Jetpack Compose | 63.3 | Both have text that can show content. | Not found in either: what it is for. |
 | [CardContent · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) | spark-catalog | Jetpack Compose | 63.3 | Both have text that can show content. | Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 1.7.22
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ListboxOptions
@@ -108,7 +108,7 @@ quadrantChart
     Listbox: [0.29, 0.03]
     MultipleElements: [0.27, 0.06]
     RefOptionList · rc-component/tree-select: [0.27, 0.34]
-    RefOptionList · rc-component/select: [0.25, 0.24]
+    RefOptionList · rc-component/select: [0.25, 0.29]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -122,7 +122,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Listbox](playground-vue-listbox.md) | playground-vue | Vue | 54.1 | Both have a list box that can track an active item, run in a set direction, respond to keys and take focus. | Only Listbox has an option that can react to focus, take focus and be pressed. Not found in Listbox: what it is for. |
 | [MultipleElements](playground-vue-playgrounds-vue-src-components-listbox-multiple-elements-multipleelements.md) | playground-vue | Vue | 55.7 | Both have a list box that can track an active item, run in a set direction, respond to keys and take focus. | This one is a list box and MultipleElements is a text field. Only MultipleElements has an option that can react to focus, take focus and be pressed. |
 | [RefOptionList · @rc-component/tree-select](../react-component-tree-select/rc-component-tree-select-refoptionlist.md) | @rc-component/tree-select | React | 72.7 | Both are list boxes. Both have a list box that can show content. | Only this one has a list box that can track an active item, run in a set direction and respond to keys. Only RefOptionList · @rc-component/tree-select has text that can announce changes and show content, and has a list box that can be pressed. |
-| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both are list boxes. Both can carry a label, and have a list box that can show content. | Only this one has a list box that can track an active item, run in a set direction and respond to keys. Only RefOptionList · @rc-component/select can be selected, has a list box that can be pressed, and has a group that can carry a label. |
+| [RefOptionList · @rc-component/select](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 69.6 | Both are list boxes. Both can carry a label, and have a list box that can show content. | Only this one has a list box that can track an active item, run in a set direction and respond to keys. Only RefOptionList · @rc-component/select can be selected, has a list box that can be pressed, and has a group that can carry a label. |
 
 ## What could not be checked
 

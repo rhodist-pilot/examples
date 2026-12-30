@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzModalClose
@@ -84,7 +84,7 @@ quadrantChart
     CopyCodeButton: [0.72, 0.26]
     SparkTextLink: [0.71, 0.52]
     Carousel.PageIndicator: [0.63, 0.53]
-    AddButton: [0.62, 0.35]
+    AddButton: [0.62, 0.41]
     RepeatableIconButton: [0.58, 0.40]
     TabItemViewDeprecated: [0.56, 0.49]
     TabSingleItemDeprecated: [0.56, 0.57]
@@ -98,7 +98,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CopyCodeButton](../rhodist-pilot-bits-ui/docs-copycodebutton.md) | docs | Svelte | 67.1 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one has text in a button. Only CopyCodeButton can appear only sometimes. |
 | [SparkTextLink](../rhodist-pilot-spark-ios/sparkcomponenttextlink-sparktextlink.md) | SparkComponentTextLink | SwiftUI | 83.1 | Both are buttons. Both have a button that can carry a label and be pressed, and have text in a button. | Only SparkTextLink can be hidden and appear only sometimes. |
 | [Carousel.PageIndicator](../rhodist-pilot-spark-web/spark-ui-components-carousel-pageindicator.md) | @spark-ui/components | React | 83.1 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one has text in a button. Only Carousel.PageIndicator has a button that can show content, and has room for content in a button. |
-| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 72.6 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one has text in a button. Only AddButton can appear only sometimes, and has a button that can show content. |
+| [AddButton](../react-component-tabs/rc-component-tabs-addbutton.md) | @rc-component/tabs | React | 76.2 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one has text in a button. Only AddButton can appear only sometimes, and has a button that can show content. |
 | [RepeatableIconButton](../rhodist-pilot-spark-android/spark-repeatableiconbutton.md) | spark | Jetpack Compose | 75.8 | Both are buttons. Both have a button that can carry a label and be pressed. | Only this one has text in a button. Only RepeatableIconButton has a button that can be disabled. |
 | [TabItemViewDeprecated](../rhodist-pilot-spark-ios/sparkcomponenttab-tabitemviewdeprecated.md) | SparkComponentTab | SwiftUI | 80.8 | Both are buttons. Both can carry a label, have a button that can be pressed, and have text. | Only TabItemViewDeprecated can appear elsewhere on the page and appear only sometimes. |
 | [TabSingleItemDeprecated](../rhodist-pilot-spark-ios/sparkcomponenttab-tabsingleitemdeprecated.md) | SparkComponentTab | SwiftUI | 86.1 | Both are buttons. Both can carry a label, have a button that can be pressed, and have text. | Only TabSingleItemDeprecated can appear elsewhere on the page and appear only sometimes. |

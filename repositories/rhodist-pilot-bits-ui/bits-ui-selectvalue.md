@@ -5,7 +5,7 @@ source: packages/bits-ui/src/lib/bits/select/components/select-value.svelte
 framework: Svelte
 written or installed: written
 author: Hunter Johnston
-score: 60.89
+score: 63.83
 findings:
   - component description
   - edge case coverage
@@ -17,13 +17,12 @@ findings:
   - null tolerance
   - state coverage
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SelectValue
@@ -37,20 +36,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title SelectValue
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["SelectValue"]{1.0000, 0.7000, 0.0714, 0.0000, 0.7857, 0.9167, 1.0000, 0.0000, 0.2000, 1.0000, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["SelectValue"]{1.0000, 0.7000, 0.0714, 0.0000, 0.7857, 0.9167, 1.0000, 0.2000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility.
+Does not apply to this component: Accessibility. Could not be checked: Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -91,14 +86,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SelectValue: [0.93, 0.50] radius: 8, color: #1a7f37
-    Divider.Content: [0.70, 0.82]
-    RatingDisplay.Count: [0.70, 0.78]
-    RatingDisplay.Value: [0.70, 0.82]
-    Text: [0.70, 0.68]
-    Checkbox: [0.67, 0.84]
-    Code: [0.67, 0.62]
-    Dropdown.Value: [0.67, 0.81]
-    TableHeaderSelectionCheckbox: [0.67, 0.56]
+    Divider.Content: [0.70, 0.77]
+    RatingDisplay.Count: [0.70, 0.73]
+    RatingDisplay.Value: [0.70, 0.77]
+    Text: [0.70, 0.63]
+    Checkbox: [0.67, 0.79]
+    Code: [0.67, 0.57]
+    Dropdown.Value: [0.67, 0.76]
+    TableHeaderSelectionCheckbox: [0.67, 0.51]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -113,3 +108,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Code](../rhodist-pilot-naive-ui/naive-ui-code.md) | naive-ui | Vue | 68.1 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has room for content. |
 | [Dropdown.Value](../rhodist-pilot-spark-web/spark-ui-components-dropdown-value.md) | @spark-ui/components | React | 79.3 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has room for content. |
 | [TableHeaderSelectionCheckbox](../rhodist-pilot-spark-web/spark-ui-components-tableheaderselectioncheckbox.md) | @spark-ui/components | React | 64.4 | Both are text. Both can appear only sometimes, have text that can show content, and have room for content in text. | Only this one has room for content. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

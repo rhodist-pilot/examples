@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # BadgeUIView
@@ -82,7 +82,7 @@ quadrantChart
     Avatar: [0.51, 0.40]
     AvatarFallback: [0.51, 0.70]
     AvatarRoot: [0.51, 0.55]
-    BitsConfigTest: [0.51, 0.35]
+    BitsConfigTest: [0.51, 0.41]
     CardContent · spark-catalog: [0.51, 0.25]
     CardContent · spark-catalog: [0.51, 0.25]
 ```
@@ -96,6 +96,6 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Avatar](../rhodist-pilot-primitives/radix-ui-react-avatar-avatar.md) | @radix-ui/react-avatar | React | 72.5 | Both have text that can show content. | Not found in either: what it is for. |
 | [AvatarFallback](../mui-base-ui/base-ui-react-avatarfallback.md) | @base-ui/react | React | 90.3 | Both have text that can show content. | Not found in this one: what it is for. |
 | [AvatarRoot](../mui-base-ui/base-ui-react-avatarroot.md) | @base-ui/react | React | 81.4 | Both have text that can show content. | Not found in either: what it is for. |
-| [BitsConfigTest](../rhodist-pilot-bits-ui/tests-bitsconfigtest.md) | tests | Svelte | 69.0 | Both have text that can show content. | Not found in either: what it is for. |
+| [BitsConfigTest](../rhodist-pilot-bits-ui/tests-bitsconfigtest.md) | tests | Svelte | 72.7 | Both have text that can show content. | Not found in either: what it is for. |
 | [CardContent · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-catalog-configurator-samples-card-cardconfigurator-6ab910b9-cardcontent.md) | spark-catalog | Jetpack Compose | 63.3 | Both have text that can show content. | Not found in either: what it is for. |
 | [CardContent · spark-catalog](../rhodist-pilot-spark-android/spark-catalog-samples-card-cardhighlightedconfigurator-5648b5e4-cardcontent.md) | spark-catalog | Jetpack Compose | 63.3 | Both have text that can show content. | Not found in either: what it is for. |

@@ -5,7 +5,7 @@ source: es/sender/SenderSwitch.js
 framework: React
 written or installed: installed
 owner: none
-score: 74.66
+score: 77.01
 findings:
   - component description
   - few inputs
@@ -15,7 +15,6 @@ findings:
   - input documentation
   - input naming
   - null tolerance
-  - translatable text
 very similar components:
   - ActionButton · @ant-design/x
   - ActionButton · antd
@@ -27,7 +26,7 @@ very similar components:
   - NormalCancelBtn
 component version: 2.10.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SenderSwitch
@@ -42,7 +41,7 @@ rhodist version: source-104857db1256
 radar-beta
   title SenderSwitch
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["SenderSwitch"]{1.0000, 1.0000, 0.7625, 0.0000, 0.5000, 0.9167, 1.0000, 0.5000, 0.2000, 1.0000, 1.0000}
+  curve c["SenderSwitch"]{1.0000, 1.0000, 0.7625, 0.0000, 0.5000, 0.9167, 1.0000, 1.0000, 0.2000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -60,10 +59,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 #### Resilience & Error Handling
 
 - **Optional inputs left out.** The component uses 12 optional inputs without checking for a value, so it could break when one is left out. Give each one a default, or check for it before using it. _Effort: medium._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -96,14 +91,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     SenderSwitch: [0.93, 0.50] radius: 8, color: #1a7f37
-    Button: [0.88, 0.67]
-    ActionButton · ant-design/x: [0.87, 0.54]
-    ActionButton · antd: [0.87, 0.58]
-    ClearButton: [0.87, 0.52]
-    ConfirmCancelBtn: [0.87, 0.32]
-    ConfirmOkBtn: [0.87, 0.32]
-    LoadingButton: [0.87, 0.34]
-    NormalCancelBtn: [0.87, 0.44]
+    Button: [0.88, 0.63]
+    ActionButton · ant-design/x: [0.87, 0.50]
+    ActionButton · antd: [0.87, 0.54]
+    ClearButton: [0.87, 0.49]
+    ConfirmCancelBtn: [0.87, 0.28]
+    ConfirmOkBtn: [0.87, 0.28]
+    LoadingButton: [0.87, 0.30]
+    NormalCancelBtn: [0.87, 0.40]
 ```
 
 The most similar is Button. Further right is more similar; higher scores more than this component.

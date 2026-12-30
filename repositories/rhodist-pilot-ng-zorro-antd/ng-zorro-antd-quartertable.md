@@ -32,7 +32,7 @@ very similar components:
   - YearTable
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # QuarterTable
@@ -113,7 +113,7 @@ quadrantChart
     CalendarCell: [0.26, 0.50]
     RangeCalendarCell: [0.26, 0.50]
     CalendarGrid: [0.21, 0.42]
-    RefOptionList: [0.20, 0.46]
+    RefOptionList: [0.20, 0.51]
 ```
 
 The most similar is DateTable. Further right is more similar; higher scores more than this component.
@@ -127,4 +127,4 @@ The most similar is DateTable. Further right is more similar; higher scores more
 | [CalendarCell](../rhodist-pilot-bits-ui/bits-ui-calendarcell.md) | bits-ui | Svelte | 69.1 | Both have a grid cell that can show content, be disabled and be selected. | This one is a grid and CalendarCell is a grid cell. Only this one has a grid cell that can react to hover and carry a label, and has a column header that can carry a label. Only CalendarCell has room for content in a grid cell and room for content. |
 | [RangeCalendarCell](../rhodist-pilot-bits-ui/bits-ui-rangecalendarcell.md) | bits-ui | Svelte | 69.1 | Both have a grid cell that can show content, be disabled and be selected. | This one is a grid and RangeCalendarCell is a grid cell. Only this one has a grid cell that can react to hover and carry a label, and has a column header that can carry a label. Only RangeCalendarCell has room for content in a grid cell and room for content. |
 | [CalendarGrid](../rhodist-pilot-bits-ui/bits-ui-calendargrid.md) | bits-ui | Svelte | 64.5 | Both are grids. Both can be disabled, appear only sometimes and show content, and have a grid. | Only this one has a grid cell that can react to hover and carry a label, and has a column header that can carry a label. Only CalendarGrid has a grid that can show content, be disabled and take focus. |
-| [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 66.7 | Both can be selected, react to hover, be disabled and carry a label. | This one is a grid and RefOptionList is a list box. Only RefOptionList has a list box that can be pressed and show content, and has a group that can carry a label. |
+| [RefOptionList](../react-component-select/rc-component-select-refoptionlist.md) | @rc-component/select | React | 69.6 | Both can be selected, react to hover, be disabled and carry a label. | This one is a grid and RefOptionList is a list box. Only RefOptionList has a list box that can be pressed and show content, and has a group that can carry a label. |

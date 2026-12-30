@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaRating
@@ -111,7 +111,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaRating: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaSlider: [0.52, 0.46]
+    WaSlider: [0.52, 0.48]
     Slider · naive-ui: [0.47, 0.24]
     RatingGroup: [0.46, 0.45]
     RangeSlider · material3: [0.44, 0.55]
@@ -125,7 +125,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [WaSlider](awesome-me-webawesome-waslider.md) | @awesome.me/webawesome | Lit | 70.9 | Both are sliders. Both have a slider that can be read-only, respond to keys, carry a label and take focus. | Only this one has a slider that can be pressed, react to hover and change a value. Only WaSlider has a slider that can carry a description, describe its value in words and react to focus. |
+| [WaSlider](awesome-me-webawesome-waslider.md) | @awesome.me/webawesome | Lit | 72.0 | Both are sliders. Both have a slider that can be read-only, respond to keys, carry a label and take focus. | Only this one has a slider that can be pressed, react to hover and change a value. Only WaSlider has a slider that can carry a description, describe its value in words and react to focus. |
 | [Slider · naive-ui](../rhodist-pilot-naive-ui/naive-ui-slider.md) | naive-ui | Vue | 58.0 | Both are sliders. Both have a slider that can react to hover, take focus, be disabled and keep a value within limits. | Only this one has a slider that can be read-only, carry a label and change a value. Only Slider · naive-ui has a slider that can react to focus, run in a set direction and show content. |
 | [RatingGroup](../rhodist-pilot-bits-ui/bits-ui-ratinggroup.md) | bits-ui | Svelte | 70.4 | Both are sliders. Both have a slider that can react to hover, respond to keys, carry a label and take focus. | Only this one has a slider that can be pressed and be read-only, and has text in a slider. Only RatingGroup has a slider that can be required, describe its value in words and run in a set direction. |
 | [RangeSlider · material3](../compose-material3/material3-rangeslider.md) | material3 | Jetpack Compose | 76.3 | Both are sliders. Both have a slider that can be disabled, change a value, keep a value within limits and hold a value. | Only this one has a slider that can be pressed, be read-only and react to hover. Only RangeSlider · material3 has a slider that can move in steps. |

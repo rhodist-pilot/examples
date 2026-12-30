@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 1.4.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # DatePickerHeadline
@@ -80,7 +80,7 @@ quadrantChart
     Text · spark-core: [0.52, 0.08]
     TextFieldText: [0.52, 0.44]
     TextLink: [0.52, 0.34]
-    FormField.CharactersCount: [0.45, 0.34]
+    FormField.CharactersCount: [0.45, 0.36]
     PriceTag: [0.40, 0.20]
 ```
 
@@ -94,7 +94,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Text · spark-core](../rhodist-pilot-spark-android/spark-core-text.md) | spark-core | Jetpack Compose | 64.9 | Both are text. Both have text that can set how many lines it shows and show content. | Only this one has text that can announce changes and carry a label. |
 | [TextFieldText](../rhodist-pilot-spark-android/spark-textfieldtext.md) | spark | Jetpack Compose | 86.5 | Both are text. Both have text that can set how many lines it shows and show content. | Only this one has text that can announce changes and carry a label. |
 | [TextLink](../rhodist-pilot-spark-android/spark-textlink.md) | spark | Jetpack Compose | 80.7 | Both are text. Both have text that can set how many lines it shows and show content. | Only this one has text that can announce changes and carry a label. |
-| [FormField.CharactersCount](../rhodist-pilot-spark-web/spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 80.7 | Both are text. Both have text that can announce changes and show content. | Only this one has text that can set how many lines it shows and carry a label. Only FormField.CharactersCount can appear only sometimes, and has text that can be hidden. |
+| [FormField.CharactersCount](../rhodist-pilot-spark-web/spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 82.1 | Both are text. Both have text that can announce changes and show content. | Only this one has text that can set how many lines it shows and carry a label. Only FormField.CharactersCount can appear only sometimes, and has text that can be hidden. |
 | [PriceTag](../rhodist-pilot-known-components/fixture-installed-storefront-pricetag.md) | @fixture/installed-storefront | React | 72.3 | Both are text. Both have text that can carry a label and show content. | Only this one has text that can announce changes and set how many lines it shows. Only PriceTag can appear only sometimes. |
 
 ## What could not be checked

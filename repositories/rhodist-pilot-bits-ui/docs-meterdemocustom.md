@@ -5,7 +5,7 @@ source: docs/src/lib/components/demos/meter-demo-custom.svelte
 framework: Svelte
 written or installed: written
 owner: none
-score: 64.43
+score: 67.66
 findings:
   - changelog
   - component description
@@ -16,13 +16,12 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # MeterDemoCustom
@@ -36,14 +35,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title MeterDemoCustom
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["MeterDemoCustom"]{1.0000, 0.8000, 0.0000, 0.0000, 1.0000, 1.0000, 1.0000, 0.0000, 1.0000, 0.3750, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["MeterDemoCustom"]{1.0000, 0.8000, 0.0000, 0.0000, 1.0000, 1.0000, 1.0000, 1.0000, 0.3750, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility, Versioning & Stability.
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
 
@@ -55,10 +54,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -94,14 +89,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     MeterDemoCustom: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuDemoNested: [0.59, 0.41]
-    DropdownMenuDemoNested: [0.59, 0.41]
+    ContextMenuDemoNested: [0.59, 0.36]
+    DropdownMenuDemoNested: [0.59, 0.36]
     ProgressDemoCustom: [0.54, 0.50]
-    TooltipDemoDelayDuration: [0.54, 0.34]
-    AccordionDemoCustom: [0.43, 0.45]
-    AccordionDemoMultiple: [0.43, 0.45]
-    AccordionDemoSingle: [0.43, 0.45]
-    Breadcrumb.Separator: [0.38, 0.80]
+    TooltipDemoDelayDuration: [0.54, 0.29]
+    AccordionDemoCustom: [0.43, 0.40]
+    AccordionDemoMultiple: [0.43, 0.40]
+    AccordionDemoSingle: [0.43, 0.40]
+    Breadcrumb.Separator: [0.38, 0.74]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -110,9 +105,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [ContextMenuDemoNested](docs-contextmenudemonested.md) | docs | Svelte | 59.0 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
 | [DropdownMenuDemoNested](docs-dropdownmenudemonested.md) | docs | Svelte | 59.0 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
-| [ProgressDemoCustom](docs-progressdemocustom.md) | docs | Svelte | 64.4 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
+| [ProgressDemoCustom](docs-progressdemocustom.md) | docs | Svelte | 67.7 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
 | [TooltipDemoDelayDuration](docs-tooltipdemodelayduration.md) | docs | Svelte | 54.9 | Both can appear only sometimes, have an icon that can be hidden, and have text that can show content. | Not found in either: what it is for. |
 | [AccordionDemoCustom](docs-accordiondemocustom.md) | docs | Svelte | 61.5 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only this one has text that can show content. Not found in either: what it is for. |
 | [AccordionDemoMultiple](docs-accordiondemomultiple.md) | docs | Svelte | 61.5 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only this one has text that can show content. Not found in either: what it is for. |
 | [AccordionDemoSingle](docs-accordiondemosingle.md) | docs | Svelte | 61.5 | Both can appear only sometimes, have an icon that can be hidden and draw a picture, and have text. | Only this one has text that can show content. Not found in either: what it is for. |
 | [Breadcrumb.Separator](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-separator.md) | @spark-ui/components | React | 82.2 | Both can be hidden and appear only sometimes, have text that can show content, and have an icon that can draw a picture. | Only this one has an icon that can be hidden. Only Breadcrumb.Separator has an icon that can show content. Not found in this one: what it is for. Not found in Breadcrumb.Separator: what it is for and what it is made of. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

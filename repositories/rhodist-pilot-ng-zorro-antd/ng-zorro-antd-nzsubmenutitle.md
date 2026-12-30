@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzSubMenuTitle
@@ -95,7 +95,7 @@ quadrantChart
     App: [0.38, 0.22]
     Checkbox: [0.38, 0.64]
     Group: [0.38, 0.56]
-    Transfer.List: [0.38, 0.55]
+    Transfer.List: [0.38, 0.56]
     Cell: [0.37, 0.37]
     Ellipsis: [0.37, 0.28]
     NPerformantEllipsis: [0.37, 0.47]
@@ -109,7 +109,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Not found in either: what it is for. |
-| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Not found in either: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 75.5 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Not found in either: what it is for. |
 | [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only Cell can appear elsewhere on the page. Not found in this one: what it is for. |
 | [Ellipsis](../rhodist-pilot-naive-ui/naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only Ellipsis can appear elsewhere on the page. Not found in this one: what it is for. |
 | [NPerformantEllipsis](../rhodist-pilot-naive-ui/naive-ui-nperformantellipsis.md) | naive-ui | Vue | 70.0 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only NPerformantEllipsis can appear elsewhere on the page. Not found in this one: what it is for. |

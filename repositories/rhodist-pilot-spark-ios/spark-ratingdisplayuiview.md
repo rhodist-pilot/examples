@@ -13,7 +13,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # RatingDisplayUIView
@@ -72,7 +72,7 @@ quadrantChart
     SparkUIRatingDisplay: [0.21, 0.29]
     RadioButtonGroupView: [0.18, 0.13]
     RadioButtonView: [0.18, 0.38]
-    CheckboxView: [0.16, 0.32]
+    CheckboxView: [0.16, 0.35]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -86,4 +86,4 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [SparkUIRatingDisplay](spark-sparkuiratingdisplay.md) | Spark | UIKit | 78.8 | Both can describe its value in words and appear only sometimes. | Only SparkUIRatingDisplay has an image that can show an image or media. Not found in either: what it is for. |
 | [RadioButtonGroupView](sparkcomponentradiobutton-radiobuttongroupview.md) | SparkComponentRadioButton | SwiftUI | 69.3 | Both can describe its value in words and appear only sometimes. | Only RadioButtonGroupView can be selected and carry a label. Not found in either: what it is for. |
 | [RadioButtonView](sparkcomponentradiobutton-radiobuttonview.md) | SparkComponentRadioButton | SwiftUI | 84.0 | Both can describe its value in words and appear only sometimes. | Only RadioButtonView can be selected and carry a label. Not found in either: what it is for. |
-| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 80.5 | Both can describe its value in words and appear only sometimes. | Only CheckboxView can be selected and appear elsewhere on the page, and has a button that can be pressed. Not found in this one: what it is for. |
+| [CheckboxView](sparkcomponentcheckbox-checkboxview.md) | SparkComponentCheckbox | SwiftUI | 82.3 | Both can describe its value in words and appear only sometimes. | Only CheckboxView can be selected and appear elsewhere on the page, and has a button that can be pressed. Not found in this one: what it is for. |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Button
@@ -86,7 +86,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Button: [0.93, 0.50] radius: 8, color: #1a7f37
     NzButton: [0.62, 0.67]
-    CalendarDay: [0.59, 0.39]
+    CalendarDay: [0.59, 0.44]
     CalendarNextButton: [0.59, 0.47]
     CalendarPrevButton: [0.59, 0.47]
     DialogClose: [0.57, 0.47]
@@ -100,7 +100,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzButton](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzbutton.md) | ng-zorro-antd | Angular | 78.8 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can go somewhere. Only NzButton can appear only sometimes, and has text in a button. |
-| [CalendarDay](bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can go somewhere. Only CalendarDay can appear only sometimes, has a button that can carry a label, and has room for content. |
+| [CalendarDay](bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can go somewhere. Only CalendarDay can appear only sometimes, has a button that can carry a label, and has room for content. |
 | [CalendarNextButton](bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can go somewhere. Only CalendarNextButton can appear only sometimes, has a button that can carry a label, and has room for content. |
 | [CalendarPrevButton](bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can go somewhere. Only CalendarPrevButton can appear only sometimes, has a button that can carry a label, and has room for content. |
 | [DialogClose](bits-ui-dialogclose.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can take focus, be disabled, show content and be pressed. | Only this one has a button that can go somewhere. Only DialogClose can appear only sometimes, has a button that can respond to keys, and has room for content. |

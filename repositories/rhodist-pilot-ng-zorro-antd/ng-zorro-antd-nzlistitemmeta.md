@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzListItemMeta
@@ -102,7 +102,7 @@ quadrantChart
     NzListItemMeta: [0.93, 0.50] radius: 8, color: #1a7f37
     NzAvatar: [0.56, 0.55]
     NzListItemMetaAvatar: [0.56, 0.48]
-    Avatar.Group: [0.54, 0.56]
+    Avatar.Group: [0.54, 0.57]
     Avatar: [0.53, 0.66]
     FileUpload.PreviewImage: [0.47, 0.71]
     NzQrcodeCanvas: [0.47, 0.27]
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzAvatar](ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has a heading that can show content, and has room for content in a heading. Not found in either: what it is for. |
 | [NzListItemMetaAvatar](ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has a heading that can show content, and has room for content in a heading. Not found in either: what it is for. |
-| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has a heading that can show content, and has room for content in a heading. Only Avatar.Group has an image in text and room for content in text. Not found in either: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.9 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has a heading that can show content, and has room for content in a heading. Only Avatar.Group has an image in text and room for content in text. Not found in either: what it is for. |
 | [Avatar](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both have an image that can load something, show an image or media and carry a label, and have text that can show content. | Only this one has a heading that can show content, and has room for content in a heading. Only Avatar has an image in text and room for content in text. Not found in this one: what it is for. |
 | [FileUpload.PreviewImage](../rhodist-pilot-spark-web/spark-ui-components-fileupload-previewimage.md) | @spark-ui/components | React | 82.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has a heading that can show content, has text that can show content, and has room for content in a heading. Not found in either: what it is for. |
 | [NzQrcodeCanvas](ng-zorro-antd-nzqrcodecanvas.md) | ng-zorro-antd | Angular | 56.1 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has a heading that can show content, has text that can show content, and has room for content in a heading. Not found in this one: what it is for. |

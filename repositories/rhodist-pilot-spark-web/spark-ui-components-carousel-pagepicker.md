@@ -5,7 +5,7 @@ source: packages/components/src/carousel/CarouselPagePicker.tsx
 framework: React
 written or installed: written
 owner: none
-score: 70.92
+score: 74.34
 findings:
   - component description
   - edge case coverage
@@ -15,13 +15,12 @@ findings:
   - input documentation
   - null tolerance
   - small dependency tree
-  - translatable text
   - tree shakability
   - visual regression baseline
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Carousel.PagePicker
@@ -35,20 +34,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title Carousel.PagePicker
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["Carousel.PagePicker"]{1.0000, 0.6667, 0.5625, 0.7000, 0.1667, 1.0000, 0.8819, 0.0000, 0.0000, 1.0000, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["Carousel.PagePicker"]{1.0000, 0.6667, 0.5625, 0.7000, 0.1667, 1.0000, 0.8819, 0.0000, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility.
+Does not apply to this component: Accessibility. Could not be checked: Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -102,14 +97,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Carousel.PagePicker: [0.93, 0.50] radius: 8, color: #1a7f37
-    A: [0.06, 0.53]
-    Accordion: [0.06, 0.69]
-    Accordion.Item: [0.06, 0.64]
-    AccordionDemoCustomItem: [0.06, 0.26]
-    AccordionItem · base-ui/react: [0.06, 0.69]
-    AccordionItem · radix-ui/react-accordion: [0.06, 0.61]
-    AccordionRoot: [0.06, 0.66]
-    Affix: [0.06, 0.41]
+    A: [0.06, 0.47]
+    Accordion: [0.06, 0.64]
+    Accordion.Item: [0.06, 0.58]
+    AccordionDemoCustomItem: [0.06, 0.25]
+    AccordionItem · base-ui/react: [0.06, 0.63]
+    AccordionItem · radix-ui/react-accordion: [0.06, 0.55]
+    AccordionRoot: [0.06, 0.60]
+    Affix: [0.06, 0.36]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -119,8 +114,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [A](../rhodist-pilot-naive-ui/naive-ui-a.md) | naive-ui | Vue | 72.4 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in A: what it is for. |
 | [Accordion](spark-ui-components-accordion.md) | @spark-ui/components | React | 82.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Accordion.Item](spark-ui-components-accordion-item.md) | @spark-ui/components | React | 79.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
-| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
+| [AccordionDemoCustomItem](../rhodist-pilot-bits-ui/docs-accordiondemocustomitem.md) | docs | Svelte | 59.5 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in AccordionDemoCustomItem: what it is for. |
 | [AccordionItem · @base-ui/react](../mui-base-ui/base-ui-react-accordionitem.md) | @base-ui/react | React | 82.3 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionItem · @radix-ui/react-accordion](../rhodist-pilot-primitives/radix-ui-react-accordion-accordionitem.md) | @radix-ui/react-accordion | React | 77.5 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [AccordionRoot](../mui-base-ui/base-ui-react-accordionroot.md) | @base-ui/react | React | 80.6 | Both can show content. | Not found in either: what it is for and what it is made of. |
 | [Affix](../rhodist-pilot-naive-ui/naive-ui-affix.md) | naive-ui | Vue | 65.7 | Both can show content. | Not found in this one: what it is for and what it is made of. Not found in Affix: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

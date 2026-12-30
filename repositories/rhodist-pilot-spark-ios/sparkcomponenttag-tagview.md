@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TagView
@@ -73,7 +73,7 @@ quadrantChart
     DropShadowView: [0.43, 0.47]
     ElevationView: [0.42, 0.54]
     AvatarLetterState: [0.39, 0.46]
-    DropShadowItemView: [0.39, 0.34]
+    DropShadowItemView: [0.39, 0.36]
     SparkSegmentedControlItemRenderer: [0.34, 0.61]
     SparkTabItemRenderer: [0.34, 0.68]
     SparkCircularMeter: [0.34, 0.55]
@@ -87,7 +87,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [DropShadowView](sparkdemo-dropshadowview.md) | SparkDemo | SwiftUI | 78.8 | Both can set how many lines it shows and appear only sometimes, and have text. | Only DropShadowView has a list in a region. Not found in this one: what it is for. |
 | [ElevationView](sparkdemo-elevationview.md) | SparkDemo | SwiftUI | 82.7 | Both can set how many lines it shows and appear only sometimes, and have text. | Only ElevationView has a region in a list and a list in a region. Not found in this one: what it is for. |
 | [AvatarLetterState](../rhodist-pilot-spark-android/spark-avatarletterstate.md) | spark | Jetpack Compose | 78.1 | Both can set how many lines it shows, and have text. | Only this one can appear only sometimes. Not found in either: what it is for. |
-| [DropShadowItemView](sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 70.5 | Both can set how many lines it shows, and have text. | Only this one can appear only sometimes. Not found in either: what it is for. |
+| [DropShadowItemView](sparkdemo-dropshadowitemview.md) | SparkDemo | SwiftUI | 72.2 | Both can set how many lines it shows, and have text. | Only this one can appear only sometimes. Not found in either: what it is for. |
 | [SparkSegmentedControlItemRenderer](sparkcomponentsegmentedcontrol-sparksegmentedcontrolitemrenderer.md) | SparkComponentSegmentedControl | SwiftUI | 86.9 | Both can set how many lines it shows and appear only sometimes. | Not found in either: what it is for. |
 | [SparkTabItemRenderer](sparkcomponenttab-sparktabitemrenderer.md) | SparkComponentTab | SwiftUI | 91.0 | Both can set how many lines it shows and appear only sometimes. | Not found in either: what it is for. |
 | [SparkCircularMeter](sparkcomponentcircularmeter-sparkcircularmeter.md) | SparkComponentCircularMeter | SwiftUI | 83.4 | Both can set how many lines it shows and appear only sometimes. | Only SparkCircularMeter can show content. Not found in either: what it is for. |

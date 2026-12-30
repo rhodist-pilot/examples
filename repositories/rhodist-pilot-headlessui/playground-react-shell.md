@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Shell
@@ -110,7 +110,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     Shell: [0.93, 0.50] radius: 8, color: #1a7f37
     RatingInput: [0.31, 0.87]
-    ProductCard: [0.30, 0.72]
+    ProductCard: [0.30, 0.74]
     YearPickerMenuButton: [0.30, 0.76]
     TextFieldClearButton: [0.27, 0.70]
     SparkButtonAi: [0.27, 0.97]
@@ -124,7 +124,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [RatingInput](../rhodist-pilot-known-components/acmeratingkit-ratinginput.md) | AcmeRatingKit | UIKit | 74.9 | Both have a button that can carry a label and be pressed, and have an image that can show an image or media and carry a label. | Only this one has a button that can open a popup and show content, and has a heading that can show content. Only RatingInput has a button, text and an image. Not found in either: what it is for. |
-| [ProductCard](../rhodist-pilot-acme-storefront/acme-storefront-productcard.md) | @acme/storefront | Vue | 65.6 | Both have a heading that can show content, have an image that can show an image or media, and have a button that can show content and be pressed. | Only this one has a button that can open a popup and carry a label, and has an image in a navigation. Only ProductCard has a button that can be disabled, has text that can show content, and has a button in an article. Not found in this one: what it is for. |
+| [ProductCard](../rhodist-pilot-acme-storefront/acme-storefront-productcard.md) | @acme/storefront | Vue | 67.0 | Both have a heading that can show content, have an image that can show an image or media, and have a button that can show content and be pressed. | Only this one has a button that can open a popup and carry a label, and has an image in a navigation. Only ProductCard has a button that can be disabled, has text that can show content, and has a button in an article. Not found in this one: what it is for. |
 | [YearPickerMenuButton](../compose-material3/material3-yearpickermenubutton.md) | material3 | Jetpack Compose | 68.1 | Both have an image that can show an image or media and carry a label, and have a button that can show content and be pressed. | Only this one has a button that can open a popup and carry a label, and has a heading that can show content. Only YearPickerMenuButton has room for content in a button and a button. Not found in this one: what it is for. |
 | [TextFieldClearButton](../rhodist-pilot-spark-ios/sparkcomponenttextinput-textfieldclearbutton.md) | SparkComponentTextInput | SwiftUI | 64.3 | Both have a button that can carry a label and be pressed, have an image that can show an image or media, and have an image in a button. | Only this one has a button that can open a popup and show content, and has a heading that can show content. Only TextFieldClearButton has a button. Not found in this one: what it is for. |
 | [SparkButtonAi](../rhodist-pilot-spark-android/spark-sparkbuttonai.md) | spark | Jetpack Compose | 87.9 | Both have an image that can show an image or media and carry a label, have a button that can be pressed, and have an image in a button. | Only this one has a button that can open a popup and carry a label, and has an image in a navigation. Only SparkButtonAi has a button that can be disabled, and has a progress bar in a button and room for content in a button. Not found in this one: what it is for. |

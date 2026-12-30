@@ -20,7 +20,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Slider.Thumb
@@ -112,8 +112,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [Example](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-both-apis-example.md) | playground-react | React | 52.7 | Both can be pressed and show content, and have room for content. | Not found in either: what it is for. |
 | [AppearExample](../rhodist-pilot-headlessui/playground-react-appearexample.md) | playground-react | React | 52.7 | Both can be pressed and show content, and have room for content. | Only AppearExample can appear only sometimes. Not found in either: what it is for. |
-| [Home · playground-react](../rhodist-pilot-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md) | playground-react | React | 54.7 | Both can be pressed and show content, and have room for content. | Only Home · playground-react has a button in text. Not found in either: what it is for. |
-| [Home · playground-react](../rhodist-pilot-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | playground-react | React | 54.7 | Both can be pressed and show content, and have room for content. | Only Home · playground-react has a button in text. Not found in either: what it is for. |
+| [Home · playground-react](../rhodist-pilot-headlessui/playground-react-transitions-component-examples-nested-hidden-08af14cf-home.md) | playground-react | React | 54.9 | Both can be pressed and show content, and have room for content. | Only Home · playground-react has a button in text. Not found in either: what it is for. |
+| [Home · playground-react](../rhodist-pilot-headlessui/playground-react-transitions-component-examples-nested-unmount-ebc5d21d-home.md) | playground-react | React | 54.9 | Both can be pressed and show content, and have room for content. | Only Home · playground-react has a button in text. Not found in either: what it is for. |
 | [Home · playground-react](../rhodist-pilot-headlessui/playground-react-examples-transitions-component-examples-peek-a-boo-2a786153-home.md) | playground-react | React | 51.2 | Both can be pressed and show content, and have room for content. | Only Home · playground-react has a button in text. Not found in either: what it is for. |
 | [AlertDialogAction](../rhodist-pilot-bits-ui/bits-ui-alertdialogaction.md) | bits-ui | Svelte | 65.6 | Both can be pressed and show content, and have room for content. | Only AlertDialogAction can appear only sometimes, and has room for content in a button. Not found in this one: what it is for. |
 | [AlertDialogCancel](../rhodist-pilot-bits-ui/bits-ui-alertdialogcancel.md) | bits-ui | Svelte | 66.6 | Both can be pressed and show content, and have room for content. | Only AlertDialogCancel can appear only sometimes, and has room for content in a button. Not found in this one: what it is for. |

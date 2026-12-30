@@ -26,7 +26,7 @@ very similar components:
   - Typography.Title
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Base
@@ -121,9 +121,9 @@ quadrantChart
     Typography.Paragraph: [0.88, 0.64]
     Typography.Text: [0.88, 0.64]
     Typography.Title: [0.88, 0.64]
-    Prompts: [0.72, 0.63]
+    Prompts: [0.72, 0.66]
     Welcome: [0.71, 0.64]
-    Editable: [0.70, 0.61]
+    Editable: [0.70, 0.66]
     Input.TextArea: [0.70, 0.62]
     TextArea: [0.70, 0.65]
 ```
@@ -135,9 +135,9 @@ The most similar is Typography.Paragraph. Further right is more similar; higher 
 | [Typography.Paragraph](antd-typography-paragraph.md) | antd | React | 75.5 | Both are text fields. Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | — |
 | [Typography.Text](antd-typography-text.md) | antd | React | 75.5 | Both are text fields. Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | — |
 | [Typography.Title](antd-typography-title.md) | antd | React | 75.8 | Both are text fields. Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | — |
-| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 74.8 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in Prompts: what it is for. |
+| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 77.0 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in Prompts: what it is for. |
 | [Welcome](../ant-design-x/ant-design-x-welcome.md) | @ant-design/x | React | 75.6 | Both have an article that can show content, have text that can react to hover, and have a text field that can show content and be disabled. | Not found in Welcome: what it is for. |
-| [Editable](antd-editable.md) | antd | React | 73.9 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only this one has text that can react to hover and be hidden, and has room for content in text. |
+| [Editable](antd-editable.md) | antd | React | 77.0 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only this one has text that can react to hover and be hidden, and has room for content in text. |
 | [Input.TextArea](antd-input-textarea.md) | antd | React | 74.6 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only this one has text that can react to hover and be hidden, and has room for content in text. |
 | [TextArea](../react-component-input/rc-component-input-textarea.md) | @rc-component/input | React | 76.1 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only this one has text that can react to hover and be hidden, and has room for content in text. |
 

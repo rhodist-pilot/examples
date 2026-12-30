@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Radio
@@ -97,7 +97,7 @@ quadrantChart
     Group · antd: [0.51, 0.38]
     Checkbox: [0.50, 0.49]
     Group · antd: [0.49, 0.41]
-    Transfer.List: [0.49, 0.40]
+    Transfer.List: [0.49, 0.41]
     CalendarHeader: [0.48, 0.44]
     Cell: [0.47, 0.22]
     Ellipsis: [0.47, 0.13]
@@ -111,7 +111,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Group · antd](antd-components-radio-group-group.md) | antd | React | 73.6 | Both have text that can react to hover, carry a label, be pressed and show content. | Only Group · antd can react to focus. Not found in either: what it is for. |
 | [Checkbox](antd-checkbox.md) | antd | React | 80.0 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has text that can carry a label. Not found in either: what it is for. |
 | [Group · antd](antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has text that can carry a label. Only Group · antd has room for content. Not found in either: what it is for. |
-| [Transfer.List](antd-transfer-list.md) | antd | React | 74.9 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has text that can carry a label. Only Transfer.List has room for content. Not found in either: what it is for. |
+| [Transfer.List](antd-transfer-list.md) | antd | React | 75.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has text that can carry a label. Only Transfer.List has room for content. Not found in either: what it is for. |
 | [CalendarHeader](antd-calendarheader.md) | antd | React | 77.0 | Both have text that can react to hover, carry a label, be pressed and show content. | Only CalendarHeader can react to focus. Not found in either: what it is for. |
 | [Cell](../rhodist-pilot-naive-ui/naive-ui-cell.md) | naive-ui | Vue | 64.2 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has text that can carry a label. Only Cell can appear elsewhere on the page, and has room for content. Not found in this one: what it is for. |
 | [Ellipsis](../rhodist-pilot-naive-ui/naive-ui-ellipsis.md) | naive-ui | Vue | 58.5 | Both can appear only sometimes, and have text that can react to hover, be pressed and show content. | Only this one has text that can carry a label. Only Ellipsis can appear elsewhere on the page, and has room for content. Not found in this one: what it is for. |

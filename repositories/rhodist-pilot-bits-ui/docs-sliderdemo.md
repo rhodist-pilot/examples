@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SliderDemo
@@ -96,7 +96,7 @@ quadrantChart
     A11YLabel: [0.12, 0.72]
     AccordionDemo: [0.12, 0.39]
     AccordionDemoCustom: [0.12, 0.52]
-    AccordionDemoCustomItem: [0.12, 0.43]
+    AccordionDemoCustomItem: [0.12, 0.48]
     AccordionDemoMultiple: [0.12, 0.51]
     AccordionDemoSingle: [0.12, 0.51]
     AccordionDemoTransitions: [0.12, 0.39]
@@ -110,7 +110,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [A11YLabel](../rhodist-pilot-spark-ios/spark-a11ylabel.md) | Spark | UIKit | 73.7 | Both have text. | Not found in this one: what it is for. |
 | [AccordionDemo](docs-accordiondemo.md) | docs | Svelte | 54.1 | Both have text. | Only AccordionDemo can appear only sometimes, and has text that can show content. Not found in either: what it is for. |
 | [AccordionDemoCustom](docs-accordiondemocustom.md) | docs | Svelte | 61.5 | Both have text. | Only AccordionDemoCustom can appear only sometimes, and has an icon that can be hidden and draw a picture. Not found in either: what it is for. |
-| [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) | docs | Svelte | 56.6 | Both have text. | Only AccordionDemoCustomItem can show content. Not found in either: what it is for. |
+| [AccordionDemoCustomItem](docs-accordiondemocustomitem.md) | docs | Svelte | 59.5 | Both have text. | Only AccordionDemoCustomItem can show content. Not found in either: what it is for. |
 | [AccordionDemoMultiple](docs-accordiondemomultiple.md) | docs | Svelte | 61.5 | Both have text. | Only AccordionDemoMultiple can appear only sometimes, and has an icon that can be hidden and draw a picture. Not found in either: what it is for. |
 | [AccordionDemoSingle](docs-accordiondemosingle.md) | docs | Svelte | 61.5 | Both have text. | Only AccordionDemoSingle can appear only sometimes, and has an icon that can be hidden and draw a picture. Not found in either: what it is for. |
 | [AccordionDemoTransitions](docs-accordiondemotransitions.md) | docs | Svelte | 54.1 | Both have text. | Only AccordionDemoTransitions can appear only sometimes and show content. Not found in either: what it is for. |

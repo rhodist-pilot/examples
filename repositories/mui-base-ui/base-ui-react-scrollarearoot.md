@@ -5,7 +5,7 @@ source: scroll-area/root/ScrollAreaRoot.mjs
 framework: React
 written or installed: installed
 author: MUI Team
-score: 77.24
+score: 81.2
 findings:
   - component description
   - few runtime dependencies
@@ -13,11 +13,10 @@ findings:
   - input defaults
   - null tolerance
   - simple functions
-  - translatable text
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ScrollAreaRoot
@@ -31,20 +30,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title ScrollAreaRoot
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["ScrollAreaRoot"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.6667, 1.0000, 0.0000, 0.0000, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["ScrollAreaRoot"]{1.0000, 1.0000, 0.8000, 0.5714, 0.8572, 0.6667, 1.0000, 0.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Versioning & Stability. Could not be checked: Testing.
+Does not apply to this component: Versioning & Stability. Could not be checked: Testing, Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Resilience & Error Handling
 
@@ -88,14 +83,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     ScrollAreaRoot: [0.93, 0.50] radius: 8, color: #1a7f37
-    ContextMenuTrigger: [0.27, 0.48]
-    App: [0.24, 0.13]
-    Checkbox: [0.24, 0.55]
-    Group: [0.24, 0.47]
-    Transfer.List: [0.24, 0.46]
-    ScrollBar: [0.22, 0.36]
-    Mermaid: [0.21, 0.43]
-    Popup: [0.21, 0.26]
+    ContextMenuTrigger: [0.27, 0.41]
+    App: [0.24, 0.06]
+    Checkbox: [0.24, 0.48]
+    Group: [0.24, 0.40]
+    Transfer.List: [0.24, 0.41]
+    ScrollBar: [0.22, 0.29]
+    Mermaid: [0.21, 0.37]
+    Popup: [0.21, 0.20]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -106,13 +101,14 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [App](../rhodist-pilot-headlessui/playground-react-playgrounds-react-page-examples-transitions-react-hot-toast-app.md) | playground-react | React | 54.9 | Both can react to hover, be pressed and show content. | Only App can appear only sometimes. Not found in either: what it is for. |
 | [Checkbox](../rhodist-pilot-ant-design/antd-checkbox.md) | antd | React | 80.0 | Both can react to hover, be pressed and show content. | Only Checkbox can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
 | [Group](../rhodist-pilot-ant-design/antd-components-checkbox-group-group.md) | antd | React | 75.3 | Both can react to hover, be pressed and show content. | Only Group can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
-| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 74.9 | Both can react to hover, be pressed and show content. | Only Transfer.List can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
+| [Transfer.List](../rhodist-pilot-ant-design/antd-transfer-list.md) | antd | React | 75.5 | Both can react to hover, be pressed and show content. | Only Transfer.List can appear only sometimes, and has room for content in text. Not found in either: what it is for. |
 | [ScrollBar](../react-component-virtual-list/rc-component-virtual-list-scrollbar.md) | @rc-component/virtual-list | React | 68.7 | Both can react to hover and be pressed. | Only this one can show content. Not found in either: what it is for. |
 | [Mermaid](../ant-design-x/ant-design-x-mermaid.md) | @ant-design/x | React | 73.3 | Both can react to hover, be pressed and show content. | Only Mermaid can appear only sometimes. Not found in either: what it is for. |
 | [Popup](../react-component-trigger/rc-component-trigger-popup.md) | @rc-component/trigger | React | 63.1 | Both can react to hover, be pressed and show content. | Only Popup can appear only sometimes. Not found in either: what it is for. |
 
 ## What could not be checked
 
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
 - **Tests exist, Accessibility tests, Edge-case tests, Visual tests.** Not checked, because Rhodist does not read an installed package's tests: most packages are published without them. This does not affect the score.
 - **Usage examples, Valid examples, Documented states, Changelog, Usage guidance.** Not checked, because Rhodist does not read an installed package's README, changelog or stories: many packages are published without them. This does not affect the score.
 - **Dependency tree size.** Not checked, because the repository has no lockfile Rhodist could read. This does not affect the score.

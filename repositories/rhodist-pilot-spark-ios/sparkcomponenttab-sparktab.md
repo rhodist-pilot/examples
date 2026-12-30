@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkTab
@@ -69,7 +69,7 @@ quadrantChart
     ComponentViewable: [0.25, 0.37]
     SparkFileUploadButton: [0.20, 0.22]
     FileUploadComponentView: [0.19, 0.41]
-    IconographyView: [0.18, 0.25]
+    IconographyView: [0.18, 0.28]
     AlertDialogPortal: [0.16, 0.17]
     CursorHandle: [0.16, 0.24]
     DialogPortal: [0.16, 0.17]
@@ -83,7 +83,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [ComponentViewable](sparkdemo-componentviewable.md) | SparkDemo | SwiftUI | 82.6 | Both can open a popup, appear elsewhere on the page and appear only sometimes. | Only this one has a scrolling area that can show content, and has room for content in a scrolling area. Not found in either: what it is for. |
 | [SparkFileUploadButton](sparkcomponentfileupload-sparkfileuploadbutton.md) | SparkComponentFileUpload | SwiftUI | 74.0 | Both can open a popup, appear elsewhere on the page and appear only sometimes. | Only this one has a scrolling area that can show content, and has room for content in a scrolling area. Only SparkFileUploadButton has a button that can be pressed. Not found in either: what it is for. |
 | [FileUploadComponentView](sparkdemo-fileuploadcomponentview.md) | SparkDemo | SwiftUI | 85.4 | Both can open a popup, appear elsewhere on the page and appear only sometimes. | Only this one has a scrolling area that can show content, and has room for content in a scrolling area. Only FileUploadComponentView can be hidden, and has a button that can be pressed. Not found in either: what it is for. |
-| [IconographyView](sparkdemo-iconographyview.md) | SparkDemo | SwiftUI | 75.6 | Both can open a popup, appear elsewhere on the page and appear only sometimes, and have a scrolling area. | Only this one has a scrolling area that can show content, and has room for content in a scrolling area. Only IconographyView can show an image or media, has text that can set how many lines it shows, and has a list in a scrolling area. Not found in this one: what it is for. |
+| [IconographyView](sparkdemo-iconographyview.md) | SparkDemo | SwiftUI | 77.4 | Both can open a popup, appear elsewhere on the page and appear only sometimes, and have a scrolling area. | Only this one has a scrolling area that can show content, and has room for content in a scrolling area. Only IconographyView can show an image or media, has text that can set how many lines it shows, and has a list in a scrolling area. Not found in this one: what it is for. |
 | [AlertDialogPortal](../rhodist-pilot-primitives/radix-ui-react-alert-dialog-alertdialogportal.md) | @radix-ui/react-alert-dialog | React | 70.8 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one can open a popup, and has a scrolling area that can show content. Not found in this one: what it is for. Not found in AlertDialogPortal: what it is for and what it is made of. |
 | [CursorHandle](../compose-foundation/foundation-cursorhandle.md) | foundation | Jetpack Compose | 74.8 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one can open a popup, and has a scrolling area that can show content. Not found in this one: what it is for. Not found in CursorHandle: what it is for and what it is made of. |
 | [DialogPortal](../rhodist-pilot-primitives/radix-ui-react-dialog-dialogportal.md) | @radix-ui/react-dialog | React | 71.0 | Both can appear elsewhere on the page, appear only sometimes and show content. | Only this one can open a popup, and has a scrolling area that can show content. Not found in this one: what it is for. Not found in DialogPortal: what it is for and what it is made of. |

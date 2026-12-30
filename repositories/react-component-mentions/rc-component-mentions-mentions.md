@@ -25,7 +25,7 @@ findings:
 very similar components: none
 component version: 1.14.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Mentions
@@ -110,11 +110,11 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Mentions: [0.93, 0.50] radius: 8, color: #1a7f37
-    Editable: [0.67, 0.54]
+    Editable: [0.67, 0.59]
     Input.TextArea: [0.67, 0.55]
     TextArea: [0.67, 0.58]
     Base: [0.55, 0.43]
-    Prompts: [0.55, 0.56]
+    Prompts: [0.55, 0.59]
     Typography.Paragraph: [0.55, 0.57]
     Typography.Text: [0.55, 0.57]
     Typography.Title: [0.55, 0.57]
@@ -124,11 +124,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 73.9 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Not found in this one: what it is for. |
+| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 77.0 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Not found in this one: what it is for. |
 | [Input.TextArea](../rhodist-pilot-ant-design/antd-input-textarea.md) | antd | React | 74.6 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Not found in this one: what it is for. |
 | [TextArea](../react-component-input/rc-component-input-textarea.md) | @rc-component/input | React | 76.1 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Not found in this one: what it is for. |
 | [Base](../rhodist-pilot-ant-design/antd-base.md) | antd | React | 67.3 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Base has text that can react to hover and be hidden. Not found in this one: what it is for. |
-| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 74.8 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Prompts has text that can react to hover and be hidden. Not found in either: what it is for. |
+| [Prompts](../ant-design-x/ant-design-x-prompts.md) | @ant-design/x | React | 77.0 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Prompts has text that can react to hover and be hidden. Not found in either: what it is for. |
 | [Typography.Paragraph](../rhodist-pilot-ant-design/antd-typography-paragraph.md) | antd | React | 75.5 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Typography.Paragraph has text that can react to hover and be hidden. Not found in this one: what it is for. |
 | [Typography.Text](../rhodist-pilot-ant-design/antd-typography-text.md) | antd | React | 75.5 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Typography.Text has text that can react to hover and be hidden. Not found in this one: what it is for. |
 | [Typography.Title](../rhodist-pilot-ant-design/antd-typography-title.md) | antd | React | 75.8 | Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Typography.Title has text that can react to hover and be hidden. Not found in this one: what it is for. |

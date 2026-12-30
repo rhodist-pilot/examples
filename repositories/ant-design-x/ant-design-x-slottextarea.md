@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 2.10.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SlotTextArea
@@ -108,7 +108,7 @@ quadrantChart
     Input: [0.49, 0.66]
     FieldControl: [0.49, 0.73]
     PasswordToggleFieldInput: [0.48, 0.58]
-    TextField: [0.48, 0.65]
+    TextField: [0.48, 0.69]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -122,7 +122,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Input](../mui-base-ui/base-ui-react-input.md) | @base-ui/react | React | 79.8 | Both are text fields. Both have a text field that can respond to keys, react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, show content and take focus. Only Input has a text field that can carry a label, work in a form and take focus when shown. |
 | [FieldControl](../mui-base-ui/base-ui-react-fieldcontrol.md) | @base-ui/react | React | 84.0 | Both are text fields. Both have a text field that can respond to keys, react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, show content and take focus. Only FieldControl has a text field that can carry a label, work in a form and take focus when shown. |
 | [PasswordToggleFieldInput](../rhodist-pilot-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldinput.md) | @radix-ui/react-password-toggle-field | React | 74.9 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, show content and respond to keys. Only PasswordToggleFieldInput has a text field that can suggest entries. |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, show content and respond to keys. Only TextField has a text field that can ask for a kind of keyboard. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can react to focus, change a value and hold a value. | Only this one has a text field that can react to pasting, show content and respond to keys. Only TextField has a text field that can ask for a kind of keyboard. |
 
 ## What could not be checked
 

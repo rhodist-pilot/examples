@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 3.15.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # WaPopover
@@ -95,8 +95,8 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     WaPopover: [0.93, 0.50] radius: 8, color: #1a7f37
-    WaDialog: [0.34, 0.52]
-    WaDrawer: [0.34, 0.52]
+    WaDialog: [0.34, 0.57]
+    WaDrawer: [0.34, 0.57]
     Dialog: [0.34, 0.54]
     ColorSelector: [0.31, 0.29]
     NzModalContainer: [0.30, 0.56]
@@ -109,8 +109,8 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [WaDialog](awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 73.7 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only WaDialog can be hidden and appear only sometimes, and has a dialog that can carry a label. |
-| [WaDrawer](awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 73.8 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only WaDrawer can be hidden and appear only sometimes, and has a dialog that can carry a label. |
+| [WaDialog](awesome-me-webawesome-wadialog.md) | @awesome.me/webawesome | Lit | 76.8 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only WaDialog can be hidden and appear only sometimes, and has a dialog that can carry a label. |
+| [WaDrawer](awesome-me-webawesome-wadrawer.md) | @awesome.me/webawesome | Lit | 76.9 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only WaDrawer can be hidden and appear only sometimes, and has a dialog that can carry a label. |
 | [Dialog](../rhodist-pilot-known-components/fixture-feature-react-composition-dialog.md) | @fixture/feature-react-composition | React | 75.1 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only Dialog can appear only sometimes, and has a dialog that can hold focus until dismissed. |
 | [ColorSelector](../rhodist-pilot-spark-android/spark-catalog-colorselector.md) | spark-catalog | Jetpack Compose | 60.3 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only ColorSelector can appear elsewhere on the page and appear only sometimes, and has a navigation in a region. |
 | [NzModalContainer](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzmodalcontainer.md) | ng-zorro-antd | Angular | 76.1 | Both are dialogs. Both can be pressed and show content, and have a dialog. | Only NzModalContainer can appear elsewhere on the page, has a dialog that can take focus, and has a button in a document. |

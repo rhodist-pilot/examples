@@ -25,7 +25,7 @@ very similar components:
   - Alert
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Alert.ErrorBoundary
@@ -103,7 +103,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Alert.ErrorBoundary: [0.93, 0.50] radius: 8, color: #1a7f37
-    Alert · antd: [0.90, 0.88]
+    Alert · antd: [0.90, 0.89]
     Alert · fixture/feature-vue-jsx: [0.37, 0.97]
     NzSubMenuTitle: [0.29, 0.69]
     Nudger: [0.28, 0.92]
@@ -117,7 +117,7 @@ The most similar is Alert · antd. Further right is more similar; higher scores 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Alert · antd](antd-alert.md) | antd | React | 82.6 | Both are alerts. Both have an alert that can react to hover and be pressed, and have a button that can be disabled and show content. | — |
+| [Alert · antd](antd-alert.md) | antd | React | 83.4 | Both are alerts. Both have an alert that can react to hover and be pressed, and have a button that can be disabled and show content. | — |
 | [Alert · @fixture/feature-vue-jsx](../rhodist-pilot-known-components/fixture-feature-vue-jsx-alert.md) | @fixture/feature-vue-jsx | Vue | 88.2 | Both are alerts. Both have a button that can be pressed, have text that can show content, and have a button in an alert and text in an alert. | Only this one has an alert that can react to hover and be pressed, and has a button that can be disabled. Only Alert · @fixture/feature-vue-jsx has an alert that can announce changes, and has a button that can respond to keys and carry a label. |
 | [NzSubMenuTitle](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzsubmenutitle.md) | ng-zorro-antd | Angular | 71.7 | Both can react to hover, be pressed and appear only sometimes, and have text that can show content. | Only this one has a button that can be disabled, and has a button in an alert. Not found in NzSubMenuTitle: what it is for. |
 | [Nudger](../rhodist-pilot-spark-android/spark-nudger.md) | spark | Jetpack Compose | 85.4 | Both can appear only sometimes, have a button that can be disabled and be pressed, and have text that can show content. | Only this one has an alert that can react to hover and be pressed, and has a button that can show content. Only Nudger can take focus, and has a button that can carry a label. Not found in Nudger: what it is for. |

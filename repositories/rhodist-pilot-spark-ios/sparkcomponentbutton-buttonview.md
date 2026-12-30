@@ -23,7 +23,7 @@ very similar components:
   - IconButtonView
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ButtonView
@@ -104,7 +104,7 @@ quadrantChart
     ButtonContainerView: [0.72, 0.74]
     ChipOutlined: [0.72, 0.82]
     ChipTinted: [0.72, 0.82]
-    SparkStepper: [0.71, 0.56]
+    SparkStepper: [0.71, 0.58]
     AppButton: [0.65, 0.49]
     Dropdown.Trigger: [0.64, 0.75]
     ChipDashed: [0.60, 0.89]
@@ -118,7 +118,7 @@ The most similar is IconButtonView. Further right is more similar; higher scores
 | [ButtonContainerView](sparkcomponentbutton-buttoncontainerview.md) | SparkComponentButton | SwiftUI | 80.2 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can appear only sometimes, and has text and room for content. |
 | [ChipOutlined](../rhodist-pilot-spark-android/spark-chipoutlined.md) | spark | Jetpack Compose | 85.0 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can appear only sometimes, and has text and room for content. |
 | [ChipTinted](../rhodist-pilot-spark-android/spark-chiptinted.md) | spark | Jetpack Compose | 85.0 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can appear only sometimes, and has text and room for content. |
-| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 69.5 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has text. Only SparkStepper can be hidden. |
+| [SparkStepper](sparkcomponentstepper-sparkstepper.md) | SparkComponentStepper | SwiftUI | 70.5 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has text. Only SparkStepper can be hidden. |
 | [AppButton](../rhodist-pilot-acme-storefront/acme-storefront-appbutton.md) | @acme/storefront | Vue | 65.4 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has text and room for content. Only AppButton has a button that can show content, and has text in a button and room for content in a button. |
 | [Dropdown.Trigger](../rhodist-pilot-spark-web/spark-ui-components-dropdown-trigger.md) | @spark-ui/components | React | 80.5 | Both are buttons. Both can appear only sometimes, and have a button that can be disabled and be pressed. | Only this one has room for content. Only Dropdown.Trigger has text that can show content, and has an icon in a button and text in a button. |
 | [ChipDashed](../rhodist-pilot-spark-android/spark-chipdashed.md) | spark | Jetpack Compose | 89.4 | Both are buttons. Both have a button that can be disabled and be pressed. | Only this one can appear only sometimes, and has text and room for content. Only ChipDashed has a button that can show content, and has room for content in a button. |

@@ -26,7 +26,7 @@ findings:
 very similar components: none
 component version: 5.1.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CatalogTab
@@ -102,7 +102,7 @@ quadrantChart
     NavigationRailItem: [0.48, 0.95]
     SparkNavigationRailItem: [0.48, 0.86]
     TabsTab: [0.47, 0.87]
-    Tabs.Trigger: [0.46, 0.87]
+    Tabs.Trigger: [0.46, 0.89]
     Tab · acme/react: [0.46, 0.50]
 ```
 
@@ -116,7 +116,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NavigationRailItem](spark-navigationrailitem.md) | spark | Jetpack Compose | 88.5 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has text in a tab. Only NavigationRailItem has a tab that can be disabled, and has an image that can show an image or media and carry a label. |
 | [SparkNavigationRailItem](spark-sparknavigationrailitem.md) | spark | Jetpack Compose | 83.6 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has text in a tab. Only SparkNavigationRailItem has a tab that can be disabled, and has an image that can show an image or media and carry a label. |
 | [TabsTab](../mui-base-ui/base-ui-react-tabstab.md) | @base-ui/react | React | 83.7 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has text in a tab. Only TabsTab has a tab that can react to focus, show content and control another part. |
-| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 83.8 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has text in a tab. Only Tabs.Trigger has a tab that can react to focus, show content and control another part. |
+| [Tabs.Trigger](../rhodist-pilot-spark-web/spark-ui-components-tabs-trigger.md) | @spark-ui/components | React | 85.2 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has text in a tab. Only Tabs.Trigger has a tab that can react to focus, show content and control another part. |
 | [Tab · @acme/react](../rhodist-pilot-acme-design-system/acme-react-tab.md) | @acme/react | React | 62.0 | Both are tabs. Both have a tab that can be pressed and be selected. | Only this one has text in a tab. Only Tab · @acme/react has a tab that can take focus, show content and control another part. |
 
 ## What could not be checked

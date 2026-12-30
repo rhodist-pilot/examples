@@ -23,7 +23,7 @@ very similar components:
   - List
 component version: 2.22.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NavigationMenuList
@@ -101,7 +101,7 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     NavigationMenuList: [0.93, 0.50] radius: 8, color: #1a7f37
     List: [0.77, 0.62]
-    NzTimeline: [0.71, 0.57]
+    NzTimeline: [0.71, 0.60]
     Dropdown.Items: [0.68, 0.71]
     Ol · docs: [0.68, 0.35]
     Ol · naive-ui: [0.68, 0.65]
@@ -115,7 +115,7 @@ The most similar is List. Further right is more similar; higher scores more than
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [List](../rhodist-pilot-naive-ui/naive-ui-list.md) | naive-ui | Vue | 71.4 | Both are lists. Both can appear only sometimes, have a list that can show content, and have room for content in a list. | Only this one has room for content. |
-| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 68.6 | Both are lists. Both can appear only sometimes, have a list that can show content, and have room for content. | Only this one has room for content in a list. Only NzTimeline has a list item in a list. |
+| [NzTimeline](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimeline.md) | ng-zorro-antd | Angular | 70.5 | Both are lists. Both can appear only sometimes, have a list that can show content, and have room for content. | Only this one has room for content in a list. Only NzTimeline has a list item in a list. |
 | [Dropdown.Items](../rhodist-pilot-spark-web/spark-ui-components-dropdown-items.md) | @spark-ui/components | React | 76.7 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one can appear only sometimes, and has room for content. |
 | [Ol · docs](docs-ol.md) | docs | Svelte | 55.4 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one can appear only sometimes, and has room for content. |
 | [Ol · naive-ui](../rhodist-pilot-naive-ui/naive-ui-ol.md) | naive-ui | Vue | 73.1 | Both are lists. Both have a list that can show content, and have room for content in a list. | Only this one can appear only sometimes, and has room for content. |

@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # DropdownMenuDemo
@@ -106,7 +106,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     DropdownMenuDemo: [0.93, 0.50] radius: 8, color: #1a7f37
-    BadgeView: [0.37, 0.96]
+    BadgeView: [0.37, 0.97]
     ComboboxDemo: [0.37, 0.44]
     ComboboxDemoAutoScrollDelay: [0.37, 0.44]
     ComboboxDemoTransition: [0.37, 0.44]
@@ -120,7 +120,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [BadgeView](../rhodist-pilot-spark-ios/sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 85.4 | Both can appear only sometimes, and have text. | Not found in this one: what it is for. |
+| [BadgeView](../rhodist-pilot-spark-ios/sparkcomponentbadge-badgeview.md) | SparkComponentBadge | SwiftUI | 88.5 | Both can appear only sometimes, and have text. | Not found in this one: what it is for. |
 | [ComboboxDemo](docs-comboboxdemo.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Not found in either: what it is for. |
 | [ComboboxDemoAutoScrollDelay](docs-comboboxdemoautoscrolldelay.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Not found in either: what it is for. |
 | [ComboboxDemoTransition](docs-comboboxdemotransition.md) | docs | Svelte | 54.1 | Both can appear only sometimes, and have text. | Not found in either: what it is for. |

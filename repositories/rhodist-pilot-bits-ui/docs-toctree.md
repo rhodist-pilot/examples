@@ -20,14 +20,13 @@ findings:
   - state coverage
   - style overrides
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
   - validated urls
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TocTree
@@ -64,7 +63,6 @@ Does not apply to this component: Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -121,9 +119,9 @@ quadrantChart
     Toc: [0.71, 0.44]
     RouterLink: [0.48, 0.76]
     Breadcrumb.CurrentPage: [0.45, 0.74]
-    ColorView: [0.39, 0.65]
+    ColorView: [0.39, 0.70]
     Navigation: [0.37, 0.64]
-    Side: [0.35, 0.53]
+    Side: [0.35, 0.54]
     ContributorsList: [0.34, 0.50]
     MenuLinkItem: [0.33, 0.88]
 ```
@@ -135,8 +133,12 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Toc](docs-toc.md) | docs | Svelte | 60.7 | Both have a link that can mark the current item, show content and go somewhere, and have a link in a list item. | Only Toc has text. Not found in Toc: what it is for. |
 | [RouterLink](../vuejs-router/vue-router-routerlink.md) | vue-router | Vue | 79.7 | Both can appear only sometimes, and have a link that can mark the current item, show content and go somewhere. | This one is a list and RouterLink is a link. Only this one has a link in a list item and a list item in a list. Only RouterLink has a link that can be pressed, and has room for content in a link and room for content. |
 | [Breadcrumb.CurrentPage](../rhodist-pilot-spark-web/spark-ui-components-breadcrumb-currentpage.md) | @spark-ui/components | React | 78.4 | Both have a link that can mark the current item, show content and go somewhere. | This one is a list and Breadcrumb.CurrentPage is a link. Only this one can appear only sometimes, and has a link in a list item and a list item in a list. Only Breadcrumb.CurrentPage has a link that can be disabled, and has room for content in a link. |
-| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 72.9 | Both are lists. Both can appear only sometimes, have a link that can go somewhere, and have a list. | Only this one has a link that can mark the current item and show content, and has a link in a list item. Only ColorView has a list in a link, a link in a list and a region in a list. |
+| [ColorView](../rhodist-pilot-spark-ios/sparkdemo-colorview.md) | SparkDemo | SwiftUI | 76.1 | Both are lists. Both can appear only sometimes, have a link that can go somewhere, and have a list. | Only this one has a link that can mark the current item and show content, and has a link in a list item. Only ColorView has a list in a link, a link in a list and a region in a list. |
 | [Navigation](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-navigation.md) | ng-zorro-antd | Angular | 72.6 | Both are lists. Both can appear only sometimes, have a link that can go somewhere, and have a link in a list item and a list item in a list. | Only this one has a link that can mark the current item. Only Navigation has a link that can open somewhere else, has a list that can show content, and has text that can show content. |
-| [Side](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-side.md) | ng-zorro-antd | Angular | 65.9 | Both are lists. Both can go somewhere and appear only sometimes, and have a list item in a list and a list. | Only this one has a link that can mark the current item. Only Side has text that can show content, and has a list in a list item. |
+| [Side](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-side.md) | ng-zorro-antd | Angular | 66.4 | Both are lists. Both can go somewhere and appear only sometimes, and have a list item in a list and a list. | Only this one has a link that can mark the current item. Only Side has text that can show content, and has a list in a list item. |
 | [ContributorsList](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-contributorslist.md) | ng-zorro-antd | Angular | 64.0 | Both are lists. Both have a link that can go somewhere, and have a list. | Only this one has a link that can mark the current item and show content, and has a link in a list item. Only ContributorsList has a link that can open somewhere else, and has a link in a list. |
 | [MenuLinkItem](../mui-base-ui/base-ui-react-menulinkitem.md) | @base-ui/react | React | 87.1 | Both can appear only sometimes, and have a link that can show content and go somewhere. | This one is a list and MenuLinkItem is a link. Only this one has a link that can mark the current item, and has a link in a list item and a list item in a list. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

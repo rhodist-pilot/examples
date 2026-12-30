@@ -24,7 +24,7 @@ findings:
 very similar components: none
 component version: 0.0.0-NOT-USED
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Searchbar
@@ -99,7 +99,7 @@ quadrantChart
     RangeFields: [0.41, 0.33]
     TextFieldConfigurationItemView: [0.41, 0.72]
     PasswordToggleFieldInput: [0.40, 0.63]
-    TextField: [0.40, 0.71]
+    TextField: [0.40, 0.75]
     Field: [0.40, 0.86]
 ```
 
@@ -113,5 +113,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [RangeFields](../rhodist-pilot-spark-android/spark-catalog-rangefields.md) | spark-catalog | Jetpack Compose | 56.7 | Both are text fields. Both have a text field that can show a hint. | Only this one has a text field that can react to focus. Only RangeFields has a text field that can ask for a kind of keyboard, change a value and hold a value. |
 | [TextFieldConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-textfieldconfigurationitemview.md) | SparkDemo | SwiftUI | 80.0 | Both are text fields. Both have a text field that can show a hint. | Only this one has a text field that can react to focus. Only TextFieldConfigurationItemView has a text field that can ask for a kind of keyboard, change a value and hold a value. |
 | [PasswordToggleFieldInput](../rhodist-pilot-primitives/radix-ui-react-password-toggle-field-passwordtogglefieldinput.md) | @radix-ui/react-password-toggle-field | React | 74.9 | Both are text fields. Both have a text field that can react to focus. | Only this one has a text field that can show a hint. Only PasswordToggleFieldInput has a text field that can suggest entries, change a value and hold a value. |
-| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can react to focus. | Only this one has a text field that can show a hint. Only TextField has a text field that can ask for a kind of keyboard, change a value and hold a value. |
+| [TextField](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can react to focus. | Only this one has a text field that can show a hint. Only TextField has a text field that can ask for a kind of keyboard, change a value and hold a value. |
 | [Field](../rhodist-pilot-known-components/fixture-feature-lit-base-class-field.md) | @fixture/feature-lit-base-class | Lit | 88.7 | Both are text fields. Both have a text field that can react to focus and show a hint. | Only Field has a text field that can carry a description, be marked invalid and be disabled. |

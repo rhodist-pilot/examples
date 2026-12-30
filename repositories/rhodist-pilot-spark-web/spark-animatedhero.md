@@ -23,7 +23,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AnimatedHero
@@ -91,7 +91,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     AnimatedHero: [0.93, 0.50] radius: 8, color: #1a7f37
-    FormField.CharactersCount: [0.29, 0.89]
+    FormField.CharactersCount: [0.29, 0.91]
     NzHighlight: [0.29, 0.59]
     PriceTag · acme/storefront: [0.29, 0.39]
     PriceTag · fixture/installed-storefront: [0.29, 0.75]
@@ -105,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [FormField.CharactersCount](spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 80.7 | Both are text. Both have text. | Only FormField.CharactersCount has text that can announce changes, be hidden and show content. |
+| [FormField.CharactersCount](spark-ui-components-formfield-characterscount.md) | @spark-ui/components | React | 82.1 | Both are text. Both have text. | Only FormField.CharactersCount has text that can announce changes, be hidden and show content. |
 | [NzHighlight](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzhighlight.md) | ng-zorro-antd | Angular | 62.9 | Both are text. Both have text. | Only NzHighlight has text that can show content. |
 | [PriceTag · @acme/storefront](../rhodist-pilot-acme-storefront/acme-storefront-pricetag.md) | @acme/storefront | Vue | 50.8 | Both are text. Both have text. | Only PriceTag · @acme/storefront can appear only sometimes, and has text that can show content. |
 | [PriceTag · @fixture/installed-storefront](../rhodist-pilot-known-components/fixture-installed-storefront-pricetag.md) | @fixture/installed-storefront | React | 72.3 | Both are text. Both have text. | Only PriceTag · @fixture/installed-storefront can appear only sometimes, and has text that can carry a label and show content. |

@@ -29,7 +29,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Home
@@ -116,12 +116,12 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Home: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzTransferList: [0.43, 0.87]
+    NzTransferList: [0.43, 0.89]
     NzTimePicker: [0.40, 0.87]
     TextFieldConfigurationItemView: [0.38, 0.97]
     RangeFields: [0.37, 0.63]
     TextFieldWithDropdown: [0.37, 0.65]
-    Editable: [0.37, 0.92]
+    Editable: [0.37, 0.97]
     Input.TextArea: [0.37, 0.93]
     TextArea: [0.37, 0.95]
 ```
@@ -130,11 +130,11 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [NzTransferList](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both are text fields. Both have a list item that can show content, and have a text field that can show a hint, change a value and hold a value. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a heading in a list. Only NzTransferList has a list item that can be pressed, has a text field that can be disabled, and has a button that can take focus. |
+| [NzTransferList](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both are text fields. Both have a list item that can show content, and have a text field that can show a hint, change a value and hold a value. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a heading in a list. Only NzTransferList has a list item that can be pressed, has a text field that can be disabled, and has a button that can take focus. |
 | [NzTimePicker](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nztimepicker.md) | ng-zorro-antd | Angular | 71.1 | Both are text fields. Both have a text field that can show a hint, change a value and hold a value, and have a button that can be pressed. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has an icon that can draw a picture. Only NzTimePicker has a list item that can be pressed, and has a text field that can suggest entries and respond to keys. |
 | [TextFieldConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-textfieldconfigurationitemview.md) | SparkDemo | SwiftUI | 80.0 | Both are text fields. Both can appear only sometimes, and have a text field that can show a hint, change a value and hold a value. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a list item that can show content. Only TextFieldConfigurationItemView has a text field that can ask for a kind of keyboard. |
 | [RangeFields](../rhodist-pilot-spark-android/spark-catalog-rangefields.md) | spark-catalog | Jetpack Compose | 56.7 | Both are text fields. Both have a text field that can show a hint, change a value and hold a value. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a list item that can show content. Only RangeFields has a text field that can ask for a kind of keyboard. |
 | [TextFieldWithDropdown](../rhodist-pilot-spark-android/spark-catalog-textfieldwithdropdown.md) | spark-catalog | Jetpack Compose | 58.1 | Both are text fields. Both can carry a label, have a text field that can change a value and hold a value, and have a button that can be pressed. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a list item that can show content. Only TextFieldWithDropdown has an image that can show an image or media and carry a label, and has a button in a text field. |
-| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 73.9 | Both are text fields. Both can carry a label, have a text field that can change a value and hold a value, and have a button that can be pressed. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a text field that can show a hint. Only Editable has a text field that can show content and be disabled, and has a button that can take focus. |
+| [Editable](../rhodist-pilot-ant-design/antd-editable.md) | antd | React | 77.0 | Both are text fields. Both can carry a label, have a text field that can change a value and hold a value, and have a button that can be pressed. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a text field that can show a hint. Only Editable has a text field that can show content and be disabled, and has a button that can take focus. |
 | [Input.TextArea](../rhodist-pilot-ant-design/antd-input-textarea.md) | antd | React | 74.6 | Both are text fields. Both can carry a label, have a text field that can change a value and hold a value, and have a button that can be pressed. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a text field that can show a hint. Only Input.TextArea has a text field that can show content and be disabled, and has a button that can take focus. |
 | [TextArea](../react-component-input/rc-component-input-textarea.md) | @rc-component/input | React | 76.1 | Both are text fields. Both can carry a label, have a text field that can change a value and hold a value, and have a button that can be pressed. | Only this one has a dialog that can hold focus until dismissed and carry a label, and has a text field that can show a hint. Only TextArea has a text field that can show content and be disabled, and has a button that can take focus. |

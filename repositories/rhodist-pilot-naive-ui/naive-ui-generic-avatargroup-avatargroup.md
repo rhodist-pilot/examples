@@ -18,7 +18,7 @@ very similar components:
   - AvatarGroup · naive-ui
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # AvatarGroup
@@ -77,7 +77,7 @@ quadrantChart
     AvatarGroup · naive-ui: [0.89, 0.51]
     Avatar · naive-ui: [0.54, 0.34]
     Avatar · antd: [0.47, 0.65]
-    Avatar.Group: [0.47, 0.54]
+    Avatar.Group: [0.47, 0.56]
     NzAvatar: [0.43, 0.54]
     NzListItemMetaAvatar: [0.43, 0.46]
     NzListItemMeta: [0.37, 0.49]
@@ -91,7 +91,7 @@ The most similar is AvatarGroup · naive-ui. Further right is more similar; high
 | [AvatarGroup · naive-ui](naive-ui-src-avatar-group-src-avatargroup-avatargroup.md) | naive-ui | Vue | 71.0 | Both are groups. Both have an image that can load something and show an image or media, have a group that can show content, and have text that can show content. | — |
 | [Avatar · naive-ui](naive-ui-avatar.md) | naive-ui | Vue | 60.6 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | This one is a group and Avatar · naive-ui is text. Only this one has a group that can show content, and has text in a group and room for content in a group. |
 | [Avatar · antd](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | This one is a group and Avatar · antd is text. Only this one has a group that can show content, and has text in a group and room for content in a group. Only Avatar · antd has an image that can carry a label. |
-| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | Only this one has a group that can show content, and has text in a group and room for content in a group. Only Avatar.Group has an image that can carry a label, and has text and room for content. Not found in Avatar.Group: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.9 | Both have an image that can load something and show an image or media, have text that can show content, and have an image in text. | Only this one has a group that can show content, and has text in a group and room for content in a group. Only Avatar.Group has an image that can carry a label, and has text and room for content. Not found in Avatar.Group: what it is for. |
 | [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, have an image that can load something and show an image or media, and have text that can show content. | Only this one has a group that can show content, and has text in a group and room for content in a group. Only NzAvatar has an image that can carry a label, and has text and room for content. Not found in NzAvatar: what it is for. |
 | [NzListItemMetaAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, have an image that can load something and show an image or media, and have text that can show content. | Only this one has a group that can show content, and has text in a group and room for content in a group. Only NzListItemMetaAvatar has an image that can carry a label, and has text and room for content. Not found in NzListItemMetaAvatar: what it is for. |
 | [NzListItemMeta](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmeta.md) | ng-zorro-antd | Angular | 69.6 | Both can appear only sometimes, have an image that can load something and show an image or media, and have text that can show content. | Only this one has a group that can show content, and has text in a group and room for content in a group. Only NzListItemMeta has a heading that can show content, has an image that can carry a label, and has room for content in a heading. Not found in NzListItemMeta: what it is for. |

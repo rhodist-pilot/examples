@@ -22,7 +22,7 @@ findings:
 very similar components: none
 component version: 2.45.3
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FadeInExpandTransition
@@ -122,7 +122,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     FadeInExpandTransition: [0.93, 0.50] radius: 8, color: #1a7f37
-    Error: [0.23, 0.39]
+    Error: [0.23, 0.46]
     Head: [0.23, 0.38]
     ModeWatcher: [0.22, 0.61]
     ModeWatcherLite: [0.22, 0.60]
@@ -136,7 +136,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Error](../vercel-next-js/next-error.md) | next | React | 62.3 | Both can work in a form and show content. | Only Error can appear only sometimes. Not found in either: what it is for. |
+| [Error](../vercel-next-js/next-error.md) | next | React | 66.0 | Both can work in a form and show content. | Only Error can appear only sometimes. Not found in either: what it is for. |
 | [Head](../vercel-next-js/next-head.md) | next | React | 61.5 | Both can work in a form and show content. | Only Head can appear only sometimes. Not found in either: what it is for. |
 | [ModeWatcher](../svecosystem-mode-watcher/mode-watcher-modewatcher.md) | mode-watcher | Svelte | 75.6 | Both can work in a form. | Only this one can show content. Only ModeWatcher can appear only sometimes. Not found in either: what it is for. |
 | [ModeWatcherLite](../svecosystem-mode-watcher/mode-watcher-modewatcherlite.md) | mode-watcher | Svelte | 74.5 | Both can work in a form. | Only this one can show content. Only ModeWatcherLite can appear only sometimes. Not found in either: what it is for. |

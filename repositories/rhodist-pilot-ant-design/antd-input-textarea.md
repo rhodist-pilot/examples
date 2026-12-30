@@ -24,7 +24,7 @@ very similar components:
   - TextArea
 component version: 6.7.2
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Input.TextArea
@@ -105,7 +105,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Input.TextArea: [0.93, 0.50] radius: 8, color: #1a7f37
-    Editable: [0.84, 0.49]
+    Editable: [0.84, 0.54]
     TextArea: [0.84, 0.52]
     Base: [0.70, 0.38]
     Typography.Paragraph: [0.70, 0.51]
@@ -119,7 +119,7 @@ The most similar is Editable. Further right is more similar; higher scores more 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [Editable](antd-editable.md) | antd | React | 73.9 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | — |
+| [Editable](antd-editable.md) | antd | React | 77.0 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | — |
 | [TextArea](../react-component-input/rc-component-input-textarea.md) | @rc-component/input | React | 76.1 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | — |
 | [Base](antd-base.md) | antd | React | 67.3 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Base has text that can react to hover and be hidden, and has room for content in text. |
 | [Typography.Paragraph](antd-typography-paragraph.md) | antd | React | 75.5 | Both are text fields. Both have a text field that can show content and be disabled, and have a button that can take focus and carry a label. | Only Typography.Paragraph has text that can react to hover and be hidden, and has room for content in text. |

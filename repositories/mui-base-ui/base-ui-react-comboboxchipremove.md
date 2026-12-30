@@ -15,7 +15,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ComboboxChipRemove
@@ -79,7 +79,7 @@ quadrantChart
     PopoverClose: [0.62, 0.14]
     ColorClear: [0.60, 0.12]
     AccordionTrigger: [0.56, 0.17]
-    PaginationPage: [0.54, 0.18]
+    PaginationPage: [0.54, 0.23]
     PaginationNextButton: [0.54, 0.17]
 ```
 
@@ -93,7 +93,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [PopoverClose](../rhodist-pilot-bits-ui/bits-ui-popoverclose.md) | bits-ui | Svelte | 65.6 | Both are buttons. Both have a button that can respond to keys, show content and be pressed. | Only this one has a button that can take focus. Only PopoverClose can appear only sometimes, and has room for content in a button and room for content. |
 | [ColorClear](../rhodist-pilot-ant-design/antd-colorclear.md) | antd | React | 64.2 | Both are buttons. Both have a button that can respond to keys, take focus and be pressed. | Only this one has a button that can show content. Only ColorClear has a button that can carry a label and be disabled. |
 | [AccordionTrigger](../rhodist-pilot-bits-ui/bits-ui-accordiontrigger.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, take focus, show content and be pressed. | Only AccordionTrigger can appear only sometimes, and has a button that can open and close and be disabled. |
-| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 68.0 | Both are buttons. Both have a button that can respond to keys, show content and be pressed. | Only this one has a button that can take focus. Only PaginationPage can appear only sometimes, has a button that can carry a label, and has room for content in a button. |
+| [PaginationPage](../rhodist-pilot-bits-ui/bits-ui-paginationpage.md) | bits-ui | Svelte | 70.8 | Both are buttons. Both have a button that can respond to keys, show content and be pressed. | Only this one has a button that can take focus. Only PaginationPage can appear only sometimes, has a button that can carry a label, and has room for content in a button. |
 | [PaginationNextButton](../rhodist-pilot-bits-ui/bits-ui-paginationnextbutton.md) | bits-ui | Svelte | 67.3 | Both are buttons. Both have a button that can respond to keys, show content and be pressed. | Only this one has a button that can take focus. Only PaginationNextButton can appear only sometimes, has a button that can be disabled, and has room for content in a button. |
 
 ## What could not be checked

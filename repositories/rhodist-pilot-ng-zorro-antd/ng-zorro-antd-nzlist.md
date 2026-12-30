@@ -28,7 +28,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzList
@@ -116,7 +116,7 @@ quadrantChart
     NzList: [0.93, 0.50] radius: 8, color: #1a7f37
     NzEmbedEmpty: [0.51, 0.43]
     NzListEmpty: [0.51, 0.43]
-    NzEmpty: [0.43, 0.49]
+    NzEmpty: [0.43, 0.52]
     NzTbody: [0.41, 0.47]
     EmptyExamplesState: [0.37, 0.43]
     RatingSimple: [0.37, 0.78]
@@ -130,7 +130,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzEmbedEmpty](ng-zorro-antd-nzembedempty.md) | ng-zorro-antd | Angular | 67.3 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has room for content. Not found in either: what it is for. |
 | [NzListEmpty](ng-zorro-antd-nzlistempty.md) | ng-zorro-antd | Angular | 67.3 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has room for content. Not found in either: what it is for. |
-| [NzEmpty](ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 71.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can appear elsewhere on the page, and has room for content. Not found in either: what it is for. |
+| [NzEmpty](ng-zorro-antd-nzempty.md) | ng-zorro-antd | Angular | 73.0 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one can appear elsewhere on the page, and has room for content. Not found in either: what it is for. |
 | [NzTbody](ng-zorro-antd-nztbody.md) | ng-zorro-antd | Angular | 70.0 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has text and room for content. Only NzTbody has a row group that can show content, and has an icon in a row and an image in a row. Not found in this one: what it is for. |
 | [EmptyExamplesState](../rhodist-pilot-spark-android/spark-catalog-emptyexamplesstate.md) | spark-catalog | Jetpack Compose | 67.6 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text. | Only this one can appear elsewhere on the page, and has text that can show content. Not found in either: what it is for. |
 | [RatingSimple](../rhodist-pilot-spark-android/spark-ratingsimple.md) | spark | Jetpack Compose | 88.5 | Both can appear only sometimes, have an image that can show an image or media and carry a label, and have text. | Only this one can appear elsewhere on the page, and has text that can show content. Not found in either: what it is for. |

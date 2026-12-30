@@ -21,7 +21,7 @@ findings:
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FileUpload.PreviewImage
@@ -98,7 +98,7 @@ quadrantChart
     NzAvatar: [0.56, 0.34]
     NzListItemMetaAvatar: [0.56, 0.26]
     Avatar: [0.54, 0.45]
-    Avatar.Group: [0.54, 0.34]
+    Avatar.Group: [0.54, 0.36]
     Avatar.Image: [0.52, 0.48]
 ```
 
@@ -112,5 +112,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzavatar.md) | ng-zorro-antd | Angular | 72.7 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only NzAvatar has text that can show content, and has room for content. Not found in either: what it is for. |
 | [NzListItemMetaAvatar](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzlistitemmetaavatar.md) | ng-zorro-antd | Angular | 68.2 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only NzListItemMetaAvatar has text that can show content, and has room for content. Not found in either: what it is for. |
 | [Avatar](../rhodist-pilot-ant-design/antd-avatar.md) | antd | React | 79.5 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image. Only Avatar has text that can show content, and has an image in text. Not found in this one: what it is for. |
-| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.0 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image. Only Avatar.Group has text that can show content, and has an image in text. Not found in either: what it is for. |
+| [Avatar.Group](../rhodist-pilot-ant-design/antd-avatar-group.md) | antd | React | 73.9 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one has an image. Only Avatar.Group has text that can show content, and has an image in text. Not found in either: what it is for. |
 | [Avatar.Image](spark-ui-components-avatar-image.md) | @spark-ui/components | React | 81.4 | Both can appear only sometimes, and have an image that can load something, show an image or media and carry a label. | Only this one can show content. Only Avatar.Image has an image that can be hidden. Not found in this one: what it is for. Not found in Avatar.Image: what it is for and what it is made of. |

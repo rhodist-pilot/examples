@@ -32,7 +32,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzMention
@@ -129,7 +129,7 @@ quadrantChart
     CloseIconButton: [0.23, 0.56]
     DisplayModeToggle: [0.23, 0.73]
     IconPickerItem: [0.22, 0.35]
-    NzTransferList: [0.22, 0.49]
+    NzTransferList: [0.22, 0.51]
     NzEmbedEmpty: [0.22, 0.43]
 ```
 
@@ -143,5 +143,5 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [CloseIconButton](../rhodist-pilot-spark-android/spark-com-adevinta-spark-components-dialog-modalscaffold-f93cdaf2-closeiconbutton.md) | spark | Jetpack Compose | 75.0 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have a button that can be pressed. | Only this one has a menu that can take focus, and has a menu item that can take focus and be pressed. Only CloseIconButton has an image in a button and a button. Not found in this one: what it is for. |
 | [DisplayModeToggle](../compose-material3/material3-displaymodetoggle.md) | material3 | Jetpack Compose | 85.8 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have a button that can be pressed. | Only this one has a menu that can take focus, and has a menu item that can take focus and be pressed. Only DisplayModeToggle has an image in a button and a button. Not found in this one: what it is for. |
 | [IconPickerItem](../rhodist-pilot-spark-android/spark-catalog-iconpickeritem.md) | spark-catalog | Jetpack Compose | 62.7 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a menu that can take focus, and has a menu item that can take focus and show content. Only IconPickerItem has a navigation that can show content, has a region that can show content, and has a navigation in a dialog. Not found in this one: what it is for. |
-| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 71.4 | Both can appear elsewhere on the page, have a button that can take focus and be pressed, and have an image that can show an image or media. | Only this one has a menu that can take focus, and has a menu item that can take focus and show content. Only NzTransferList has a list item that can be pressed and show content, and has a text field that can show a hint. Not found in this one: what it is for. |
+| [NzTransferList](ng-zorro-antd-nztransferlist.md) | ng-zorro-antd | Angular | 72.2 | Both can appear elsewhere on the page, have a button that can take focus and be pressed, and have an image that can show an image or media. | Only this one has a menu that can take focus, and has a menu item that can take focus and show content. Only NzTransferList has a list item that can be pressed and show content, and has a text field that can show a hint. Not found in this one: what it is for. |
 | [NzEmbedEmpty](ng-zorro-antd-nzembedempty.md) | ng-zorro-antd | Angular | 67.3 | Both can appear elsewhere on the page, have an image that can show an image or media and carry a label, and have text that can show content. | Only this one has a menu that can take focus, and has a menu item that can take focus and be pressed. Only NzEmbedEmpty has an image and an icon. Not found in either: what it is for. |

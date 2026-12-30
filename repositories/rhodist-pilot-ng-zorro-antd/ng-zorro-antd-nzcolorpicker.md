@@ -30,7 +30,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzColorPicker
@@ -122,7 +122,7 @@ quadrantChart
     NzColorPicker: [0.93, 0.50] radius: 8, color: #1a7f37
     NzColorFormat: [0.55, 0.56]
     NzInputNumber: [0.39, 0.60]
-    InputNumber: [0.32, 0.64]
+    InputNumber: [0.32, 0.65]
     WaNumberInput: [0.31, 0.67]
     NzCascader: [0.25, 0.53]
     NzCalendar: [0.25, 0.48]
@@ -136,7 +136,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzColorFormat](ng-zorro-antd-nzcolorformat.md) | ng-zorro-antd | Angular | 70.3 | Both have a number field that can scroll, show a hint, suggest entries and be disabled. | Only this one has a button that can open and close. Not found in this one: what it is for. |
 | [NzInputNumber](ng-zorro-antd-nzinputnumber.md) | ng-zorro-antd | Angular | 72.3 | Both have a number field that can scroll, show a hint, suggest entries and be disabled. | Only this one has a text field that can suggest entries and take focus when shown, and has a button that can open and close. Not found in this one: what it is for. |
-| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 74.6 | Both have a number field that can suggest entries, be disabled, be read-only and move in steps. | Only this one has a number field that can scroll and show a hint, and has a text field that can suggest entries. Only InputNumber can react to focus. Not found in this one: what it is for. |
+| [InputNumber](../react-component-input-number/rc-component-input-number-inputnumber.md) | @rc-component/input-number | React | 75.3 | Both have a number field that can suggest entries, be disabled, be read-only and move in steps. | Only this one has a number field that can scroll and show a hint, and has a text field that can suggest entries. Only InputNumber can react to focus. Not found in this one: what it is for. |
 | [WaNumberInput](../rhodist-pilot-webawesome/awesome-me-webawesome-wanumberinput.md) | @awesome.me/webawesome | Lit | 76.5 | Both have a number field that can show a hint, suggest entries, be disabled and be read-only. | Only this one has a number field that can scroll, has a text field that can suggest entries, and has a button that can open and close. Only WaNumberInput has a number field that can take focus when shown, carry a description and ask for a kind of keyboard. Not found in this one: what it is for. |
 | [NzCascader](ng-zorro-antd-nzcascader.md) | ng-zorro-antd | Angular | 68.5 | Both have a text field that can suggest entries, take focus when shown, be disabled and change a value. | Only this one has a number field that can scroll, show a hint and suggest entries. Not found in this one: what it is for. |
 | [NzCalendar](ng-zorro-antd-nzcalendar.md) | ng-zorro-antd | Angular | 65.4 | Both have a text field that can suggest entries, take focus when shown, be disabled and change a value. | Only this one has a number field that can scroll, show a hint and suggest entries. Not found in either: what it is for. |

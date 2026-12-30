@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 2.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # QRCodeSVG
@@ -92,13 +92,13 @@ quadrantChart
     y-axis Scores lower --> Scores higher
     QRCodeSVG: [0.93, 0.50] radius: 8, color: #1a7f37
     NzQrcodeSvg: [0.47, 0.14]
-    CellSignalNone: [0.30, 0.34]
-    CellSignalNoneIcon: [0.30, 0.34]
-    WifiNone: [0.30, 0.34]
-    WifiNoneIcon: [0.30, 0.34]
-    Acorn: [0.30, 0.34]
-    AcornIcon: [0.30, 0.34]
-    AddressBook: [0.30, 0.34]
+    CellSignalNone: [0.30, 0.39]
+    CellSignalNoneIcon: [0.30, 0.39]
+    WifiNone: [0.30, 0.39]
+    WifiNoneIcon: [0.30, 0.39]
+    Acorn: [0.30, 0.39]
+    AcornIcon: [0.30, 0.39]
+    AddressBook: [0.30, 0.39]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -106,13 +106,13 @@ Nothing is very similar to this component; these are the closest. Further right 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
 | [NzQrcodeSvg](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzqrcodesvg.md) | ng-zorro-antd | Angular | 55.5 | Both are images. Both can go somewhere and appear only sometimes, and have an image that can draw a picture. | Only this one can show content. |
-| [CellSignalNone](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only CellSignalNone has an image that can show content. |
-| [CellSignalNoneIcon](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only CellSignalNoneIcon has an image that can show content. |
-| [WifiNone](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only WifiNone has an image that can show content. |
-| [WifiNoneIcon](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinoneicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only WifiNoneIcon has an image that can show content. |
-| [Acorn](../haruaki07-phosphor-svelte/a/phosphor-svelte-acorn.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only Acorn has an image that can show content. |
-| [AcornIcon](../haruaki07-phosphor-svelte/a/phosphor-svelte-acornicon.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only AcornIcon has an image that can show content. |
-| [AddressBook](../haruaki07-phosphor-svelte/a/phosphor-svelte-addressbook.md) | phosphor-svelte | Svelte | 67.1 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only AddressBook has an image that can show content. |
+| [CellSignalNone](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only CellSignalNone has an image that can show content. |
+| [CellSignalNoneIcon](../haruaki07-phosphor-svelte/c/phosphor-svelte-cellsignalnoneicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only CellSignalNoneIcon has an image that can show content. |
+| [WifiNone](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinone.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only WifiNone has an image that can show content. |
+| [WifiNoneIcon](../haruaki07-phosphor-svelte/w/phosphor-svelte-wifinoneicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only WifiNoneIcon has an image that can show content. |
+| [Acorn](../haruaki07-phosphor-svelte/a/phosphor-svelte-acorn.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only Acorn has an image that can show content. |
+| [AcornIcon](../haruaki07-phosphor-svelte/a/phosphor-svelte-acornicon.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only AcornIcon has an image that can show content. |
+| [AddressBook](../haruaki07-phosphor-svelte/a/phosphor-svelte-addressbook.md) | phosphor-svelte | Svelte | 70.5 | Both are images. Both can appear only sometimes and show content, and have an image that can draw a picture. | Only this one can go somewhere. Only AddressBook has an image that can show content. |
 
 ## What could not be checked
 

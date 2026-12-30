@@ -20,7 +20,7 @@ very similar components:
   - SparkUIXXX
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # SparkUITab
@@ -81,7 +81,7 @@ quadrantChart
     SparkUIXXX: [0.89, 0.50]
     IconButton: [0.57, 0.06]
     RepeatableIconButton: [0.51, 0.29]
-    CalendarDay: [0.49, 0.06]
+    CalendarDay: [0.49, 0.11]
     CalendarNextButton: [0.49, 0.14]
     CalendarPrevButton: [0.49, 0.14]
     WaCopyButton: [0.48, 0.20]
@@ -95,7 +95,7 @@ The most similar is SparkUIXXX. Further right is more similar; higher scores mor
 | [SparkUIXXX](spark-snapshots-testing-template-code-sparkuixxx-5040afc4-sparkuixxx.md) | Spark | UIKit | 88.3 | Both are buttons. Both have a button that can show an image or media, carry a label, be disabled and show content. | — |
 | [IconButton](../rhodist-pilot-acme-design-system/acme-react-iconbutton.md) | @acme/react | React | 62.0 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can be hidden, has a button that can show an image or media, and has a scrolling area in a button. |
 | [RepeatableIconButton](../rhodist-pilot-spark-android/spark-repeatableiconbutton.md) | spark | Jetpack Compose | 75.8 | Both are buttons. Both have a button that can carry a label, be disabled and be pressed. | Only this one can be hidden, and has a button that can show an image or media and show content. |
-| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 62.2 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can be hidden, has a button that can show an image or media, and has a scrolling area in a button. Only CalendarDay can appear only sometimes, has a button that can take focus, and has room for content in a button. |
+| [CalendarDay](../rhodist-pilot-bits-ui/bits-ui-calendarday.md) | bits-ui | Svelte | 64.8 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can be hidden, has a button that can show an image or media, and has a scrolling area in a button. Only CalendarDay can appear only sometimes, has a button that can take focus, and has room for content in a button. |
 | [CalendarNextButton](../rhodist-pilot-bits-ui/bits-ui-calendarnextbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can be hidden, has a button that can show an image or media, and has a scrolling area in a button. Only CalendarNextButton can appear only sometimes, has a button that can take focus, and has room for content in a button. |
 | [CalendarPrevButton](../rhodist-pilot-bits-ui/bits-ui-calendarprevbutton.md) | bits-ui | Svelte | 66.6 | Both are buttons. Both have a button that can carry a label, be disabled, show content and be pressed. | Only this one can be hidden, has a button that can show an image or media, and has a scrolling area in a button. Only CalendarPrevButton can appear only sometimes, has a button that can take focus, and has room for content in a button. |
 | [WaCopyButton](../rhodist-pilot-webawesome/awesome-me-webawesome-wacopybutton.md) | @awesome.me/webawesome | Lit | 70.5 | Both are buttons. Both can be hidden, and have a button that can carry a label, be disabled and show content. | Only this one has a button that can show an image or media, and has a scrolling area in a button. Only WaCopyButton can appear only sometimes, has a button that can be hidden, and has room for content in a button. |

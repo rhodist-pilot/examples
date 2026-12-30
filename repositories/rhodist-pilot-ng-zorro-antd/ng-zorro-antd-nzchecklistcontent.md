@@ -5,7 +5,7 @@ source: components/check-list/check-list-content.component.ts
 framework: Angular
 written or installed: written
 owner: "@OriginRing"
-score: 70.99
+score: 71.22
 findings:
   - accessibility tests
   - changelog
@@ -22,7 +22,6 @@ findings:
   - pluralization
   - semantic elements
   - state coverage
-  - translatable text
   - tree shakability
   - usage examples
   - usage guidance
@@ -30,7 +29,7 @@ findings:
 very similar components: none
 component version: 22.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # NzCheckListContent
@@ -45,7 +44,7 @@ rhodist version: source-104857db1256
 radar-beta
   title NzCheckListContent
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["NzCheckListContent"]{0.7692, 1.0000, 1.0000, 0.0000, 0.3077, 0.5952, 0.9167, 1.0000, 0.8000, 0.5000, 0.7500, 1.0000, 1.0000}
+  curve c["NzCheckListContent"]{0.7692, 1.0000, 1.0000, 0.0000, 0.3077, 0.5952, 0.9167, 1.0000, 0.8571, 0.5000, 0.7500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -93,7 +92,6 @@ radar-beta
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Code Quality
 
@@ -119,7 +117,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     NzCheckListContent: [0.93, 0.50] radius: 8, color: #1a7f37
-    NzCheckList: [0.56, 0.49]
+    NzCheckList: [0.56, 0.48]
     NzTableFilter: [0.42, 0.47]
     NzThAddOn: [0.39, 0.33]
     NzTableSelection: [0.34, 0.45]

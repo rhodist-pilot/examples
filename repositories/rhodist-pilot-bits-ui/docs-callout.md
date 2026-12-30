@@ -5,7 +5,7 @@ source: docs/src/lib/components/callout.svelte
 framework: Svelte
 written or installed: written
 owner: none
-score: 59.62
+score: 62.6
 findings:
   - changelog
   - component description
@@ -17,13 +17,12 @@ findings:
   - null tolerance
   - state coverage
   - test existence
-  - translatable text
   - usage examples
   - usage guidance
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Callout
@@ -37,14 +36,14 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title Callout
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["Callout"]{1.0000, 0.6500, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.0000, 0.2500, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Security"]
+  curve c["Callout"]{1.0000, 0.6500, 0.0000, 0.0000, 1.0000, 0.9167, 1.0000, 0.2500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility, Versioning & Stability.
+Does not apply to this component: Accessibility, Versioning & Stability. Could not be checked: Internationalization.
 
 ### Findings
 
@@ -56,10 +55,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 - **Documented states.** States the documentation doesn't show: default. Add an example of each one. _Effort: small._
 - **Usage examples.** The documentation has no usage examples. Add examples of common uses. _Effort: small._
 - **Usage guidance.** The component's package doesn't say when to use its components, or when not to. Add a section on this to the package's README. _Effort: small._
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Testing
 
@@ -102,14 +97,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Callout: [0.93, 0.50] radius: 8, color: #1a7f37
-    Menu: [0.40, 0.30]
-    NzSpace: [0.40, 0.64]
-    NzTreeNode: [0.40, 0.58]
-    Src: [0.40, 0.80]
-    WaPopup: [0.40, 0.70]
-    NzCodeEditor: [0.36, 0.57]
-    NzSpin: [0.36, 0.71]
-    AccordionDemoTransitions: [0.36, 0.41]
+    Menu: [0.40, 0.25]
+    NzSpace: [0.40, 0.59]
+    NzTreeNode: [0.40, 0.53]
+    Src: [0.40, 0.76]
+    WaPopup: [0.40, 0.65]
+    NzCodeEditor: [0.36, 0.52]
+    NzSpin: [0.36, 0.66]
+    AccordionDemoTransitions: [0.36, 0.36]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -124,3 +119,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [NzCodeEditor](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzcodeeditor.md) | ng-zorro-antd | Angular | 63.8 | Both can appear only sometimes and show content, and have text and room for content. | Not found in either: what it is for. |
 | [NzSpin](../rhodist-pilot-ng-zorro-antd/ng-zorro-antd-nzspin.md) | ng-zorro-antd | Angular | 72.0 | Both can appear only sometimes and show content, and have text and room for content. | Not found in either: what it is for. |
 | [AccordionDemoTransitions](docs-accordiondemotransitions.md) | docs | Svelte | 54.1 | Both can appear only sometimes and show content, and have text. | Only this one has room for content. Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

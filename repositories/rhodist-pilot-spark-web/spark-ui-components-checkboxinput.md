@@ -5,7 +5,7 @@ source: packages/components/src/checkbox/CheckboxInput.tsx
 framework: React
 written or installed: written
 owner: none
-score: 75.47
+score: 79.2
 findings:
   - component description
   - edge case coverage
@@ -17,13 +17,12 @@ findings:
   - input naming
   - null tolerance
   - small dependency tree
-  - translatable text
   - tree shakability
   - visual regression baseline
 very similar components: none
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # CheckboxInput
@@ -37,20 +36,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title CheckboxInput
-  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
-  curve c["CheckboxInput"]{1.0000, 0.7875, 0.7500, 0.8000, 0.1667, 0.9167, 0.8819, 0.0000, 0.1667, 1.0000, 1.0000, 1.0000}
+  axis a0["Design Token Compliance"], a1["API Design"], a2["Documentation"], a3["Testing"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Resilience & Error Handling"], a8["Composition & Integration"], a9["Versioning & Stability"], a10["Security"]
+  curve c["CheckboxInput"]{1.0000, 0.7875, 0.7500, 0.8000, 0.1667, 0.9167, 0.8819, 0.1667, 1.0000, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
-Does not apply to this component: Accessibility.
+Does not apply to this component: Accessibility. Could not be checked: Internationalization.
 
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -108,14 +103,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     CheckboxInput: [0.93, 0.50] radius: 8, color: #1a7f37
-    Combobox.LeadingIcon: [0.56, 0.59]
-    Dropdown.LeadingIcon: [0.56, 0.58]
-    FormItem: [0.56, 0.26]
-    FormItemCol: [0.56, 0.43]
-    FormItemGridItem: [0.56, 0.43]
-    FormItemRow: [0.56, 0.43]
-    Icon: [0.56, 0.57]
-    InputGroup.LeadingIcon: [0.56, 0.52]
+    Combobox.LeadingIcon: [0.56, 0.53]
+    Dropdown.LeadingIcon: [0.56, 0.52]
+    FormItem: [0.56, 0.20]
+    FormItemCol: [0.56, 0.37]
+    FormItemGridItem: [0.56, 0.37]
+    FormItemRow: [0.56, 0.37]
+    Icon: [0.56, 0.51]
+    InputGroup.LeadingIcon: [0.56, 0.46]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -130,3 +125,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [FormItemRow](../rhodist-pilot-naive-ui/naive-ui-formitemrow.md) | naive-ui | Vue | 71.5 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |
 | [Icon](spark-ui-components-icon.md) | @spark-ui/components | React | 79.7 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |
 | [InputGroup.LeadingIcon](spark-ui-components-inputgroup-leadingicon.md) | @spark-ui/components | React | 76.9 | Both can appear only sometimes, have text that can show content, and have room for content. | Not found in either: what it is for. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

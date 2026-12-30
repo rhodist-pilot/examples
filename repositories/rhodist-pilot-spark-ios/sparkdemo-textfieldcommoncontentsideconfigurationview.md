@@ -15,12 +15,11 @@ findings:
   - input documentation
   - pluralization
   - style overrides
-  - translatable text
   - usage examples
 very similar components: none
 component version: 2.5.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # TextFieldCommonContentSideConfigurationView
@@ -48,7 +47,6 @@ Does not apply to this component: Accessibility, Versioning & Stability.
 #### Internationalization
 
 - **Plurals.** Text about amounts may read wrong in languages that form plurals differently. Use a pluralization function instead of building the text by hand. _Effort: medium._
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Documentation
 
@@ -108,3 +106,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [PickerConfigurationItemView](sparkdemo-pickerconfigurationitemview.md) | SparkDemo | SwiftUI | 70.0 | Both have a combo box that can change a value and hold a value, and have a list in a combo box. | This one is a list and PickerConfigurationItemView is a combo box. Only this one has a switch that can change a value and be on or off, and has a combo box in a region. |
 | [ThemeConfigurationItemView](sparkdemo-themeconfigurationitemview.md) | SparkDemo | SwiftUI | 77.4 | Both have a combo box that can change a value and hold a value, and have a list in a combo box. | This one is a list and ThemeConfigurationItemView is a combo box. Only this one has a switch that can change a value and be on or off, and has a combo box in a region. |
 | [TextFieldCommonConfigurationView](sparkdemo-textfieldcommonconfigurationview.md) | SparkDemo | SwiftUI | 87.5 | Both have a switch that can change a value and be on or off, and have a combo box that can change a value and hold a value. | This one is a list and TextFieldCommonConfigurationView is a combo box. Only this one has a combo box in a region, a switch in a region and a region in a list. Only TextFieldCommonConfigurationView has a text field that can ask for a kind of keyboard, show a hint and change a value. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.

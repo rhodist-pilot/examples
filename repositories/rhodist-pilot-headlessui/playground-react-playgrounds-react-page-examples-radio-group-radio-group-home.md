@@ -27,7 +27,7 @@ findings:
 very similar components: none
 component version: 0.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Home
@@ -123,7 +123,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | playground-react | React | 50.4 | Both can be read-only and appear elsewhere on the page, have a link that can go somewhere, and have text that can show content. | Only this one has a heading in text, a group and a link. Only App has a form that can submit a form, has a link that can open somewhere else, and has a link in a group. Not found in this one: what it is for. |
+| [App](playground-react-playgrounds-react-page-examples-combinations-form-app.md) | playground-react | React | 50.5 | Both can be read-only and appear elsewhere on the page, have a link that can go somewhere, and have text that can show content. | Only this one has a heading in text, a group and a link. Only App has a form that can submit a form, has a link that can open somewhere else, and has a link in a group. Not found in this one: what it is for. |
 | [DocsPager](../rhodist-pilot-bits-ui/docs-docspager.md) | docs | Svelte | 61.6 | Both can appear only sometimes, have a link that can go somewhere, and have text that can show content. | Only this one can be read-only, appear elsewhere on the page and be hidden. Only DocsPager has text in a link. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-playgrounds-react-page-examples-listbox-listbox-overlaps-home.md) | playground-react | React | 52.2 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only this one has a link that can go somewhere, and has a heading in text and an icon in a group. Only Home · playground-react has an icon in text and text. Not found in either: what it is for. |
 | [Home · playground-react](playground-react-page-examples-listbox-listbox-with-pure-tailwind-ba307042-home.md) | playground-react | React | 52.2 | Both can be read-only, appear elsewhere on the page and be hidden, and have text that can show content. | Only this one has a link that can go somewhere, and has a heading in text and an icon in a group. Only Home · playground-react has an icon in text and text. Not found in either: what it is for. |

@@ -5,7 +5,7 @@ source: src/index.tsx
 framework: React
 written or installed: installed
 author: ankeet.maini@gmail.com
-score: 64
+score: 65.57
 findings:
   - boolean input hygiene
   - component description
@@ -16,11 +16,10 @@ findings:
   - null tolerance
   - semantic elements
   - simple functions
-  - translatable text
 very similar components: none
 component version: 7.2.1
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # InfiniteScroll
@@ -35,7 +34,7 @@ rhodist version: source-104857db1256
 radar-beta
   title InfiniteScroll
   axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Performance"], a5["Code Quality"], a6["Dependencies"], a7["Internationalization"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Security"]
-  curve c["InfiniteScroll"]{0.0000, 1.0000, 0.4796, 0.5714, 1.0000, 0.7500, 1.0000, 0.6667, 0.4444, 1.0000, 1.0000}
+  curve c["InfiniteScroll"]{0.0000, 1.0000, 0.4796, 0.5714, 1.0000, 0.7500, 1.0000, 1.0000, 0.4444, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
@@ -65,10 +64,6 @@ Does not apply to this component: Versioning & Stability. Could not be checked: 
 
 - **Component description.** The component has no description. Describe what it does and when to use it. _Effort: small._
 
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
-
 #### Code Quality
 
 - **Complexity.** One function has 57 paths through it, which makes it hard to change safely. Split it into smaller, named functions. _Effort: medium._
@@ -84,14 +79,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     InfiniteScroll: [0.93, 0.50] radius: 8, color: #1a7f37
-    FilterDropdown: [0.26, 0.31]
-    NavigationMenuTest: [0.25, 0.62]
-    ContextMenuTrigger: [0.19, 0.54]
-    ToastViewport: [0.19, 0.55]
-    NzPageHeader: [0.18, 0.59]
-    NavigationMenuPopup: [0.18, 0.77]
-    ScrollingList: [0.18, 0.84]
-    DialogShadowFieldTest: [0.17, 0.67]
+    FilterDropdown: [0.26, 0.28]
+    NavigationMenuTest: [0.25, 0.59]
+    ContextMenuTrigger: [0.19, 0.51]
+    ToastViewport: [0.19, 0.52]
+    NzPageHeader: [0.18, 0.57]
+    NavigationMenuPopup: [0.18, 0.74]
+    ScrollingList: [0.18, 0.81]
+    DialogShadowFieldTest: [0.17, 0.64]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.

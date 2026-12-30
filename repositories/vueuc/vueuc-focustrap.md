@@ -18,7 +18,7 @@ findings:
 very similar components: none
 component version: 0.4.66
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # FocusTrap
@@ -99,7 +99,7 @@ quadrantChart
     PopoverButton: [0.33, 0.55]
     NavigationMenuViewport: [0.27, 0.52]
     Affix: [0.23, 0.53]
-    CalendarHeading: [0.23, 0.30]
+    CalendarHeading: [0.23, 0.35]
     CommandGroup: [0.23, 0.39]
     CommandSeparator: [0.23, 0.38]
     SegmentedGauge.Segment: [0.23, 0.59]
@@ -113,7 +113,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [PopoverButton](../rhodist-pilot-headlessui/headlessui-vue-popoverbutton.md) | @headlessui/vue | Vue | 79.9 | Both can react to focus, be hidden and appear only sometimes. | Only this one can take focus. Only PopoverButton can show content. Not found in this one: what it is for. Not found in PopoverButton: what it is made of. |
 | [NavigationMenuViewport](../mui-base-ui/base-ui-react-navigationmenuviewport.md) | @base-ui/react | React | 78.5 | Both can react to focus, be hidden, take focus and appear only sometimes. | Only NavigationMenuViewport has text that can show content. Not found in either: what it is for. |
 | [Affix](../rhodist-pilot-ant-design/antd-affix.md) | antd | React | 79.3 | Both can be hidden and appear only sometimes, and have room for content. | Only this one can react to focus and take focus. Only Affix can show content. Not found in either: what it is for. |
-| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 65.3 | Both can be hidden and appear only sometimes, and have room for content. | Only this one can react to focus and take focus. Only CalendarHeading can show content. Not found in either: what it is for. |
+| [CalendarHeading](../rhodist-pilot-bits-ui/bits-ui-calendarheading.md) | bits-ui | Svelte | 68.1 | Both can be hidden and appear only sometimes, and have room for content. | Only this one can react to focus and take focus. Only CalendarHeading can show content. Not found in either: what it is for. |
 | [CommandGroup](../rhodist-pilot-bits-ui/bits-ui-commandgroup.md) | bits-ui | Svelte | 70.9 | Both can be hidden and appear only sometimes, and have room for content. | Only this one can react to focus and take focus. Only CommandGroup can show content. Not found in either: what it is for. |
 | [CommandSeparator](../rhodist-pilot-bits-ui/bits-ui-commandseparator.md) | bits-ui | Svelte | 69.8 | Both can be hidden and appear only sometimes, and have room for content. | Only this one can react to focus and take focus. Only CommandSeparator can show content. Not found in either: what it is for. |
 | [SegmentedGauge.Segment](../rhodist-pilot-spark-web/spark-ui-components-segmentedgauge-segment.md) | @spark-ui/components | React | 82.3 | Both can be hidden and appear only sometimes, and have room for content. | Only this one can react to focus and take focus. Only SegmentedGauge.Segment can show content. Not found in either: what it is for. |

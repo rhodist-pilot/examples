@@ -17,7 +17,7 @@ findings:
 very similar components: none
 component version: 1.9.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # ScrollAreaViewport
@@ -91,7 +91,7 @@ quadrantChart
     Toast: [0.16, 0.35]
     List: [0.16, 0.37]
     CarouselDots: [0.15, 0.25]
-    Command: [0.15, 0.38]
+    Command: [0.15, 0.43]
 ```
 
 Nothing is very similar to this component; these are the closest. Further right is more similar; higher scores more than this component.
@@ -105,7 +105,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 | [Toast](../rhodist-pilot-primitives/radix-ui-react-toast-toast.md) | @radix-ui/react-toast | React | 71.5 | Both can react to hover, respond to keys, take focus and show content. | Only this one can scroll. Only Toast can appear elsewhere on the page, has a list item that can be pressed, and has text in a status. Not found in this one: what it is for. |
 | [List](../react-component-virtual-list/rc-component-virtual-list-list.md) | @rc-component/virtual-list | React | 72.3 | Both can scroll, react to hover and show content. | Only this one can respond to keys and take focus. Only List can be pressed and appear only sometimes. Not found in either: what it is for. |
 | [CarouselDots](../rhodist-pilot-naive-ui/naive-ui-carouseldots.md) | naive-ui | Vue | 65.4 | Both can react to hover, respond to keys and take focus. | Only this one can scroll and show content. Only CarouselDots has a button that can be selected and be pressed, and has a button in a tab list. Not found in this one: what it is for. |
-| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 73.1 | Both can respond to keys, take focus and show content. | Only this one can scroll and react to hover. Only Command can appear only sometimes, and has room for content in an application and text in an application. Not found in this one: what it is for. |
+| [Command](../rhodist-pilot-bits-ui/bits-ui-command.md) | bits-ui | Svelte | 76.2 | Both can respond to keys, take focus and show content. | Only this one can scroll and react to hover. Only Command can appear only sometimes, and has room for content in an application and text in an application. Not found in this one: what it is for. |
 
 ## What could not be checked
 

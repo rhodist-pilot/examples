@@ -19,7 +19,7 @@ findings:
 very similar components: none
 component version: 1.0.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # Field
@@ -73,7 +73,7 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     Field: [0.93, 0.50] radius: 8, color: #1a7f37
-    TextField · SparkDemo: [0.58, 0.61]
+    TextField · SparkDemo: [0.58, 0.65]
     RangeFields: [0.57, 0.23]
     TextFieldConfigurationItemView: [0.57, 0.62]
     ChipInput: [0.56, 0.26]
@@ -87,7 +87,7 @@ Nothing is very similar to this component; these are the closest. Further right 
 
 | Component | Package | Framework | Score | Alike | Different |
 | :--- | :--- | :--- | ---: | :--- | :--- |
-| [TextField · SparkDemo](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 79.4 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can carry a label and set how many lines it shows. Only TextField · SparkDemo has a text field that can react to focus. |
+| [TextField · SparkDemo](../rhodist-pilot-spark-ios/sparkdemo-textfield.md) | SparkDemo | SwiftUI | 81.7 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can carry a label and set how many lines it shows. Only TextField · SparkDemo has a text field that can react to focus. |
 | [RangeFields](../rhodist-pilot-spark-android/spark-catalog-rangefields.md) | spark-catalog | Jetpack Compose | 56.7 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can carry a label and set how many lines it shows. Only RangeFields has a text field that can show a hint. |
 | [TextFieldConfigurationItemView](../rhodist-pilot-spark-ios/sparkdemo-textfieldconfigurationitemview.md) | SparkDemo | SwiftUI | 80.0 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can carry a label and set how many lines it shows. Only TextFieldConfigurationItemView can appear only sometimes, and has a text field that can show a hint. |
 | [ChipInput](../rhodist-pilot-spark-android/spark-catalog-chipinput.md) | spark-catalog | Jetpack Compose | 58.3 | Both are text fields. Both have a text field that can ask for a kind of keyboard, change a value and hold a value. | Only this one has a text field that can carry a label and set how many lines it shows. Only ChipInput has a text field that can submit a form. |

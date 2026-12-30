@@ -5,7 +5,7 @@ source: packages/components/src/badge/BadgeItem.tsx
 framework: React
 written or installed: written
 owner: none
-score: 78.02
+score: 81.38
 findings:
   - component description
   - composed content
@@ -16,7 +16,6 @@ findings:
   - null tolerance
   - semantic elements
   - small dependency tree
-  - translatable text
   - tree shakability
   - visual regression baseline
 very similar components:
@@ -24,7 +23,7 @@ very similar components:
   - Badge
 component version: 18.3.0
 contract version: 0.1.0
-rhodist version: source-104857db1256
+rhodist version: source-253f0ffe9790
 ---
 
 # BadgeItem
@@ -38,18 +37,16 @@ rhodist version: source-104857db1256
 ```mermaid
 radar-beta
   title BadgeItem
-  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Internationalization"], a9["Resilience & Error Handling"], a10["Composition & Integration"], a11["Versioning & Stability"], a12["Security"]
-  curve c["BadgeItem"]{0.8000, 1.0000, 0.9167, 0.6875, 0.7400, 0.1667, 1.0000, 0.8819, 0.0000, 0.5000, 0.7500, 1.0000, 1.0000}
+  axis a0["Accessibility"], a1["Design Token Compliance"], a2["API Design"], a3["Documentation"], a4["Testing"], a5["Performance"], a6["Code Quality"], a7["Dependencies"], a8["Resilience & Error Handling"], a9["Composition & Integration"], a10["Versioning & Stability"], a11["Security"]
+  curve c["BadgeItem"]{0.8000, 1.0000, 0.9167, 0.6875, 0.7400, 0.1667, 1.0000, 0.8819, 0.5000, 0.7500, 1.0000, 1.0000}
   max 1
   min 0
   showLegend false
 ```
 
+Could not be checked: Internationalization.
+
 ### Findings
-
-#### Internationalization
-
-- **Translatable text.** The component has 0 pieces of text that can't be translated. Use the organization's translation function, or accept the text as an input. _Effort: medium._
 
 #### Performance
 
@@ -106,14 +103,14 @@ quadrantChart
     x-axis Less similar --> More similar
     y-axis Scores lower --> Scores higher
     BadgeItem: [0.93, 0.50] radius: 8, color: #1a7f37
-    Avatar.OnlineBadge: [0.81, 0.57]
-    Badge: [0.79, 0.52]
-    Toast: [0.47, 0.49]
-    ComboboxEmpty: [0.43, 0.64]
-    ComboboxStatus: [0.43, 0.64]
-    FilterDropdownEmpty: [0.43, 0.37]
-    MenuEmpty: [0.43, 0.64]
-    SliderValue: [0.43, 0.58]
+    Avatar.OnlineBadge: [0.81, 0.51]
+    Badge: [0.79, 0.46]
+    Toast: [0.47, 0.44]
+    ComboboxEmpty: [0.43, 0.59]
+    ComboboxStatus: [0.43, 0.59]
+    FilterDropdownEmpty: [0.43, 0.32]
+    MenuEmpty: [0.43, 0.59]
+    SliderValue: [0.43, 0.53]
 ```
 
 The most similar is Avatar.OnlineBadge. Further right is more similar; higher scores more than this component.
@@ -128,3 +125,7 @@ The most similar is Avatar.OnlineBadge. Further right is more similar; higher sc
 | [FilterDropdownEmpty](../mui-base-ui/base-ui-react-filterdropdownempty.md) | @base-ui/react | React | 70.5 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only FilterDropdownEmpty has a status that can announce changes. |
 | [MenuEmpty](../mui-base-ui/base-ui-react-menuempty.md) | @base-ui/react | React | 86.6 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only MenuEmpty has a status that can announce changes. |
 | [SliderValue](../mui-base-ui/base-ui-react-slidervalue.md) | @base-ui/react | React | 83.1 | Both are statuses. Both have a status that can show content. | Only this one has a status that can carry a label. Only SliderValue has a status that can announce changes. |
+
+## What could not be checked
+
+- **Translatable text.** Not checked, because Rhodist could not tell where this component's text comes from. This does not affect the score.
